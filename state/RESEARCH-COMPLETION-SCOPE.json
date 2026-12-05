@@ -240,6 +240,18 @@
         "evidence_path": "docs/astrohd/transfer_observation_coverage_20261125.md",
         "additional_model_selection_authorized_now": false,
         "private_data_published": false
+      },
+      "partial_person_specific_top_model_audit": {
+        "status": "EXISTING_FULL_GRID_RANKS_AUDITED",
+        "evidence_path": "docs/astrohd/person_specific_top_model_selection_20261205.md",
+        "HD_candidate_models": 121,
+        "Western_candidate_models": 1153,
+        "evidence_profiles": [
+          "broad",
+          "narrow"
+        ],
+        "personal_results_published": false,
+        "new_scores_computed": false
       }
     },
     {
@@ -288,7 +300,7 @@
     "no_personality_rank_from_geometric_rarity": true,
     "old_results_preserved_not_rewritten": true
   },
-  "next_safe_action": "Use the corrected private working birth record. Obtain and adjudicate actual supplemental responses before selecting new common-fitting models; preserve prior results and source qualifications.",
+  "next_safe_action": "After the transfer respondent completes the neutral follow-up, apply the frozen candidate library without retuning; report unique/co-top/not-top and tie-set size. For the person-specific hypothesis, use held-out constructs, additional independent people and a full-search permutation control.",
   "provenance": "Based on verified public source evidence and corrected user feedback. Prior conversation completion language is explicitly distinguished from what the Git artifact actually proves.",
   "completed_now_limited_source_motion": {
     "status": "COMPLETE_DECLARED_SOURCE_COMPONENT_ONLY",

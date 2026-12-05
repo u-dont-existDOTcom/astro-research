@@ -1,0 +1,17 @@
+{
+  "schema": "source_bound_active_task_v01",
+  "task_id": "astrohd-person-specific-top-model-selection-20261205",
+  "parent_outcome": "OPEN: test whether development-selected or person-specific astrological interpretations generalize across people, without requiring one universal interpretation or universal superiority under every alternative",
+  "owner_hypothesis": "A person may have one interpretation in a common model library that ranks their reported birth chart first, even if that interpretation does not fit other people.",
+  "status": "OWNER_PROFILE_TOP_MODEL_MULTIPLICITY_AUDIT_EXECUTED",
+  "execution": "Read existing full-grid rank receipts only. Audited 121 HD and 1,153 Western candidates under broad and narrow evidence profiles. Correctly define a unique top as higher=0 and tied=1 because ties include the reference. Individual results, model tags and tie sizes remain in the private evidence store. The development-selected fixed pair was selected by a separate tie-aware discrimination criterion.",
+  "no_new_scores": true,
+  "no_model_bank_expansion": true,
+  "private_boundary": "All individual rank counts, model tags, birth data and private receipt paths remain in the private evidence store.",
+  "artifacts": [
+    "docs/astrohd/person_specific_top_model_selection_20261205.md",
+    "tools/astrohd/scripts/audit_personal_top_model_multiplicity_v01.py",
+    "tools/astrohd/tests/unit/test_audit_personal_top_model_multiplicity_v01.py"
+  ],
+  "next_action": "Do not test the incomplete transfer respondent yet. Collect and adjudicate the previously prepared neutral questionnaire follow-up. Then apply the same frozen model library to the corrected 1994 working birth input, report unique/co-top/not-top and tie-set sizes, and treat the two-person comparison as development. For an actual test of the person-specific-model hypothesis, freeze the library and use held-out questionnaire constructs, independent participants, and a full-search permutation control."
+}
