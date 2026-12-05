@@ -1,5 +1,7 @@
 # Research documentation
 
+- **5 Dec person-specific top-model hypothesis:** [Unique #1 versus co-top models, tie-set sizes, and a held-out multi-person test](astrohd/person_specific_top_model_selection_20261205.md). Existing rank receipts audited; no unique owner top model; personal counts private.
+
 - **25 Nov comparable evidence before transfer:** [Observation coverage audit, birth-source supersession and gap-directed follow-up](astrohd/transfer_observation_coverage_20261125.md). New model selection held until actual responses are assessed.
 
 - **25 Nov development-selected fixed-model transfer:** [Tie-aware model selection and actual separate-person comparison](astrohd/fixed_model_development_transfer_20261125.md). Full-grid selected-pair replay and negative transfer; personal results private. Universal interpretation superiority is no longer the owner objective.

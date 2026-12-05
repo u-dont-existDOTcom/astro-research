@@ -1,5 +1,11 @@
 # Current research state
 
+## 5 December 2026 — person-specific top-model hypothesis
+
+**Root outcome OPEN.** Owner proposed that different people may have different interpretations that place their own reported birth chart first. This is not the same as one universal model or universal superiority across all variants. Audited only existing full-grid rank receipts: 121 HD and 1,153 Western candidates, broad and narrow evidence codings. A unique #1 requires zero strictly higher rows and exactly one tied row (the reference itself). The owner-specific result, exact counts, model tags and tie-set sizes remain private. The previously selected HD/Western pair was selected by a separate tie-aware discrimination criterion. No scores recalculated, model library expanded, or transfer profile used for this audit. All individual results remain private. [Method and test design](../docs/astrohd/person_specific_top_model_selection_20261205.md), [task](tasks/20261205-person-specific-top-model-selection.json).
+
+**NEXT:** wait for the already prepared neutral transfer questionnaire follow-up; then test the same frozen library on the corrected working birth input, reporting unique/co-top/not-top and tie-set size. A multi-person test needs held-out questionnaire constructs, independent participants and a permutation control that repeats the full model search. Do not infer that everyone has a personal top model from the owner's profile or a large co-top tie.
+
 ## 25 November 2026 — source correction and comparable behavioral coverage
 
 **Root outcome OPEN; owner-directed hold on additional model selection until transfer evidence is sufficiently comparable.** Explicit birth-record correction preserved privately, including time-estimate provenance and superseded historical input status. Actual broad/narrow observation coverage audit on the existing development and transfer evidence, using no chart or rank inputs. Material coverage gaps confirmed; existing interview and later clarifications reviewed. Private supplemental questions prepared and all development-only broader-evidence slots addressed by the packet; responses not yet collected. No new model selection or chart scoring. [Method and audit](../docs/astrohd/transfer_observation_coverage_20261125.md), [task](tasks/20261125-transfer-evidence-coverage.json).

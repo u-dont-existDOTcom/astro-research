@@ -1,5 +1,7 @@
 # AstroHD public research recovery — 21 November 2026
 
+**5 December person-specific top-model hypothesis:** [A shared model library, per-person top rank, tie multiplicity and held-out test design](person_specific_top_model_selection_20261205.md). Existing full-grid ranks audited; personal results remain private.
+
 **25 November comparable behavioral evidence:** [Source correction and actual coverage audit](transfer_observation_coverage_20261125.md). Neutral private supplemental questions prepared; answers pending. No additional model selection.
 
 **25 November fixed-model development and transfer:** [Select a fixed pair on development evidence, then test it unchanged on another respondent](fixed_model_development_transfer_20261125.md). Actual full grid, development ranks replayed, negative transfer retained. Universal across-interpretation dominance is not the primary goal. Personal results private.
