@@ -7,11 +7,11 @@
 - **Lock:** state/tasks/ACTIVE-TASK.json
 - **Preflight:** python3 scripts/verify_timing_controls_task.py --preflight
 - **Task acceptance:** python3 scripts/verify_timing_controls_task.py --acceptance
-- **Status:** READY_FOR_PROTECTED_MERGE for the generic public tools/docs. The exact 90-method registry audit, interval-aware 300-chart decoy runner, 90-column alert-burden runner, synthetic tests and private owner-confirmed quiet-period run are complete. All per-person results remain in astro-private. No new timing candidates have been admitted or ranked.
+- **Status:** PR #53 is open for the generic public tools/docs; local acceptance passed and the hosted compliance check is pending. The exact 90-method registry audit, interval-aware 300-chart decoy runner, 90-column alert-burden runner, synthetic tests and private owner-confirmed quiet-period run are complete. All per-person results remain in astro-private. No new timing candidates have been admitted or ranked.
 - **Privacy:** personal input, dates, ranges, narratives and result files stay in astro-private. Public code/tests use invented data only.
 - **Suspended competing sources:** PR #52 on its separate branch; historical next-actions in this file; archived humandesign; other worktrees and unrelated roadmaps. Preserve all of them unchanged.
 - **Research boundary:** alert burden and quiet-period alert metrics were computed privately on an initial owner-recalled stable-period sample, with boundary/subset sensitivity runs. These are a non-exhaustive sample, not a lifetime false-positive estimate. Unreported dates remain unknown. Additional stable periods may be added privately. The separate non-astrological DOB/time algorithm idea remains deferred.
-- **Completion rule:** task acceptance requires the artifacts, privacy scan, link checks, active-repository verification and full test suite. Completion additionally requires PR review, protected merge and exact-head readback.
+- **Completion rule:** task acceptance requires the artifacts, privacy scan, link checks, active-repository verification, full test suite and GitHub audit. Completion additionally requires the hosted check, review/approval gates if any, protected merge and exact-head readback.
 
 ---
 

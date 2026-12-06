@@ -34,5 +34,6 @@
     "Public artifact privacy scan finds no personal dates, names, event labels, birth times, or private paths.",
     "Repository tests, active-repository verification, GitHub audit, diff checks, and relative-link checks pass."
   ],
-  "next_action": "Complete acceptance and open the generic public tools/docs PR. After that, create a separate source-admission task for the uncovered timing classes (Zi Wei Dou Shu, specified dasha/transit combinations, solar returns, and Human Design lifecycle rules). Any additional owner-recalled quiet periods can be added privately as a sensitivity extension; never publish personal results."
+  "next_action": "PR #53 is open. Wait for its hosted compliance check. If all checks pass and no human-approval gate is required, merge under repository authority; if a required approval is owner-only, leave this single PR for the owner and record the exact step.",
+  "pull_request_number": 53
 }
