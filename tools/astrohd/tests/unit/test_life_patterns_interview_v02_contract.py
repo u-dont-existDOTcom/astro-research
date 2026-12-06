@@ -85,6 +85,9 @@ class LifePatternsInterviewV02ContractTests(unittest.TestCase):
         self.assertIn("Do not calculate a birth chart, rank models, estimate a birth time", self.participant)
         self.assertIn("not a diagnosis or a validated personality test", self.participant)
         self.assertIn("Do not search Memory", self.participant)
+        self.assertIn("how often the relevant situation or opportunity actually arose", self.participant)
+        self.assertIn("frequency_as_reported", self.participant)
+        self.assertIn("intensity_as_reported", self.participant)
         self.assertIn("will not be posted in the public astrology repository", self.participant)
         self.assertFalse(json.loads(re.search(r"~~~json\n(.*?)\n~~~", self.participant, re.S).group(1))["collection"]["raw_source_publication"])
 
