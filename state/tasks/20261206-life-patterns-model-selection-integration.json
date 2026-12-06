@@ -1,7 +1,7 @@
 {
   "schema": "astrohd_comprehensive_interview_model_selection_integration_v03",
   "task_id": "astrohd-comprehensive-interview-model-selection-20261206",
-  "status": "V2_INTERVIEW_DEVELOPMENT_ONLY; V03_FEATURE_BANK_REVIEWED_NOT_READY; 29_29_SPLIT_REJECTED_FOR_CONSTRUCT_HELDOUT; TEMPORAL_METHOD_VALIDATION_PROTOCOL_PROPOSED",
+  "status": "V04_REVISED_CANDIDATE_WORDING_NOT_COGNITIVELY_TESTED; PROVISIONAL_SOURCE_SEMANTIC_ADJUDICATION_COMPLETE; INDEPENDENT_REVIEW_PENDING; NO_RECRUITMENT",
   "canonical_public_repository": "u-dont-existDOTcom/astro-research",
   "parent_outcome": "Improve chart-blind behavioral evidence and test whether a model selected for one person generalizes to held-out evidence without requiring a universal model.",
   "deliverables": [
@@ -43,7 +43,13 @@
     "tools/astrohd/tests/unit/test_life_patterns_two_form_candidate_v03.py",
     "tools/astrohd/tests/unit/test_life_patterns_source_feature_semantic_equivalence_v03.py",
     "tools/astrohd/tests/unit/test_life_patterns_construct_overlap_audit_v01.py",
-    "tools/astrohd/tests/unit/test_life_patterns_candidate_model_key_coverage_v02.py"
+    "tools/astrohd/tests/unit/test_life_patterns_candidate_model_key_coverage_v02.py",
+    "docs/astrohd/life_patterns_source_feature_semantic_adjudication_20261206.md",
+    "tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json",
+    "tools/astrohd/scripts/build_life_patterns_source_feature_semantic_adjudication_v01.py",
+    "tools/astrohd/tests/unit/test_life_patterns_source_feature_semantic_adjudication_v01.py",
+    "docs/astrohd/life_patterns_cognitive_pretest_protocol_v02.md",
+    "docs/astrohd/life_patterns_post_interview_prior_astrology_knowledge_check_v02.md"
   ],
   "instrument": {
     "core_tendency_first_questions": 25,
@@ -54,8 +60,31 @@
     "optional_life_event_chronology": true,
     "total_bank_items": 83,
     "status": "development_only",
-    "heldout_split": "NOT_YET_FROZEN",
-    "routing": "Core no quota; maximum five optional topics per session; maximum two conditional probes; Experience & Meaning separate explicit consent."
+    "heldout_split": {
+      "status": "REJECTED_NOT_USED",
+      "historical_artifact": "tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v03.json",
+      "participant_use": "PROHIBITED",
+      "validation_claim": "NOT_A_CONSTRUCT_HELDOUT"
+    },
+    "routing": "Core no quota; maximum five optional topics per session; maximum two conditional probes; Experience & Meaning separate explicit consent.",
+    "candidate_item_bank_v04": {
+      "path": "tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v04.json",
+      "feature_records": 58,
+      "question_parts": 63,
+      "status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "participant_use": "NOT_PERMITTED"
+    },
+    "participant_chat_package_v2_status": "DEVELOPMENT_ONLY; SEPARATE_FROM_V04_CANDIDATE_BANK; NOT_APPROVED_FOR_CONFIRMATORY_USE",
+    "candidate_item_bank": "tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v04.json",
+    "feature_record_count": 58,
+    "question_part_count": 63,
+    "two_part_feature_records": [
+      "aspiration",
+      "completion_pull",
+      "frankness",
+      "low_consequence_correction",
+      "practical"
+    ]
   },
   "model_library": {
     "frozen_existing_library_only": true,
@@ -83,7 +112,7 @@
     "no_individual_model_tags_or_scores": true,
     "participant_records_remain_private": true
   },
-  "next_action": "Revise 58 candidate items; chart-blind cognitive interviews and feasibility pilot; separate self/informant/observer/diary evidence; estimate reliability, cross-feature relationships and burden; freeze model eligibility/scoring; implement temporal/method holdout; preregister full-search shuffled-chart and non-astrological controls; simulate sample size; only then recruit a fresh cohort. Do not use the 29/29 split with participants.",
+  "next_action": "Obtain independent source-specialist review of all 33 feature records and 67 pairwise judgments. Then revise v04 for adjacent/non-equivalent mappings; only after separate approval, cognitively pretest the 63 question parts. Do not pool scores or recruit a confirmatory cohort.",
   "verification": {
     "active_repository_verifier": "PASS: canonical public astro-research checkout; legacy humandesign write path rejected",
     "focused_new_tests": {
@@ -119,7 +148,68 @@
       "forced_redundant_green_reruns_seconds": 0.0,
       "redundant_green_runs_skipped": 0
     },
-    "environment_note": "The first AstroHD suite attempt used system Python and failed because system Python lacks NumPy. Re-running with the repository .venv completed successfully; no dependency installation or environment mutation was needed."
+    "environment_note": "The first AstroHD suite attempt used system Python and failed because system Python lacks NumPy. Re-running with the repository .venv completed successfully; no dependency installation or environment mutation was needed.",
+    "v04_builder": "PASS",
+    "v04_output_generation": "PASS",
+    "v04_focused_unit_test": "PASS",
+    "v04_local_verification": "PASS",
+    "v04_tests": {
+      "builder": "PASS",
+      "focused": "PASS",
+      "astrohd_unit_suite": "PASS",
+      "root_unit_suite": "PASS",
+      "repository_verifier": "PASS",
+      "github_audit": "PASS",
+      "diff_check": "PASS"
+    },
+    "source_semantic_adjudication_v01": {
+      "builder": "PASS",
+      "focused_tests": "PASS",
+      "coverage": "33 active multi-family feature keys; 67 pairwise comparisons",
+      "condition_provenance": "PASS; encoded map codes explicitly labelled as project codes, not source-native values",
+      "independent_review": "NOT_COMPLETED",
+      "reason": "The local Claude CLI is installed but unauthenticated; no independent source-specialist sign-off is claimed."
+    },
+    "final_pre_handoff": {
+      "astrohd_unit_suite": {
+        "result": "598 passed; 6 skipped",
+        "status": "PASS"
+      },
+      "root_unit_suite": {
+        "result": "144 passed",
+        "status": "PASS"
+      },
+      "active_repository_verifier": "PASS",
+      "canonical_github_audit": {
+        "result": "0 errors; 4 existing warnings",
+        "status": "PASS"
+      },
+      "git_diff_check": "PASS",
+      "markdown_relative_links": {
+        "files_checked": 7,
+        "missing": 0,
+        "status": "PASS"
+      },
+      "json_parse": {
+        "files_checked": 4,
+        "invalid": 0,
+        "status": "PASS"
+      },
+      "targeted_secret_patterns": {
+        "hits": 0,
+        "status": "PASS"
+      },
+      "test_efficiency": {
+        "elapsed_wall_seconds": 983.7,
+        "observed_test_seconds": 32.4,
+        "test_time_share_percent": 3.29,
+        "forced_redundant_green_reruns_seconds": 0.0,
+        "redundant_green_runs_skipped": 0,
+        "focused_runs": 6,
+        "failure_discovering_focused_runs": 1,
+        "full_runs": 6
+      }
+    }
   },
   "construct_crosswalk": {
     "path": "tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json",
@@ -199,7 +289,51 @@
     "url": "https://github.com/u-dont-existDOTcom/astro-research/pull/52",
     "draft": true,
     "branch": "research/comprehensive-life-patterns-model-selection-20261206",
-    "head_sha": "444d71b70c180afb465a73e6a88572b6db9f25bb",
-    "base": "main"
-  }
+    "head_sha": "0aea15cd4b9f2b109fbf7a19773718497f312e31",
+    "base": "main",
+    "head_sha_semantics": "Verified continuation base before the v04 revision commit; the PR branch advances when this work is committed."
+  },
+  "validation_design_update": {
+    "construct_split": "REJECTED; no 29/29 partition or partition-masked scorer",
+    "prospective_holdout": "TEMPORAL_AND_METHOD_HOLDOUT",
+    "null_controls": [
+      "FULL_SEARCH_SHUFFLED_CHART_ASSIGNMENT",
+      "NON_ASTROLOGICAL_BASELINES"
+    ],
+    "freeze_before_holdout": true
+  },
+  "v04_review_status": "NOT_INDEPENDENTLY_REVIEWED; NOT_COGNITIVELY_TESTED",
+  "source_semantic_adjudication": {
+    "status": "PROVISIONAL_TEXTUAL_ADJUDICATION_NOT_INDEPENDENTLY_REVIEWED",
+    "artifact": "tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json",
+    "review_document": "docs/astrohd/life_patterns_source_feature_semantic_adjudication_20261206.md",
+    "active_multi_family_feature_keys": 33,
+    "pairwise_comparisons": 67,
+    "pair_counts": {
+      "PTOLEMY_LILLY": 25,
+      "PTOLEMY_HD": 25,
+      "LILLY_HD": 17
+    },
+    "status_counts": {
+      "SAME_OBSERVABLE_CORE": 15,
+      "NARROWER_OBSERVABLE_OVERLAP": 21,
+      "ADJACENT_DISTINCT": 25,
+      "NON_EQUIVALENT": 6
+    },
+    "non_equivalent_bridges": [
+      "faultfinding vs impersonal HD correction",
+      "talkativeness vs HD narrative storytelling",
+      "trust_caution vs HD reputation-related wariness"
+    ],
+    "non_active_vocabulary_crossover": {
+      "feature_id": "aspiration",
+      "reason": "Ptolemy-derived vocabulary key but not used by current Ptolemy III.13 profile rows"
+    },
+    "independent_source_review": "PENDING",
+    "cross_family_pooling": "NOT_AUTHORIZED",
+    "lilly_method_dependency": "CVII must accompany CVIII: CVII determines the significator and condition; CVIII supplies planetary descriptors and mixture examples. CVIII is not a standalone natal personality algorithm.",
+    "lilly_edition_witness": "1647 full-volume retype title page says second edition corrected/amended; other online metadata labels first edition; edition identity remains unresolved pending bibliographic collation.",
+    "ptolemy_method_dependency": "III.13 §§23–33 general method, §§34–61 planetary profiles, §§62–64 Moon/Sun modifiers; the 15 operational rows are not the complete source algorithm."
+  },
+  "pretest_protocol_status": "V02_CLARIFIES_V04_63_PARTS; REJECTED_29_29_SPLIT_NOT_USED; NO_RECRUITMENT"
 }

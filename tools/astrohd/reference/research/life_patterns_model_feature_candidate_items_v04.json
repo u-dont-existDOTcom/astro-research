@@ -1,0 +1,3785 @@
+{
+  "schema": "life-patterns-model-feature-candidate-items-v04",
+  "date_utc": "2026-12-06",
+  "status": "REVISED_CANDIDATE_WORDING_NOT_COGNITIVELY_TESTED",
+  "supersedes": "life_patterns_model_feature_candidate_items_v03.json",
+  "revision_specification": "life_patterns_candidate_item_revisions_v04.json",
+  "revision_basis": "The 2026-12-06 independent item review; this v04 revision has not itself received an independent review.",
+  "intended_use": "Researcher-only wording candidates for later chart-blind cognitive pretesting after source-semantic review; not a participant instrument.",
+  "participant_use": "NOT_PERMITTED",
+  "recruitment_authorization": "NONE",
+  "scoring_status": "NO_FROZEN_SCORING_OR_CODING_RULES",
+  "source_semantic_status": "CROSS_FAMILY_OVERLAPS_UNADJUDICATED",
+  "cross_family_admission_rule": "A shared feature key, similar wording, or common question does not establish equivalent source meaning, direction, scope, conditions, or context. Do not pool cross-family scores until exact source clauses are adjudicated.",
+  "item_count": 58,
+  "question_part_count": 63,
+  "revision_summary": {
+    "reviewed_feature_records": 58,
+    "material_revision_or_split_recommended": 54,
+    "minor_revision_recommended": 3,
+    "self_report_not_acceptable_as_scored_evidence": 1,
+    "features_split_into_separate_question_parts": [
+      "aspiration",
+      "completion_pull",
+      "frankness",
+      "low_consequence_correction",
+      "practical"
+    ],
+    "combined_scores_for_split_features": "NOT_PERMITTED_PENDING_SOURCE_AND_CONSTRUCT_REVIEW"
+  },
+  "count_reconciliation": {
+    "ptolemy_source_vocabulary_keys": 37,
+    "ptolemy_profile_used_keys": 36,
+    "lilly_profile_used_keys": 25,
+    "deception_excluded_from_candidate_items": true,
+    "candidate_shared_vocabulary_features": 36,
+    "candidate_hd_specific_features": 22,
+    "candidate_feature_records": 58,
+    "explanation": "The 37-key Ptolemy-derived vocabulary includes one key, deception, deliberately excluded from the self-report candidate bank. The remaining 36 candidate features comprise 36 shared-vocabulary records; 22 additional HD-specific records bring the bank to 58. The active Ptolemy and Lilly profile counts are 36 and 25 respectively; after excluding deception, their candidate coverage counts are 35 and 24."
+  },
+  "excluded_source_features": [
+    {
+      "feature_id": "deception",
+      "source_families": [
+        "Ptolemy III.13 profiles",
+        "Lilly CVIII profiles"
+      ],
+      "status": "EXCLUDED_FROM_THIS_CANDIDATE_BANK",
+      "reason": "The source label is moralized and stigmatizing, its scope and direction vary by source and context, and a self-report item would be highly vulnerable to social-desirability bias and accusation risk. Reconsider only as a separate source-specific criterion after ethical and source review; do not score deception in this instrument."
+    }
+  ],
+  "legacy_split": {
+    "status": "REJECTED_AS_CONSTRUCT_HELDOUT_VALIDATION",
+    "historical_artifact": "life_patterns_model_feature_candidate_items_v03.json",
+    "participant_use": "PROHIBITED",
+    "active_form_assignments": "NONE",
+    "active_partition_assignments": "NONE",
+    "reason": "The independent review found extensive cross-form overlap; the 29/29 split is not an independent construct holdout and must not be used to claim construct-heldout validation."
+  },
+  "measurement_rules": {
+    "fixed_reference_period_required": true,
+    "allowed_non_calendar_anchors": [
+      "assessment_task",
+      "current_snapshot"
+    ],
+    "opportunity_denominator_or_explicit_nonopportunity_anchor_required": true,
+    "no_opportunity_code": "NO_OPPORTUNITY",
+    "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+    "unknown_code": "UNKNOWN",
+    "not_applicable_code": "NOT_APPLICABLE",
+    "skip_code": "PREFER_NOT_TO_ANSWER",
+    "question_order": [
+      "CLOSED_RESPONSE",
+      "NARRATIVE_FOLLOW_UP"
+    ],
+    "narrative_anchor": "Most recent actual instance; do not request the best, most flattering, or most dramatic example.",
+    "exact_counts": "Do not force exact recall; use the specified bands and retain opportunity denominators.",
+    "separate_evidence_classes": true,
+    "participant_recalled_others_comments_are_independent": false,
+    "no_trait_feedback_to_participant": true,
+    "no_scoring_before_cognitive_testing_and_reliability_review": true,
+    "no_cross_family_pooling_before_source_adjudication": true
+  },
+  "response_scales": {
+    "COUNT_4W": {
+      "type": "COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–7",
+        "8 or more"
+      ]
+    },
+    "COUNT_3M": {
+      "type": "COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–11",
+        "12 or more"
+      ]
+    },
+    "COUNT_6M": {
+      "type": "COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–11",
+        "12 or more"
+      ]
+    },
+    "COUNT_12M": {
+      "type": "COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–11",
+        "12 or more"
+      ]
+    },
+    "COUNT_3Y": {
+      "type": "COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–9",
+        "10 or more"
+      ]
+    },
+    "COUNT_CURRENT": {
+      "type": "CURRENT_COUNT_BANDS",
+      "options": [
+        "0",
+        "1",
+        "2–3",
+        "4–7",
+        "8 or more"
+      ]
+    },
+    "DAYS_4W": {
+      "type": "DAY_COUNT_BANDS",
+      "options": [
+        "0",
+        "1–3",
+        "4–10",
+        "11–20",
+        "21–28"
+      ]
+    },
+    "OPPORTUNITY_PROPORTION": {
+      "type": "PROPORTION_OF_OPPORTUNITIES",
+      "options": [
+        "None",
+        "A few",
+        "About half",
+        "Most",
+        "All or nearly all"
+      ],
+      "denominator_required": true
+    },
+    "OPPORTUNITY_RATING_5": {
+      "type": "INTENSITY_RATING_5",
+      "options": [
+        "Not at all",
+        "A little",
+        "Moderately",
+        "Quite a lot",
+        "Very strongly"
+      ],
+      "denominator_required": true
+    },
+    "RATING_5": {
+      "type": "INTENSITY_OR_IMPORTANCE_RATING_5",
+      "options": [
+        "Not at all",
+        "A little",
+        "Moderately",
+        "Quite a lot",
+        "Very strongly"
+      ]
+    },
+    "BLIND_RATER_5": {
+      "type": "BLIND_RATER_RUBRIC",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "anchors": "NOT_YET_DEVELOPED",
+      "scored_by": "independent blinded raters"
+    },
+    "CATEGORICAL": {
+      "type": "ITEM_DEFINED_CATEGORIES",
+      "options": "defined in the question wording"
+    },
+    "INFORMANT_CATEGORICAL": {
+      "type": "INFORMANT_CATEGORIES",
+      "options": "defined in the question wording"
+    },
+    "INFORMANT_CATEGORICAL_5": {
+      "type": "INFORMANT_ORDERED_CATEGORIES",
+      "options": "defined in the question wording"
+    },
+    "INFORMANT_RATING_5": {
+      "type": "INFORMANT_ORDERED_RATING",
+      "options": [
+        "Gentle",
+        "Neutral",
+        "Firm",
+        "Stern",
+        "Harsh"
+      ]
+    },
+    "OPPORTUNITY_CATEGORICAL": {
+      "type": "OPPORTUNITY_OUTCOME_COUNTS",
+      "options": "separate outcome counts defined in the question wording"
+    },
+    "COUNT_AND_CATEGORICAL": {
+      "type": "COUNT_PLUS_CATEGORICAL_STATUS",
+      "options": "count bands plus item-defined category"
+    },
+    "COUNT_AND_PROPORTION": {
+      "type": "COUNT_PLUS_PROPORTION",
+      "options": "count bands plus opportunity proportion"
+    },
+    "COUNT_AND_RATING": {
+      "type": "COUNT_PLUS_RATING",
+      "options": "count bands plus intensity rating"
+    },
+    "COUNT_3M_AND_CATEGORICAL": {
+      "type": "COUNT_PLUS_CATEGORICAL_STATUS",
+      "options": "count bands plus confirmed/disproved/unresolved"
+    },
+    "COUNT_3Y_AND_CATEGORICAL": {
+      "type": "COUNT_PLUS_CATEGORICAL_REASON",
+      "options": "count bands plus item-defined reason"
+    },
+    "TWO_COUNTS_3Y": {
+      "type": "TWO_SEPARATE_COUNT_FIELDS",
+      "options": "two count bands; do not combine"
+    },
+    "ROUTINE_WEEKS_PROPORTION": {
+      "type": "ROUTINE_COUNT_PLUS_WEEKS_PROPORTION",
+      "options": "routine count plus proportion of weeks maintained"
+    },
+    "WEEKS_AND_HOURS": {
+      "type": "WEEKS_PLUS_HOURS_PER_WEEK",
+      "options": "week count and hours-per-week bands"
+    }
+  },
+  "evidence_source_classes": {
+    "SELF_REPORT": "The participant's own report of their behavior or experience.",
+    "PARTICIPANT_RECALLED_OTHERS_COMMENTS": "The participant's recollection of what another person said; this remains self-report and is not independent corroboration.",
+    "INDEPENDENT_INFORMANT": "A separately consented person reporting their own direct observations.",
+    "BLIND_OBSERVER_TASK": "A standardized task scored by observers blinded to charts, model predictions, and participant self-description.",
+    "PROSPECTIVE_DIARY_EMA": "Time-stamped prospective diary or ecological momentary assessment data.",
+    "RECORDS_IF_CONSENTED": "Relevant records used only with explicit consent and minimum necessary disclosure.",
+    "ARTIFACT_IF_CONSENTED": "A participant-provided work product or artifact used only with explicit consent.",
+    "STUDY_RECORDS_IF_CONSENTED": "Study or practice records used only with explicit consent.",
+    "PRACTICE_LOG_IF_CONSENTED": "A practice log used only with explicit consent.",
+    "INDEPENDENT_RECIPIENT_REPORT": "A recipient's separately collected report of what they understood; not the participant's account of success."
+  },
+  "privacy_boundary": {
+    "public_repository_contains": "Generic question wording, source references, methodology, and synthetic validation fixtures only.",
+    "never_publish": [
+      "birth records",
+      "interview responses",
+      "informant identities",
+      "individual model scores",
+      "private research evidence"
+    ],
+    "sensitive_items": "Optional where marked; no names, exact financial amounts, diagnoses, affiliations, or private narrative details unless a separately approved protocol requires them."
+  },
+  "items": [
+    {
+      "question_id": "MFW-AESTHETIC",
+      "feature_id": "aesthetic",
+      "feature_definition": "Regularly pursues art, beauty or aesthetic appreciation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "ART"
+      ],
+      "existing_adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "chosen_aesthetic_engagement",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you spend at least 15 minutes making, attending, or taking in art, music, literature, design, or natural beauty as a chosen leisure activity rather than as part of work or another obligation?",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the four-week period; record separately if the participant had no discretionary time during the period.",
+          "follow_up": "If at least one day applies, describe the most recent occasion and what you chose to do.",
+          "question_part_id": "MFW-AESTHETIC-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Candidate frequency of chosen aesthetic engagement; do not infer artistic skill or cultural status."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-ANGER",
+      "feature_id": "anger",
+      "feature_definition": "Frequently becomes overtly angry quickly in ordinary provocation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_OR_UNUSED_VOCABULARY_KEY",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "visible_anger_under_ordinary_provocation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, about how many everyday situations frustrated you, such as delays, interruptions, or someone not doing what was agreed? In how many did you show anger that another person could see or hear within about a minute, such as a raised voice, sharp tone, or abrupt gesture?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Number of everyday frustrating situations experienced; distinguish no frustrating situations from situations in which anger was not shown.",
+          "follow_up": "Describe the most recent situation, including what happened and how quickly your response appeared.",
+          "question_part_id": "MFW-ANGER-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report may supply context only; visible expression requires an independent informant or blinded observation."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-ASPIRATION",
+      "feature_id": "aspiration",
+      "feature_definition": "Regularly pursues far-reaching achievements or recognition; do not infer desire for formal office",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_ambitious_goal_pursuit",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many goals requiring sustained effort for at least 6 months did you actively pursue? For the most demanding one, what concrete steps did you take toward it in the past 12 months?",
+          "response_scale_id": "COUNT_3Y",
+          "opportunity_denominator": "Number of goals the participant regarded as requiring at least six months of sustained effort; do not equate lack of resources or opportunity with lack of aspiration.",
+          "follow_up": "Describe the most demanding goal without disclosing details you prefer to keep private.",
+          "question_part_id": "MFW-ASPIRATION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        },
+        {
+          "part_id": "b",
+          "construct_component": "importance_of_external_recognition",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "For the goal you actively pursued in the past 3 years, how important was it to you that other people would know about or recognize the achievement?",
+          "response_scale_id": "RATING_5",
+          "opportunity_denominator": "The goal described in part a; if no qualifying goal was pursued, record NO_OPPORTUNITY.",
+          "follow_up": "If useful, explain whether recognition mattered in its own right or only as feedback about the result.",
+          "question_part_id": "MFW-ASPIRATION-B",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine goal pursuit and recognition motive into one score until source semantics are adjudicated; these may be distinct constructs."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-BOASTING",
+      "feature_id": "boasting",
+      "feature_definition": "Regularly boasts about own achievements or status",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "unsolicited_self_promotion",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among conversations in which nobody asked you to describe your achievements, possessions, or position, how often did you bring one of them up yourself?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Conversations in which the participant was not asked to describe achievements, possessions, or position; exclude interviews, appraisals, applications, and other settings where such information was requested.",
+          "follow_up": "Describe the most recent instance and the conversational context.",
+          "question_part_id": "MFW-BOASTING-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perception is especially vulnerable to social-desirability and cultural display-rule effects; use a separately consented informant."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-BURST_REST",
+      "feature_id": "burst_rest",
+      "feature_definition": "Recurrent alternating stretches of very intensive activity and substantially reduced activity; no claim that recovery is excessive or bodily authority determines choices.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G15",
+        "S12",
+        "S13"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "alternating_high_and_low_activity_stretches",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you have a stretch of at least 2 consecutive days when your overall activity was clearly much higher than your own usual level, followed by at least 2 days when it was clearly lower? Do not count changes set by work schedules, deadlines, illness, or caring duties.",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Observable days in the three-month period; record separately if external schedules or circumstances left too little opportunity to observe a self-directed activity rhythm.",
+          "follow_up": "If at least one stretch occurred, describe the most recent one and approximately how long each phase lasted; do not disclose health details.",
+          "question_part_id": "MHD-BURST_REST-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Health-adjacent and highly confounded by external schedules; optional only, with diary/EMA preferred for any later scoring."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL; do not ask for diagnoses, medication, or details of illness.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-CHANGE_MIND",
+      "feature_id": "change_mind",
+      "feature_definition": "Frequently changes a settled view or purpose over time; distinct from revising a method",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "BELIEF_CHANGE"
+      ],
+      "existing_adjacent_question_ids": [
+        "S20"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "reversal_of_settled_view_or_purpose",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many plans, goals, or firmly held opinions that you had held for at least 3 months did you drop or reverse?",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Number of plans, goals, and opinions the participant regarded as settled for at least three months; code changes to plans separately from changes to opinions.",
+          "follow_up": "For the most recent change, what changed and what led to it? Do not assume that changing one's mind was either good or bad.",
+          "question_part_id": "MFW-CHANGE_MIND-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Code changes to plans and changes to opinions separately; do not count a method adjustment as a change of purpose."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-CHEERFULNESS",
+      "feature_id": "cheerfulness",
+      "feature_definition": "Typically behaves cheerfully or playfully during ordinary interactions",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "socially_visible_cheerful_or_playful_expression",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In ordinary interactions over the past 4 weeks, in what share would another person likely have seen you as cheerful or playful, for example smiling, joking, or teasing lightly?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Ordinary social interactions in the period; do not count settings where local display rules require a restrained manner as evidence of low cheerfulness.",
+          "follow_up": "Describe the most recent interaction that illustrates your answer.",
+          "question_part_id": "MFW-CHEERFULNESS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Prefer informant evidence; account for cultural and setting-specific display rules."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-COMPASSION",
+      "feature_id": "compassion",
+      "feature_definition": "Regularly responds to the distress of others with concrete help or consideration",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "S19"
+      ],
+      "existing_adjacent_question_ids": [
+        "S18"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "concrete_response_to_others_distress",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, about how many times did you encounter someone, whether close to you or not, who appeared distressed or in difficulty? In how many of those situations did you offer concrete help or consideration within the next day, when it was feasible to do so?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Encounters with someone visibly distressed or in difficulty; distinguish no opportunity, inability to help, and choosing not to help.",
+          "follow_up": "Describe the most recent situation, including what help was possible and what you did.",
+          "question_part_id": "MFW-COMPASSION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE_WITH_CORROBORATION_PREFERRED",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep opportunity, ability to help, and actual response separate; do not treat a lack of opportunity as lack of compassion."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-COMPETITION_WIN",
+      "feature_id": "competition_win",
+      "feature_definition": "Winning or outperforming another person is itself a recurrent motivation, distinct from improving competence and enjoying a challenge.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "motivation_to_outperform",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many situations were you in where your performance was directly compared with another person's, such as in sport, games, work, or study? In those situations, how important was it to come out ahead, apart from how well you performed?",
+          "response_scale_id": "OPPORTUNITY_RATING_5",
+          "opportunity_denominator": "Situations with a direct comparison of performance; if none occurred, record NO_OPPORTUNITY rather than a low motivation score.",
+          "follow_up": "For the most recent situation, would you rather have performed at your best and finished second, or performed below your best and finished first? Explain only if useful.",
+          "question_part_id": "MHD-COMPETITION_WIN-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep winning motivation distinct from skill improvement, challenge enjoyment, fairness, and the objective outcome."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-COMPLETION_PULL",
+      "feature_id": "completion_pull",
+      "feature_definition": "Unfinished endeavors remain mentally burdensome and motivate closing the cycle even when there is no pressing deadline; distinguish completing useful work from persistence without utility.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-M03",
+        "TF1-G22",
+        "S15"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "mental_preoccupation_with_unfinished_no_deadline_tasks",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many personal tasks or projects without a deadline remained unfinished for at least a week? While each was unfinished, how often did it come to mind when you were doing something else, and how much did that bother you?",
+          "response_scale_id": "COUNT_AND_RATING",
+          "opportunity_denominator": "Personal tasks or projects without a deadline that remained unfinished for at least a week; do not assume that every participant has projects of this kind.",
+          "follow_up": "Describe the most recent unfinished task and when it tended to come to mind.",
+          "question_part_id": "MHD-COMPLETION_PULL-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        },
+        {
+          "part_id": "b",
+          "construct_component": "returning_to_and_completing_unfinished_tasks",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "Of the no-deadline tasks or projects that remained unfinished for at least a week in the past 6 months, how many did you later return to and complete?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "The unfinished no-deadline tasks counted in part a; if none occurred, record NO_OPPORTUNITY.",
+          "follow_up": "For the most recent completed task, what prompted you to return to it?",
+          "question_part_id": "MHD-COMPLETION_PULL-B",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine mental preoccupation/burden with task completion; persistence without utility is not assumed."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-CONFRONTATION",
+      "feature_id": "confrontation",
+      "feature_definition": "Regularly initiates or sustains confrontations and quarrels in disagreements",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "initiating_and_continuing_heated_disagreements",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many arguments or quarrels involved raised voices or a heated back-and-forth? In how many did you raise the issue yourself? When the most recent one became heated, did you continue the exchange, step back, or do something else?",
+          "response_scale_id": "COUNT_AND_CATEGORICAL",
+          "opportunity_denominator": "Arguments or quarrels that became heated; distinguish initiating the issue from continuing after escalation.",
+          "follow_up": "Describe the most recent disagreement and what happened after it became heated.",
+          "question_part_id": "MFW-CONFRONTATION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use an informant for visible conflict behavior; do not merge with firmness or frankness."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-DELIBERATION",
+      "feature_id": "deliberation",
+      "feature_definition": "Typically considers consequences before consequential decisions rather than acting precipitately",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S03",
+        "TF1-G01"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "considering_options_and_consequences_before_decisions",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many decisions did you make involving significant money, a commitment of several weeks or more, your health, or a relationship? In what share did you pause to compare options or consider likely consequences before choosing?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Decisions in the listed consequential domains; do not substitute risk exposure or hesitation for consideration of consequences.",
+          "follow_up": "Describe the most recent decision and what you considered before choosing.",
+          "question_part_id": "MFW-DELIBERATION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep deliberation distinct from risk exposure, timidity, and trust-related suspicion."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-DETAIL",
+      "feature_id": "detail",
+      "feature_definition": "Regularly checks precise details or works painstakingly when undertaking an important task",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "systematic_checking_of_consequential_details",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many tasks did you complete where a small error could have mattered, such as a form, payment, report, or measurement? In what share did you systematically check the relevant details before finishing?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks completed in which small errors could have had a consequence; distinguish systematic checking from a quick glance or another person's review.",
+          "follow_up": "Describe the most recent task and what checking you did.",
+          "question_part_id": "MFW-DETAIL-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Candidate for conscientious checking; do not conflate with an urge to correct inconsequential imperfections."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-DISCUSSION",
+      "feature_id": "discussion",
+      "feature_definition": "Regularly engages in reasoned intellectual discussion",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "EP-EVIDENCE-REASON"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "voluntary_extended_discussion_of_ideas",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many occasions did you talk for at least 10 minutes about ideas such as politics, science, religion, philosophy, books, or how something works, when no practical decision depended on the discussion?",
+          "response_scale_id": "COUNT_4W",
+          "opportunity_denominator": "Conversations in which the participant could choose the topic; do not treat education level or access to specialist groups as evidence of interest.",
+          "follow_up": "Describe the most recent discussion and how it began.",
+          "question_part_id": "MFW-DISCUSSION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Avoid the class-loaded labels intellectual or well-read; code the behavior described."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-ELOQUENCE",
+      "feature_id": "eloquence",
+      "feature_definition": "Can communicate ideas in a fluent, effective manner; not a claim about sales or lying",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "listener_comprehension_in_standardized_explanation",
+          "reference_period": "assessment_task",
+          "reference_period_text": "at the assessment",
+          "closed_question": "At the assessment, do not score a self-report answer. Ask the participant to give a standardized 2-minute explanation of an unfamiliar but neutral concept to a listener who has not studied it.",
+          "response_scale_id": "BLIND_RATER_5",
+          "opportunity_denominator": "One standardized explanation task with the same prompt, time limit, and listener instructions for every participant.",
+          "follow_up": "The listener independently paraphrases the explanation; blind raters score clarity, organization, and whether the paraphrase captures the main point.",
+          "question_part_id": "MFW-ELOQUENCE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report and participant-recalled listener reactions are not scored evidence; use a standardized task and blinded raters."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-EXPERIENTIAL_REVISION",
+      "feature_id": "experiential_revision",
+      "feature_definition": "Regularly learns what works through attempting, observing failure or feedback, and adapting in practice; distinct from liking novelty, being accident-prone, or general research.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "TF1-G01",
+        "S01"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "trial_and_adjustment_after_failed_attempt",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did a first attempt at a task or problem fail to work as expected? In how many did you make a change and test another version before looking up instructions or asking someone for help?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks or problems with an initial attempt that did not work as expected; distinguish trial-and-adjustment from reading, instruction, or consultation.",
+          "follow_up": "Describe the most recent case and what you changed on the next attempt.",
+          "question_part_id": "MHD-EXPERIENTIAL_REVISION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep method revision separate from changing a settled goal, view, or purpose."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-FAITH_PRACTICE",
+      "feature_id": "faith_practice",
+      "feature_definition": "Regularly engages in religious or contemplative practices; no supernatural accuracy claim",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "BELIEF"
+      ],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "frequency_of_voluntary_religious_spiritual_or_contemplative_practice",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you voluntarily take part in a religious, spiritual, or contemplative practice, such as prayer, worship, meditation, or sacred reading? You may skip this question.",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the period; record chosen practice frequency only, not denomination, affiliation, belief, or reasons for nonparticipation.",
+          "follow_up": "No narrative follow-up; do not ask for denomination, belief, or private practice details.",
+          "question_part_id": "MFW-FAITH_PRACTICE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "This is a sensitive optional behavior-frequency item, not a measure of religious identity or truth of belief."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_SPECIAL_CATEGORY_ADJACENT; no denomination, affiliation, belief, or free-text practice details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-FAULTFINDING",
+      "feature_id": "faultfinding",
+      "feature_definition": "Regularly criticizes faults in others or their conduct",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "pointing_out_perceived_shortcomings_in_others_conduct",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among occasions when you noticed something you considered a shortcoming in another person's conduct or behavior, how often did you point it out to that person or discuss it with someone else?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Occasions when the participant noticed a perceived shortcoming in another person's conduct; do not restrict the item to work errors.",
+          "follow_up": "Describe the most recent instance and whether the comment was made directly or to someone else.",
+          "question_part_id": "MFW-FAULTFINDING-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perception is not sufficient for scoring a socially evaluative behavior; use independent informant evidence."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-FIRMNESS",
+      "feature_id": "firmness",
+      "feature_definition": "Typically maintains a settled purpose or position despite ordinary opposition",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "BELIEF_CHANGE",
+        "S20"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "maintaining_or_revising_a_settled_plan_under_objection",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many times did someone object to a plan or decision you had already settled on? In how many did you keep it unchanged, modify it, or drop it?",
+          "response_scale_id": "OPPORTUNITY_CATEGORICAL",
+          "opportunity_denominator": "Times another person objected to a plan or decision already settled; record keep, modify, and drop separately.",
+          "follow_up": "Describe the most recent case and the main reasons for the outcome.",
+          "question_part_id": "MFW-FIRMNESS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Anchor on plans or decisions, not arguments; distinguish firmness from confrontation and inconstancy."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-FRANKNESS",
+      "feature_id": "frankness",
+      "feature_definition": "Typically communicates intentions or opinions openly and directly",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-F0",
+        "S08",
+        "PRIVACY"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "plain_expression_of_disagreement",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you disagreed with something a colleague, friend, or family member said or proposed, in what share of cases did you tell that person plainly rather than hinting, staying silent, or telling someone else?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times the participant disagreed with another person's statement or proposal; do not assume that directness has the same meaning in every culture or setting.",
+          "follow_up": "Describe the most recent disagreement and how you expressed it.",
+          "question_part_id": "MFW-FRANKNESS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        },
+        {
+          "part_id": "b",
+          "construct_component": "plain_expression_of_different_preference",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you wanted something different from what other people were planning, in what share of cases did you state your preference plainly?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times the participant wanted a different option from a plan being made by others; keep this separate from disagreement about a factual or moral claim.",
+          "follow_up": "Describe the most recent occasion and what you said.",
+          "question_part_id": "MFW-FRANKNESS-B",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine disagreement and preference expression into one score until content validity and source semantics are reviewed."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-GENEROSITY",
+      "feature_id": "generosity",
+      "feature_definition": "Regularly gives resources, money or time to others beyond an immediate obligation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "RECIPROCITY",
+        "TF1-G19",
+        "S17"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "giving_resources_beyond_obligation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did someone outside your household ask for or clearly need practical help? In how many of those situations, when you were able, did you give money, belongings, or at least an hour of your time? Do not state amounts.",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Requests or clear needs for help from people outside the participant's household; distinguish lack of ability or resources from choosing not to give.",
+          "follow_up": "Describe the most recent instance without disclosing amounts or identifying details.",
+          "question_part_id": "MFW-GENEROSITY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not ask for income, wealth, amounts, or financial records; opportunity and available resources must be kept separate."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_FINANCIAL_ADJACENT; no amounts, income, assets, or identifying recipient details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-HARSHNESS",
+      "feature_id": "harshness",
+      "feature_definition": "Typically treats others sternly or harshly in ordinary conflict",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "other_perceived_tone_in_disagreement",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "For disagreements or conflicts with you in the past 3 months, how would you describe the way the participant spoke to you: gentle, neutral, firm, stern, or harsh?",
+          "response_scale_id": "INFORMANT_RATING_5",
+          "opportunity_denominator": "Disagreements or conflicts the informant personally experienced with the participant; if none occurred, record NO_OPPORTUNITY.",
+          "follow_up": "If useful, describe the most recent interaction in neutral terms.",
+          "question_part_id": "MFW-HARSHNESS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use the informant version as the candidate scored evidence; do not infer harshness from disagreement frequency alone."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-INQUIRY",
+      "feature_id": "inquiry",
+      "feature_definition": "Regularly seeks explanations or investigates unfamiliar questions beyond immediate necessity",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G01",
+        "TF1-G04",
+        "EP-EVIDENCE-REASON"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "curiosity_driven_question_exploration",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did you spend at least 15 minutes exploring a question purely out of curiosity, by reading, searching, asking, or testing, when it had no immediate practical importance?",
+          "response_scale_id": "COUNT_4W",
+          "opportunity_denominator": "Questions that genuinely interested the participant; if no such question arose, record NO_OPPORTUNITY rather than treating it as a refusal to explore.",
+          "follow_up": "Describe the most recent question and how you explored it.",
+          "question_part_id": "MFW-INQUIRY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Minor revision of the prior candidate; distinguish curiosity-driven exploration from required research or skill practice."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-INVENTION",
+      "feature_id": "invention",
+      "feature_definition": "Regularly devises new methods, mechanisms or solutions rather than only following instructions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "ART"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "devising_and_using_new_to_self_methods",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you devise and actually use your own way of doing something, such as a procedure, tool, workaround, or design, rather than follow existing instructions?",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Tasks or problems for which an existing method or instruction was available; count methods new to the participant, not only inventions new to the world.",
+          "follow_up": "Describe the most recent method and whether you actually used it.",
+          "question_part_id": "MFW-INVENTION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "ARTIFACT_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure generation and actual use of a new-to-self method; do not infer novelty from claims of originality."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-LAVISH_SPENDING",
+      "feature_id": "lavish_spending",
+      "feature_definition": "Regularly spends resources lavishly or beyond planned practical limits",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "spending_beyond_own_plan",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, among discretionary purchases or experiences you had planned, how many times did you spend noticeably more than you had intended or budgeted? Do not state amounts.",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Discretionary purchases or experiences the participant had planned; if none occurred or no discretionary spending was possible, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent occasion without giving amounts, account details, or identifying information.",
+          "question_part_id": "MFW-LAVISH_SPENDING-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not equate spending level with lavishness; measure deviation from the participant's own prior plan."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_FINANCIAL_ADJACENT; no amounts, income, assets, debts, or account information.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-LEADERSHIP",
+      "feature_id": "leadership",
+      "feature_definition": "Typically takes command or directing authority when a group needs direction",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "EP-LEADERSHIP-HISTORY",
+        "S09",
+        "S10",
+        "TF1-G06"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "taking_direction_setting_role_without_assignment",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many group situations occurred where no one had been assigned to guide the work but the group needed direction? In how many did you take charge by organizing the work, assigning tasks, or making decisions?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Group situations with a need for coordination and no assigned leader; distinguish formal authority from voluntarily taking the role.",
+          "follow_up": "Describe the most recent situation and what role you took.",
+          "question_part_id": "MFW-LEADERSHIP-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use group-member or colleague evidence; do not infer leadership from job title or formal authority."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-LEARNING",
+      "feature_id": "learning",
+      "feature_definition": "Regularly pursues acquisition of knowledge or sustained study",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "LEARNING_HISTORY"
+      ],
+      "existing_adjacent_question_ids": [
+        "S01",
+        "TF1-G01"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "self_directed_study_beyond_obligation",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many weeks did you spend studying a subject on your own initiative beyond work or school requirements, excluding routine skill drills? During those weeks, about how many hours per week did you spend?",
+          "response_scale_id": "WEEKS_AND_HOURS",
+          "opportunity_denominator": "Weeks in which the participant had access and time for voluntary study; record lack of time, access, or resources separately from lack of interest.",
+          "follow_up": "Describe the most recent subject and what you did to study it.",
+          "question_part_id": "MFW-LEARNING-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "STUDY_RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Exclude required training and repetitive skill practice; do not treat formal education as the only form of learning."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-LOW_CONSEQUENCE_CORRECTION",
+      "feature_id": "low_consequence_correction",
+      "feature_definition": "Recurrently feels driven to correct imperfections even with little concrete consequence; distinct from correcting consequential errors.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-G17"
+      ],
+      "existing_adjacent_question_ids": [
+        "S16"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "urge_to_correct_inconsequential_imperfections",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among small mistakes or imperfections you noticed that had no practical consequence, such as a typo or a slightly crooked object, how strong was your urge to correct them?",
+          "response_scale_id": "OPPORTUNITY_RATING_5",
+          "opportunity_denominator": "Small, low-consequence imperfections noticed by the participant; do not count consequential errors or safety issues.",
+          "follow_up": "Describe the most recent example and whether the urge passed or remained.",
+          "question_part_id": "MHD-LOW_CONSEQUENCE_CORRECTION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        },
+        {
+          "part_id": "b",
+          "construct_component": "acting_on_low_consequence_correction_urge",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among the small, low-consequence imperfections you noticed, how often did you actually correct them or point them out to someone?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "The same set of low-consequence imperfections counted in part a; distinguish noticing, feeling an urge, and acting.",
+          "follow_up": "Describe the most recent correction or decision not to correct.",
+          "question_part_id": "MHD-LOW_CONSEQUENCE_CORRECTION-B",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine urge intensity and corrective action; neither is equivalent to systematic checking of consequential details."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-MASTERY_AS_END",
+      "feature_id": "mastery_as_end",
+      "feature_definition": "Pursuit of refined skill or mastery is a recurring goal in itself, beyond the immediate functional project or problem.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16",
+        "S01",
+        "S15"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "continuing_skill_development_after_practical_goal",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, after you reached a practical goal with a skill, how often did you continue practising or studying that skill during the following month even though the original goal had already been met?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Skills for which the participant reached a practical goal during the period; if none, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent skill and what continuing to develop it meant to you.",
+          "question_part_id": "MHD-MASTERY_AS_END-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PRACTICE_LOG_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep continued development after goal completion separate from repeated drills for precision."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-MEANINGFUL_STRUGGLE",
+      "feature_id": "meaningful_struggle",
+      "feature_definition": "Recurrently accepts substantial difficulty to pursue a personally meaningful aim and distinguishes worthwhile struggles from pointless ones.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16",
+        "S15",
+        "S12"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_pursuit_of_personally_important_goals_despite_cost",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many personally important goals did you continue pursuing for at least 6 months despite substantial difficulty or cost? How many did you stop because you judged that the cost was no longer worth it?",
+          "response_scale_id": "TWO_COUNTS_3Y",
+          "opportunity_denominator": "Personally important goals pursued or seriously considered; distinguish continuing despite cost from deciding that stopping was the wiser choice.",
+          "follow_up": "Describe the most recent example of continuing or stopping and what made the decision difficult.",
+          "question_part_id": "MHD-MEANINGFUL_STRUGGLE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not treat persistence as inherently good; retain the reasons, costs, and counterexamples."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-MODESTY",
+      "feature_id": "modesty",
+      "feature_definition": "Typically avoids elevating own status or displaying superiority",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_OR_UNUSED_VOCABULARY_KEY",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "response_to_personal_praise",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, when someone praised the participant for something they had done, how did the participant usually respond: accept the praise, credit other people, downplay their own contribution, describe their own role in more detail, or respond in another way?",
+          "response_scale_id": "INFORMANT_CATEGORICAL",
+          "opportunity_denominator": "Praise the informant personally gave or directly observed; if none, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent occasion in neutral terms.",
+          "question_part_id": "MFW-MODESTY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use an informant's direct observations; do not score a participant's self-description as modesty."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-MOOD_SOCIAL_EXPRESSION",
+      "feature_id": "mood_social_expression",
+      "feature_definition": "Within similar interpersonal settings, willingness to talk or engage socially varies substantially with mood; not chronic anger, emotional diagnosis, or decision authority.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "within_person_change_in_social_engagement_across_mood_states",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you were in otherwise similar social settings, how much did your willingness to talk or engage differ between times you felt in a better mood and times you felt in a lower mood?",
+          "response_scale_id": "RATING_5",
+          "opportunity_denominator": "Comparable social settings occurring during different self-described mood states; do not ask for diagnoses or assume that mood differences were present.",
+          "follow_up": "If you noticed a difference, describe one recent example without disclosing health or treatment details.",
+          "question_part_id": "MHD-MOOD_SOCIAL_EXPRESSION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Within-person contextual description only; not a diagnosis, stable trait, or mood-disorder indicator."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_HEALTH_ADJACENT; no diagnoses, medication, trauma, or treatment details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-NARRATIVE_EXPRESSION",
+      "feature_id": "narrative_expression",
+      "feature_definition": "Habitually communicates lessons through developed personal-experience stories or narrative rather than only conceptual explanation.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "use_of_personal_examples_in_explanation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you explained an idea or situation to another person, in what share of cases did you use a personal story or experience to help make the point?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Occasions when the participant explained an idea or situation to another person; distinguish a personal example from a general hypothetical example.",
+          "follow_up": "Describe the most recent explanation and what the example added.",
+          "question_part_id": "MHD-NARRATIVE_EXPRESSION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Minor wording revision; this concerns use of narrative examples, not eloquence or persuasive success."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-NOTICE_NEEDS",
+      "feature_id": "notice_needs",
+      "feature_definition": "Recurrently notices other people's practical or emotional needs before requests, distinguished from always acting on them or accurately diagnosing hidden motives.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "noticing_support_needs_before_explicit_request",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times was someone around you in need of practical or emotional support before asking for it? In how many did you notice the need before the person asked?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Situations in which another person appeared to need support before making a request; distinguish noticing the need from actually providing help.",
+          "follow_up": "Describe the most recent situation and what led you to notice it.",
+          "question_part_id": "MHD-NOTICE_NEEDS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report can describe the participant's interpretation; independent observation is needed to assess whether the need was noticed before a request."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-NOVELTY_MOTIVE",
+      "feature_id": "novelty_motive",
+      "feature_definition": "Frequently seeks unfamiliar experiences for their novelty itself, distinct from traveling or experimenting for a concrete purpose.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_unfamiliar_option_when_utility_is_comparable",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many times did you choose between a familiar option and an unfamiliar option that seemed similarly useful or practical? In how many did you choose the unfamiliar option?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Choices where both familiar and unfamiliar options were realistically available and seemed similarly useful; distinguish novelty seeking from risk-taking or lack of access to familiar options.",
+          "follow_up": "Describe the most recent choice and what made the unfamiliar option attractive.",
+          "question_part_id": "MHD-NOVELTY_MOTIVE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure preference for unfamiliarity under comparable utility, not general risk tolerance."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-PERSUASION_CAPACITY",
+      "feature_id": "persuasion_capacity",
+      "feature_definition": "Reported ability to change another person's understanding or action when deliberately adapting persuasive framing; not eloquence, persuasion frequency, or an independently verified success rate.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-G05"
+      ],
+      "existing_adjacent_question_ids": [
+        "S07"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "quality_of_reasoned_audience_adapted_argument",
+          "reference_period": "assessment_task",
+          "reference_period_text": "at the assessment",
+          "closed_question": "At the assessment, do not score a self-report answer. Ask the participant to present a standardized 2-minute case on a neutral issue to a listener, using the same prompt and instructions for every participant.",
+          "response_scale_id": "BLIND_RATER_5",
+          "opportunity_denominator": "One standardized persuasive-explanation task; raters assess clarity, reasons, evidence, organization, and adaptation to the listener, not whether the listener agrees.",
+          "follow_up": "The listener separately reports what they understood and which reasons they found clear; blind raters score the recording or transcript.",
+          "question_part_id": "MHD-PERSUASION_CAPACITY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "BLIND_OBSERVER_TASK",
+          "INDEPENDENT_RECIPIENT_REPORT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perceived persuasiveness and participant-recalled success are not scored evidence; distinguish argument quality from actual influence."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-PERSUASION_USE",
+      "feature_id": "persuasion_use",
+      "feature_definition": "Regularly chooses persuasive framing to obtain uptake rather than simply informing or explaining, across comparable situations.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S05",
+        "S06",
+        "TF1-G05"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "deliberate_attempts_to_change_another_persons_view",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you deliberately try to change another person's view on an issue? In how many did you give reasons or evidence, ask what mattered to the other person, or adapt your explanation to their concerns?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Attempts to influence another person's view; distinguish deliberate persuasion from ordinary explanation, negotiation, or sharing information.",
+          "follow_up": "Describe the most recent attempt and what you did; do not report the other person's private information.",
+          "question_part_id": "MHD-PERSUASION_USE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_RECIPIENT_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure use of persuasion, not success or capacity; do not combine with eloquence."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-PLEASURE",
+      "feature_id": "pleasure",
+      "feature_definition": "Regularly prioritizes enjoyable or sensory experiences",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_immediately_enjoyable_activity_over_delayed_benefit",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you had free time and a real choice between an immediately enjoyable activity, such as enjoyable food, music, warmth, bathing, massage, or time in nature, and another activity with a practical or delayed benefit, how often did you choose the immediately enjoyable activity?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free-time choices where both an immediately enjoyable activity and an activity with a practical or delayed benefit were genuinely available; do not assume money was required.",
+          "follow_up": "Describe the most recent choice and what mattered in making it.",
+          "question_part_id": "MFW-PLEASURE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Avoid the ambiguous word sensory; measure choice priority rather than general enjoyment or spending."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-PRACTICAL",
+      "feature_id": "practical",
+      "feature_definition": "Regularly organizes practical affairs and translates plans into implemented actions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "S02",
+        "S03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "completion_of_planned_practical_matters",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many practical matters did you plan to deal with, such as bills, appointments, repairs, or errands? In what share did you complete them by the time you intended?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Practical matters the participant intended to complete during the period; distinguish a changed priority or external delay from forgetting or leaving the task unfinished.",
+          "follow_up": "Describe the most recent planned matter and what happened.",
+          "question_part_id": "MFW-PRACTICAL-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        },
+        {
+          "part_id": "b",
+          "construct_component": "older_unfinished_practical_matters",
+          "reference_period": "current_snapshot",
+          "reference_period_text": "at the time of the assessment",
+          "closed_question": "At the time of the assessment, how many practical matters that you had planned more than a month ago were still unfinished?",
+          "response_scale_id": "COUNT_CURRENT",
+          "opportunity_denominator": "Practical matters planned more than a month earlier and still unfinished; do not ask for private details about bills, health, legal matters, or other sensitive tasks.",
+          "follow_up": "If useful, identify only the broad category and the main reason it remains unfinished.",
+          "question_part_id": "MFW-PRACTICAL-B",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep timely completion separate from the current backlog; do not combine planning and execution into one score."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-PRACTICE_PERFECTION",
+      "feature_id": "practice_perfection",
+      "feature_definition": "Regularly repeats a defined skill or pattern to improve its precision or execution after attaining basic competence, distinguished from knowledge acquisition.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "repeated_drilling_for_precision_after_adequacy",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, after you could perform a skill adequately for its practical purpose, how often did you repeat or drill part of it specifically to make the performance more precise?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Skills for which the participant reached an adequate practical level during the period; distinguish precision practice from continuing to learn something new.",
+          "follow_up": "Describe the most recent skill and what aspect you practised for greater precision.",
+          "question_part_id": "MHD-PRACTICE_PERFECTION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PRACTICE_LOG_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep precision-focused repetition separate from continued development after a goal has already been met."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-PROJECTION_EXPECTATIONS",
+      "feature_id": "projection_expectations",
+      "feature_definition": "Repeatedly encounters others assigning broad practical problem-solving expectations beyond an explicitly accepted role; measure others' stated expectations and consequences, not the respondent's self-image.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "others_expect_participant_to_solve_problems_outside_agreed_role",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many times did another person expect the participant to solve a practical problem that was outside the participant's job, agreed role, or stated responsibility?",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Expectations directly expressed to the informant or personally observed; do not infer an expectation from the participant's own belief about what others wanted.",
+          "follow_up": "Describe the most recent example without naming people or organizations.",
+          "question_part_id": "MHD-PROJECTION_EXPECTATIONS-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "This concerns others' expectations, not the participant's self-image or actual problem-solving capacity."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-RECIPROCAL_SUPPORT",
+      "feature_id": "reciprocal_support",
+      "feature_definition": "In ongoing cooperative relationships weighs reciprocal support and fairness of agreed contributions; not general generosity or a requirement for all help to be repaid.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S17",
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "RECIPROCITY"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "perceived_balance_and_adjustment_in_ongoing_support_arrangements",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, in ongoing arrangements where you and another person contributed time, money, or tasks, how often did you consider whether the contributions were balanced? When they did not seem balanced, how often did you raise or adjust the arrangement?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Ongoing arrangements with repeated contributions by both people; distinguish perceived imbalance from actual contribution differences and from one-time help.",
+          "follow_up": "Describe the most recent adjustment or decision not to raise a concern without identifying the other person.",
+          "question_part_id": "MHD-RECIPROCAL_SUPPORT-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE_WITH_CORROBORATION_PREFERRED",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not presume equal contributions are always desirable; context and mutually agreed expectations matter."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_RELATIONSHIP_ADJACENT; do not collect names or intimate details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-REFLECTION",
+      "feature_id": "reflection",
+      "feature_definition": "Regularly engages in sustained reflection on important or abstract questions rather than accepting an immediate answer",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_reflection_on_broad_questions",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you spend at least 15 minutes thinking through a broad or abstract question, such as meaning, ethics, how the world works, or life direction, rather than settling for a quick answer?",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the period; distinguish deliberate reflection from worry, rumination, or time spent on a required task.",
+          "follow_up": "Describe the most recent question and what you did to think it through.",
+          "question_part_id": "MFW-REFLECTION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep broad reflection separate from religious practice, discussion, and repetitive worry."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-REGULAR_RHYTHM",
+      "feature_id": "regular_rhythm",
+      "feature_definition": "Maintains recurring self-chosen daily or weekly rhythms across ordinary circumstances, not merely ability to schedule.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "consistency_of_self_chosen_routines",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, what daily or weekly routines did you choose for yourself, excluding schedules imposed by work, school, or caring duties? For each routine, in what share of weeks did you keep it?",
+          "response_scale_id": "ROUTINE_WEEKS_PROPORTION",
+          "opportunity_denominator": "Routines the participant personally chose and had a realistic opportunity to follow; do not count externally imposed schedules as self-chosen routines.",
+          "follow_up": "Describe the most recent week when you kept or changed one of these routines and why.",
+          "question_part_id": "MHD-REGULAR_RHYTHM-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure consistency under the participant's own control, not regularity imposed by circumstances."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-RELIABILITY",
+      "feature_id": "reliability",
+      "feature_definition": "Typically keeps agreements and promises even when inconvenient",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-M03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "keeping_or_renegotiating_commitments_when_inconvenient",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many commitments to another person became inconvenient or difficult to keep? Of those, how many did the participant keep as agreed, renegotiate in advance, or fail to keep without prior agreement?",
+          "response_scale_id": "OPPORTUNITY_CATEGORICAL",
+          "opportunity_denominator": "Commitments the informant directly knew about that later became inconvenient or difficult; distinguish advance renegotiation from simply not following through.",
+          "follow_up": "Describe the most recent commitment and what happened.",
+          "question_part_id": "MFW-RELIABILITY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use independent informant or consented records; participant-recalled praise or criticism is not independent evidence."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-RESOURCE_CONTROL",
+      "feature_id": "resource_control",
+      "feature_definition": "Recurrently seeks control over allocation of material resources in a domain, rather than merely using resources effectively.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G20",
+        "TF1-M11",
+        "S17"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "seeking_or_taking_allocation_role_for_shared_resources",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, in groups you belonged to that shared money, supplies, or other resources, how often did you seek or take on the role of deciding how those resources would be allocated when that role had not already been assigned to you?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Groups with shared resources and no preassigned allocation role; do not ask for actual amounts or infer control from ownership.",
+          "follow_up": "Describe the most recent situation without identifying the group or disclosing amounts.",
+          "question_part_id": "MHD-RESOURCE_CONTROL-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep seeking an allocation role distinct from formal authority, ownership, and actual control over another person's resources."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_FINANCIAL_OR_POWER_ADJACENT; no amounts, account details, names, or coercive relationship details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-RISK",
+      "feature_id": "risk",
+      "feature_definition": "Regularly chooses ventures with meaningful uncertainty or potential loss",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_exposed_option_when_safer_alternative_available",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many times did you choose an option that carried a meaningful chance of loss or failure when a safer alternative was realistically available? You may describe the domain broadly, without amounts or private details.",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Decisions where both a riskier and a safer alternative were realistically available; distinguish deliberate risk acceptance from unavoidable exposure.",
+          "follow_up": "Describe the most recent decision and what you believed the possible gains and losses were.",
+          "question_part_id": "MFW-RISK-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Record the domain category separately; do not treat all financial, physical, social, and creative risks as interchangeable."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "Do not request exact amounts, illegal conduct, or identifying details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-SELECTIVE_DISCLOSURE",
+      "feature_id": "selective_disclosure",
+      "feature_definition": "Recurrently withholds or selects disclosure of past personal experiences according to audience and relationship, distinguished from seeking solitude.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "PRIVACY",
+        "TF1-F0"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "limited_sharing_of_significant_personal_past_experiences",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, did you choose to share a significant category of personal past experience with only one or two people, or with nobody? Choose none, one category, a few categories, or many categories. Do not describe the experiences or identify anyone.",
+          "response_scale_id": "CATEGORICAL",
+          "opportunity_denominator": "Categories of significant past experience the participant considers relevant; no content, names, or reasons for nondisclosure are collected.",
+          "follow_up": "No narrative follow-up; the participant may skip the item.",
+          "question_part_id": "MHD-SELECTIVE_DISCLOSURE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "This may reflect ordinary privacy boundaries rather than concealment; do not infer dishonesty or treat nondisclosure as pathology."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_HIGH_PRIVACY; no content, identities, trauma history, or reasons for nondisclosure.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-SELF_RESTRAINT",
+      "feature_id": "self_restraint",
+      "feature_definition": "Typically restrains strong immediate desires or impulses when they conflict with commitments",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_OR_UNUSED_VOCABULARY_KEY",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G19",
+        "TF1-M03"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "maintaining_commitment_when_immediate_desire_conflicts",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did an immediate desire conflict with a commitment you had already made, such as a plan, budget, or promise? In how many did you keep the commitment?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times an immediate desire conflicted with a prior commitment; distinguish a considered change of commitment from impulsively abandoning it.",
+          "follow_up": "Describe the most recent conflict and what you decided.",
+          "question_part_id": "MFW-SELF_RESTRAINT-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure behavior under conflict, not general discipline, virtue, or compliance with another person's preferences."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-SOCIABILITY",
+      "feature_id": "sociability",
+      "feature_definition": "Regularly seeks or readily engages in friendly company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-A0"
+      ],
+      "existing_adjacent_question_ids": [
+        "TF1-G18"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "seeking_or_accepting_social_contact_during_free_time",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many free evenings or days off did you have? On how many did you seek out or accept time with friends, acquaintances, or other people?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free evenings or days off when social contact was realistically available; distinguish choosing company from having no access or opportunity.",
+          "follow_up": "Describe the most recent occasion when you chose to spend free time with other people.",
+          "question_part_id": "MFW-SOCIABILITY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer sociability from household size, employment, or the number of contacts available."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-SOLITUDE",
+      "feature_id": "solitude",
+      "feature_definition": "Regularly prefers time alone over company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-A0"
+      ],
+      "existing_adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_time_alone_when_company_available",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did you have free time when company was realistically available? On how many of those occasions did you choose to spend the time alone?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free-time occasions when company was realistically available; distinguish chosen solitude from isolation or lack of access to other people.",
+          "follow_up": "Describe the most recent occasion and whether being alone was your preference.",
+          "question_part_id": "MFW-SOLITUDE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer chosen solitude from living alone, social exclusion, or lack of opportunity."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-STATUS_LADDER",
+      "feature_id": "status_ladder",
+      "feature_definition": "Recurring desire for advancement in a material or organizational hierarchy, distinct from resources for autonomy and ambitious goals for others.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "pursuit_of_higher_formal_rank_or_responsibility",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many times did you apply for, ask for, or actively work toward a higher position, rank, or formal responsibility in an organization or group? If none, was that because you did not want such a role, because no opportunity existed, or for another reason?",
+          "response_scale_id": "COUNT_3Y_AND_CATEGORICAL",
+          "opportunity_denominator": "Organizations or groups in which a higher position or formal responsibility was realistically available; separate desire from opportunity and actual pursuit.",
+          "follow_up": "Describe the most recent pursuit or the main reason you did not pursue one.",
+          "question_part_id": "MHD-STATUS_LADDER-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer status motivation from current job title, income, or social prestige."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-TALK",
+      "feature_id": "talk",
+      "feature_definition": "Typically speaks at length in ordinary interactions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "relative_speaking_and_listening_in_ordinary_conversation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In ordinary conversations in the past 4 weeks, how would you describe the participant's balance between speaking and listening: mostly listening, somewhat more listening, about equal, somewhat more speaking, or mostly speaking?",
+          "response_scale_id": "INFORMANT_CATEGORICAL_5",
+          "opportunity_denominator": "Ordinary conversations the informant personally shared with the participant; do not infer from one unusually quiet or talkative setting.",
+          "follow_up": "If useful, describe one recent conversation that was typical.",
+          "question_part_id": "MFW-TALK-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Minor revision; a participant's estimate of their own talk/listen balance is not scored evidence."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-TIMIDITY",
+      "feature_id": "timidity",
+      "feature_definition": "Frequently hesitates to act in ordinary situations primarily because of fear or lack of confidence",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "holding_back_due_to_concern_about_outcome_or_evaluation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among everyday situations where you wanted to say or do something and had a real opportunity, how often did you hold back because you were concerned about how it would go or how other people might see you?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Situations where the participant wanted to speak or act and had a real opportunity; distinguish fear of evaluation from prudence, disinterest, or a considered decision not to act.",
+          "follow_up": "Describe the most recent situation and what concern influenced your decision.",
+          "question_part_id": "MFW-TIMIDITY-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not use diagnostic labels or infer a clinical condition; allow the participant to skip."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_SENSITIVE; no diagnosis, treatment, trauma, or personal history details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-TRUST_CAUTION",
+      "feature_id": "trust_caution",
+      "feature_definition": "Typically suspects possible misconduct or deception before clear proof in ordinary relationships",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "suspicion_of_regular_contact_before_clear_evidence",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you suspect someone you regularly dealt with of being dishonest or acting against you before you had clear evidence? For the most recent instance, was the suspicion later confirmed, disproved, or unresolved?",
+          "response_scale_id": "COUNT_3M_AND_CATEGORICAL",
+          "opportunity_denominator": "Interactions with people the participant regularly dealt with; distinguish a suspicion before evidence from a concern based on clear evidence.",
+          "follow_up": "Describe only the broad situation and whether later information changed your view; do not identify the person.",
+          "question_part_id": "MFW-TRUST_CAUTION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Optional and sensitive; do not interpret suspicion as proof, diagnosis, or a stable trait without source-specific review."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "privacy_handling": "OPTIONAL_HIGH_SENSITIVITY; no names, accusations, or identifying details.",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-UNSOLICITED_RECOGNITION",
+      "feature_id": "unsolicited_recognition",
+      "feature_definition": "Others recurrently recognize a particular aptitude and seek its use without the person first soliciting that opportunity; not whether the person waits to initiate.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "unprompted_requests_to_use_a_recognized_skill",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many times did someone approach the participant without the participant putting themselves forward, specifically because of a particular skill or ability, and ask the participant to use it?",
+          "response_scale_id": "COUNT_3Y",
+          "opportunity_denominator": "Approaches the informant directly observed or can verify; distinguish unsolicited recognition from an invitation that followed an application, advertisement, or explicit offer.",
+          "follow_up": "Describe the most recent approach and the skill involved without naming the person or organization.",
+          "question_part_id": "MHD-UNSOLICITED_RECOGNITION-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report may identify a lead but is not independent confirmation; separate being recognized from being asked to solve unrelated problems."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MHD-VERBAL_GROUP_GUIDANCE",
+      "feature_id": "verbal_group_guidance",
+      "feature_definition": "Recurrently influences a group's course through proposals that members accept, distinguished from formal command and mere debating ability.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S09",
+        "S10",
+        "TF1-G06",
+        "TF1-G23"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "proposing_group_direction_without_formal_authority",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, in groups where you had no formal authority, how many times did you propose what the group should do next? In how many were your proposals adopted or used?",
+          "response_scale_id": "COUNT_AND_PROPORTION",
+          "opportunity_denominator": "Group situations where a next step or decision was needed and the participant had no formal authority; count proposing a direction separately from the group's adoption.",
+          "follow_up": "Describe the most recent proposal and what the group did with it.",
+          "question_part_id": "MHD-VERBAL_GROUP_GUIDANCE-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use group-member or observer evidence; distinguish verbal guidance from formal leadership and persuasion capacity."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    },
+    {
+      "question_id": "MFW-WORK",
+      "feature_id": "work",
+      "feature_definition": "Regularly sustains effort on meaningful tasks rather than avoiding labor",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED_SOURCE_VOCABULARY_CROSSOVER",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S15",
+        "S12",
+        "S13",
+        "TF1-G16"
+      ],
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true,
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_effort_on_meaningful_tasks_when_progress_is_slow",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among tasks that mattered to you but felt effortful or slow, how often did you continue working for at least 30 minutes after progress slowed rather than putting the task aside?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks the participant regarded as meaningful and where progress became slow or effortful; distinguish continuing effort from working longer because of an external deadline.",
+          "follow_up": "Describe the most recent task and what helped you continue or led you to stop.",
+          "question_part_id": "MFW-WORK-A",
+          "question_order": [
+            "CLOSED_RESPONSE",
+            "NARRATIVE_FOLLOW_UP"
+          ],
+          "no_opportunity_code": "NO_OPPORTUNITY",
+          "zero_with_opportunity_code": "ZERO_WITH_OPPORTUNITY",
+          "unknown_code": "UNKNOWN",
+          "not_applicable_code": "NOT_APPLICABLE",
+          "skip_code": "PREFER_NOT_TO_ANSWER"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Short-horizon task effort; keep separate from long-term perseverance despite substantial costs."
+      },
+      "candidate_status": "REVISED_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_CODING_RULES",
+      "scoring_eligibility": "NOT_FROZEN",
+      "participant_use": "NOT_PERMITTED",
+      "revision_note": "Reworded for a fixed reference period, explicit opportunity denominator, closed response first, and a neutral recent-example probe."
+    }
+  ]
+}
