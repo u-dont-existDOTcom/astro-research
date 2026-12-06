@@ -102,6 +102,24 @@ A conditional follow-up is allowed only when its stated antecedent is actually p
 - Do not require a fixed number of examples. One example, a general pattern, uncertainty or “none” may be sufficient.
 - When a participant corrects an earlier answer, preserve the original and append the correction.
 
+### Calibrating usual-pattern answers
+
+For a question about what the participant “usually” does, preserve the participant's own reference period. If the answer could mean different things over different periods, ask which period they had in mind; do not impose “the last year” on every construct.
+
+When frequency matters, distinguish:
+- how often the relevant situation or opportunity actually arose;
+- how often the behavior occurred when that opportunity arose;
+- how strong or intense the behavior felt when it occurred;
+- whether the behavior varied by context, relationship, workload, resources or constraints;
+- whether the participant can recall a meaningful exception or counterexample;
+- how confident they are in the estimate.
+
+Ask only the one clarification that is most likely to change the evidence. Rough ranges or ordinary language are acceptable. “I don't know” and “I had no opportunity” are valid. Do not turn a vague recollection into an exact count or compare raw counts across people without their opportunity denominators. Keep ability, preference, intention, actual behavior and opportunity separate.
+
+Suggested neutral clarification, only when needed:
+
+> What period are you thinking of, and roughly how often did situations like that come up? Of those situations, how often did you respond that way? Does it change much depending on the circumstances?
+
 ### Progress
 
 At the start and after each question, give a brief progress estimate based on the current revisable plan, not the full question bank. Estimate both likely remaining questions and answering minutes. Make the first estimate by question two. Do not invent a deadline or imply that every menu item is mandatory. If remaining work is genuinely unknown, say so.
@@ -699,6 +717,9 @@ Output exactly one valid JSON object in a fenced json block. Do not add scores, 
       "source_kind": "usual_pattern_self_report",
       "reference_period": "",
       "opportunity_context": "",
+      "opportunity_denominator_as_reported": "",
+      "frequency_as_reported": "",
+      "intensity_as_reported": "",
       "conditions_as_exact_quotes": [],
       "exceptions_as_exact_quotes": [],
       "observer_comments_as_recalled": [],
