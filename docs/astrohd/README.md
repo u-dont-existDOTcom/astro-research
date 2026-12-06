@@ -1,5 +1,9 @@
 # AstroHD public research recovery — 21 November 2026
 
+**6 December source-semantic adjudication:** [33 active cross-family feature keys and 67 pairwise comparisons](life_patterns_source_feature_semantic_adjudication_20261206.md), [machine-readable audit](../../tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json). Provisional text review only; six non-equivalent bridges identified; all cross-family pooling remains unauthorized pending independent review.
+
+**Life Patterns pretest safeguards:** [cognitive pretest protocol v02](life_patterns_cognitive_pretest_protocol_v02.md) and [post-interview familiarity check v02](life_patterns_post_interview_prior_astrology_knowledge_check_v02.md). These do not authorize participant administration or recruitment.
+
 **6 December Life Patterns validation-design correction:** [Independent review of all 58 feature questions](life_patterns_candidate_items_independent_review_20261206.md), [construct-overlap graph](../../tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json), [catalogue-level model coverage](../../tools/astrohd/reference/research/life_patterns_candidate_model_key_coverage_v02.json) and [prospective temporal/method holdout protocol](person_specific_model_selection_prospective_validation_protocol_v01.md). The 29/29 split is rejected for construct-heldout use; 54 items need material revision or splitting. No participant instrument or recruitment authorization.
 
 **5 December person-specific top-model hypothesis:** [A shared model library, per-person top rank, tie multiplicity and held-out test design](person_specific_top_model_selection_20261205.md). Existing full-grid ranks audited; personal results remain private.

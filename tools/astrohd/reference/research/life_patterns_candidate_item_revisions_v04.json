@@ -1,0 +1,1434 @@
+{
+  "schema": "life-patterns-candidate-item-revisions-v04",
+  "date_utc": "2026-12-06",
+  "status": "DRAFT_REVISED_CANDIDATE_WORDING_NOT_COGNITIVELY_TESTED",
+  "basis": "Revision specification based on the independent 58-item review. This is not an independent review of the revised wording, not a frozen instrument, and not permission to administer items.",
+  "items": [
+    {
+      "feature_id": "aesthetic",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "chosen_aesthetic_engagement",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you spend at least 15 minutes making, attending, or taking in art, music, literature, design, or natural beauty as a chosen leisure activity rather than as part of work or another obligation?",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the four-week period; record separately if the participant had no discretionary time during the period.",
+          "follow_up": "If at least one day applies, describe the most recent occasion and what you chose to do."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Candidate frequency of chosen aesthetic engagement; do not infer artistic skill or cultural status."
+      }
+    },
+    {
+      "feature_id": "anger",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "visible_anger_under_ordinary_provocation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, about how many everyday situations frustrated you, such as delays, interruptions, or someone not doing what was agreed? In how many did you show anger that another person could see or hear within about a minute, such as a raised voice, sharp tone, or abrupt gesture?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Number of everyday frustrating situations experienced; distinguish no frustrating situations from situations in which anger was not shown.",
+          "follow_up": "Describe the most recent situation, including what happened and how quickly your response appeared."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report may supply context only; visible expression requires an independent informant or blinded observation."
+      }
+    },
+    {
+      "feature_id": "aspiration",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_ambitious_goal_pursuit",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many goals requiring sustained effort for at least 6 months did you actively pursue? For the most demanding one, what concrete steps did you take toward it in the past 12 months?",
+          "response_scale_id": "COUNT_3Y",
+          "opportunity_denominator": "Number of goals the participant regarded as requiring at least six months of sustained effort; do not equate lack of resources or opportunity with lack of aspiration.",
+          "follow_up": "Describe the most demanding goal without disclosing details you prefer to keep private."
+        },
+        {
+          "part_id": "b",
+          "construct_component": "importance_of_external_recognition",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "For the goal you actively pursued in the past 3 years, how important was it to you that other people would know about or recognize the achievement?",
+          "response_scale_id": "RATING_5",
+          "opportunity_denominator": "The goal described in part a; if no qualifying goal was pursued, record NO_OPPORTUNITY.",
+          "follow_up": "If useful, explain whether recognition mattered in its own right or only as feedback about the result."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine goal pursuit and recognition motive into one score until source semantics are adjudicated; these may be distinct constructs."
+      }
+    },
+    {
+      "feature_id": "boasting",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "unsolicited_self_promotion",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among conversations in which nobody asked you to describe your achievements, possessions, or position, how often did you bring one of them up yourself?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Conversations in which the participant was not asked to describe achievements, possessions, or position; exclude interviews, appraisals, applications, and other settings where such information was requested.",
+          "follow_up": "Describe the most recent instance and the conversational context."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perception is especially vulnerable to social-desirability and cultural display-rule effects; use a separately consented informant."
+      }
+    },
+    {
+      "feature_id": "burst_rest",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "alternating_high_and_low_activity_stretches",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you have a stretch of at least 2 consecutive days when your overall activity was clearly much higher than your own usual level, followed by at least 2 days when it was clearly lower? Do not count changes set by work schedules, deadlines, illness, or caring duties.",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Observable days in the three-month period; record separately if external schedules or circumstances left too little opportunity to observe a self-directed activity rhythm.",
+          "follow_up": "If at least one stretch occurred, describe the most recent one and approximately how long each phase lasted; do not disclose health details."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Health-adjacent and highly confounded by external schedules; optional only, with diary/EMA preferred for any later scoring."
+      },
+      "privacy_handling": "OPTIONAL; do not ask for diagnoses, medication, or details of illness."
+    },
+    {
+      "feature_id": "change_mind",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "reversal_of_settled_view_or_purpose",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many plans, goals, or firmly held opinions that you had held for at least 3 months did you drop or reverse?",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Number of plans, goals, and opinions the participant regarded as settled for at least three months; code changes to plans separately from changes to opinions.",
+          "follow_up": "For the most recent change, what changed and what led to it? Do not assume that changing one's mind was either good or bad."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Code changes to plans and changes to opinions separately; do not count a method adjustment as a change of purpose."
+      }
+    },
+    {
+      "feature_id": "cheerfulness",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "socially_visible_cheerful_or_playful_expression",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In ordinary interactions over the past 4 weeks, in what share would another person likely have seen you as cheerful or playful, for example smiling, joking, or teasing lightly?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Ordinary social interactions in the period; do not count settings where local display rules require a restrained manner as evidence of low cheerfulness.",
+          "follow_up": "Describe the most recent interaction that illustrates your answer."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Prefer informant evidence; account for cultural and setting-specific display rules."
+      }
+    },
+    {
+      "feature_id": "compassion",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "concrete_response_to_others_distress",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, about how many times did you encounter someone, whether close to you or not, who appeared distressed or in difficulty? In how many of those situations did you offer concrete help or consideration within the next day, when it was feasible to do so?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Encounters with someone visibly distressed or in difficulty; distinguish no opportunity, inability to help, and choosing not to help.",
+          "follow_up": "Describe the most recent situation, including what help was possible and what you did."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE_WITH_CORROBORATION_PREFERRED",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep opportunity, ability to help, and actual response separate; do not treat a lack of opportunity as lack of compassion."
+      }
+    },
+    {
+      "feature_id": "competition_win",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "motivation_to_outperform",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many situations were you in where your performance was directly compared with another person's, such as in sport, games, work, or study? In those situations, how important was it to come out ahead, apart from how well you performed?",
+          "response_scale_id": "OPPORTUNITY_RATING_5",
+          "opportunity_denominator": "Situations with a direct comparison of performance; if none occurred, record NO_OPPORTUNITY rather than a low motivation score.",
+          "follow_up": "For the most recent situation, would you rather have performed at your best and finished second, or performed below your best and finished first? Explain only if useful."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep winning motivation distinct from skill improvement, challenge enjoyment, fairness, and the objective outcome."
+      }
+    },
+    {
+      "feature_id": "completion_pull",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "mental_preoccupation_with_unfinished_no_deadline_tasks",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many personal tasks or projects without a deadline remained unfinished for at least a week? While each was unfinished, how often did it come to mind when you were doing something else, and how much did that bother you?",
+          "response_scale_id": "COUNT_AND_RATING",
+          "opportunity_denominator": "Personal tasks or projects without a deadline that remained unfinished for at least a week; do not assume that every participant has projects of this kind.",
+          "follow_up": "Describe the most recent unfinished task and when it tended to come to mind."
+        },
+        {
+          "part_id": "b",
+          "construct_component": "returning_to_and_completing_unfinished_tasks",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "Of the no-deadline tasks or projects that remained unfinished for at least a week in the past 6 months, how many did you later return to and complete?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "The unfinished no-deadline tasks counted in part a; if none occurred, record NO_OPPORTUNITY.",
+          "follow_up": "For the most recent completed task, what prompted you to return to it?"
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine mental preoccupation/burden with task completion; persistence without utility is not assumed."
+      }
+    },
+    {
+      "feature_id": "confrontation",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "initiating_and_continuing_heated_disagreements",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many arguments or quarrels involved raised voices or a heated back-and-forth? In how many did you raise the issue yourself? When the most recent one became heated, did you continue the exchange, step back, or do something else?",
+          "response_scale_id": "COUNT_AND_CATEGORICAL",
+          "opportunity_denominator": "Arguments or quarrels that became heated; distinguish initiating the issue from continuing after escalation.",
+          "follow_up": "Describe the most recent disagreement and what happened after it became heated."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use an informant for visible conflict behavior; do not merge with firmness or frankness."
+      }
+    },
+    {
+      "feature_id": "deliberation",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "considering_options_and_consequences_before_decisions",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many decisions did you make involving significant money, a commitment of several weeks or more, your health, or a relationship? In what share did you pause to compare options or consider likely consequences before choosing?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Decisions in the listed consequential domains; do not substitute risk exposure or hesitation for consideration of consequences.",
+          "follow_up": "Describe the most recent decision and what you considered before choosing."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep deliberation distinct from risk exposure, timidity, and trust-related suspicion."
+      }
+    },
+    {
+      "feature_id": "detail",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "systematic_checking_of_consequential_details",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many tasks did you complete where a small error could have mattered, such as a form, payment, report, or measurement? In what share did you systematically check the relevant details before finishing?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks completed in which small errors could have had a consequence; distinguish systematic checking from a quick glance or another person's review.",
+          "follow_up": "Describe the most recent task and what checking you did."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Candidate for conscientious checking; do not conflate with an urge to correct inconsequential imperfections."
+      }
+    },
+    {
+      "feature_id": "discussion",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "voluntary_extended_discussion_of_ideas",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many occasions did you talk for at least 10 minutes about ideas such as politics, science, religion, philosophy, books, or how something works, when no practical decision depended on the discussion?",
+          "response_scale_id": "COUNT_4W",
+          "opportunity_denominator": "Conversations in which the participant could choose the topic; do not treat education level or access to specialist groups as evidence of interest.",
+          "follow_up": "Describe the most recent discussion and how it began."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Avoid the class-loaded labels intellectual or well-read; code the behavior described."
+      }
+    },
+    {
+      "feature_id": "eloquence",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "listener_comprehension_in_standardized_explanation",
+          "reference_period": "assessment_task",
+          "reference_period_text": "at the assessment",
+          "closed_question": "At the assessment, do not score a self-report answer. Ask the participant to give a standardized 2-minute explanation of an unfamiliar but neutral concept to a listener who has not studied it.",
+          "response_scale_id": "BLIND_RATER_5",
+          "opportunity_denominator": "One standardized explanation task with the same prompt, time limit, and listener instructions for every participant.",
+          "follow_up": "The listener independently paraphrases the explanation; blind raters score clarity, organization, and whether the paraphrase captures the main point."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report and participant-recalled listener reactions are not scored evidence; use a standardized task and blinded raters."
+      }
+    },
+    {
+      "feature_id": "experiential_revision",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "trial_and_adjustment_after_failed_attempt",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did a first attempt at a task or problem fail to work as expected? In how many did you make a change and test another version before looking up instructions or asking someone for help?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks or problems with an initial attempt that did not work as expected; distinguish trial-and-adjustment from reading, instruction, or consultation.",
+          "follow_up": "Describe the most recent case and what you changed on the next attempt."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep method revision separate from changing a settled goal, view, or purpose."
+      }
+    },
+    {
+      "feature_id": "faith_practice",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "frequency_of_voluntary_religious_spiritual_or_contemplative_practice",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you voluntarily take part in a religious, spiritual, or contemplative practice, such as prayer, worship, meditation, or sacred reading? You may skip this question.",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the period; record chosen practice frequency only, not denomination, affiliation, belief, or reasons for nonparticipation.",
+          "follow_up": "No narrative follow-up; do not ask for denomination, belief, or private practice details."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "This is a sensitive optional behavior-frequency item, not a measure of religious identity or truth of belief."
+      },
+      "privacy_handling": "OPTIONAL_SPECIAL_CATEGORY_ADJACENT; no denomination, affiliation, belief, or free-text practice details."
+    },
+    {
+      "feature_id": "faultfinding",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "pointing_out_perceived_shortcomings_in_others_conduct",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among occasions when you noticed something you considered a shortcoming in another person's conduct or behavior, how often did you point it out to that person or discuss it with someone else?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Occasions when the participant noticed a perceived shortcoming in another person's conduct; do not restrict the item to work errors.",
+          "follow_up": "Describe the most recent instance and whether the comment was made directly or to someone else."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perception is not sufficient for scoring a socially evaluative behavior; use independent informant evidence."
+      }
+    },
+    {
+      "feature_id": "firmness",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "maintaining_or_revising_a_settled_plan_under_objection",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many times did someone object to a plan or decision you had already settled on? In how many did you keep it unchanged, modify it, or drop it?",
+          "response_scale_id": "OPPORTUNITY_CATEGORICAL",
+          "opportunity_denominator": "Times another person objected to a plan or decision already settled; record keep, modify, and drop separately.",
+          "follow_up": "Describe the most recent case and the main reasons for the outcome."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Anchor on plans or decisions, not arguments; distinguish firmness from confrontation and inconstancy."
+      }
+    },
+    {
+      "feature_id": "frankness",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "plain_expression_of_disagreement",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you disagreed with something a colleague, friend, or family member said or proposed, in what share of cases did you tell that person plainly rather than hinting, staying silent, or telling someone else?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times the participant disagreed with another person's statement or proposal; do not assume that directness has the same meaning in every culture or setting.",
+          "follow_up": "Describe the most recent disagreement and how you expressed it."
+        },
+        {
+          "part_id": "b",
+          "construct_component": "plain_expression_of_different_preference",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you wanted something different from what other people were planning, in what share of cases did you state your preference plainly?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times the participant wanted a different option from a plan being made by others; keep this separate from disagreement about a factual or moral claim.",
+          "follow_up": "Describe the most recent occasion and what you said."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine disagreement and preference expression into one score until content validity and source semantics are reviewed."
+      }
+    },
+    {
+      "feature_id": "generosity",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "giving_resources_beyond_obligation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did someone outside your household ask for or clearly need practical help? In how many of those situations, when you were able, did you give money, belongings, or at least an hour of your time? Do not state amounts.",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Requests or clear needs for help from people outside the participant's household; distinguish lack of ability or resources from choosing not to give.",
+          "follow_up": "Describe the most recent instance without disclosing amounts or identifying details."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not ask for income, wealth, amounts, or financial records; opportunity and available resources must be kept separate."
+      },
+      "privacy_handling": "OPTIONAL_FINANCIAL_ADJACENT; no amounts, income, assets, or identifying recipient details."
+    },
+    {
+      "feature_id": "harshness",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "other_perceived_tone_in_disagreement",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "For disagreements or conflicts with you in the past 3 months, how would you describe the way the participant spoke to you: gentle, neutral, firm, stern, or harsh?",
+          "response_scale_id": "INFORMANT_RATING_5",
+          "opportunity_denominator": "Disagreements or conflicts the informant personally experienced with the participant; if none occurred, record NO_OPPORTUNITY.",
+          "follow_up": "If useful, describe the most recent interaction in neutral terms."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use the informant version as the candidate scored evidence; do not infer harshness from disagreement frequency alone."
+      }
+    },
+    {
+      "feature_id": "inquiry",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "curiosity_driven_question_exploration",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did you spend at least 15 minutes exploring a question purely out of curiosity, by reading, searching, asking, or testing, when it had no immediate practical importance?",
+          "response_scale_id": "COUNT_4W",
+          "opportunity_denominator": "Questions that genuinely interested the participant; if no such question arose, record NO_OPPORTUNITY rather than treating it as a refusal to explore.",
+          "follow_up": "Describe the most recent question and how you explored it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Minor revision of the prior candidate; distinguish curiosity-driven exploration from required research or skill practice."
+      }
+    },
+    {
+      "feature_id": "invention",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "devising_and_using_new_to_self_methods",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you devise and actually use your own way of doing something, such as a procedure, tool, workaround, or design, rather than follow existing instructions?",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Tasks or problems for which an existing method or instruction was available; count methods new to the participant, not only inventions new to the world.",
+          "follow_up": "Describe the most recent method and whether you actually used it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "ARTIFACT_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure generation and actual use of a new-to-self method; do not infer novelty from claims of originality."
+      }
+    },
+    {
+      "feature_id": "lavish_spending",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "spending_beyond_own_plan",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, among discretionary purchases or experiences you had planned, how many times did you spend noticeably more than you had intended or budgeted? Do not state amounts.",
+          "response_scale_id": "COUNT_3M",
+          "opportunity_denominator": "Discretionary purchases or experiences the participant had planned; if none occurred or no discretionary spending was possible, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent occasion without giving amounts, account details, or identifying information."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not equate spending level with lavishness; measure deviation from the participant's own prior plan."
+      },
+      "privacy_handling": "OPTIONAL_FINANCIAL_ADJACENT; no amounts, income, assets, debts, or account information."
+    },
+    {
+      "feature_id": "leadership",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "taking_direction_setting_role_without_assignment",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many group situations occurred where no one had been assigned to guide the work but the group needed direction? In how many did you take charge by organizing the work, assigning tasks, or making decisions?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Group situations with a need for coordination and no assigned leader; distinguish formal authority from voluntarily taking the role.",
+          "follow_up": "Describe the most recent situation and what role you took."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use group-member or colleague evidence; do not infer leadership from job title or formal authority."
+      }
+    },
+    {
+      "feature_id": "learning",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "self_directed_study_beyond_obligation",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many weeks did you spend studying a subject on your own initiative beyond work or school requirements, excluding routine skill drills? During those weeks, about how many hours per week did you spend?",
+          "response_scale_id": "WEEKS_AND_HOURS",
+          "opportunity_denominator": "Weeks in which the participant had access and time for voluntary study; record lack of time, access, or resources separately from lack of interest.",
+          "follow_up": "Describe the most recent subject and what you did to study it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "STUDY_RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Exclude required training and repetitive skill practice; do not treat formal education as the only form of learning."
+      }
+    },
+    {
+      "feature_id": "low_consequence_correction",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "urge_to_correct_inconsequential_imperfections",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among small mistakes or imperfections you noticed that had no practical consequence, such as a typo or a slightly crooked object, how strong was your urge to correct them?",
+          "response_scale_id": "OPPORTUNITY_RATING_5",
+          "opportunity_denominator": "Small, low-consequence imperfections noticed by the participant; do not count consequential errors or safety issues.",
+          "follow_up": "Describe the most recent example and whether the urge passed or remained."
+        },
+        {
+          "part_id": "b",
+          "construct_component": "acting_on_low_consequence_correction_urge",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among the small, low-consequence imperfections you noticed, how often did you actually correct them or point them out to someone?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "The same set of low-consequence imperfections counted in part a; distinguish noticing, feeling an urge, and acting.",
+          "follow_up": "Describe the most recent correction or decision not to correct."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not combine urge intensity and corrective action; neither is equivalent to systematic checking of consequential details."
+      }
+    },
+    {
+      "feature_id": "mastery_as_end",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "continuing_skill_development_after_practical_goal",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, after you reached a practical goal with a skill, how often did you continue practising or studying that skill during the following month even though the original goal had already been met?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Skills for which the participant reached a practical goal during the period; if none, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent skill and what continuing to develop it meant to you."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PRACTICE_LOG_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep continued development after goal completion separate from repeated drills for precision."
+      }
+    },
+    {
+      "feature_id": "meaningful_struggle",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_pursuit_of_personally_important_goals_despite_cost",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many personally important goals did you continue pursuing for at least 6 months despite substantial difficulty or cost? How many did you stop because you judged that the cost was no longer worth it?",
+          "response_scale_id": "TWO_COUNTS_3Y",
+          "opportunity_denominator": "Personally important goals pursued or seriously considered; distinguish continuing despite cost from deciding that stopping was the wiser choice.",
+          "follow_up": "Describe the most recent example of continuing or stopping and what made the decision difficult."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not treat persistence as inherently good; retain the reasons, costs, and counterexamples."
+      }
+    },
+    {
+      "feature_id": "modesty",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "response_to_personal_praise",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, when someone praised the participant for something they had done, how did the participant usually respond: accept the praise, credit other people, downplay their own contribution, describe their own role in more detail, or respond in another way?",
+          "response_scale_id": "INFORMANT_CATEGORICAL",
+          "opportunity_denominator": "Praise the informant personally gave or directly observed; if none, record NO_OPPORTUNITY.",
+          "follow_up": "Describe the most recent occasion in neutral terms."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use an informant's direct observations; do not score a participant's self-description as modesty."
+      }
+    },
+    {
+      "feature_id": "mood_social_expression",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "within_person_change_in_social_engagement_across_mood_states",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you were in otherwise similar social settings, how much did your willingness to talk or engage differ between times you felt in a better mood and times you felt in a lower mood?",
+          "response_scale_id": "RATING_5",
+          "opportunity_denominator": "Comparable social settings occurring during different self-described mood states; do not ask for diagnoses or assume that mood differences were present.",
+          "follow_up": "If you noticed a difference, describe one recent example without disclosing health or treatment details."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Within-person contextual description only; not a diagnosis, stable trait, or mood-disorder indicator."
+      },
+      "privacy_handling": "OPTIONAL_HEALTH_ADJACENT; no diagnoses, medication, trauma, or treatment details."
+    },
+    {
+      "feature_id": "narrative_expression",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "use_of_personal_examples_in_explanation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you explained an idea or situation to another person, in what share of cases did you use a personal story or experience to help make the point?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Occasions when the participant explained an idea or situation to another person; distinguish a personal example from a general hypothetical example.",
+          "follow_up": "Describe the most recent explanation and what the example added."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Minor wording revision; this concerns use of narrative examples, not eloquence or persuasive success."
+      }
+    },
+    {
+      "feature_id": "notice_needs",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "noticing_support_needs_before_explicit_request",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times was someone around you in need of practical or emotional support before asking for it? In how many did you notice the need before the person asked?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Situations in which another person appeared to need support before making a request; distinguish noticing the need from actually providing help.",
+          "follow_up": "Describe the most recent situation and what led you to notice it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report can describe the participant's interpretation; independent observation is needed to assess whether the need was noticed before a request."
+      }
+    },
+    {
+      "feature_id": "novelty_motive",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_unfamiliar_option_when_utility_is_comparable",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many times did you choose between a familiar option and an unfamiliar option that seemed similarly useful or practical? In how many did you choose the unfamiliar option?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Choices where both familiar and unfamiliar options were realistically available and seemed similarly useful; distinguish novelty seeking from risk-taking or lack of access to familiar options.",
+          "follow_up": "Describe the most recent choice and what made the unfamiliar option attractive."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure preference for unfamiliarity under comparable utility, not general risk tolerance."
+      }
+    },
+    {
+      "feature_id": "persuasion_capacity",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "quality_of_reasoned_audience_adapted_argument",
+          "reference_period": "assessment_task",
+          "reference_period_text": "at the assessment",
+          "closed_question": "At the assessment, do not score a self-report answer. Ask the participant to present a standardized 2-minute case on a neutral issue to a listener, using the same prompt and instructions for every participant.",
+          "response_scale_id": "BLIND_RATER_5",
+          "opportunity_denominator": "One standardized persuasive-explanation task; raters assess clarity, reasons, evidence, organization, and adaptation to the listener, not whether the listener agrees.",
+          "follow_up": "The listener separately reports what they understood and which reasons they found clear; blind raters score the recording or transcript."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "BLIND_OBSERVER_TASK",
+          "INDEPENDENT_RECIPIENT_REPORT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-perceived persuasiveness and participant-recalled success are not scored evidence; distinguish argument quality from actual influence."
+      }
+    },
+    {
+      "feature_id": "persuasion_use",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "deliberate_attempts_to_change_another_persons_view",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you deliberately try to change another person's view on an issue? In how many did you give reasons or evidence, ask what mattered to the other person, or adapt your explanation to their concerns?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Attempts to influence another person's view; distinguish deliberate persuasion from ordinary explanation, negotiation, or sharing information.",
+          "follow_up": "Describe the most recent attempt and what you did; do not report the other person's private information."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_RECIPIENT_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure use of persuasion, not success or capacity; do not combine with eloquence."
+      }
+    },
+    {
+      "feature_id": "pleasure",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_immediately_enjoyable_activity_over_delayed_benefit",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, when you had free time and a real choice between an immediately enjoyable activity, such as enjoyable food, music, warmth, bathing, massage, or time in nature, and another activity with a practical or delayed benefit, how often did you choose the immediately enjoyable activity?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free-time choices where both an immediately enjoyable activity and an activity with a practical or delayed benefit were genuinely available; do not assume money was required.",
+          "follow_up": "Describe the most recent choice and what mattered in making it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Avoid the ambiguous word sensory; measure choice priority rather than general enjoyment or spending."
+      }
+    },
+    {
+      "feature_id": "practical",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "completion_of_planned_practical_matters",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many practical matters did you plan to deal with, such as bills, appointments, repairs, or errands? In what share did you complete them by the time you intended?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Practical matters the participant intended to complete during the period; distinguish a changed priority or external delay from forgetting or leaving the task unfinished.",
+          "follow_up": "Describe the most recent planned matter and what happened."
+        },
+        {
+          "part_id": "b",
+          "construct_component": "older_unfinished_practical_matters",
+          "reference_period": "current_snapshot",
+          "reference_period_text": "at the time of the assessment",
+          "closed_question": "At the time of the assessment, how many practical matters that you had planned more than a month ago were still unfinished?",
+          "response_scale_id": "COUNT_CURRENT",
+          "opportunity_denominator": "Practical matters planned more than a month earlier and still unfinished; do not ask for private details about bills, health, legal matters, or other sensitive tasks.",
+          "follow_up": "If useful, identify only the broad category and the main reason it remains unfinished."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "TWO_SEPARATE_CANDIDATE_COMPONENTS",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep timely completion separate from the current backlog; do not combine planning and execution into one score."
+      }
+    },
+    {
+      "feature_id": "practice_perfection",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "repeated_drilling_for_precision_after_adequacy",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, after you could perform a skill adequately for its practical purpose, how often did you repeat or drill part of it specifically to make the performance more precise?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Skills for which the participant reached an adequate practical level during the period; distinguish precision practice from continuing to learn something new.",
+          "follow_up": "Describe the most recent skill and what aspect you practised for greater precision."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PRACTICE_LOG_IF_CONSENTED"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep precision-focused repetition separate from continued development after a goal has already been met."
+      }
+    },
+    {
+      "feature_id": "projection_expectations",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "others_expect_participant_to_solve_problems_outside_agreed_role",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many times did another person expect the participant to solve a practical problem that was outside the participant's job, agreed role, or stated responsibility?",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Expectations directly expressed to the informant or personally observed; do not infer an expectation from the participant's own belief about what others wanted.",
+          "follow_up": "Describe the most recent example without naming people or organizations."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "This concerns others' expectations, not the participant's self-image or actual problem-solving capacity."
+      }
+    },
+    {
+      "feature_id": "reciprocal_support",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "perceived_balance_and_adjustment_in_ongoing_support_arrangements",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, in ongoing arrangements where you and another person contributed time, money, or tasks, how often did you consider whether the contributions were balanced? When they did not seem balanced, how often did you raise or adjust the arrangement?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Ongoing arrangements with repeated contributions by both people; distinguish perceived imbalance from actual contribution differences and from one-time help.",
+          "follow_up": "Describe the most recent adjustment or decision not to raise a concern without identifying the other person."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE_WITH_CORROBORATION_PREFERRED",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not presume equal contributions are always desirable; context and mutually agreed expectations matter."
+      },
+      "privacy_handling": "OPTIONAL_RELATIONSHIP_ADJACENT; do not collect names or intimate details."
+    },
+    {
+      "feature_id": "reflection",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_reflection_on_broad_questions",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, on how many days did you spend at least 15 minutes thinking through a broad or abstract question, such as meaning, ethics, how the world works, or life direction, rather than settling for a quick answer?",
+          "response_scale_id": "DAYS_4W",
+          "opportunity_denominator": "Calendar days in the period; distinguish deliberate reflection from worry, rumination, or time spent on a required task.",
+          "follow_up": "Describe the most recent question and what you did to think it through."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep broad reflection separate from religious practice, discussion, and repetitive worry."
+      }
+    },
+    {
+      "feature_id": "regular_rhythm",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "consistency_of_self_chosen_routines",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, what daily or weekly routines did you choose for yourself, excluding schedules imposed by work, school, or caring duties? For each routine, in what share of weeks did you keep it?",
+          "response_scale_id": "ROUTINE_WEEKS_PROPORTION",
+          "opportunity_denominator": "Routines the participant personally chose and had a realistic opportunity to follow; do not count externally imposed schedules as self-chosen routines.",
+          "follow_up": "Describe the most recent week when you kept or changed one of these routines and why."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure consistency under the participant's own control, not regularity imposed by circumstances."
+      }
+    },
+    {
+      "feature_id": "reliability",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "keeping_or_renegotiating_commitments_when_inconvenient",
+          "reference_period": "past_6_months",
+          "reference_period_text": "past 6 months",
+          "closed_question": "In the past 6 months, how many commitments to another person became inconvenient or difficult to keep? Of those, how many did the participant keep as agreed, renegotiate in advance, or fail to keep without prior agreement?",
+          "response_scale_id": "OPPORTUNITY_CATEGORICAL",
+          "opportunity_denominator": "Commitments the informant directly knew about that later became inconvenient or difficult; distinguish advance renegotiation from simply not following through.",
+          "follow_up": "Describe the most recent commitment and what happened."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use independent informant or consented records; participant-recalled praise or criticism is not independent evidence."
+      }
+    },
+    {
+      "feature_id": "resource_control",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "seeking_or_taking_allocation_role_for_shared_resources",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, in groups you belonged to that shared money, supplies, or other resources, how often did you seek or take on the role of deciding how those resources would be allocated when that role had not already been assigned to you?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Groups with shared resources and no preassigned allocation role; do not ask for actual amounts or infer control from ownership.",
+          "follow_up": "Describe the most recent situation without identifying the group or disclosing amounts."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Keep seeking an allocation role distinct from formal authority, ownership, and actual control over another person's resources."
+      },
+      "privacy_handling": "OPTIONAL_FINANCIAL_OR_POWER_ADJACENT; no amounts, account details, names, or coercive relationship details."
+    },
+    {
+      "feature_id": "risk",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_exposed_option_when_safer_alternative_available",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, how many times did you choose an option that carried a meaningful chance of loss or failure when a safer alternative was realistically available? You may describe the domain broadly, without amounts or private details.",
+          "response_scale_id": "COUNT_12M",
+          "opportunity_denominator": "Decisions where both a riskier and a safer alternative were realistically available; distinguish deliberate risk acceptance from unavoidable exposure.",
+          "follow_up": "Describe the most recent decision and what you believed the possible gains and losses were."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Record the domain category separately; do not treat all financial, physical, social, and creative risks as interchangeable."
+      },
+      "privacy_handling": "Do not request exact amounts, illegal conduct, or identifying details."
+    },
+    {
+      "feature_id": "selective_disclosure",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "limited_sharing_of_significant_personal_past_experiences",
+          "reference_period": "past_12_months",
+          "reference_period_text": "past 12 months",
+          "closed_question": "In the past 12 months, did you choose to share a significant category of personal past experience with only one or two people, or with nobody? Choose none, one category, a few categories, or many categories. Do not describe the experiences or identify anyone.",
+          "response_scale_id": "CATEGORICAL",
+          "opportunity_denominator": "Categories of significant past experience the participant considers relevant; no content, names, or reasons for nondisclosure are collected.",
+          "follow_up": "No narrative follow-up; the participant may skip the item."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "This may reflect ordinary privacy boundaries rather than concealment; do not infer dishonesty or treat nondisclosure as pathology."
+      },
+      "privacy_handling": "OPTIONAL_HIGH_PRIVACY; no content, identities, trauma history, or reasons for nondisclosure."
+    },
+    {
+      "feature_id": "self_restraint",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "maintaining_commitment_when_immediate_desire_conflicts",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did an immediate desire conflict with a commitment you had already made, such as a plan, budget, or promise? In how many did you keep the commitment?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Times an immediate desire conflicted with a prior commitment; distinguish a considered change of commitment from impulsively abandoning it.",
+          "follow_up": "Describe the most recent conflict and what you decided."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Measure behavior under conflict, not general discipline, virtue, or compliance with another person's preferences."
+      }
+    },
+    {
+      "feature_id": "sociability",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "seeking_or_accepting_social_contact_during_free_time",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many free evenings or days off did you have? On how many did you seek out or accept time with friends, acquaintances, or other people?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free evenings or days off when social contact was realistically available; distinguish choosing company from having no access or opportunity.",
+          "follow_up": "Describe the most recent occasion when you chose to spend free time with other people."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer sociability from household size, employment, or the number of contacts available."
+      }
+    },
+    {
+      "feature_id": "solitude",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "choosing_time_alone_when_company_available",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, how many times did you have free time when company was realistically available? On how many of those occasions did you choose to spend the time alone?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Free-time occasions when company was realistically available; distinguish chosen solitude from isolation or lack of access to other people.",
+          "follow_up": "Describe the most recent occasion and whether being alone was your preference."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer chosen solitude from living alone, social exclusion, or lack of opportunity."
+      }
+    },
+    {
+      "feature_id": "status_ladder",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "pursuit_of_higher_formal_rank_or_responsibility",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many times did you apply for, ask for, or actively work toward a higher position, rank, or formal responsibility in an organization or group? If none, was that because you did not want such a role, because no opportunity existed, or for another reason?",
+          "response_scale_id": "COUNT_3Y_AND_CATEGORICAL",
+          "opportunity_denominator": "Organizations or groups in which a higher position or formal responsibility was realistically available; separate desire from opportunity and actual pursuit.",
+          "follow_up": "Describe the most recent pursuit or the main reason you did not pursue one."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not infer status motivation from current job title, income, or social prestige."
+      }
+    },
+    {
+      "feature_id": "talk",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "relative_speaking_and_listening_in_ordinary_conversation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In ordinary conversations in the past 4 weeks, how would you describe the participant's balance between speaking and listening: mostly listening, somewhat more listening, about equal, somewhat more speaking, or mostly speaking?",
+          "response_scale_id": "INFORMANT_CATEGORICAL_5",
+          "opportunity_denominator": "Ordinary conversations the informant personally shared with the participant; do not infer from one unusually quiet or talkative setting.",
+          "follow_up": "If useful, describe one recent conversation that was typical."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "BLIND_OBSERVER_TASK"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Minor revision; a participant's estimate of their own talk/listen balance is not scored evidence."
+      }
+    },
+    {
+      "feature_id": "timidity",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "holding_back_due_to_concern_about_outcome_or_evaluation",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among everyday situations where you wanted to say or do something and had a real opportunity, how often did you hold back because you were concerned about how it would go or how other people might see you?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Situations where the participant wanted to speak or act and had a real opportunity; distinguish fear of evaluation from prudence, disinterest, or a considered decision not to act.",
+          "follow_up": "Describe the most recent situation and what concern influenced your decision."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Do not use diagnostic labels or infer a clinical condition; allow the participant to skip."
+      },
+      "privacy_handling": "OPTIONAL_SENSITIVE; no diagnosis, treatment, trauma, or personal history details."
+    },
+    {
+      "feature_id": "trust_caution",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "suspicion_of_regular_contact_before_clear_evidence",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, how many times did you suspect someone you regularly dealt with of being dishonest or acting against you before you had clear evidence? For the most recent instance, was the suspicion later confirmed, disproved, or unresolved?",
+          "response_scale_id": "COUNT_3M_AND_CATEGORICAL",
+          "opportunity_denominator": "Interactions with people the participant regularly dealt with; distinguish a suspicion before evidence from a concern based on clear evidence.",
+          "follow_up": "Describe only the broad situation and whether later information changed your view; do not identify the person."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "OPTIONAL_SELF_REPORT_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Optional and sensitive; do not interpret suspicion as proof, diagnosis, or a stable trait without source-specific review."
+      },
+      "privacy_handling": "OPTIONAL_HIGH_SENSITIVITY; no names, accusations, or identifying details."
+    },
+    {
+      "feature_id": "unsolicited_recognition",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "unprompted_requests_to_use_a_recognized_skill",
+          "reference_period": "past_3_years",
+          "reference_period_text": "past 3 years",
+          "closed_question": "In the past 3 years, how many times did someone approach the participant without the participant putting themselves forward, specifically because of a particular skill or ability, and ask the participant to use it?",
+          "response_scale_id": "COUNT_3Y",
+          "opportunity_denominator": "Approaches the informant directly observed or can verify; distinguish unsolicited recognition from an invitation that followed an application, advertisement, or explicit offer.",
+          "follow_up": "Describe the most recent approach and the skill involved without naming the person or organization."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT",
+          "RECORDS_IF_CONSENTED"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Self-report may identify a lead but is not independent confirmation; separate being recognized from being asked to solve unrelated problems."
+      }
+    },
+    {
+      "feature_id": "verbal_group_guidance",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "proposing_group_direction_without_formal_authority",
+          "reference_period": "past_3_months",
+          "reference_period_text": "past 3 months",
+          "closed_question": "In the past 3 months, in groups where you had no formal authority, how many times did you propose what the group should do next? In how many were your proposals adopted or used?",
+          "response_scale_id": "COUNT_AND_PROPORTION",
+          "opportunity_denominator": "Group situations where a next step or decision was needed and the participant had no formal authority; count proposing a direction separately from the group's adoption.",
+          "follow_up": "Describe the most recent proposal and what the group did with it."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "BACKGROUND_ONLY_NOT_SCORED",
+        "primary_scored_sources": [
+          "INDEPENDENT_INFORMANT"
+        ],
+        "independent_evidence_required": true,
+        "scoring_note": "Use group-member or observer evidence; distinguish verbal guidance from formal leadership and persuasion capacity."
+      }
+    },
+    {
+      "feature_id": "work",
+      "question_parts": [
+        {
+          "part_id": "a",
+          "construct_component": "sustained_effort_on_meaningful_tasks_when_progress_is_slow",
+          "reference_period": "past_4_weeks",
+          "reference_period_text": "past 4 weeks",
+          "closed_question": "In the past 4 weeks, among tasks that mattered to you but felt effortful or slow, how often did you continue working for at least 30 minutes after progress slowed rather than putting the task aside?",
+          "response_scale_id": "OPPORTUNITY_PROPORTION",
+          "opportunity_denominator": "Tasks the participant regarded as meaningful and where progress became slow or effortful; distinguish continuing effort from working longer because of an external deadline.",
+          "follow_up": "Describe the most recent task and what helped you continue or led you to stop."
+        }
+      ],
+      "evidence_plan": {
+        "self_report_role": "PRIMARY_CANDIDATE",
+        "primary_scored_sources": [
+          "SELF_REPORT",
+          "PROSPECTIVE_DIARY_EMA"
+        ],
+        "independent_evidence_required": false,
+        "scoring_note": "Short-horizon task effort; keep separate from long-term perseverance despite substantial costs."
+      }
+    }
+  ]
+}

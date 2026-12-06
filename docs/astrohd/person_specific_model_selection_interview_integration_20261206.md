@@ -209,3 +209,14 @@ Key methodological implications:
 ## Privacy
 
 This public method document contains no participant answers, personal birth records, chart scores, individual model tags or private receipt paths. All person-specific source records, birth inputs, model-selection receipts and private analyses remain in the authorized private evidence store.
+
+
+## Provisional source-semantic adjudication v01 — 6 December 2026
+
+A first source-by-source adjudication now covers 33 feature keys used by more than one active model family and all 67 pairwise family comparisons. The classifications are provisional and not independently reviewed: 15 pairs share an observable core, 21 are narrower overlaps, 25 are adjacent but distinct, and six are non-equivalent. None authorizes cross-family score pooling.
+
+The strongest false bridges identified are interpersonal faultfinding versus impersonal error correction, ordinary talkativeness versus narrative storytelling, and generalized suspicion versus reputation-related caution. The audit also records that 17 Ptolemy keys appear in both dignified and opposite profile sets across different mixtures, and seven Lilly keys appear in both strong and weak sets. These are source-condition facts, not proof of simultaneous traits or a universal polarity.
+
+The machine-readable adjudication is [v01](../../tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json), with its [source review](life_patterns_source_feature_semantic_adjudication_20261206.md), [builder](../../tools/astrohd/scripts/build_life_patterns_source_feature_semantic_adjudication_v01.py), and [tests](../../tools/astrohd/tests/unit/test_life_patterns_source_feature_semantic_adjudication_v01.py). Aspiration is recorded separately because it exists in the Ptolemy-derived vocabulary but is not used by a current Ptolemy III.13 profile row.
+
+The v04 item bank remains researcher-only, and its source semantics remain pending independent review. No scoring, participant administration, or recruitment is authorized by this adjudication.
