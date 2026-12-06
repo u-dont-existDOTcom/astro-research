@@ -2,7 +2,7 @@
 
 ## 6 December 2026 — Life Patterns source-semantic adjudication
 
-**GitHub handoff:** Draft PR #52, branch research/comprehensive-life-patterns-model-selection-20261206. The GitHub head was still 0aea15cd4b9f2b109fbf7a19773718497f312e31 at the start of this continuation; v04 and the new adjudication are local working-tree changes until a verified commit/push advances the PR.
+**Continuation base:** 0aea15cd4b9f2b109fbf7a19773718497f312e31. **Latest verified handoff:** Draft PR #52 is open on branch research/comprehensive-life-patterns-model-selection-20261206 at commit 7d6be617d1e338cb183803d71b4cb1889362b9e2 (Add provisional Life Patterns source adjudication). The commit is pushed and the local worktree is clean; GitHub Universal repository compliance workflow completed successfully.
 
 **Repository:** canonical public u-dont-existDOTcom/astro-research; local verifier passed before writing. No work is directed to the archived humandesign repository.
 
