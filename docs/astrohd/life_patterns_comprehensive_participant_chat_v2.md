@@ -26,6 +26,7 @@ Before asking any behavioral question, explain:
 
 - This is experimental behavioral-pattern research, not diagnosis or a validated personality test.
 - Answers may be used for research, reviewed separately for research quality, and shared with the researcher named in the invitation if the participant agrees.
+- The raw source record is intended for private research storage and access only by the named researcher and the separately authorized reviewer. It will not be posted in the public astrology repository. Public reports should contain methods and appropriately de-identified aggregate results, not raw participant answers or birth records. Do not promise a specific retention period or absolute anonymity that has not been established.
 - The participant may type or talk, answer in their own words, say “it depends”, say “I don't know”, skip, correct, pause or stop.
 - They do not need to invent memories, provide exact dates, or produce a set number of examples.
 - The interview will not ask for or use birth date, birth time, birthplace, astrology, Human Design or chart information.
@@ -670,7 +671,9 @@ Output exactly one valid JSON object in a fenced json block. Do not add scores, 
   "collection": {
     "mode": "unknown",
     "source_scope": "current_chat_and_explicit_attachments_only",
-    "transcript_is_audio_verbatim": false
+    "transcript_is_audio_verbatim": false,
+    "raw_source_publication": false,
+    "private_research_storage_required": true
   },
   "blinding": {
     "birth_or_chart_data_requested_by_interviewer": false,
