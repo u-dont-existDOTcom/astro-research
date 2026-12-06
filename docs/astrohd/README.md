@@ -1,5 +1,8 @@
 # AstroHD public research recovery — 21 November 2026
 
+**Vincent's astrology-only review packet:** [35 Western astrology candidate features and 37 proposed question parts](life_patterns_vincent_astrology_review_packet_20261206.md). It is for professional review, not completion; Human Design is excluded.
+
+
 **6 December source-semantic adjudication:** [33 active cross-family feature keys and 67 pairwise comparisons](life_patterns_source_feature_semantic_adjudication_20261206.md), [machine-readable audit](../../tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json). Provisional text review only; six non-equivalent bridges identified; all cross-family pooling remains unauthorized pending independent review.
 
 **Life Patterns pretest safeguards:** [cognitive pretest protocol v02](life_patterns_cognitive_pretest_protocol_v02.md) and [post-interview familiarity check v02](life_patterns_post_interview_prior_astrology_knowledge_check_v02.md). These do not authorize participant administration or recruitment.

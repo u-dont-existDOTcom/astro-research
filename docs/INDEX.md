@@ -1,5 +1,7 @@
 # Research documentation
 
+- **Vincent's astrology-only Life Patterns review packet:** [35 Western astrology candidate features and 37 proposed question parts](astrohd/life_patterns_vincent_astrology_review_packet_20261206.md). Reviewer-only; excludes Human Design and is not a participant questionnaire.
+
 - **6 Dec Life Patterns pretest guard:** [cognitive pretest protocol v02](astrohd/life_patterns_cognitive_pretest_protocol_v02.md) and [post-interview astrology familiarity check v02](astrohd/life_patterns_post_interview_prior_astrology_knowledge_check_v02.md). The 29/29 split is retired; v04 remains researcher-only.
 
 - **6 Dec source-semantic adjudication:** [33 active feature overlaps and 67 pairwise comparisons](astrohd/life_patterns_source_feature_semantic_adjudication_20261206.md), [machine-readable judgments](../tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json), and [builder/tests](../tools/astrohd/scripts/build_life_patterns_source_feature_semantic_adjudication_v01.py). Provisional only; independent source review remains open; no cross-family score pooling.

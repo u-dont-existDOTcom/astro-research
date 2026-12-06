@@ -1,3 +1,15 @@
+## 6 December 2026 — Vincent astrology review packet
+
+**Purpose:** correct the earlier email omission. The email asking Vincent for professional astrology feedback was sent without the questionnaire or a link. The participant-facing 83-question chat interview is a separate chart-blind development instrument; the 58-feature v04 bank is researcher-only and includes Human Design. Neither is the right standalone reviewer handout.
+
+**New reviewer artifact:** docs/astrohd/life_patterns_vincent_astrology_review_packet_20261206.md. It extracts the Western astrology portion only: 35 candidate features mapped to Ptolemy III.13, 37 proposed question parts, and the 24 features also mapped to Lilly CVIII. It includes source profile locators, source-condition labels, current candidate wording, and provisional Ptolemy–Lilly classifications. Human Design is excluded. It explicitly says Vincent is a reviewer, not a participant, and that the questions are not validated.
+
+**Repository:** canonical public u-dont-existDOTcom/astro-research; active-repository verifier passed. Branch research/comprehensive-life-patterns-model-selection-20261206; baseline PR head before this packet 8e749df4ce1c8a2ca1a6b653bb5db84c33582834. Packet and index/state changes are local until commit/push.
+
+**Verification:** 35 feature sections / 37 question parts / 24 Lilly mappings; Human Design excluded; relative links and targeted privacy scan passed; active repository verifier passed; root unit suite 144 passed; repository audit 0 errors / 4 existing warnings; diff check passed.
+
+**Next action:** commit and push the packet to the existing draft PR, then send Vincent a threaded follow-up email with the direct GitHub link. The first email was sent without an attachment or link; the follow-up has not yet been sent. No personal birth records, participant responses, informant identities, or individual chart scores are included.
+
 # Current research state
 
 ## 6 December 2026 — Life Patterns source-semantic adjudication
