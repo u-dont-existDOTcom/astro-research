@@ -85,6 +85,8 @@ class LifePatternsInterviewV02ContractTests(unittest.TestCase):
         self.assertIn("Do not calculate a birth chart, rank models, estimate a birth time", self.participant)
         self.assertIn("not a diagnosis or a validated personality test", self.participant)
         self.assertIn("Do not search Memory", self.participant)
+        self.assertIn("will not be posted in the public astrology repository", self.participant)
+        self.assertFalse(json.loads(re.search(r"~~~json\n(.*?)\n~~~", self.participant, re.S).group(1))["collection"]["raw_source_publication"])
 
     def test_model_protocol_separates_both_uniqueness_axes_and_birth_time_limits(self):
         self.assertIn("Chart-position uniqueness within one model", self.researcher)
