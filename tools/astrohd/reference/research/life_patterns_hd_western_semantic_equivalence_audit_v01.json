@@ -1,0 +1,1318 @@
+{
+  "schema": "astrohd-hd-western-feature-semantic-equivalence-audit-v01",
+  "status": "SOURCE_COMPARISON_REQUIRED_NOT_ADJUDICATED",
+  "date_utc": "2026-12-06",
+  "sources": {
+    "western": "tools/astrohd/reference/research/ptolemy_iii13_planet_character_operational_v01.json",
+    "hd": "tools/astrohd/reference/research/hd_complete_archetype_observable_v01.json"
+  },
+  "counts": {
+    "hd_archetype_feature_keys": 26,
+    "keys_with_western_vocabulary_definition": 26,
+    "keys_used_by_current_western_ptolemy_profiles": 25,
+    "keys_used_by_lilly_profiles": 17
+  },
+  "items": [
+    {
+      "feature_id": "aspiration",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly pursues far-reaching achievements or recognition; do not infer desire for formal office",
+      "used_by_current_ptolemy_profiles": false,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 2,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "54",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Desire for advancement; separate status seeking from general aspiration in interpretation."
+        },
+        {
+          "rule_id": "32-54",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Advancement and continuity; omit intuitive prediction."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "cheerfulness",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Typically behaves cheerfully or playfully during ordinary interactions",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 1,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "58",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Ordinary joyful expression is a stated behavioral theme."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "compassion",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly responds to the distress of others with concrete help or consideration",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 9,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "15",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Broad human acceptance is only indirectly related to concrete care."
+        },
+        {
+          "rule_id": "25",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Broad acceptance; concrete assistance is indirect."
+        },
+        {
+          "rule_id": "27",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Providing care and practical support."
+        },
+        {
+          "rule_id": "37",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Reciprocal support within a group, not universal altruism."
+        },
+        {
+          "rule_id": "50",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Protecting group standards and welfare; actual assistance is conditional."
+        },
+        {
+          "rule_id": "19-49",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Needs and principles in relationships; concrete help and general firmness indirect."
+        },
+        {
+          "rule_id": "27-50",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Care and preserving responsibilities."
+        },
+        {
+          "rule_id": "37-40",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Reciprocity and rest; not evidence of all three in every context."
+        },
+        {
+          "rule_id": "2/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Preference for privacy with practical problem-solving expectations and crisis help; projection itself is not measured."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "confrontation",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly initiates or sustains confrontations and quarrels in disagreements",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 3,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "38",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Persisting in meaningful struggles; not general quarrelsomeness."
+        },
+        {
+          "rule_id": "39",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Provoking reactions; intent differs from quarrelling."
+        },
+        {
+          "rule_id": "39-55",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Provoking emotional reactions; do not infer pathology."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "detail",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly checks precise details or works painstakingly when undertaking an important task",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 5,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "9",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Narrow attention to fine-grained material."
+        },
+        {
+          "rule_id": "52",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Maintaining concentration on particular material."
+        },
+        {
+          "rule_id": "62",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Ordering precise particulars for communication."
+        },
+        {
+          "rule_id": "9-52",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Maintaining attention on specific details."
+        },
+        {
+          "rule_id": "17-62",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Organizing facts into communicable detail."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "discussion",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly engages in reasoned intellectual discussion",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 1,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "17",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Developing logical interpretations and exchanging views."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "eloquence",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Can communicate ideas in a fluent, effective manner; not a claim about sales or lying",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 8,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "23",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Turning difficult insights into understandable speech, not always effective."
+        },
+        {
+          "rule_id": "56",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Narrative expression; speaking at length or fluently is not guaranteed."
+        },
+        {
+          "rule_id": "62",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Ordering precise particulars for communication."
+        },
+        {
+          "rule_id": "11-56",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Exploring ideas and communicating experience; style claims indirect."
+        },
+        {
+          "rule_id": "12-22",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Mood-dependent social expression."
+        },
+        {
+          "rule_id": "17-62",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Organizing facts into communicable detail."
+        },
+        {
+          "rule_id": "23-43",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Developing distinctive insights and communicating them."
+        },
+        {
+          "rule_id": "5/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Practical communication and foundation research; reputation-related wariness is not general suspicion."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "faith_practice",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly engages in religious or contemplative practices; no supernatural accuracy claim",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 1,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "5/2",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Privacy and self-directed practical contribution; secondary witness mentions spiritual paths, practice indirect."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "faultfinding",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly criticizes faults in others or their conduct",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 2,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "18",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Noticing flaws; the shared item concerns criticism of people, not all system correction."
+        },
+        {
+          "rule_id": "18-58",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Correction of flaws is not necessarily interpersonal criticism."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "firmness",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Typically maintains a settled purpose or position despite ordinary opposition",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 8,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "10",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Self-consistent action; distinguish this from refusing evidence."
+        },
+        {
+          "rule_id": "38",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Persisting in meaningful struggles; not general quarrelsomeness."
+        },
+        {
+          "rule_id": "49",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Maintaining principles in reciprocal relationships, not rigidity in all contexts."
+        },
+        {
+          "rule_id": "10-34",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Acting consistently with convictions, not bodily decision accuracy."
+        },
+        {
+          "rule_id": "19-49",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Needs and principles in relationships; concrete help and general firmness indirect."
+        },
+        {
+          "rule_id": "28-38",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Meaningful struggle; not generic combat or safety judgments."
+        },
+        {
+          "rule_id": "4/6",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Maintaining positions and relationships; phase-dependent perspective indirect."
+        },
+        {
+          "rule_id": "4/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Stable investigated basis and networks; not universal inability to change."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "frankness",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Typically communicates intentions or opinions openly and directly",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 1,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "10-20",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Expression consistent with self; no immediate-authority claim."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "generosity",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly gives resources, money or time to others beyond an immediate obligation",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 2,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "8",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Making an individual contribution, not necessarily giving beyond obligation."
+        },
+        {
+          "rule_id": "1-8",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Individual creative expression and contribution; giving beyond obligation only proxy."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "inquiry",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly seeks explanations or investigates unfamiliar questions beyond immediate necessity",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 12,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "4",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Generating explanations to resolve uncertainty; practical success is indirect."
+        },
+        {
+          "rule_id": "17",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Developing logical interpretations and exchanging views."
+        },
+        {
+          "rule_id": "61",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Sustained interest in mysteries; do not equate this with reliable inner knowing."
+        },
+        {
+          "rule_id": "63",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Questioning and testing a pattern; not suspicion of people's honesty."
+        },
+        {
+          "rule_id": "4-63",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Inquiry seeking testable patterns."
+        },
+        {
+          "rule_id": "11-56",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Exploring ideas and communicating experience; style claims indirect."
+        },
+        {
+          "rule_id": "24-61",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Mental examination of difficult inner questions, not decision knowing."
+        },
+        {
+          "rule_id": "1/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Investigative learning and introspection; trial and error is not necessarily invention or risk."
+        },
+        {
+          "rule_id": "1/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Deep research with relationship-based opportunities; seeking ordinary company is indirect."
+        },
+        {
+          "rule_id": "4/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Stable investigated basis and networks; not universal inability to change."
+        },
+        {
+          "rule_id": "5/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Practical communication and foundation research; reputation-related wariness is not general suspicion."
+        },
+        {
+          "rule_id": "1",
+          "rule_kind": "line",
+          "polarity": "direct",
+          "basis": "Research and establishing foundations."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "invention",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly devises new methods, mechanisms or solutions rather than only following instructions",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 12,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "1",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Distinctive creative production; not proof of artistic excellence."
+        },
+        {
+          "rule_id": "3",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Creating workable new forms under difficult beginnings."
+        },
+        {
+          "rule_id": "8",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Making an individual contribution, not necessarily giving beyond obligation."
+        },
+        {
+          "rule_id": "11",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Generating ideas and conceptual possibilities."
+        },
+        {
+          "rule_id": "41",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Imagining possible new experiences; invention is a loose proxy."
+        },
+        {
+          "rule_id": "43",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Unusual ideas; exclude sudden knowing as decision guidance."
+        },
+        {
+          "rule_id": "60",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "New forms under constraints; no assumption of successful transformation."
+        },
+        {
+          "rule_id": "1-8",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Individual creative expression and contribution; giving beyond obligation only proxy."
+        },
+        {
+          "rule_id": "3-60",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Novel forms emerging under constraints."
+        },
+        {
+          "rule_id": "23-43",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Developing distinctive insights and communicating them."
+        },
+        {
+          "rule_id": "1/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Investigative learning and introspection; trial and error is not necessarily invention or risk."
+        },
+        {
+          "rule_id": "3/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and practical problem solving; no assumption of successful crisis rescue."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "leadership",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Typically takes command or directing authority when a group needs direction",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 3,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "7",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Guiding a group; actual habitual command is a more demanding proxy."
+        },
+        {
+          "rule_id": "31",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Verbal group influence is distinct from command; proxy only."
+        },
+        {
+          "rule_id": "7-31",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Accepted group guidance; not necessarily desire for office."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "learning",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly pursues acquisition of knowledge or sustained study",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 12,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "16",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Practicing a skill is not the same as pursuing knowledge; mastery motive not measured."
+        },
+        {
+          "rule_id": "48",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Accumulated usable understanding; not a measure of actual ability or a mastery drive."
+        },
+        {
+          "rule_id": "16-48",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Practice-based mastery motivation is distinct from learning; proxy only."
+        },
+        {
+          "rule_id": "1/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Investigative learning and introspection; trial and error is not necessarily invention or risk."
+        },
+        {
+          "rule_id": "1/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Deep research with relationship-based opportunities; seeking ordinary company is indirect."
+        },
+        {
+          "rule_id": "3/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and practical problem solving; no assumption of successful crisis rescue."
+        },
+        {
+          "rule_id": "3/6",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and later perspective; omit age-specific stages in age-blind scoring."
+        },
+        {
+          "rule_id": "4/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Stable investigated basis and networks; not universal inability to change."
+        },
+        {
+          "rule_id": "5/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Practical communication and foundation research; reputation-related wariness is not general suspicion."
+        },
+        {
+          "rule_id": "6/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experiential learning and mature perspective; no age or life-event claims."
+        },
+        {
+          "rule_id": "1",
+          "rule_kind": "line",
+          "polarity": "direct",
+          "basis": "Research and establishing foundations."
+        },
+        {
+          "rule_id": "3",
+          "rule_kind": "line",
+          "polarity": "proxy",
+          "basis": "Learning through experience, not necessarily study or deliberate risk."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "pleasure",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly prioritizes enjoyable or sensory experiences",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 5,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "30",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Wanting experiences is not necessarily prioritizing pleasure."
+        },
+        {
+          "rule_id": "35",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Seeking novel experiences; novelty itself not risk or sensory gratification."
+        },
+        {
+          "rule_id": "36",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Seeking unfamiliar experience; no inference of clinical instability."
+        },
+        {
+          "rule_id": "30-41",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Desire for experiences; not necessarily prioritizing sensual enjoyment."
+        },
+        {
+          "rule_id": "35-36",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Pursuit of new experience; no clinical inference."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "practical",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly organizes practical affairs and translates plans into implemented actions",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 14,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "4",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Generating explanations to resolve uncertainty; practical success is indirect."
+        },
+        {
+          "rule_id": "14",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Using capacity and resources for valued work; not unlimited energy."
+        },
+        {
+          "rule_id": "21",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Managing resources; not a claim of wealth or command."
+        },
+        {
+          "rule_id": "32",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Preserving viable arrangements; omit instinctive decision guidance."
+        },
+        {
+          "rule_id": "45",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Gathering and allocating resources; status and ownership not scored."
+        },
+        {
+          "rule_id": "48",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Accumulated usable understanding; not a measure of actual ability or a mastery drive."
+        },
+        {
+          "rule_id": "2-14",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Directing resources toward chosen activities; exclude decision guidance."
+        },
+        {
+          "rule_id": "21-45",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Managing material resources; omit wealth/status."
+        },
+        {
+          "rule_id": "32-54",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Advancement and continuity; omit intuitive prediction."
+        },
+        {
+          "rule_id": "2/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Preference for privacy with practical problem-solving expectations and crisis help; projection itself is not measured."
+        },
+        {
+          "rule_id": "3/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and practical problem solving; no assumption of successful crisis rescue."
+        },
+        {
+          "rule_id": "5/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Practical communication and foundation research; reputation-related wariness is not general suspicion."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "reflection",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly engages in sustained reflection on important or abstract questions rather than accepting an immediate answer",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 17,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "11",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Generating ideas and conceptual possibilities."
+        },
+        {
+          "rule_id": "13",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Listening and processing accounts of earlier experience."
+        },
+        {
+          "rule_id": "24",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Repeated mental examination of an unresolved question."
+        },
+        {
+          "rule_id": "33",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Withdrawing and reflecting on past experience; privacy distinct from aloneness."
+        },
+        {
+          "rule_id": "47",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Making sense of previous impressions."
+        },
+        {
+          "rule_id": "61",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Sustained interest in mysteries; do not equate this with reliable inner knowing."
+        },
+        {
+          "rule_id": "64",
+          "rule_kind": "gate",
+          "polarity": "direct",
+          "basis": "Reviewing previous impressions to make sense of them."
+        },
+        {
+          "rule_id": "13-33",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Reviewing and selectively sharing experience after withdrawal."
+        },
+        {
+          "rule_id": "24-61",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Mental examination of difficult inner questions, not decision knowing."
+        },
+        {
+          "rule_id": "47-64",
+          "rule_kind": "channel",
+          "polarity": "direct",
+          "basis": "Working toward coherent understanding of past material."
+        },
+        {
+          "rule_id": "1/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Investigative learning and introspection; trial and error is not necessarily invention or risk."
+        },
+        {
+          "rule_id": "1/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Deep research with relationship-based opportunities; seeking ordinary company is indirect."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "reliability",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Typically keeps agreements and promises even when inconvenient",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 7,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "29",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Persistence after commitment is related to, but not identical with, keeping promises."
+        },
+        {
+          "rule_id": "37",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Reciprocal support within a group, not universal altruism."
+        },
+        {
+          "rule_id": "42",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Following projects through; no claim of all agreements kept."
+        },
+        {
+          "rule_id": "50",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Protecting group standards and welfare; actual assistance is conditional."
+        },
+        {
+          "rule_id": "27-50",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Care and preserving responsibilities."
+        },
+        {
+          "rule_id": "29-46",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Persistence in a chosen experience; not an endorsement of bodily authority."
+        },
+        {
+          "rule_id": "37-40",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Reciprocity and rest; not evidence of all three in every context."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "risk",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly chooses ventures with meaningful uncertainty or potential loss",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 11,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "28",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Engaging in meaningful challenges; no decision-authority assertion."
+        },
+        {
+          "rule_id": "35",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Seeking novel experiences; novelty itself not risk or sensory gratification."
+        },
+        {
+          "rule_id": "51",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Meeting or initiating competitive challenges; competition is not generic aspiration."
+        },
+        {
+          "rule_id": "25-51",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Challenge and competition; omit metaphysical effects."
+        },
+        {
+          "rule_id": "28-38",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Meaningful struggle; not generic combat or safety judgments."
+        },
+        {
+          "rule_id": "35-36",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Pursuit of new experience; no clinical inference."
+        },
+        {
+          "rule_id": "1/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Investigative learning and introspection; trial and error is not necessarily invention or risk."
+        },
+        {
+          "rule_id": "3/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and practical problem solving; no assumption of successful crisis rescue."
+        },
+        {
+          "rule_id": "3/6",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experimentation and later perspective; omit age-specific stages in age-blind scoring."
+        },
+        {
+          "rule_id": "6/3",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Experiential learning and mature perspective; no age or life-event claims."
+        },
+        {
+          "rule_id": "3",
+          "rule_kind": "line",
+          "polarity": "proxy",
+          "basis": "Learning through experience, not necessarily study or deliberate risk."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "sociability",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly seeks or readily engages in friendly company",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": false,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 7,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "22",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Social openness conditional on mood."
+        },
+        {
+          "rule_id": "12-22",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Mood-dependent social expression."
+        },
+        {
+          "rule_id": "1/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Deep research with relationship-based opportunities; seeking ordinary company is indirect."
+        },
+        {
+          "rule_id": "2/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Privacy plus maintaining a friendship network; no assertion of inability to initiate."
+        },
+        {
+          "rule_id": "4/6",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Maintaining positions and relationships; phase-dependent perspective indirect."
+        },
+        {
+          "rule_id": "4/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Stable investigated basis and networks; not universal inability to change."
+        },
+        {
+          "rule_id": "4",
+          "rule_kind": "line",
+          "polarity": "proxy",
+          "basis": "Network relationships are distinct from ordinary preference for company."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "solitude",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Regularly prefers time alone over company",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 9,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "33",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Withdrawing and reflecting on past experience; privacy distinct from aloneness."
+        },
+        {
+          "rule_id": "40",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Work and subsequent withdrawal are conditional, not unlimited endurance."
+        },
+        {
+          "rule_id": "13-33",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Reviewing and selectively sharing experience after withdrawal."
+        },
+        {
+          "rule_id": "37-40",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Reciprocity and rest; not evidence of all three in every context."
+        },
+        {
+          "rule_id": "2/4",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Privacy plus maintaining a friendship network; no assertion of inability to initiate."
+        },
+        {
+          "rule_id": "2/5",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Preference for privacy with practical problem-solving expectations and crisis help; projection itself is not measured."
+        },
+        {
+          "rule_id": "5/2",
+          "rule_kind": "ordered_profile",
+          "polarity": "direct",
+          "basis": "Privacy and self-directed practical contribution; secondary witness mentions spiritual paths, practice indirect."
+        },
+        {
+          "rule_id": "6/2",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Private natural development and perspective across life phases; phase outcomes not inferred."
+        },
+        {
+          "rule_id": "2",
+          "rule_kind": "line",
+          "polarity": "direct",
+          "basis": "Privacy and natural development; call/decision claims not scored."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "talk",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Typically speaks at length in ordinary interactions",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 2,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "56",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Narrative expression; speaking at length or fluently is not guaranteed."
+        },
+        {
+          "rule_id": "11-56",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Exploring ideas and communicating experience; style claims indirect."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "trust_caution",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "sensory_affective",
+      "western_source_definition": "Typically suspects possible misconduct or deception before clear proof in ordinary relationships",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 1,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "5/1",
+          "rule_kind": "ordered_profile",
+          "polarity": "proxy",
+          "basis": "Practical communication and foundation research; reputation-related wariness is not general suspicion."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    },
+    {
+      "feature_id": "work",
+      "western_source_vocabulary_present": true,
+      "western_source_domain": "rational",
+      "western_source_definition": "Regularly sustains effort on meaningful tasks rather than avoiding labor",
+      "used_by_current_ptolemy_profiles": true,
+      "used_by_current_lilly_profiles": true,
+      "used_by_hd_archetype_rules": true,
+      "hd_rule_witness_count": 8,
+      "hd_rule_witnesses": [
+        {
+          "rule_id": "14",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Using capacity and resources for valued work; not unlimited energy."
+        },
+        {
+          "rule_id": "29",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Persistence after commitment is related to, but not identical with, keeping promises."
+        },
+        {
+          "rule_id": "40",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Work and subsequent withdrawal are conditional, not unlimited endurance."
+        },
+        {
+          "rule_id": "42",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Following projects through; no claim of all agreements kept."
+        },
+        {
+          "rule_id": "46",
+          "rule_kind": "gate",
+          "polarity": "proxy",
+          "basis": "Continuing through a chosen experience; not general persistence in all tasks."
+        },
+        {
+          "rule_id": "2-14",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Directing resources toward chosen activities; exclude decision guidance."
+        },
+        {
+          "rule_id": "29-46",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Persistence in a chosen experience; not an endorsement of bodily authority."
+        },
+        {
+          "rule_id": "42-53",
+          "rule_kind": "channel",
+          "polarity": "proxy",
+          "basis": "Completing cycles of experience; ordinary sustained work indirect."
+        }
+      ],
+      "semantic_equivalence_status": "UNADJUDICATED",
+      "admission_rule": "Do not treat identical feature keys or shared question wording as proof of equivalent source meaning. A source specialist must compare the full positive/negative semantics, conditions and historical context before a feature can be treated as cross-system common evidence."
+    }
+  ],
+  "rule": "No shared-feature claim is allowed until every included row has a documented source-semantic adjudication. Where meanings differ, retain separate source-specific features and score them separately."
+}

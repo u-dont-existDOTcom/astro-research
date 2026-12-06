@@ -1,0 +1,354 @@
+{
+  "schema": "life-patterns-interview-observable-construct-crosswalk-v1",
+  "date_utc": "2026-12-06",
+  "status": "PRELIMINARY_DEVELOPMENT_ONLY_NOT_VALIDATED",
+  "instrument": {
+    "path": "docs/astrohd/life_patterns_comprehensive_participant_chat_v1.md",
+    "version": "1.0-development",
+    "core_question_count": 25,
+    "supplemental_candidate_question_count": 20,
+    "life_event_chronology_separate": true
+  },
+  "source": {
+    "path": "tools/astrohd/reference/research/hd_specific_observable_block_v01.json",
+    "blob_sha": "68f0b1b59024d092e7666bf68f2fa53ad86c51f8",
+    "status": "POST_EXPOSURE_GENERIC_SOURCE_HYPOTHESES",
+    "source_scope": "Reused complete archived gate/channel/profile/line catalogue, selective live source review of specified themes. Unlisted carrier rows explicitly have no new directions in this bounded block; prior mappings remain untouched. Definitions and directions are modern operational hypotheses, not quotations or empirical findings.",
+    "warning": "These source-to-behavior definitions are post-exposure generic hypotheses, not empirically validated traits or blinded predictions."
+  },
+  "method": {
+    "question_assignment": "Manual semantic crosswalk from neutral question wording to the source-defined observable construct; question IDs alone do not establish evidence.",
+    "coverage_statuses": [
+      "DIRECT_BUT_LIMITED",
+      "PARTIAL_OR_ADJACENT",
+      "NOT_COVERED"
+    ],
+    "no_scoring": true,
+    "no_model_selection_from_this_crosswalk_alone": true,
+    "heldout_split": "NOT_FROZEN",
+    "reason": "A matched development/held-out form requires construct-level review across all model families, independent prompts and an overlap audit. Current core/supplement items do not provide two independent forms for every construct."
+  },
+  "items": [
+    {
+      "id": "persuasion_capacity",
+      "domain": "communication",
+      "definition": "Reported ability to change another person's understanding or action when deliberately adapting persuasive framing; not eloquence, persuasion frequency, or an independently verified success rate.",
+      "direct_question_ids": [
+        "TF1-G05",
+        "S05",
+        "S07"
+      ],
+      "adjacent_question_ids": [],
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "missing_distinction": "Reported self-efficacy and perceived outcomes are captured, but there is no independent verification of success. Keep it explicitly self-reported.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "persuasion_use",
+      "domain": "communication",
+      "definition": "Regularly chooses persuasive framing to obtain uptake rather than simply informing or explaining, across comparable situations.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S06",
+        "TF1-G05",
+        "TF1-PREFER-EXCHANGE"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "S06 asks frequency without a fixed reference period or opportunity denominator. Add a bounded period or record the denominator as unknown.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "narrative_expression",
+      "domain": "communication",
+      "definition": "Habitually communicates lessons through developed personal-experience stories or narrative rather than only conceptual explanation.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "The current items ask how explanations are tailored, not whether personal-experience stories are habitually used to communicate lessons.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "projection_expectations",
+      "domain": "communication",
+      "definition": "Repeatedly encounters others assigning broad practical problem-solving expectations beyond an explicitly accepted role; measure others' stated expectations and consequences, not the respondent's self-image.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G19",
+        "S03"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Need others' actual stated expectations and the boundary between what they request, what the participant accepts, and what they feel obliged to solve.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "unsolicited_recognition",
+      "domain": "communication",
+      "definition": "Others recurrently recognize a particular aptitude and seek its use without the person first soliciting that opportunity; not whether the person waits to initiate.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-STATUS",
+        "S11",
+        "S04"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Recognition importance and opportunity are not the same as others independently recognizing an aptitude and asking the person to use it without solicitation.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "verbal_group_guidance",
+      "domain": "communication",
+      "definition": "Recurrently influences a group's course through proposals that members accept, distinguished from formal command and mere debating ability.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S09",
+        "TF1-G06",
+        "TF1-G23",
+        "S10"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Need to record whether a proposal was accepted and influenced the group's course; distinguish informal guidance from speaking, assigned roles and formal command.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "practice_perfection",
+      "domain": "work",
+      "definition": "Regularly repeats a defined skill or pattern to improve its precision or execution after attaining basic competence, distinguished from knowledge acquisition.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Interest in repeating/refining is not proof of recurrent practice after basic competence. Elicit actual practice frequency and a defined skill only when needed.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "mastery_as_end",
+      "domain": "work",
+      "definition": "Pursuit of refined skill or mastery is a recurring goal in itself, beyond the immediate functional project or problem.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G16",
+        "S01",
+        "S15"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Need to distinguish mastery pursued for its own sake from skill development required by a practical project.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "regular_rhythm",
+      "domain": "work",
+      "definition": "Maintains recurring self-chosen daily or weekly rhythms across ordinary circumstances, not merely ability to schedule.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Preference for consistency is not evidence of an actual self-chosen daily or weekly rhythm maintained across ordinary circumstances.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "burst_rest",
+      "domain": "work",
+      "definition": "Recurrent alternating stretches of very intensive activity and substantially reduced activity; no claim that recovery is excessive or bodily authority determines choices.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G15",
+        "S12",
+        "S13"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Energy under heavy workload and recovery do not establish alternating stretches of unusually intense activity and substantially reduced activity.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "completion_pull",
+      "domain": "work",
+      "definition": "Unfinished endeavors remain mentally burdensome and motivate closing the cycle even when there is no pressing deadline; distinguish completing useful work from persistence without utility.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-M03",
+        "TF1-G22",
+        "S15"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Follow-through and slow-progress persistence do not establish whether unfinished tasks remain mentally burdensome when no deadline or external consequence is pressing.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "experiential_revision",
+      "domain": "work",
+      "definition": "Regularly learns what works through attempting, observing failure or feedback, and adapting in practice; distinct from liking novelty, being accident-prone, or general research.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G04",
+        "TF1-G01",
+        "S01"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Troubleshooting is relevant, but the full attempt-observe-feedback-adapt sequence should be elicited without assuming that failure or novelty is preferred.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "novelty_motive",
+      "domain": "motivation",
+      "definition": "Frequently seeks unfamiliar experiences for their novelty itself, distinct from traveling or experimenting for a concrete purpose.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Need to separate novelty as an end in itself from unfamiliarity chosen for a practical purpose, learning, travel or opportunity.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "status_ladder",
+      "domain": "motivation",
+      "definition": "Recurring desire for advancement in a material or organizational hierarchy, distinct from resources for autonomy and ambitious goals for others.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-STATUS",
+        "S11",
+        "TF1-G20"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Recognition and resources do not establish a recurring desire for advancement in a material or organizational hierarchy.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "competition_win",
+      "domain": "motivation",
+      "definition": "Winning or outperforming another person is itself a recurrent motivation, distinct from improving competence and enjoying a challenge.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "missing_distinction": "No item isolates winning or outperforming another person as a motive, distinct from improving competence, enjoying a challenge or pursuing a shared outcome.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "meaningful_struggle",
+      "domain": "motivation",
+      "definition": "Recurrently accepts substantial difficulty to pursue a personally meaningful aim and distinguishes worthwhile struggles from pointless ones.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G16",
+        "S15",
+        "S12"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Need a matched contrast between substantial difficulty accepted for a personally meaningful aim and difficulty seen as pointless.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "resource_control",
+      "domain": "motivation",
+      "definition": "Recurrently seeks control over allocation of material resources in a domain, rather than merely using resources effectively.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G20",
+        "TF1-M11",
+        "S17"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Wanting resources or negotiating costs is not the same as repeatedly seeking control over how resources are allocated within a domain.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "low_consequence_correction",
+      "domain": "motivation",
+      "definition": "Recurrently feels driven to correct imperfections even with little concrete consequence; distinct from correcting consequential errors.",
+      "direct_question_ids": [
+        "TF1-G17"
+      ],
+      "adjacent_question_ids": [
+        "S16"
+      ],
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "missing_distinction": "TF1-G17 directly asks about the pull to correct a low-consequence error. S16 can provide a contrast for consequential errors, but the pair is not yet a validated held-out form.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "reciprocal_support",
+      "domain": "relationship",
+      "definition": "In ongoing cooperative relationships weighs reciprocal support and fairness of agreed contributions; not general generosity or a requirement for all help to be repaid.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "S17"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Current items mainly cover transactions and fairness in shared work/costs; ongoing reciprocal support in relationships remains under-specified.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "selective_disclosure",
+      "domain": "relationship",
+      "definition": "Recurrently withholds or selects disclosure of past personal experiences according to audience and relationship, distinguished from seeking solitude.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-F0"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Audience adaptation in expressing a preference does not establish selective disclosure of personal experiences according to relationship or trust.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "notice_needs",
+      "domain": "relationship",
+      "definition": "Recurrently notices other people's practical or emotional needs before requests, distinguished from always acting on them or accurately diagnosing hidden motives.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-B0",
+        "TF1-G06",
+        "S18"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Emotional effect and group noticing do not establish recurrently noticing practical or emotional needs before requests, nor distinguish noticing from acting.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    },
+    {
+      "id": "mood_social_expression",
+      "domain": "relationship",
+      "definition": "Within similar interpersonal settings, willingness to talk or engage socially varies substantially with mood; not chronic anger, emotional diagnosis, or decision authority.",
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-B0",
+        "TF1-G18",
+        "S18",
+        "S19"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "missing_distinction": "Mood effects and post-social solitude do not directly test whether willingness to talk or engage varies with mood in otherwise similar interpersonal settings.",
+      "heldout_readiness": "NOT_READY",
+      "scoring": "NONE"
+    }
+  ]
+}

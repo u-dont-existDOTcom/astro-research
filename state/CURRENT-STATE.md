@@ -1,4 +1,63 @@
+## 6 December 2026 — Vincent astrology review packet
+
+**Purpose:** correct the earlier email omission. The email asking Vincent for professional astrology feedback was sent without the questionnaire or a link. The participant-facing 83-question chat interview is a separate chart-blind development instrument; the 58-feature v04 bank is researcher-only and includes Human Design. Neither is the right standalone reviewer handout.
+
+**New reviewer artifact:** docs/astrohd/life_patterns_vincent_astrology_review_packet_20261206.md. It extracts the Western astrology portion only: 35 candidate features mapped to Ptolemy III.13, 37 proposed question parts, and the 24 features also mapped to Lilly CVIII. It includes source profile locators, source-condition labels, current candidate wording, and provisional Ptolemy–Lilly classifications. Human Design is excluded. It explicitly says Vincent is a reviewer, not a participant, and that the questions are not validated.
+
+**Repository:** canonical public u-dont-existDOTcom/astro-research; active-repository verifier passed. Branch research/comprehensive-life-patterns-model-selection-20261206; baseline PR head before this packet 8e749df4ce1c8a2ca1a6b653bb5db84c33582834. Packet and index/state changes are local until commit/push.
+
+**Verification:** 35 feature sections / 37 question parts / 24 Lilly mappings; Human Design excluded; relative links and targeted privacy scan passed; active repository verifier passed; root unit suite 144 passed; repository audit 0 errors / 4 existing warnings; diff check passed.
+
+**Sent:** A threaded follow-up was sent to Vincent at 2026-12-06 18:10:18 UTC, message ID 1a24c8cb1e79374e. It includes the direct link to the committed astrology-only packet and explicitly says he is reviewing, not completing, an unvalidated instrument. The packet excludes Human Design and contains no personal birth records, participant responses, informant identities, or individual chart scores.
+
+**Next action:** await Vincent's comments; incorporate any source corrections or questionnaire suggestions without treating his review as psychometric validation.
+
 # Current research state
+
+## 6 December 2026 — Life Patterns source-semantic adjudication
+
+**Continuation base:** 0aea15cd4b9f2b109fbf7a19773718497f312e31. **GitHub handoff:** Draft PR #52 remains open on branch research/comprehensive-life-patterns-model-selection-20261206. The v04/source-adjudication content is in commit 7d6be617d1e338cb183803d71b4cb1889362b9e2; a follow-up state/verification metadata commit is 9f9e9914e4e079c79b8dd319bfd3d773fcf331ed. The live PR head is the source of truth. The content commit passed the GitHub Universal repository compliance workflow; the local worktree was clean after each push.
+
+**Repository:** canonical public u-dont-existDOTcom/astro-research; local verifier passed before writing. No work is directed to the archived humandesign repository.
+
+**New research artifact:** provisional source-semantic adjudication v01 covers 33 active multi-family feature keys and 67 pairwise comparisons: 15 same observable core, 21 narrower overlaps, 25 adjacent-distinct, and 6 non-equivalent. The six non-equivalent bridges concern faultfinding/correction, talk/storytelling, and trust-caution/reputation-wariness across Ptolemy/Lilly versus HD.
+
+**Condition correction:** 17 Ptolemy keys appear in both dignified and opposite profile sets across different planetary mixtures; seven Lilly keys appear in both strong and weak profile sets. This does not mean one configuration has both outcomes. It means the same modern feature key can recur under different source conditions, so no universal polarity may be inferred. Lilly CVII must be read with CVIII: CVII determines the significator and conditions; CVIII supplies conditional planetary descriptions and mixtures. The 1647 edition label remains a witness conflict pending bibliographic collation.
+
+**Vocabulary exception:** aspiration is in the Ptolemy-derived vocabulary but not in current Ptolemy III.13 profile rows; it is not an active Ptolemy-versus-HD model overlap.
+
+**Status:** the adjudication is a provisional textual comparison, not independently reviewed. No cross-family scoring/pooling, participant use, or recruitment is authorized. The v04 item bank remains researcher-only and has not been independently reviewed or cognitively tested.
+
+**Public artifacts:** docs/astrohd/life_patterns_source_feature_semantic_adjudication_20261206.md; tools/astrohd/reference/research/life_patterns_source_feature_semantic_adjudication_v01.json; builder and focused tests under tools/astrohd/.
+
+**Next safe action:** obtain an independent source-specialist review of all 33 feature records and 67 pairwise judgments. Then revise the v04 candidate items for adjacent/non-equivalent mappings. Only after separate approval should the 63 question parts be cognitively pretested. No confirmatory recruitment.
+
+**Verification:** final AstroHD unit suite 598 passed / 6 optional skips; root suite 144 passed; canonical repository verifier passed; GitHub audit 0 errors and 4 existing hosted-control/license warnings; diff check passed; seven changed Markdown files had zero missing relative links; four JSON files parsed; targeted secret-pattern scan had zero hits. Test telemetry: 983.70 s task wall time, 32.40 s test time (3.29%), no redundant-green reruns.
+
+**Independent review:** local Claude CLI was unauthenticated, so no independent model or source-specialist review was completed. The 33/67 adjudication remains explicitly provisional.
+
+
+## 6 December 2026 — Life Patterns interview and person-specific model-selection validation design
+
+**Updated:** 6 December 2026.
+
+**GitHub handoff:** [Draft pull request for the comprehensive interview and validation design (#52)](https://github.com/u-dont-existDOTcom/astro-research/pull/52), branch `research/comprehensive-life-patterns-model-selection-20261206`, head `444d71b70c180afb465a73e6a88572b6db9f25bb`.
+
+**Root outcome OPEN.** The chart-blind v2 interview remains a development instrument: 25 core questions, 20 supplemental development prompts, 23 optional life topics, eight separately consented Experience & Meaning items, seven conditional microprobes and a separate optional event chronology (83 bank items). It is not a validated personality measure or exact-birth-time recovery instrument. Raw participant records remain private.
+
+The first independent review of the 59-key feature crosswalk downgraded overclaimed direct mappings and documented gaps. A separate v03 candidate bank was then generated with 58 targeted feature questions (deception excluded) and a whole-first-pass-cluster 29/29 partition. The second isolated review rejected that split for construct-heldout validation: 54/58 questions need material revision or splitting, three need minor edits, and eloquence should not be scored from self-report alone. It identified 46 plausible cross-form overlap links; joined to the first-pass semantic clusters, the conservative leakage graph connects all 58 features. This is a qualitative warning about construct overlap, not proof that all 58 features form one latent trait. The forms also segregate content domains and leave only one HD-specific relationship item in Form B. **Do not use either form with participants or call it construct-heldout validation.** The 29/29 split is retained only as a historical researcher-only code-key candidate.
+
+The source counts are reconciled: 37 Ptolemy-derived vocabulary keys; 36 current Ptolemy profile keys including deception (35 excluding it); 25 Lilly profile keys including deception (24 excluding it). Aspiration is in the source vocabulary and HD archetype map but not current Ptolemy profile rows. The 58 self-report candidate items comprise 36 shared-vocabulary and 22 HD-specific features; deception is excluded.
+
+The catalogue-level audit covers 120 HD behavioral variants (40 archetype and 80 HD-specific/combined). Eight have fewer than two static feature keys on one form; none has zero. Form B has one HD-specific relationship feature. This is only an upper bound from carrier catalogues, not full 3,506,400-row per-chart coverage. A provisional two-feature floor is not a validated reliability threshold. The source-family semantics remain unadjudicated; matching feature keys do not prove historical or operational equivalence.
+
+**Replacement design:** temporal and measurement-method holdout. Select from the frozen model library using baseline behavior, freeze the selected model and predictions, then test only those predictions against later prospective diary/EMA behavior and separately consented informant or observed-task evidence. Keep interviewers and coders blind to birth data and model selection. Compare the actual chart assignment with a shuffled-chart null that repeats the entire model search and with a non-astrological baseline. Validate the population-level person-specificity claim on a fresh cohort. The [prospective validation protocol](../docs/astrohd/person_specific_model_selection_prospective_validation_protocol_v01.md) is a design proposal only, not preregistered and not authorization to recruit.
+
+**Public artifacts:** [58-item independent review](../docs/astrohd/life_patterns_candidate_items_independent_review_20261206.md); [v03 candidate item bank](../tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v03.json); [v04 candidate item bank](../tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v04.json); [rejected v03 split](../tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v03.json); [source-semantic audit v03](../tools/astrohd/reference/research/life_patterns_source_feature_semantic_equivalence_audit_v03.json); [provisional source adjudication v01](../docs/astrohd/life_patterns_source_feature_semantic_adjudication_20261206.md); [cognitive pretest protocol v02](../docs/astrohd/life_patterns_cognitive_pretest_protocol_v02.md); [post-interview familiarity check v02](../docs/astrohd/life_patterns_post_interview_prior_astrology_knowledge_check_v02.md); [construct-overlap audit](../tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json); [catalogue-level model coverage](../tools/astrohd/reference/research/life_patterns_candidate_model_key_coverage_v02.json).
+
+**Verification:** focused new tests 17 passed; full AstroHD unit suite 574 passed with 6 optional-source skips; required root suite 144 passed; canonical repository audit 0 errors and 4 existing hosted-control/license warnings. Active repository verifier, reproducible builders, six-file local-link check, targeted secret-pattern scan and `git diff --check` all passed. Full-suite tests ran in the repository `.venv` because system Python lacks NumPy. No new chart scores, model-library expansion, participant recruitment or private evidence publication.
+
+**NEXT:** revise candidate wording; separate evidence-source classes; run chart-blind cognitive interviews and a feasibility pilot; estimate measurement reliability/cross-feature relationships; freeze model eligibility and scoring; implement the temporal/method holdout; preregister full-search shuffled-chart and non-astrological controls; simulate sample size; then recruit a fresh cohort. Do not resume construct-heldout partitioning unless new measurement evidence supports it.
 
 ## 5 December 2026 — person-specific top-model hypothesis
 
