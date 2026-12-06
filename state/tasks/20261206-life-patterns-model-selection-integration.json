@@ -214,7 +214,9 @@
     "github_pr_state": "OPEN_DRAFT",
     "github_workflow_status": "SUCCESS",
     "github_workflow_name": "Universal repository compliance",
-    "github_workflow_conclusion": "success"
+    "github_workflow_conclusion": "success",
+    "github_compliance_success_commit": "7d6be617d1e338cb183803d71b4cb1889362b9e2",
+    "github_compliance_success": "Universal repository compliance: success"
   },
   "construct_crosswalk": {
     "path": "tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json",
@@ -294,7 +296,6 @@
     "url": "https://github.com/u-dont-existDOTcom/astro-research/pull/52",
     "draft": true,
     "branch": "research/comprehensive-life-patterns-model-selection-20261206",
-    "head_sha": "7d6be617d1e338cb183803d71b4cb1889362b9e2",
     "base": "main",
     "head_sha_semantics": "Verified continuation base before the v04 revision commit; the PR branch advances when this work is committed.",
     "pr_number": 52,
@@ -302,7 +303,10 @@
     "latest_commit_message": "Add provisional Life Patterns source adjudication",
     "state": "open",
     "worktree_after_push": "CLEAN",
-    "pr_description_updated": true
+    "pr_description_updated": true,
+    "research_content_commit_sha": "7d6be617d1e338cb183803d71b4cb1889362b9e2",
+    "handoff_metadata_commit_sha": "9f9e9914e4e079c79b8dd319bfd3d773fcf331ed",
+    "pr_head_source_of_truth": "Live GitHub PR #52; do not treat the recorded content or metadata commit as a live-head field."
   },
   "validation_design_update": {
     "construct_split": "REJECTED; no 29/29 partition or partition-masked scorer",
