@@ -1,6 +1,6 @@
 # Timing tests: which techniques find a person's important dates?
 
-A person gives a list of dates that mattered in their life. Many traditions claim that such days stand out in the sky or in a calendar cycle. This folder scores ninety techniques from seven traditions against one list of dates, with the same test for all of them, so that they can be ranked honestly.
+A person gives a list of dates that mattered in their life. Many traditions claim that such days stand out in the sky or in a calendar cycle. This folder scores ninety timing columns against one person's life-event chronology: 82 chart-dependent methods plus eight sky-only or calendar controls. The legacy benchmark uses exact-day dates; the range-aware controls now preserve uncertain date intervals.
 
 Nothing personal is stored here. The person's birth data and dates live in a private file that the code reads at run time. The code is in [`tools/timing_tests`](../../tools/timing_tests); `example_person.json` there is an invented person with made-up dates, for trying the code. The calculation engine is in [`engine`](../../engine).
 
@@ -14,16 +14,23 @@ export ASTRO_PERSON=example_person.json  # or the path of a private file in the 
 python run_all.py results.json           # every technique, the family-wise check, fit-then-test
 python decoys.py 300 decoys.json         # the person's chart against 300 other charts
 python kinds.py kinds.json               # does a technique point to the kind of event?
+python range_decoys.py --decoys 300 --output decoys-ranges.json
+python range_alerts.py --output alert-burden.json
 ```
 
-The format of the person file is described at the top of `base.py`. Only events dated to the day belong in it.
+The legacy run_all.py, decoys.py and kinds.py use exact-day event indexes. Do not pass interval-coded events to those legacy scripts by converting a range to its start date. The range-aware scripts accept inclusive start/end windows in a ranges array (a one-day event has identical start and end dates). The invented example_person.json remains suitable for smoke-testing the legacy exact-day path.
 
-## The four controls
+## The four original controls
 
 1. **Shifted dates.** For each technique, a daily "activation" is computed for about fifteen years. Its mean on the person's dates is compared with its mean on the same set of dates moved together through the table, 4,000 times. Moving the dates together keeps their clustering (three events in one month stay three events in one month). Independent random dates do not, and make ordinary results look significant.
 2. **The best of many.** With ninety techniques, a few will look good by luck. For every shifted set of dates the best technique is found, and the person's best technique is compared with those.
 3. **Other people's charts.** The chart-based techniques are computed for 300 other birth moments (same place, born within two years of the person) and scored against the person's real dates. A technique that reads this chart should do better with this chart.
 4. **Fit, then test.** The techniques are weighted by how well they matched the earlier half of the dates, and the weighted system is scored on the later half; then the other way round. This is the direct test of the idea that a system fitted to someone's past will find the rest of their life.
+
+The interval-aware additions are documented separately in [Range-aware controls](range-controls.md) and the [6 December coverage audit](coverage-audit-20261206.md). They add two safeguards before any candidate ranking:
+
+5. **Chart-specificity with date ranges.** range_decoys.py compares the reference chart against 300 decoy charts using the same inclusive event windows and the same shared circular shifts. It compares the reference chart's best-of-82 result with each decoy's own best-of-82 result. The eight sky-only columns are excluded because they do not vary with birth chart.
+6. **Alert burden and confirmed quiet periods.** range_alerts.py measures how often each of the 90 columns would raise an alert. Unmatched alerts are not called false alarms. A false-alert measure is produced only for intervals explicitly confirmed by the owner as quiet; unreported dates are never treated as quiet.
 
 `kinds.py` asks a different question: with the dates fixed, does a technique name the right area of life (love, work, home, body and so on)? Its null shuffles the areas among the dates.
 
@@ -72,6 +79,10 @@ It shows that, for this one person, none of these techniques in these simple for
 It does not show what a skilled reader does with the same factors, and one person is one person. The dates are the ones this person chose as important, not a complete record. Days are sampled at local noon. Techniques that depend on the Ascendant or Midheaven were computed for an estimated birth time.
 
 The test of Mastro Expert's own forecast curves, with themes fixed in advance for each event, is in [Forecast curves](../mastro/forecast-curves.md).
+
+## Interval-aware controls
+
+See [range-controls.md](range-controls.md) for the input format, equal-event weighting, shared circular-shift null, decoy-chart statistics, alert thresholds, and the strict requirement for owner-confirmed quiet intervals. See [coverage-audit-20261206.md](coverage-audit-20261206.md) for the executable method-family inventory and gaps not yet tested.
 
 ## Adding a technique
 

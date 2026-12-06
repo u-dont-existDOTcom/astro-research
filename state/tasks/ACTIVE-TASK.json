@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "astro-research-timing-controls-20261206",
+  "status": "active",
+  "exclusive": true,
+  "requiredBranch": "research/timing-controls-20261206",
+  "pullRequest": null,
+  "preflightCommand": "python3 scripts/verify_timing_controls_task.py --preflight",
+  "completionCommand": "python3 scripts/verify_timing_controls_task.py --acceptance",
+  "suspendedTaskSources": [
+    "older humandesign repository and all archived worktrees",
+    "unrelated global roadmap and historical CURRENT-STATE next actions",
+    "open PR #52 on research/comprehensive-life-patterns-model-selection-20261206; preserve it unchanged",
+    "other astrology research worktrees and branches",
+    "candidate-library expansion until interval-aware decoy and alert-burden controls are implemented and tested"
+  ]
+}
