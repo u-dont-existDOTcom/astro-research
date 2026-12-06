@@ -362,12 +362,12 @@
   },
   "pretest_protocol_status": "V02_CLARIFIES_V04_63_PARTS; REJECTED_29_29_SPLIT_NOT_USED; NO_RECRUITMENT",
   "vincent_astrology_review": {
-    "status": "PACKET_READY_TO_SEND",
+    "status": "SENT",
     "packet": "docs/astrohd/life_patterns_vincent_astrology_review_packet_20261206.md",
     "scope": "35 Ptolemy III.13 candidate features / 37 question parts; 24 also mapped to Lilly CVIII; Human Design deliberately excluded",
     "purpose": "Professional astrology content review, not questionnaire completion or psychometric validation",
     "participant_questionnaire_sent": false,
-    "followup_email": "READY_AFTER_GITHUB_PUSH",
+    "followup_email": "SENT_AND_VERIFIED",
     "packet_validation": {
       "feature_records": 35,
       "question_parts": 37,
@@ -375,6 +375,10 @@
       "human_design_included": false,
       "relative_links": "PASS",
       "privacy_pattern_scan": "PASS"
-    }
+    },
+    "email_message_id": "1a24c8cb1e79374e",
+    "email_thread_id": "1a24c81df067186e",
+    "email_timestamp_utc": "2026-12-06T18:10:18Z",
+    "packet_url": "https://github.com/u-dont-existDOTcom/astro-research/blob/bcacf7a8ed9d0c3bee02cc99f1c373f059dd4c31/docs/astrohd/life_patterns_vincent_astrology_review_packet_20261206.md"
   }
 }
