@@ -1,0 +1,704 @@
+{
+  "schema": "life-patterns-two-form-feature-split-candidate-v03",
+  "status": "REJECTED_FOR_CONSTRUCT_HELDOUT_AFTER_INDEPENDENT_REVIEW",
+  "search_method": "exhaustive enumeration of all 2^10 whole-component partitions; ranked by source-profile coverage, then family balance",
+  "candidate_partition_count": 44,
+  "selected_component_bits": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "assignment_rule": "All features connected through the first-pass reviewer-defined related-construct clusters remain in the same form. Exact 29/29 partition is selected by exhaustive search while preserving at least two features from every Ptolemy and Lilly source profile in each form; family balance is optimized second.",
+  "independent_review": "docs/astrohd/life_patterns_candidate_items_independent_review_20261206.md",
+  "construct_overlap_audit": "tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json",
+  "rejection_reason": "The independent review identified 46 plausible cross-form feature links; when combined with the 11 first-pass clusters, all 58 features form one connected leakage component. It also identified domain segregation, one HD-specific relationship feature in form B, and 8/120 HD behavioral score arms with fewer than two static feature keys in one form. Do not call this construct-heldout validation or use the forms with participants.",
+  "permitted_use": "Historical researcher-only code-key partition candidate; not a primary validation split and not participant-ready.",
+  "form_counts": {
+    "A_development": 29,
+    "B_held_out": 29
+  },
+  "forms": {
+    "A": {
+      "role": "DEVELOPMENT",
+      "feature_ids": [
+        "anger",
+        "burst_rest",
+        "compassion",
+        "confrontation",
+        "detail",
+        "discussion",
+        "eloquence",
+        "experiential_revision",
+        "faith_practice",
+        "faultfinding",
+        "frankness",
+        "generosity",
+        "harshness",
+        "inquiry",
+        "invention",
+        "learning",
+        "low_consequence_correction",
+        "narrative_expression",
+        "notice_needs",
+        "novelty_motive",
+        "persuasion_capacity",
+        "persuasion_use",
+        "reciprocal_support",
+        "reflection",
+        "regular_rhythm",
+        "risk",
+        "selective_disclosure",
+        "timidity",
+        "trust_caution"
+      ]
+    },
+    "B": {
+      "role": "HELD_OUT",
+      "feature_ids": [
+        "aesthetic",
+        "aspiration",
+        "boasting",
+        "change_mind",
+        "cheerfulness",
+        "competition_win",
+        "completion_pull",
+        "deliberation",
+        "firmness",
+        "lavish_spending",
+        "leadership",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "modesty",
+        "mood_social_expression",
+        "pleasure",
+        "practical",
+        "practice_perfection",
+        "projection_expectations",
+        "reliability",
+        "resource_control",
+        "self_restraint",
+        "sociability",
+        "solitude",
+        "status_ladder",
+        "talk",
+        "unsolicited_recognition",
+        "verbal_group_guidance",
+        "work"
+      ]
+    }
+  },
+  "coverage_is_code_key_balance_not_semantic_equivalence": true,
+  "whole_related_construct_clusters_preserved": true,
+  "related_construct_cluster_assignments": {
+    "BELIEF_CHANGE_FIRMNESS": {
+      "form": "B",
+      "feature_ids": [
+        "change_mind",
+        "firmness"
+      ]
+    },
+    "COMMUNICATION_INFLUENCE": {
+      "form": "A",
+      "feature_ids": [
+        "eloquence",
+        "frankness",
+        "narrative_expression",
+        "persuasion_capacity",
+        "persuasion_use",
+        "selective_disclosure"
+      ]
+    },
+    "ERROR_CONFLICT_AFFECT": {
+      "form": "A",
+      "feature_ids": [
+        "anger",
+        "confrontation",
+        "detail",
+        "faultfinding",
+        "harshness",
+        "low_consequence_correction",
+        "timidity",
+        "trust_caution"
+      ]
+    },
+    "GROUP_DIRECTION": {
+      "form": "B",
+      "feature_ids": [
+        "leadership",
+        "projection_expectations",
+        "resource_control",
+        "unsolicited_recognition",
+        "verbal_group_guidance"
+      ]
+    },
+    "HELP_SUPPORT": {
+      "form": "A",
+      "feature_ids": [
+        "compassion",
+        "generosity",
+        "notice_needs",
+        "reciprocal_support"
+      ]
+    },
+    "INQUIRY_LEARNING_REFLECTION": {
+      "form": "A",
+      "feature_ids": [
+        "discussion",
+        "experiential_revision",
+        "faith_practice",
+        "inquiry",
+        "invention",
+        "learning",
+        "reflection"
+      ]
+    },
+    "PLEASURE_AESTHETIC_SPENDING": {
+      "form": "B",
+      "feature_ids": [
+        "aesthetic",
+        "cheerfulness",
+        "deliberation",
+        "lavish_spending",
+        "pleasure",
+        "self_restraint"
+      ]
+    },
+    "RHYTHM_NOVELTY_RISK": {
+      "form": "A",
+      "feature_ids": [
+        "burst_rest",
+        "novelty_motive",
+        "regular_rhythm",
+        "risk"
+      ]
+    },
+    "SOCIALITY_TALK_MOOD": {
+      "form": "B",
+      "feature_ids": [
+        "mood_social_expression",
+        "sociability",
+        "solitude",
+        "talk"
+      ]
+    },
+    "STATUS_ACHIEVEMENT": {
+      "form": "B",
+      "feature_ids": [
+        "aspiration",
+        "boasting",
+        "competition_win",
+        "modesty",
+        "status_ladder",
+        "unsolicited_recognition"
+      ]
+    },
+    "WORK_MASTERY_FOLLOWTHROUGH": {
+      "form": "B",
+      "feature_ids": [
+        "completion_pull",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "practical",
+        "practice_perfection",
+        "reliability",
+        "work"
+      ]
+    }
+  },
+  "indivisible_components": [
+    {
+      "component_id": "CC-01",
+      "feature_ids": [
+        "aspiration",
+        "boasting",
+        "competition_win",
+        "leadership",
+        "modesty",
+        "projection_expectations",
+        "resource_control",
+        "status_ladder",
+        "unsolicited_recognition",
+        "verbal_group_guidance"
+      ],
+      "feature_count": 10,
+      "cluster_names": [
+        "GROUP_DIRECTION",
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "component_id": "CC-02",
+      "feature_ids": [
+        "anger",
+        "confrontation",
+        "detail",
+        "faultfinding",
+        "harshness",
+        "low_consequence_correction",
+        "timidity",
+        "trust_caution"
+      ],
+      "feature_count": 8,
+      "cluster_names": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "component_id": "CC-03",
+      "feature_ids": [
+        "completion_pull",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "practical",
+        "practice_perfection",
+        "reliability",
+        "work"
+      ],
+      "feature_count": 7,
+      "cluster_names": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "component_id": "CC-04",
+      "feature_ids": [
+        "discussion",
+        "experiential_revision",
+        "faith_practice",
+        "inquiry",
+        "invention",
+        "learning",
+        "reflection"
+      ],
+      "feature_count": 7,
+      "cluster_names": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "component_id": "CC-05",
+      "feature_ids": [
+        "aesthetic",
+        "cheerfulness",
+        "deliberation",
+        "lavish_spending",
+        "pleasure",
+        "self_restraint"
+      ],
+      "feature_count": 6,
+      "cluster_names": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "component_id": "CC-06",
+      "feature_ids": [
+        "eloquence",
+        "frankness",
+        "narrative_expression",
+        "persuasion_capacity",
+        "persuasion_use",
+        "selective_disclosure"
+      ],
+      "feature_count": 6,
+      "cluster_names": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "component_id": "CC-07",
+      "feature_ids": [
+        "burst_rest",
+        "novelty_motive",
+        "regular_rhythm",
+        "risk"
+      ],
+      "feature_count": 4,
+      "cluster_names": [
+        "RHYTHM_NOVELTY_RISK"
+      ]
+    },
+    {
+      "component_id": "CC-08",
+      "feature_ids": [
+        "compassion",
+        "generosity",
+        "notice_needs",
+        "reciprocal_support"
+      ],
+      "feature_count": 4,
+      "cluster_names": [
+        "HELP_SUPPORT"
+      ]
+    },
+    {
+      "component_id": "CC-09",
+      "feature_ids": [
+        "mood_social_expression",
+        "sociability",
+        "solitude",
+        "talk"
+      ],
+      "feature_count": 4,
+      "cluster_names": [
+        "SOCIALITY_TALK_MOOD"
+      ]
+    },
+    {
+      "component_id": "CC-10",
+      "feature_ids": [
+        "change_mind",
+        "firmness"
+      ],
+      "feature_count": 2,
+      "cluster_names": [
+        "BELIEF_CHANGE_FIRMNESS"
+      ]
+    }
+  ],
+  "component_assignment": {
+    "CC-01": "B",
+    "CC-02": "A",
+    "CC-03": "B",
+    "CC-04": "A",
+    "CC-05": "B",
+    "CC-06": "A",
+    "CC-07": "A",
+    "CC-08": "A",
+    "CC-09": "B",
+    "CC-10": "B"
+  },
+  "profile_coverage_deficit": 0,
+  "minimum_source_profile_features_per_form": 2,
+  "source_semantic_equivalence_audit_counts": {
+    "all_feature_keys": 37,
+    "ptolemy_vocabulary_keys": 37,
+    "ptolemy_profile_used_keys": 36,
+    "lilly_profile_used_keys": 25,
+    "hd_archetype_used_keys": 26,
+    "keys_used_by_multiple_active_model_families": 33,
+    "active_model_family_overlap_pairs": 67,
+    "keys_with_source_vocabulary_crossovers": 34,
+    "source_vocabulary_crossover_pairs": 68
+  },
+  "source_semantic_equivalence_audit": "life_patterns_source_feature_semantic_equivalence_audit_v03.json",
+  "source_semantic_equivalence_status": "UNADJUDICATED_FOR_ALL_CROSS_FAMILY_OVERLAPS",
+  "coverage": {
+    "ptolemy_selector_used_features": {
+      "form_a": 18,
+      "form_b": 17,
+      "total": 35
+    },
+    "lilly_selector_used_features": {
+      "form_a": 12,
+      "form_b": 12,
+      "total": 24
+    },
+    "hd_archetype_only_features": {
+      "form_a": 0,
+      "form_b": 1,
+      "total": 1
+    },
+    "lilly_only_features": {
+      "form_a": 0,
+      "form_b": 0,
+      "total": 0
+    },
+    "hd_archetype_26": {
+      "form_a": 15,
+      "form_b": 11,
+      "total": 26
+    },
+    "hd_specific_22": {
+      "form_a": 11,
+      "form_b": 11,
+      "total": 22
+    },
+    "ptolemy_rational_profile_features": {
+      "form_a": 8,
+      "form_b": 6,
+      "total": 14
+    },
+    "ptolemy_sensory_affective_profile_features": {
+      "form_a": 10,
+      "form_b": 11,
+      "total": 21
+    },
+    "hd_specific_domains": {
+      "communication": {
+        "form_a": 3,
+        "form_b": 3,
+        "total": 6
+      },
+      "motivation": {
+        "form_a": 2,
+        "form_b": 4,
+        "total": 6
+      },
+      "relationship": {
+        "form_a": 3,
+        "form_b": 1,
+        "total": 4
+      },
+      "work": {
+        "form_a": 3,
+        "form_b": 3,
+        "total": 6
+      }
+    },
+    "family_balance_objective": {
+      "sum_absolute_differences": 5,
+      "counts": {
+        "ptolemy": [
+          18,
+          17
+        ],
+        "lilly": [
+          12,
+          12
+        ],
+        "hd_archetype": [
+          15,
+          11
+        ],
+        "hd_specific": [
+          11,
+          11
+        ]
+      }
+    }
+  },
+  "western_profile_coverage": {
+    "ptolemy": [
+      {
+        "profile_id": "PT-01",
+        "bodies": [
+          "Saturn",
+          "Saturn"
+        ],
+        "features": 7,
+        "form_a": 4,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-02",
+        "bodies": [
+          "Jupiter",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 5,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-03",
+        "bodies": [
+          "Mars",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 3,
+        "form_b": 5
+      },
+      {
+        "profile_id": "PT-04",
+        "bodies": [
+          "Saturn",
+          "Venus"
+        ],
+        "features": 11,
+        "form_a": 4,
+        "form_b": 7
+      },
+      {
+        "profile_id": "PT-05",
+        "bodies": [
+          "Mercury",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 4,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-06",
+        "bodies": [
+          "Jupiter",
+          "Jupiter"
+        ],
+        "features": 7,
+        "form_a": 4,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-07",
+        "bodies": [
+          "Jupiter",
+          "Mars"
+        ],
+        "features": 12,
+        "form_a": 5,
+        "form_b": 7
+      },
+      {
+        "profile_id": "PT-08",
+        "bodies": [
+          "Jupiter",
+          "Venus"
+        ],
+        "features": 14,
+        "form_a": 5,
+        "form_b": 9
+      },
+      {
+        "profile_id": "PT-09",
+        "bodies": [
+          "Jupiter",
+          "Mercury"
+        ],
+        "features": 10,
+        "form_a": 6,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-10",
+        "bodies": [
+          "Mars",
+          "Mars"
+        ],
+        "features": 7,
+        "form_a": 3,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-11",
+        "bodies": [
+          "Mars",
+          "Venus"
+        ],
+        "features": 7,
+        "form_a": 2,
+        "form_b": 5
+      },
+      {
+        "profile_id": "PT-12",
+        "bodies": [
+          "Mars",
+          "Mercury"
+        ],
+        "features": 7,
+        "form_a": 3,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-13",
+        "bodies": [
+          "Venus",
+          "Venus"
+        ],
+        "features": 8,
+        "form_a": 4,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-14",
+        "bodies": [
+          "Mercury",
+          "Venus"
+        ],
+        "features": 12,
+        "form_a": 5,
+        "form_b": 7
+      },
+      {
+        "profile_id": "PT-15",
+        "bodies": [
+          "Mercury",
+          "Mercury"
+        ],
+        "features": 6,
+        "form_a": 4,
+        "form_b": 2
+      }
+    ],
+    "lilly": [
+      {
+        "profile_id": "LI-01",
+        "body": "Saturn",
+        "features": 9,
+        "form_a": 4,
+        "form_b": 5
+      },
+      {
+        "profile_id": "LI-02",
+        "body": "Jupiter",
+        "features": 5,
+        "form_a": 2,
+        "form_b": 3
+      },
+      {
+        "profile_id": "LI-03",
+        "body": "Mars",
+        "features": 10,
+        "form_a": 6,
+        "form_b": 4
+      },
+      {
+        "profile_id": "LI-04",
+        "body": "Venus",
+        "features": 7,
+        "form_a": 3,
+        "form_b": 4
+      },
+      {
+        "profile_id": "LI-05",
+        "body": "Mercury",
+        "features": 6,
+        "form_a": 3,
+        "form_b": 3
+      }
+    ],
+    "minimum_features_per_profile_per_form": 2
+  },
+  "related_construct_clusters_crossing_forms": {},
+  "collection_protocol": {
+    "two_separate_chats_or_interviewers": true,
+    "interviewers_do_not_see_other_form_or_transcript": true,
+    "participant_not_shown_feature_ids_model_names_or_partition_roles": true,
+    "form_order": "Counterbalance A/B order across participants; any form collected before selection is sealed and not exposed to the selector until the development receipt is frozen.",
+    "followups": "A follow-up inherits the triggering item’s form. Do not use development answers to choose held-out probes.",
+    "contamination": "If an answer substantively supplies evidence for a feature assigned to the other form, mark that held-out feature contaminated and do not score it from that response.",
+    "prior_knowledge": "After both interviews and after behavioral coding is sealed, collect separate metadata on prior astrology/Human Design familiarity and whether the participant knows their own type/chart. Do not reveal or request chart values.",
+    "skip": "Sensitive items may be skipped; skipped/no-opportunity/unknown/refusal are not negative evidence."
+  },
+  "validation_distinctions": {
+    "feature_key_heldout_candidate": "Each code feature key is assigned to one form only. This is not proof of construct independence: related-construct clusters may cross forms, and Ptolemy/Lilly/HD semantic equivalence is unadjudicated. If cognitive pretesting shows material cross-loading, move the whole related cluster to one form or exclude it from the primary held-out analysis. The development form selects one model (or preserves exact co-winners) per family; the held-out form evaluates only that frozen selection. No second search over all variants on held-out data.",
+    "item_level_replication": "Not provided by this one-item-per-feature design. A separate measurement pretest with alternative indicators or independent informants is needed; it must not be conflated with construct-heldout validation.",
+    "multi_person_validation": "Still requires a fresh independent participant cohort and a permutation test that repeats the full search over all candidate variants."
+  },
+  "requirements_before_freeze": [
+    "Independent review of all 58 candidate wordings and the source-feature definitions.",
+    "Check that the ten connected related-construct components remain substantively coherent; revise the component graph if cognitive pretesting shows cross-component contamination.",
+    "Chart-blind cognitive pretests and revision of every candidate item.",
+    "A frozen blinded coding manual with positive, negative, mixed, unknown, no-opportunity and refusal rules.",
+    "Independent adjudication of semantic equivalence for HD-archetype and Western shared feature keys.",
+    "Synthetic full-grid coverage simulation for each HD archetype and HD-specific arm under both feature masks; report per-candidate known-item counts and matched-item sensitivity.",
+    "Implement partition-masked scorers preserving model IDs, denominators, tie tolerance and abstention policy.",
+    "Keep HD contextual/structural baseline separate unless harmonized; keep Western direct-sign baseline as a nonbehavioral control.",
+    "Freeze the selector, held-out evaluator boundary, candidate grid and full-search permutation plan before recruitment."
+  ],
+  "limits": [
+    "This is a whole-related-cluster code-key candidate partition, not a validated questionnaire or proof of construct independence.",
+    "The 58 prompts are new wording and have not been cognitively pretested.",
+    "Actual interview burden must be measured in pilot interviews.",
+    "The named semantic clusters are held intact, but their boundaries are human-authored hypotheses, not empirical correlation clusters; cognitive pretesting and pilot correlation analysis are still required before a construct-heldout claim.",
+    "The selector does not yet accept these feature masks; no scoring is executable from this manifest alone."
+  ]
+}

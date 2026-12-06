@@ -1,0 +1,2869 @@
+{
+  "schema": "astrohd-model-feature-question-crosswalk-v02",
+  "date_utc": "2026-12-06",
+  "status": "ADJUDICATED_DEVELOPMENT_COVERAGE_AUDIT_NOT_VALIDATION_NOT_SPLIT_READY",
+  "purpose": "Identify whether the exact observable features used by the current person-specific HD/Western selector are measured by the v2 chart-blind question bank, and identify question-induced overlap that must constrain any later development/held-out split.",
+  "question_bank": {
+    "path": "tools/astrohd/reference/research/life_patterns_comprehensive_question_bank_v02.json",
+    "sha256": "11c841d0495224090891ccea81645379f8c7551248ffb4e28d2e737b38d72a8b",
+    "item_count": 83
+  },
+  "model_sources": {
+    "hd_specific": {
+      "path": "tools/astrohd/reference/research/hd_specific_observable_block_v01.json",
+      "sha256": "c9daf6b7f6cf0648719ca4bd7a1c0f4ecffdc7fd22dcf1d0c65547b27f5234ae",
+      "feature_count": 22,
+      "source_status": "POST_EXPOSURE_GENERIC_SOURCE_HYPOTHESES"
+    },
+    "hd_archetype": {
+      "path": "tools/astrohd/reference/research/hd_complete_archetype_observable_v01.json",
+      "sha256": "1013b185276cd5a3f2c0235cf5726f5a3dd41011cae2eeaad989590450216ac0",
+      "feature_count": 26,
+      "source_status": "EXPLORATORY_POST_EXPOSURE_CAPPED_MAP_NOT_VALIDATED"
+    },
+    "western_ptolemy": {
+      "path": "tools/astrohd/reference/research/ptolemy_iii13_planet_character_operational_v01.json",
+      "sha256": "84e0f6b14f26bb3985fc0a9355b0200a266b96b87c2d3dfc92c6c85392db0531",
+      "feature_count": 37,
+      "source_status": "EXPLORATORY_SOURCE_CONDITIONAL_POST_EXPOSURE_NO_EMPIRICAL_VALIDATION"
+    },
+    "western_lilly": {
+      "path": "tools/astrohd/reference/research/lilly_cviii_planet_character_operational_v01.json",
+      "sha256": "054d59281760071e8144384a2531054ae9f519734b023e87a4ae9a12a4c2087d",
+      "feature_count": 25,
+      "source_status": "EXPLORATORY_SOURCE_CONDITIONAL_POST_EXPOSURE_NOT_VALIDATED"
+    }
+  },
+  "current_selector_registry": {
+    "HD_total": 121,
+    "Western_total": 1153,
+    "models": [
+      {
+        "family": "HD contextual/structural baseline",
+        "selector_count": 1,
+        "primary_behavior_model": false,
+        "uses_same_59_feature_bank": false,
+        "split_eligibility": "SEPARATE_BASELINE_UNTIL_OLD_QUESTION_PACKET_IS_HARMONIZED",
+        "note": "The selector receives a special contextual/structural baseline from a separate earlier question packet, not from the same v2 feature bank."
+      },
+      {
+        "family": "HD archetype",
+        "selector_count": 40,
+        "primary_behavior_model": true,
+        "feature_registry": "shared_37",
+        "split_eligibility": "NOT_READY_PENDING_DIRECT_COVERAGE_AND_BLINDED_CODING"
+      },
+      {
+        "family": "HD specific observables",
+        "selector_count": 80,
+        "primary_behavior_model": true,
+        "feature_registry": "hd_specific_22",
+        "split_eligibility": "NOT_READY_PENDING_DIRECT_COVERAGE_AND_BLINDED_CODING"
+      },
+      {
+        "family": "Western direct-sign baseline",
+        "selector_count": 1,
+        "primary_behavior_model": false,
+        "uses_same_59_feature_bank": false,
+        "split_eligibility": "NONBEHAVIORAL_BASELINE_CONTROL"
+      },
+      {
+        "family": "Western fixed Ptolemy",
+        "selector_count": 64,
+        "primary_behavior_model": true,
+        "feature_registry": "shared_37",
+        "split_eligibility": "NOT_READY_PENDING_DIRECT_COVERAGE_AND_BLINDED_CODING"
+      },
+      {
+        "family": "Western conditioned Ptolemy",
+        "selector_count": 128,
+        "primary_behavior_model": true,
+        "feature_registry": "shared_37",
+        "split_eligibility": "NOT_READY_PENDING_DIRECT_COVERAGE_AND_BLINDED_CODING"
+      },
+      {
+        "family": "Western Lilly",
+        "selector_count": 960,
+        "primary_behavior_model": true,
+        "feature_registry": "shared_37",
+        "split_eligibility": "NOT_READY_PENDING_DIRECT_COVERAGE_AND_BLINDED_CODING"
+      }
+    ],
+    "note": "The 121/1,153 totals include baseline/control and special-evidence arms; they are not all equally eligible behavioral hypotheses."
+  },
+  "coverage_summary": {
+    "shared_source_vocabulary_37": {
+      "total": 37,
+      "direct_but_limited": 7,
+      "partial_or_adjacent": 17,
+      "not_covered": 12,
+      "not_admissible_from_self_report": 1
+    },
+    "hd_specific_22": {
+      "total": 22,
+      "direct_but_limited": 2,
+      "partial_or_adjacent": 14,
+      "not_covered": 6,
+      "not_admissible_from_self_report": 0
+    },
+    "all_59": {
+      "total": 59,
+      "direct_but_limited": 9,
+      "partial_or_adjacent": 31,
+      "not_covered": 18,
+      "not_admissible_from_self_report": 1
+    },
+    "mapped_distinct_question_ids": 49,
+    "unmapped_question_item_count": 34
+  },
+  "shared_features": [
+    {
+      "feature_id": "aesthetic",
+      "source_definition": "Regularly pursues art, beauty or aesthetic appreciation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [
+        "ART"
+      ],
+      "adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "direct_question_modules": {
+        "ART": "optional"
+      },
+      "adjacent_question_modules": {
+        "SENSORY_ENJOYMENT": "optional"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "ART contains two distinct subquestions; only the second (appreciation of art/beauty) is relevant. It must be split into an atomic item before scoring.",
+      "candidate_new_question_not_validated": "Over the past month, how often have you deliberately sought out art, music, beauty or aesthetic experiences for their own sake?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_subitem": "ART appreciation only; ART production is not this feature",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "anger",
+      "source_definition": "Frequently becomes overtly angry quickly in ordinary provocation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "ANGER_REPAIR": "optional",
+        "S18": "core_or_supplemental",
+        "S19": "core_or_supplemental"
+      },
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "ANGER_REPAIR measures duration of grievance, not frequency, onset or outward expression of anger. S18/S19 concern another person’s distress.",
+      "candidate_new_question_not_validated": "In ordinary frustrating situations, how often do you become visibly angry quickly, if at all?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "aspiration",
+      "source_definition": "Regularly pursues far-reaching achievements or recognition; do not infer desire for formal office",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G16"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G16": "core_or_supplemental",
+        "VOCATION": "optional",
+        "STATUS": "optional",
+        "TF1-STATUS": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Meaningful effort is adjacent to long-range aspiration; vocational/public-status history is contextual biography, not evidence of ambition.",
+      "candidate_new_question_not_validated": "Across the past few years, what long-range achievements or forms of recognition, if any, have you actively pursued?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": false,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "boasting",
+      "source_definition": "Regularly boasts about own achievements or status",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Recognition preference and actual public status do not measure unprompted self-promotion; self-report would also be socially desirable.",
+      "candidate_new_question_not_validated": "In ordinary conversations, how often do you bring up your own achievements or status when nobody has asked?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION",
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "change_mind",
+      "source_definition": "Frequently changes a settled view or purpose over time; distinct from revising a method",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [
+        "BELIEF_CHANGE"
+      ],
+      "adjacent_question_ids": [
+        "S20"
+      ],
+      "direct_question_modules": {
+        "BELIEF_CHANGE": "optional"
+      },
+      "adjacent_question_modules": {
+        "S20": "core_or_supplemental",
+        "TF1-G01": "core_or_supplemental"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "BELIEF_CHANGE directly asks about changes in important beliefs/convictions but not practical purposes; the item is optional and lifetime retrospective.",
+      "candidate_new_question_not_validated": "Over the past year, how often have you changed a settled view or purpose after new information, and in what kinds of situations?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "related_construct_cluster": "BELIEF_CHANGE_FIRMNESS",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "BELIEF_CHANGE_FIRMNESS"
+      ]
+    },
+    {
+      "feature_id": "cheerfulness",
+      "source_definition": "Typically behaves cheerfully or playfully during ordinary interactions",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "PLAY": "optional"
+      },
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Playfulness and awe are not equivalent to ordinary cheerful expression or mood.",
+      "candidate_new_question_not_validated": "During ordinary interactions over the past month, how often would you describe yourself as cheerful or upbeat?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "compassion",
+      "source_definition": "Regularly responds to the distress of others with concrete help or consideration",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [
+        "S19"
+      ],
+      "adjacent_question_ids": [
+        "S18"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S18": "core_or_supplemental",
+        "S19": "core_or_supplemental",
+        "RECIPROCITY": "optional",
+        "PARENTING": "optional"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "S19 asks about the respondent’s action after distress in a close relationship; this is direct but narrow and socially desirable self-report, not independent observation.",
+      "candidate_new_question_not_validated": "When someone is distressed and you are able to help, how often do you take a practical step to support them?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_subitem": "reported behavior after close other is distressed",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ]
+    },
+    {
+      "feature_id": "confrontation",
+      "source_definition": "Regularly initiates or sustains confrontations and quarrels in disagreements",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Reasoned disagreement and error correction do not measure initiating or sustaining confrontations or quarrels.",
+      "candidate_new_question_not_validated": "When a disagreement becomes tense, how often do you actively continue the confrontation rather than pause, de-escalate or leave it?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "deception",
+      "source_definition": "Repeatedly knowingly misrepresents facts to others in pursuit of advantage",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_ADMISSIBLE_FROM_SELF_REPORT",
+      "measurement_limit": "Intentional misrepresentation for advantage is not suitable for self-report scoring without independent, ethically obtained corroboration; do not infer it from suspicion, error or privacy.",
+      "candidate_new_question_not_validated": null,
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "NOT_ADMISSIBLE_FROM_SELF_REPORT"
+      ],
+      "related_construct_clusters": []
+    },
+    {
+      "feature_id": "deliberation",
+      "source_definition": "Typically considers consequences before consequential decisions rather than acting precipitately",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S03",
+        "TF1-G01"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S03": "core_or_supplemental",
+        "TF1-G01": "core_or_supplemental",
+        "S17": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "The current questions do not directly measure deliberate consideration of consequences before consequential decisions; S03 may share an episode with S02.",
+      "candidate_new_question_not_validated": "Before a decision with meaningful consequences, how often do you deliberately consider likely outcomes before acting?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "shared_episode_group": "S02-S03",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "detail",
+      "source_definition": "Regularly checks precise details or works painstakingly when undertaking an important task",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-D0": "core_or_supplemental",
+        "S01": "core_or_supplemental",
+        "TF1-G17": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Practice refinement is adjacent; TF1-G17 measures correcting factual errors, not painstaking detail checking.",
+      "candidate_new_question_not_validated": "When a task has important small details, what do you normally do to check them before considering it finished?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "discussion",
+      "source_definition": "Regularly engages in reasoned intellectual discussion",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G02",
+        "EP-EVIDENCE-REASON"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G02": "core_or_supplemental",
+        "EP-EVIDENCE-REASON": "conditional",
+        "MYSTERY": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Explaining or making a case in disagreement is not the same as regularly seeking reasoned discussion. MYSTERY is excluded because it bundles unrelated interests.",
+      "candidate_new_question_not_validated": "How often do you seek out or take part in reasoned discussions about ideas, even when no decision depends on them?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "eloquence",
+      "source_definition": "Can communicate ideas in a fluent, effective manner; not a claim about sales or lying",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G02": "core_or_supplemental",
+        "S08": "core_or_supplemental",
+        "TF1-G05": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Tailoring explanations and narrative content do not independently measure fluent/effective communication; self-report is perception, not listener-rated performance.",
+      "candidate_new_question_not_validated": "When you explain an idea aloud to someone unfamiliar with it, how often do you feel able to express it clearly and fluently?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "faith_practice",
+      "source_definition": "Regularly engages in religious or contemplative practices; no supernatural accuracy claim",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [
+        "BELIEF"
+      ],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {
+        "BELIEF": "optional"
+      },
+      "adjacent_question_modules": {
+        "RENUNCIATION": "optional",
+        "MYSTERY": "optional"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "BELIEF combines religious observance, meditation, philosophical reflection and secular worldview; only the practice options are relevant, and frequency/duration are not isolated.",
+      "candidate_new_question_not_validated": "During a typical month, how often do you engage in religious, spiritual or contemplative practices, if any?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_subitem": "religious/spiritual practice options only; do not score worldview",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "faultfinding",
+      "source_definition": "Regularly criticizes faults in others or their conduct",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Correcting factual errors is not equivalent to criticizing faults in other people or their conduct.",
+      "candidate_new_question_not_validated": "When you notice a fault in another person that has no practical consequence, how often do you point it out?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION"
+      ],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "firmness",
+      "source_definition": "Typically maintains a settled purpose or position despite ordinary opposition",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "BELIEF_CHANGE",
+        "S20"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "BELIEF_CHANGE": "optional",
+        "S20": "core_or_supplemental",
+        "S03": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Belief stability and changed priorities are adjacent to maintaining a settled position under opposition; keep distinct from change_mind and do not count one answer twice.",
+      "candidate_new_question_not_validated": "When someone you respect challenges a settled view or purpose, what usually determines whether you maintain it or revise it?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "related_construct_cluster": "BELIEF_CHANGE_FIRMNESS",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "BELIEF_CHANGE_FIRMNESS"
+      ]
+    },
+    {
+      "feature_id": "frankness",
+      "source_definition": "Typically communicates intentions or opinions openly and directly",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-F0",
+        "S08",
+        "PRIVACY"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-F0": "core_or_supplemental",
+        "S08": "core_or_supplemental",
+        "PRIVACY": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Audience adaptation, narrative expression and general privacy do not directly measure openly stating one’s intentions or opinions.",
+      "candidate_new_question_not_validated": "When you disagree or have a preference, how directly do you usually state it to the other person?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "generosity",
+      "source_definition": "Regularly gives resources, money or time to others beyond an immediate obligation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "RECIPROCITY",
+        "TF1-G19",
+        "S17"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "RECIPROCITY": "optional",
+        "TF1-G19": "core_or_supplemental",
+        "S17": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Helping/receiving support and fair contributions are adjacent but do not directly measure voluntary giving beyond obligation; self-report is socially desirable.",
+      "candidate_new_question_not_validated": "In an ordinary month, how often do you voluntarily give time or resources to others beyond what you are required to do?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ]
+    },
+    {
+      "feature_id": "harshness",
+      "source_definition": "Typically treats others sternly or harshly in ordinary conflict",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "The current bank does not directly measure stern or harsh treatment of others; correcting an error is not equivalent.",
+      "candidate_new_question_not_validated": "When someone makes a mistake that affects you, how do you usually speak to them about it?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION",
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "inquiry",
+      "source_definition": "Regularly seeks explanations or investigates unfamiliar questions beyond immediate necessity",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G01",
+        "TF1-G04",
+        "EP-EVIDENCE-REASON"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G01": "core_or_supplemental",
+        "TF1-G04": "core_or_supplemental",
+        "EP-EVIDENCE-REASON": "conditional",
+        "MYSTERY": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Problem-solving and evidence use are adjacent to sustained curiosity but do not measure investigation beyond immediate necessity. MYSTERY is a composite item that mixes divination with science/philosophy and is not used.",
+      "candidate_new_question_not_validated": "When a question genuinely interests you and there is no immediate practical need, how often do you actively seek explanations or investigate it further?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "invention",
+      "source_definition": "Regularly devises new methods, mechanisms or solutions rather than only following instructions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G04",
+        "ART"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G04": "core_or_supplemental",
+        "S02": "core_or_supplemental",
+        "ART": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Troubleshooting and creative production do not directly establish a repeated tendency to devise new methods; ART is also a two-part item.",
+      "candidate_new_question_not_validated": "When an existing method is adequate but you see a possible alternative, how often do you devise and try a new method?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "lavish_spending",
+      "source_definition": "Regularly spends resources lavishly or beyond planned practical limits",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "RESOURCES": "optional",
+        "TF1-G20": "core_or_supplemental"
+      },
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "RESOURCES and desired uses of extra money are not actual spending behavior; no amounts or account details are requested.",
+      "candidate_new_question_not_validated": "Without giving amounts, how often do you spend more than you had planned on enjoyable or status-related purchases?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "CONTEXT_AND_OPPORTUNITY_DEPENDENT"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "leadership",
+      "source_definition": "Typically takes command or directing authority when a group needs direction",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "EP-LEADERSHIP-HISTORY",
+        "S09",
+        "S10",
+        "TF1-G06"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "EP-LEADERSHIP-HISTORY": "conditional",
+        "S09": "core_or_supplemental",
+        "S10": "core_or_supplemental",
+        "TF1-G06": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Coordination and informal influence do not necessarily mean taking command when a group needs direction.",
+      "candidate_new_question_not_validated": "When a group needs someone to set direction and no role has been assigned, how often do you step into that directing role?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ]
+    },
+    {
+      "feature_id": "learning",
+      "source_definition": "Regularly pursues acquisition of knowledge or sustained study",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [
+        "LEARNING_HISTORY"
+      ],
+      "adjacent_question_ids": [
+        "S01",
+        "TF1-G01"
+      ],
+      "direct_question_modules": {
+        "LEARNING_HISTORY": "optional"
+      },
+      "adjacent_question_modules": {
+        "S01": "core_or_supplemental",
+        "TF1-G01": "core_or_supplemental"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "The optional life-history item captures actual learning, but not a stable rate of sustained study in a fixed recent period.",
+      "candidate_new_question_not_validated": "Over the past six months, how often have you deliberately pursued learning or study beyond what immediate tasks required?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "modesty",
+      "source_definition": "Typically avoids elevating own status or displaying superiority",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Recognition preference and privacy do not directly measure how someone presents their own achievements; self-report may be socially desirable.",
+      "candidate_new_question_not_validated": "When describing an achievement, how do you usually present your own contribution: emphasize it, downplay it, or describe it matter-of-factly?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION",
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "pleasure",
+      "source_definition": "Regularly prioritizes enjoyable or sensory experiences",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "direct_question_modules": {
+        "SENSORY_ENJOYMENT": "optional"
+      },
+      "adjacent_question_modules": {
+        "PLAY": "optional",
+        "CONTENTMENT": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "The prompt identifies sensory pleasures but does not measure prioritization of pleasure over practical considerations.",
+      "candidate_new_question_not_validated": "When you have free time and resources, how often do you choose an enjoyable or sensory experience even when another practical activity is available?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "practical",
+      "source_definition": "Regularly organizes practical affairs and translates plans into implemented actions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G04",
+        "S02",
+        "S03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G04": "core_or_supplemental",
+        "S02": "core_or_supplemental",
+        "S03": "core_or_supplemental",
+        "EP-PROJECT-FOLLOWTHROUGH": "conditional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Troubleshooting and self-initiated projects do not establish a general tendency to organize and implement practical affairs. S02/S03 may describe one linked episode, not independent examples.",
+      "candidate_new_question_not_validated": "Think of a recent ordinary task with several steps. How did you organize the steps and carry them through?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "shared_episode_group": "S02-S03",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "reflection",
+      "source_definition": "Regularly engages in sustained reflection on important or abstract questions rather than accepting an immediate answer",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "direct_question_modules": {
+        "EP-CHOSEN-REFLECTION": "conditional"
+      },
+      "adjacent_question_modules": {
+        "MYSTERY": "optional",
+        "BELIEF": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "The prompt combines contemplation, studying and enjoyable activities; it does not isolate deliberate reflection on abstract or important questions.",
+      "candidate_new_question_not_validated": "In an ordinary week, how often do you deliberately spend time reflecting on important or abstract questions?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "reliability",
+      "source_definition": "Typically keeps agreements and promises even when inconvenient",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-M03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "direct_question_modules": {
+        "TF1-M03": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {
+        "EP-PROJECT-FOLLOWTHROUGH": "conditional",
+        "RECIPROCITY": "optional"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Small voluntary commitments and personal project follow-through do not directly measure keeping important promises to other people when inconvenient.",
+      "candidate_new_question_not_validated": "In the past six months, how often have you kept an important promise even when doing so became inconvenient?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "risk",
+      "source_definition": "Regularly chooses ventures with meaningful uncertainty or potential loss",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S02": "core_or_supplemental",
+        "TF1-ROUTINE-CHANGE": "core_or_supplemental"
+      },
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Starting projects and choosing novelty do not measure choosing options with meaningful uncertainty or potential loss.",
+      "candidate_new_question_not_validated": "When a safer option and a riskier option are both viable, how often do you choose the option with meaningful uncertainty or potential loss?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [
+        "CONTEXT_AND_OPPORTUNITY_DEPENDENT"
+      ],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ]
+    },
+    {
+      "feature_id": "self_restraint",
+      "source_definition": "Typically restrains strong immediate desires or impulses when they conflict with commitments",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G19",
+        "TF1-M03"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Commitment follow-through and balancing requests do not directly measure restraint of immediate desires when they conflict with commitments.",
+      "candidate_new_question_not_validated": "When an immediate desire conflicts with a commitment you have made, what do you usually do?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ]
+    },
+    {
+      "feature_id": "sociability",
+      "source_definition": "Regularly seeks or readily engages in friendly company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [
+        "TF1-A0"
+      ],
+      "adjacent_question_ids": [
+        "TF1-G18"
+      ],
+      "direct_question_modules": {
+        "TF1-A0": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {
+        "TF1-G18": "core_or_supplemental",
+        "HOME": "optional",
+        "BONDS": "optional"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "TF1-A0 is one bipolar free-time preference item shared with solitude; it is not two independent indicators and does not quantify social engagement across settings.",
+      "candidate_new_question_not_validated": "When you have a genuine choice, how often do you actively seek friendly company rather than spend the time alone?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_indicator_group": "SOCIALITY_SOLITUDE_BIPOLAR",
+      "independent_indicator_count": 1,
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": false,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ]
+    },
+    {
+      "feature_id": "solitude",
+      "source_definition": "Regularly prefers time alone over company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [
+        "TF1-A0"
+      ],
+      "adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "direct_question_modules": {
+        "TF1-A0": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {
+        "EP-CHOSEN-REFLECTION": "conditional",
+        "HOME": "optional"
+      },
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "TF1-A0 is one bipolar free-time preference item shared with sociability; EP-CHOSEN-REFLECTION mixes solitude with contemplation, study and enjoyment.",
+      "candidate_new_question_not_validated": "When both company and time alone are equally available, how often do you choose to spend the time alone?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_indicator_group": "SOCIALITY_SOLITUDE_BIPOLAR",
+      "independent_indicator_count": 1,
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ]
+    },
+    {
+      "feature_id": "talk",
+      "source_definition": "Typically speaks at length in ordinary interactions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "The current bank does not ask how much the participant typically speaks in ordinary interactions.",
+      "candidate_new_question_not_validated": "In ordinary social settings, how much do you tend to speak compared with the amount of time you listen?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ]
+    },
+    {
+      "feature_id": "timidity",
+      "source_definition": "Frequently hesitates to act in ordinary situations primarily because of fear or lack of confidence",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Quietness or solitude does not establish fear-based inhibition; the current bank does not ask about this directly.",
+      "candidate_new_question_not_validated": "When you want to act in an ordinary situation, how often do fear or lack of confidence cause you to hesitate?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": false,
+      "hd_western_semantic_equivalence": "NOT_APPLICABLE_TO_HD_ARCHETYPE_MAP",
+      "self_report_quality_flags": [
+        "HIGH_SOCIAL_DESIRABILITY_OR_SELF_PRESENTATION_RISK"
+      ],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "trust_caution",
+      "source_definition": "Typically suspects possible misconduct or deception before clear proof in ordinary relationships",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "coverage_status": "NOT_COVERED",
+      "measurement_limit": "Evidence-seeking and independent feedback do not establish interpersonal suspicion or caution before clear evidence.",
+      "candidate_new_question_not_validated": "When an explanation seems inconsistent, how do you balance assuming good faith, considering possible misconduct and seeking more evidence?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "work",
+      "source_definition": "Regularly sustains effort on meaningful tasks rather than avoiding labor",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S15",
+        "S12",
+        "S13",
+        "TF1-G16"
+      ],
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S15": "core_or_supplemental",
+        "S12": "core_or_supplemental",
+        "S13": "core_or_supplemental",
+        "VOCATION": "optional",
+        "TF1-G16": "core_or_supplemental"
+      },
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Persistence on selected projects and workload recovery do not establish ordinary sustained effort across meaningful tasks; vocational biography is not a trait score.",
+      "candidate_new_question_not_validated": "In an ordinary recent month, how often did you sustain effort on meaningful tasks even when the work itself was not especially enjoyable?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "western_selector_uses_feature": true,
+      "lilly_selector_uses_feature": true,
+      "hd_archetype_uses_feature": true,
+      "hd_western_semantic_equivalence": "NOT_ADJUDICATED_SAME_KEY_DOES_NOT_PROVE_SAME_HISTORICAL_CONSTRUCT",
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    }
+  ],
+  "hd_specific_features": [
+    {
+      "feature_id": "persuasion_capacity",
+      "source_domain": "communication",
+      "source_definition": "Reported ability to change another person's understanding or action when deliberately adapting persuasive framing; not eloquence, persuasion frequency, or an independently verified success rate.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [
+        "TF1-G05"
+      ],
+      "adjacent_question_ids": [
+        "S07"
+      ],
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_crosswalk_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "TF1-G05 asks how an actual attempt to persuade tends to go. S05 concerns strategy/use; S07 is a recalled success indicator, not a separate direct capacity measure.",
+      "candidate_new_question_not_validated": "What, if anything, later indicated that your explanation changed the other person's understanding or action? Keep the answer self-reported unless independently verified.",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {
+        "TF1-G05": "core_or_supplemental",
+        "S05": "core_or_supplemental",
+        "S07": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {},
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "persuasion_use",
+      "source_domain": "communication",
+      "source_definition": "Regularly chooses persuasive framing to obtain uptake rather than simply informing or explaining, across comparable situations.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S05",
+        "S06",
+        "TF1-G05"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Existing prompts do not quantify deliberate use of persuasive framing with a defined opportunity denominator; keep distinct from persuasion capacity.",
+      "candidate_new_question_not_validated": "Over the past month, when you wanted to change someone's view, how often did you deliberately use persuasive framing rather than simply provide information?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S06": "core_or_supplemental",
+        "TF1-G05": "core_or_supplemental",
+        "TF1-PREFER-EXCHANGE": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "narrative_expression",
+      "source_domain": "communication",
+      "source_definition": "Habitually communicates lessons through developed personal-experience stories or narrative rather than only conceptual explanation.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "The current items ask how explanations are tailored, not whether personal-experience stories are habitually used to communicate lessons.",
+      "candidate_new_question_not_validated": "When explaining an important lesson, how often do you use a personal experience or story rather than only abstract explanation?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G02": "core_or_supplemental",
+        "S08": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "projection_expectations",
+      "source_domain": "communication",
+      "source_definition": "Repeatedly encounters others assigning broad practical problem-solving expectations beyond an explicitly accepted role; measure others' stated expectations and consequences, not the respondent's self-image.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Current prompts do not establish what problems others repeatedly expect the participant to solve; self-report of others’ expectations would need source qualification.",
+      "candidate_new_question_not_validated": "What practical problems do people repeatedly bring to you to solve, even when you have not offered to take them on?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G19": "core_or_supplemental",
+        "S03": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ]
+    },
+    {
+      "feature_id": "unsolicited_recognition",
+      "source_domain": "communication",
+      "source_definition": "Others recurrently recognize a particular aptitude and seek its use without the person first soliciting that opportunity; not whether the person waits to initiate.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Recognition preference or status history is not evidence that others independently identified an aptitude and sought it out.",
+      "candidate_new_question_not_validated": "Have people independently identified a particular aptitude of yours and sought your help with it before you offered?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-STATUS": "core_or_supplemental",
+        "S11": "core_or_supplemental",
+        "S04": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION",
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "verbal_group_guidance",
+      "source_domain": "communication",
+      "source_definition": "Recurrently influences a group's course through proposals that members accept, distinguished from formal command and mere debating ability.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S09",
+        "S10",
+        "TF1-G06",
+        "TF1-G23"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Coordination and noticing group needs are adjacent; uptake of verbal suggestions in groups is not directly measured.",
+      "candidate_new_question_not_validated": "In groups where you have no formal authority, how often do people adopt your suggestions and act on them?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "S09": "core_or_supplemental",
+        "TF1-G06": "core_or_supplemental",
+        "TF1-G23": "core_or_supplemental",
+        "S10": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [
+        "SELF_REPORT_IS_PERCEIVED_REPUTATION_NOT_INDEPENDENT_OBSERVATION"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ]
+    },
+    {
+      "feature_id": "practice_perfection",
+      "source_domain": "work",
+      "source_definition": "Regularly repeats a defined skill or pattern to improve its precision or execution after attaining basic competence, distinguished from knowledge acquisition.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Interest in repeating/refining is not proof of recurrent practice after basic competence. Elicit actual practice frequency and a defined skill only when needed.",
+      "candidate_new_question_not_validated": "After you become basically competent at a skill, how often do you repeat it specifically to improve precision or execution?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-D0": "core_or_supplemental",
+        "S01": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "mastery_as_end",
+      "source_domain": "work",
+      "source_definition": "Pursuit of refined skill or mastery is a recurring goal in itself, beyond the immediate functional project or problem.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G16",
+        "S01",
+        "S15"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Need to distinguish mastery pursued for its own sake from skill development required by a practical project.",
+      "candidate_new_question_not_validated": "After a practical goal is already met, how often do you continue refining a skill simply because mastery itself matters to you?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G16": "core_or_supplemental",
+        "S01": "core_or_supplemental",
+        "S15": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "regular_rhythm",
+      "source_domain": "work",
+      "source_definition": "Maintains recurring self-chosen daily or weekly rhythms across ordinary circumstances, not merely ability to schedule.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Preference for consistency is not evidence of an actual self-chosen daily or weekly rhythm maintained across ordinary circumstances.",
+      "candidate_new_question_not_validated": "In an ordinary week, which self-chosen daily or weekly rhythms do you actually maintain, and how consistently?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-ROUTINE-CHANGE": "core_or_supplemental",
+        "S14": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ]
+    },
+    {
+      "feature_id": "burst_rest",
+      "source_domain": "work",
+      "source_definition": "Recurrent alternating stretches of very intensive activity and substantially reduced activity; no claim that recovery is excessive or bodily authority determines choices.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G15",
+        "S12",
+        "S13"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Energy under heavy workload and recovery do not establish alternating stretches of unusually intense activity and substantially reduced activity.",
+      "candidate_new_question_not_validated": "Over the past three months, has your activity tended to alternate between unusually intense bursts and substantially reduced activity, or followed another pattern?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G15": "core_or_supplemental",
+        "S12": "core_or_supplemental",
+        "S13": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ]
+    },
+    {
+      "feature_id": "completion_pull",
+      "source_domain": "work",
+      "source_definition": "Unfinished endeavors remain mentally burdensome and motivate closing the cycle even when there is no pressing deadline; distinguish completing useful work from persistence without utility.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-M03",
+        "TF1-G22",
+        "S15"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Follow-through and slow-progress persistence do not establish whether unfinished tasks remain mentally burdensome when no deadline or external consequence is pressing.",
+      "candidate_new_question_not_validated": "When an unfinished project has no deadline or external consequence, how much does it remain mentally active and pull you toward completion?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-M03": "core_or_supplemental",
+        "TF1-G22": "core_or_supplemental",
+        "S15": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "experiential_revision",
+      "source_domain": "work",
+      "source_definition": "Regularly learns what works through attempting, observing failure or feedback, and adapting in practice; distinct from liking novelty, being accident-prone, or general research.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G04",
+        "TF1-G01",
+        "S01"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Troubleshooting is relevant, but the full attempt-observe-feedback-adapt sequence should be elicited without assuming that failure or novelty is preferred.",
+      "candidate_new_question_not_validated": "When a method does not work as expected, how often do you try it, observe the result, and deliberately adapt your next attempt based on what happened?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G04": "core_or_supplemental",
+        "TF1-G01": "core_or_supplemental",
+        "S01": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ]
+    },
+    {
+      "feature_id": "novelty_motive",
+      "source_domain": "motivation",
+      "source_definition": "Frequently seeks unfamiliar experiences for their novelty itself, distinct from traveling or experimenting for a concrete purpose.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Need to separate novelty as an end in itself from unfamiliarity chosen for a practical purpose, learning, travel or opportunity.",
+      "candidate_new_question_not_validated": "When two options are equally useful and practical, how often do you choose the unfamiliar one simply because it is new?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-ROUTINE-CHANGE": "core_or_supplemental",
+        "S14": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ]
+    },
+    {
+      "feature_id": "status_ladder",
+      "source_domain": "motivation",
+      "source_definition": "Recurring desire for advancement in a material or organizational hierarchy, distinct from resources for autonomy and ambitious goals for others.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Recognition preference, extra-resource preferences and status biography do not establish active pursuit of advancement in rank or hierarchy.",
+      "candidate_new_question_not_validated": "Across the past few years, how much have you actively pursued advancement in rank, formal responsibility or material position?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-STATUS": "core_or_supplemental",
+        "S11": "core_or_supplemental",
+        "TF1-G20": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [
+        "CONTEXT_AND_OPPORTUNITY_DEPENDENT"
+      ],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "competition_win",
+      "source_domain": "motivation",
+      "source_definition": "Winning or outperforming another person is itself a recurrent motivation, distinct from improving competence and enjoying a challenge.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "NOT_COVERED",
+      "measurement_limit": "The current bank does not distinguish desire to outperform others from self-improvement or shared achievement.",
+      "candidate_new_question_not_validated": "When competing with another person, how much does outperforming them matter apart from improving your own performance or reaching a shared goal?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {},
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ]
+    },
+    {
+      "feature_id": "meaningful_struggle",
+      "source_domain": "motivation",
+      "source_definition": "Recurrently accepts substantial difficulty to pursue a personally meaningful aim and distinguishes worthwhile struggles from pointless ones.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G16",
+        "S15",
+        "S12"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Need a matched contrast between substantial difficulty accepted for a personally meaningful aim and difficulty seen as pointless.",
+      "candidate_new_question_not_validated": "What kinds of substantial difficulty do you willingly accept because the aim matters to you, even when progress is slow?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G16": "core_or_supplemental",
+        "S15": "core_or_supplemental",
+        "S12": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ]
+    },
+    {
+      "feature_id": "resource_control",
+      "source_domain": "motivation",
+      "source_definition": "Recurrently seeks control over allocation of material resources in a domain, rather than merely using resources effectively.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "TF1-G20",
+        "TF1-M11",
+        "S17"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Wanting resources or negotiating costs is not the same as repeatedly seeking control over how resources are allocated within a domain.",
+      "candidate_new_question_not_validated": "When a group or project has shared resources, how much do you prefer to decide how those resources are allocated?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-G20": "core_or_supplemental",
+        "TF1-M11": "core_or_supplemental",
+        "S17": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [
+        "CONTEXT_AND_OPPORTUNITY_DEPENDENT"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ]
+    },
+    {
+      "feature_id": "low_consequence_correction",
+      "source_domain": "motivation",
+      "source_definition": "Recurrently feels driven to correct imperfections even with little concrete consequence; distinct from correcting consequential errors.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [
+        "TF1-G17"
+      ],
+      "adjacent_question_ids": [
+        "S16"
+      ],
+      "coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_crosswalk_status": "DIRECT_BUT_LIMITED",
+      "measurement_limit": "TF1-G17 directly asks about the pull to correct a low-consequence error. S16 can provide a contrast for consequential errors, but the pair is not yet a validated held-out form.",
+      "candidate_new_question_not_validated": null,
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {
+        "TF1-G17": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {
+        "S16": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ]
+    },
+    {
+      "feature_id": "reciprocal_support",
+      "source_domain": "relationship",
+      "source_definition": "In ongoing cooperative relationships weighs reciprocal support and fairness of agreed contributions; not general generosity or a requirement for all help to be repaid.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "S17",
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "RECIPROCITY"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "S17 addresses fairness of agreed contributions; RECIPROCITY measures giving/receiving help. Neither alone directly measures the source-defined balance of reciprocal support.",
+      "candidate_new_question_not_validated": "In ongoing relationships, how do you balance giving and receiving support when there is no immediate exchange?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {
+        "RECIPROCITY": "optional",
+        "S17": "core_or_supplemental"
+      },
+      "adjacent_question_modules": {
+        "TF1-M11": "core_or_supplemental",
+        "TF1-PREFER-EXCHANGE": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ]
+    },
+    {
+      "feature_id": "selective_disclosure",
+      "source_domain": "relationship",
+      "source_definition": "Recurrently withholds or selects disclosure of past personal experiences according to audience and relationship, distinguished from seeking solitude.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [
+        "PRIVACY",
+        "TF1-F0"
+      ],
+      "coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "PRIVACY asks general self-disclosure and preference; it does not isolate selective disclosure by audience and relationship.",
+      "candidate_new_question_not_validated": "How do you decide which personal experiences to share with different people, and how much do trust and the relationship affect that choice?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {
+        "PRIVACY": "optional"
+      },
+      "adjacent_question_modules": {
+        "TF1-F0": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ]
+    },
+    {
+      "feature_id": "notice_needs",
+      "source_domain": "relationship",
+      "source_definition": "Recurrently notices other people's practical or emotional needs before requests, distinguished from always acting on them or accurately diagnosing hidden motives.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "S18/S19 concern response to an already recognized distress situation; they do not establish noticing another person’s need before a request.",
+      "candidate_new_question_not_validated": "How often do you notice another person's practical or emotional need before they ask, and what do you usually do with that observation?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-B0": "core_or_supplemental",
+        "TF1-G06": "core_or_supplemental",
+        "S18": "core_or_supplemental",
+        "S19": "core_or_supplemental",
+        "RECIPROCITY": "optional"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ]
+    },
+    {
+      "feature_id": "mood_social_expression",
+      "source_domain": "relationship",
+      "source_definition": "Within similar interpersonal settings, willingness to talk or engage socially varies substantially with mood; not chronic anger, emotional diagnosis, or decision authority.",
+      "model_families": [
+        "hd_specific"
+      ],
+      "direct_question_ids": [],
+      "adjacent_question_ids": [],
+      "coverage_status": "NOT_COVERED",
+      "existing_crosswalk_status": "PARTIAL_OR_ADJACENT",
+      "measurement_limit": "Mood influence or general social energy does not measure how the respondent’s own mood changes their social expression.",
+      "candidate_new_question_not_validated": "In otherwise similar social settings, how much does your willingness to talk or engage change depending on your mood?",
+      "scoring_status": "NO_SCORING_FROM_THIS_CROSSWALK",
+      "direct_question_modules": {},
+      "adjacent_question_modules": {
+        "TF1-B0": "core_or_supplemental",
+        "TF1-G18": "core_or_supplemental",
+        "S18": "core_or_supplemental",
+        "S19": "core_or_supplemental"
+      },
+      "self_report_quality_flags": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ]
+    }
+  ],
+  "question_overlap": {
+    "direct_scoring_question_to_feature_ids": {
+      "ART": [
+        "aesthetic"
+      ],
+      "BELIEF": [
+        "faith_practice"
+      ],
+      "BELIEF_CHANGE": [
+        "change_mind"
+      ],
+      "LEARNING_HISTORY": [
+        "learning"
+      ],
+      "S19": [
+        "compassion"
+      ],
+      "TF1-A0": [
+        "sociability",
+        "solitude"
+      ],
+      "TF1-G05": [
+        "persuasion_capacity"
+      ],
+      "TF1-G17": [
+        "low_consequence_correction"
+      ]
+    },
+    "direct_scoring_components": [
+      [
+        "sociability",
+        "solitude"
+      ],
+      [
+        "aesthetic"
+      ],
+      [
+        "anger"
+      ],
+      [
+        "aspiration"
+      ],
+      [
+        "boasting"
+      ],
+      [
+        "burst_rest"
+      ],
+      [
+        "change_mind"
+      ],
+      [
+        "cheerfulness"
+      ],
+      [
+        "compassion"
+      ],
+      [
+        "competition_win"
+      ],
+      [
+        "completion_pull"
+      ],
+      [
+        "confrontation"
+      ],
+      [
+        "deception"
+      ],
+      [
+        "deliberation"
+      ],
+      [
+        "detail"
+      ],
+      [
+        "discussion"
+      ],
+      [
+        "eloquence"
+      ],
+      [
+        "experiential_revision"
+      ],
+      [
+        "faith_practice"
+      ],
+      [
+        "faultfinding"
+      ],
+      [
+        "firmness"
+      ],
+      [
+        "frankness"
+      ],
+      [
+        "generosity"
+      ],
+      [
+        "harshness"
+      ],
+      [
+        "inquiry"
+      ],
+      [
+        "invention"
+      ],
+      [
+        "lavish_spending"
+      ],
+      [
+        "leadership"
+      ],
+      [
+        "learning"
+      ],
+      [
+        "low_consequence_correction"
+      ],
+      [
+        "mastery_as_end"
+      ],
+      [
+        "meaningful_struggle"
+      ],
+      [
+        "modesty"
+      ],
+      [
+        "mood_social_expression"
+      ],
+      [
+        "narrative_expression"
+      ],
+      [
+        "notice_needs"
+      ],
+      [
+        "novelty_motive"
+      ],
+      [
+        "persuasion_capacity"
+      ],
+      [
+        "persuasion_use"
+      ],
+      [
+        "pleasure"
+      ],
+      [
+        "practical"
+      ],
+      [
+        "practice_perfection"
+      ],
+      [
+        "projection_expectations"
+      ],
+      [
+        "reciprocal_support"
+      ],
+      [
+        "reflection"
+      ],
+      [
+        "regular_rhythm"
+      ],
+      [
+        "reliability"
+      ],
+      [
+        "resource_control"
+      ],
+      [
+        "risk"
+      ],
+      [
+        "selective_disclosure"
+      ],
+      [
+        "self_restraint"
+      ],
+      [
+        "status_ladder"
+      ],
+      [
+        "talk"
+      ],
+      [
+        "timidity"
+      ],
+      [
+        "trust_caution"
+      ],
+      [
+        "unsolicited_recognition"
+      ],
+      [
+        "verbal_group_guidance"
+      ],
+      [
+        "work"
+      ]
+    ],
+    "direct_scoring_component_count": 58,
+    "all_current_question_to_feature_ids": {
+      "ART": [
+        "aesthetic",
+        "invention"
+      ],
+      "BELIEF": [
+        "faith_practice"
+      ],
+      "BELIEF_CHANGE": [
+        "change_mind",
+        "firmness"
+      ],
+      "EP-CHOSEN-REFLECTION": [
+        "reflection",
+        "solitude"
+      ],
+      "EP-EVIDENCE-REASON": [
+        "discussion",
+        "inquiry"
+      ],
+      "EP-LEADERSHIP-HISTORY": [
+        "leadership"
+      ],
+      "EP-PROJECT-FOLLOWTHROUGH": [
+        "practical",
+        "reliability"
+      ],
+      "LEARNING_HISTORY": [
+        "learning"
+      ],
+      "PRIVACY": [
+        "frankness",
+        "selective_disclosure"
+      ],
+      "RECIPROCITY": [
+        "generosity",
+        "reciprocal_support"
+      ],
+      "S01": [
+        "detail",
+        "experiential_revision",
+        "learning",
+        "mastery_as_end",
+        "practice_perfection"
+      ],
+      "S02": [
+        "practical"
+      ],
+      "S03": [
+        "deliberation",
+        "practical"
+      ],
+      "S05": [
+        "persuasion_use"
+      ],
+      "S06": [
+        "persuasion_use"
+      ],
+      "S07": [
+        "persuasion_capacity"
+      ],
+      "S08": [
+        "eloquence",
+        "frankness",
+        "narrative_expression"
+      ],
+      "S09": [
+        "leadership",
+        "verbal_group_guidance"
+      ],
+      "S10": [
+        "leadership",
+        "verbal_group_guidance"
+      ],
+      "S12": [
+        "burst_rest",
+        "meaningful_struggle",
+        "work"
+      ],
+      "S13": [
+        "burst_rest",
+        "work"
+      ],
+      "S14": [
+        "novelty_motive",
+        "regular_rhythm"
+      ],
+      "S15": [
+        "completion_pull",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "work"
+      ],
+      "S16": [
+        "low_consequence_correction"
+      ],
+      "S17": [
+        "generosity",
+        "reciprocal_support",
+        "resource_control"
+      ],
+      "S18": [
+        "compassion"
+      ],
+      "S19": [
+        "compassion"
+      ],
+      "S20": [
+        "change_mind",
+        "firmness"
+      ],
+      "SENSORY_ENJOYMENT": [
+        "aesthetic",
+        "pleasure"
+      ],
+      "TF1-A0": [
+        "sociability",
+        "solitude"
+      ],
+      "TF1-D0": [
+        "detail",
+        "practice_perfection"
+      ],
+      "TF1-F0": [
+        "frankness",
+        "selective_disclosure"
+      ],
+      "TF1-G01": [
+        "deliberation",
+        "experiential_revision",
+        "inquiry",
+        "learning"
+      ],
+      "TF1-G02": [
+        "discussion",
+        "eloquence",
+        "narrative_expression"
+      ],
+      "TF1-G04": [
+        "experiential_revision",
+        "inquiry",
+        "invention",
+        "practical"
+      ],
+      "TF1-G05": [
+        "persuasion_capacity",
+        "persuasion_use"
+      ],
+      "TF1-G06": [
+        "leadership",
+        "verbal_group_guidance"
+      ],
+      "TF1-G15": [
+        "burst_rest"
+      ],
+      "TF1-G16": [
+        "aspiration",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "work"
+      ],
+      "TF1-G17": [
+        "low_consequence_correction"
+      ],
+      "TF1-G18": [
+        "sociability"
+      ],
+      "TF1-G19": [
+        "generosity",
+        "self_restraint"
+      ],
+      "TF1-G20": [
+        "resource_control"
+      ],
+      "TF1-G22": [
+        "completion_pull"
+      ],
+      "TF1-G23": [
+        "verbal_group_guidance"
+      ],
+      "TF1-M03": [
+        "completion_pull",
+        "reliability",
+        "self_restraint"
+      ],
+      "TF1-M11": [
+        "reciprocal_support",
+        "resource_control"
+      ],
+      "TF1-PREFER-EXCHANGE": [
+        "reciprocal_support"
+      ],
+      "TF1-ROUTINE-CHANGE": [
+        "novelty_motive",
+        "regular_rhythm"
+      ]
+    },
+    "potential_contamination_components": [
+      [
+        "aesthetic",
+        "aspiration",
+        "burst_rest",
+        "completion_pull",
+        "deliberation",
+        "detail",
+        "discussion",
+        "eloquence",
+        "experiential_revision",
+        "frankness",
+        "generosity",
+        "inquiry",
+        "invention",
+        "learning",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "narrative_expression",
+        "pleasure",
+        "practical",
+        "practice_perfection",
+        "reciprocal_support",
+        "reliability",
+        "resource_control",
+        "selective_disclosure",
+        "self_restraint",
+        "work"
+      ],
+      [
+        "reflection",
+        "sociability",
+        "solitude"
+      ],
+      [
+        "change_mind",
+        "firmness"
+      ],
+      [
+        "leadership",
+        "verbal_group_guidance"
+      ],
+      [
+        "novelty_motive",
+        "regular_rhythm"
+      ],
+      [
+        "persuasion_capacity",
+        "persuasion_use"
+      ],
+      [
+        "anger"
+      ],
+      [
+        "boasting"
+      ],
+      [
+        "cheerfulness"
+      ],
+      [
+        "compassion"
+      ],
+      [
+        "competition_win"
+      ],
+      [
+        "confrontation"
+      ],
+      [
+        "deception"
+      ],
+      [
+        "faith_practice"
+      ],
+      [
+        "faultfinding"
+      ],
+      [
+        "harshness"
+      ],
+      [
+        "lavish_spending"
+      ],
+      [
+        "low_consequence_correction"
+      ],
+      [
+        "modesty"
+      ],
+      [
+        "mood_social_expression"
+      ],
+      [
+        "notice_needs"
+      ],
+      [
+        "projection_expectations"
+      ],
+      [
+        "risk"
+      ],
+      [
+        "status_ladder"
+      ],
+      [
+        "talk"
+      ],
+      [
+        "timidity"
+      ],
+      [
+        "trust_caution"
+      ],
+      [
+        "unsolicited_recognition"
+      ]
+    ],
+    "potential_contamination_component_count": 28,
+    "rule": "A single response cannot be scored as independent evidence for multiple features in different partitions. Adjacent items are not scoring evidence. Semantic related-construct clusters are risk groupings, not automatic must-link rules; the independent item must directly elicit only its target construct."
+  },
+  "partition_status": {
+    "assigned": false,
+    "status": "NOT_SPLIT_READY_WITH_CURRENT_83_ITEM_BANK",
+    "reasons": [
+      "Only a small minority of the 59 model features have direct, non-composite indicators in the current bank.",
+      "Several direct items are optional or conditional; one bipolar item is currently being counted for two opposing features.",
+      "The 37-key shared vocabulary is not proof that HD archetype and Western historical sources mean the same construct.",
+      "The bank contains unmapped biography/context and subjective-experience items that must remain unscored for this selector.",
+      "Some features concern others’ behavior or reputation and need independent informant/record evidence or must remain self-perceived only.",
+      "A single targeted item per feature is not item-level replication; construct-heldout validation and item-level replication are distinct designs."
+    ],
+    "next_gates": [
+      "Revise the 58 candidate prompts using the independent-review corrections.",
+      "Independently adjudicate semantic equivalence for the 26 HD-archetype/shared feature keys.",
+      "Conduct chart-blind cognitive pretests and coder calibration; freeze positive/negative/mixed/unknown/no-opportunity/refusal rules.",
+      "Test the candidate two-form partition with exact model-profile coverage and full-grid HD coverage masks.",
+      "Keep development selection and held-out evaluation blind and separate; test the full search multiplicity by permutation.",
+      "Measure prior astrology/Human Design knowledge in a separate post-interview metadata form, not during behavioral questioning."
+    ]
+  },
+  "limits": [
+    "This is a human-authored development crosswalk, not content validity, response-process validity or predictive validation.",
+    "Direct-but-limited is not the same as validated or objectively verified.",
+    "Partial/adjacent items must not be promoted to direct merely because a participant gives a detailed answer.",
+    "Unknown, skipped, no opportunity, mixed and refusal are not negative evidence.",
+    "The current feature maps were developed after prior case exposure; a new cohort can test a frozen prospective operationalization, not retroactively restore blinding to historical derivation.",
+    "The source vocabulary includes 37 Ptolemy definitions, but at least one feature key (aspiration) is not used by a current Western profile; distinguish source vocabulary from actual selector usage.",
+    "A common feature key used by HD archetype and Western code does not prove historical semantic equivalence; this requires a separate source adjudication.",
+    "A respondent-recalled statement by another person is not an independent informant report.",
+    "Item-level replication requires multiple independent indicators of the same construct; construct-heldout validation tests a different question and should not be described as item replication."
+  ],
+  "unmapped_question_items": [
+    {
+      "question_id": "ANGER_REPAIR",
+      "module": "optional_topics",
+      "question": "When something genuinely upsets or angers you, how long does that feeling usually matter to you: briefly, hours, days, much longer, rarely, or very differently depending on the situation?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "BONDS",
+      "module": "optional_topics",
+      "question": "Looking at your actual close bonds over time, have long friendships or partnerships tended to last, change, end and begin again, or follow different patterns?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "CONTENTMENT",
+      "module": "optional_topics",
+      "question": "When your basic situation is acceptable, how often do you feel genuinely content with things as they are? Separately, how much do you feel drawn to improve, change or pursue something else?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "DREAM",
+      "module": "optional_topics",
+      "question": "In a typical recent month, how often do you remember dreams after waking up, if ever?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "EM01",
+      "module": "experience_and_meaning",
+      "question": "Over the past year, how often have your own thoughts, feelings, or actions genuinely surprised you?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM02",
+      "module": "experience_and_meaning",
+      "question": "Over the past year, how often have other people or things happening in the world genuinely surprised or shocked you?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM03",
+      "module": "experience_and_meaning",
+      "question": "In the past year, how often, if at all, have you felt awe or wonder?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM04",
+      "module": "experience_and_meaning",
+      "question": "Over the past year, how often have you suddenly realized something important about yourself, another person, or life that you did not see before?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM05",
+      "module": "experience_and_meaning",
+      "question": "Over the past year, how predictable or unpredictable has your day-to-day life felt?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM06",
+      "module": "experience_and_meaning",
+      "question": "In the past year, how often, if ever, has it felt as though something beyond your deliberate plans was guiding events in your life?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM07",
+      "module": "experience_and_meaning",
+      "question": "Over the past year, how often, if ever, have coincidences struck you as unusually meaningful?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EM08",
+      "module": "experience_and_meaning",
+      "question": "Right now, how meaningful does your life feel to you personally? Separately, how much difference do you feel you make to other people or the world?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Subjective experience/meaning module; no executable feature in the current HD/Western person-specific selector. Keep separately consented and unscored."
+    },
+    {
+      "question_id": "EP-GROUP-DEPARTURE",
+      "module": "conditional_microprobes",
+      "question": "Have you voluntarily stepped away from a group or community you had belonged to for a long time? You can say none, don't know or prefer not to discuss.",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Conditional evidence/process probe not mapped to a current executable model feature; do not score as a trait."
+    },
+    {
+      "question_id": "EP-INDEPENDENT-FEEDBACK",
+      "module": "conditional_microprobes",
+      "question": "Have two or more people independently remarked on a repeated way you work or interact—whether a strength or difficulty? If so, what did they actually notice?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Conditional evidence/process probe not mapped to a current executable model feature; do not score as a trait."
+    },
+    {
+      "question_id": "EP-PARTNER-PRIORITIES",
+      "module": "conditional_microprobes",
+      "question": "What qualities matter most to you in a long-term partner? Choose your own qualities, and rank them only if doing so helps; ties are fine.",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Conditional evidence/process probe not mapped to a current executable model feature; do not score as a trait."
+    },
+    {
+      "question_id": "HOME",
+      "module": "optional_topics",
+      "question": "Where, with whom, or in what situations have you felt most at home or a sense of belonging, if anywhere? Has that changed over your life?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "KINSHIP",
+      "module": "optional_topics",
+      "question": "Without naming anyone, what role—if any—have siblings or extended relatives played in your life, and how has that changed?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "MYSTERY",
+      "module": "optional_topics",
+      "question": "How often, if at all, do you actively explore unresolved philosophical questions, hidden or mysterious subjects, divination, scientific puzzles, or other ways of investigating what you do not yet understand?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "PARENTING",
+      "module": "optional_topics",
+      "question": "Has caring for children or other dependents been part of your actual life? If so, how central has it been and has your role changed?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "PLAY",
+      "module": "optional_topics",
+      "question": "During ordinary life over the past year, how often have you been playful, amused, silly, or spontaneously drawn into enjoyment, if at all?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "RENUNCIATION",
+      "module": "optional_topics",
+      "question": "Have there been any significant periods in your life when you deliberately stepped back from worldly goals, possessions, status or ordinary social roles, whether through spiritual/religious commitment, simplicity, retreat or something else?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "RESOURCES",
+      "module": "optional_topics",
+      "question": "Without giving amounts, have your material circumstances generally been stable, improving, worsening, cyclical, or too varied to summarize?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "S04",
+      "module": "supplemental_development",
+      "question": "Is there something you feel capable of doing but rarely get an opportunity to do? If so, what usually limits or enables that opportunity?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "S11",
+      "module": "supplemental_development",
+      "question": "When someone recognizes or praises your work, what matters to you about that recognition, if anything?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "STATUS",
+      "module": "optional_topics",
+      "question": "Have public responsibilities, influence or recognition actually been a major or changing part of your life, or mostly not?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "TF1-B0",
+      "module": "core",
+      "question": "How do other people's moods usually affect your own?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "TF1-G10",
+      "module": "core",
+      "question": "When joining a group with a different way of doing things, how much of your own usual approach tends to change?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "TF1-M01",
+      "module": "core",
+      "question": "How do other people's urgency or pressure usually affect you when the actual deadline has not changed?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "TF1-M05",
+      "module": "core",
+      "question": "When you get a sense that something is off, what do you usually notice that gives you that impression?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "TF1-STATUS",
+      "module": "core",
+      "question": "How important is recognition from other people to you, apart from its practical benefits?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "No direct or sufficiently specific mapping to the current executable model-feature vocabulary was admitted."
+    },
+    {
+      "question_id": "TIMELINE",
+      "module": "optional_topics",
+      "question": "If you look across your life, what are up to three changes or turning points that most clearly divide it into a before and after? You may say none or decline.",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "TRAVEL",
+      "module": "optional_topics",
+      "question": "How much have actual travel, relocation, languages or living among different cultures shaped your life, if at all?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "UPBRINGING",
+      "module": "optional_topics",
+      "question": "If you want to describe it, did you grow up mainly with one stable set of caregivers or did your living or caregiving arrangements change significantly?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    },
+    {
+      "question_id": "VOCATION",
+      "module": "optional_topics",
+      "question": "What kinds of work or contribution have actually occupied the most of your life so far? Has there been one lasting vocation, several distinct phases, or no clear occupation or calling?",
+      "status": "UNMAPPED_TO_CURRENT_EXECUTABLE_FEATURES",
+      "reason": "Biographical or contextual topic not mapped to a current executable model feature; may be useful for context or future research but not trait-score evidence."
+    }
+  ],
+  "independent_review": {
+    "reviewer": "Claude Opus via isolated Claude Code CLI context",
+    "date_utc": "2026-12-06",
+    "review_scope": "The public 83-item question bank and v01 feature/question crosswalk only; no participant answers, birth records, charts or individual fit results.",
+    "main_verdict": "Current 83-item bank is not ready for a construct-disjoint development/held-out split. The first-pass mapping overstated direct coverage and under-recorded cross-loading, unmeasured features and source-quality limits.",
+    "adopted_corrections": [
+      "Downgraded reflection, pleasure, selective disclosure, reciprocal support and reliability from direct to adjacent.",
+      "Kept persuasion capacity direct only through TF1-G05; method/use prompts do not independently measure capacity.",
+      "Kept TF1-A0 as one bipolar sociability/solitude indicator, not two independent measures.",
+      "Restricted ART to its appreciation subquestion and BELIEF to practice options.",
+      "Removed anger, lavish spending, risk, projection expectations, unsolicited recognition, mood-social expression, trust caution, harshness, boasting, faultfinding, modesty, cheerfulness and timidity from unsupported adjacent scoring.",
+      "Excluded life-circumstance history items from personality-feature scoring.",
+      "Added source-semantic-equivalence, informant/reputation and social-desirability gates.",
+      "Listed all unmapped question items explicitly."
+    ],
+    "caution": "The reviewer suggested related construct clusters should remain together. This is retained as a risk map, not automatically imposed as a partition constraint; distinct constructs may be in different forms only when each has a separate direct item and cross-loading is tested."
+  },
+  "source_semantic_equivalence_audit": "tools/astrohd/reference/research/life_patterns_source_feature_semantic_equivalence_audit_v03.json",
+  "source_semantic_equivalence_status": "UNADJUDICATED_FOR_ALL_SOURCE_VOCABULARY_CROSSOVERS_AND_ACTIVE_MODEL_FAMILY_OVERLAPS",
+  "count_reconciliation": {
+    "ptolemy_source_vocabulary_keys": 37,
+    "ptolemy_profile_used_keys_including_deception": 36,
+    "ptolemy_profile_used_keys_excluding_deception": 35,
+    "lilly_profile_used_keys_including_deception": 25,
+    "lilly_profile_used_keys_excluding_deception": 24,
+    "hd_archetype_feature_keys": 26,
+    "hd_specific_feature_keys": 22,
+    "total_feature_keys_in_crosswalk_including_deception": 59,
+    "candidate_selfreport_features_excluding_deception": 58,
+    "aspiration": "Present in the 37-key Ptolemy vocabulary and HD archetype map, but not used by current Ptolemy profile rows.",
+    "deception": "Present in the historical source vocabulary but excluded from the self-report candidate bank."
+  },
+  "candidate_item_review_v03": {
+    "review_path": "docs/astrohd/life_patterns_candidate_items_independent_review_20261206.md",
+    "status": "NOT_READY_MATERIAL_REVISION_REQUIRED",
+    "items": 58,
+    "material_revision_or_split": 54,
+    "minor_edits": 3,
+    "self_report_not_scored": 1,
+    "construct_heldout_split_status": "REJECTED_AFTER_INDEPENDENT_REVIEW"
+  }
+}

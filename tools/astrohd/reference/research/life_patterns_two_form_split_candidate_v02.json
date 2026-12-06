@@ -1,0 +1,500 @@
+{
+  "schema": "life-patterns-two-form-feature-split-candidate-v02",
+  "status": "CANDIDATE_NOT_FROZEN_NOT_FOR_PARTICIPANT_USE",
+  "assignment_seed": 20261206,
+  "search_attempt": 2,
+  "assignment_rule": "Deterministic randomized exact quotas by source domain, with at least two features from every Western source profile in each form and balanced feature counts for HD archetype, HD-specific and Lilly subsets.",
+  "form_counts": {
+    "A_development": 29,
+    "B_held_out": 29
+  },
+  "forms": {
+    "A": {
+      "role": "DEVELOPMENT",
+      "feature_ids": [
+        "aesthetic",
+        "aspiration",
+        "boasting",
+        "burst_rest",
+        "cheerfulness",
+        "discussion",
+        "eloquence",
+        "invention",
+        "lavish_spending",
+        "leadership",
+        "learning",
+        "low_consequence_correction",
+        "mastery_as_end",
+        "mood_social_expression",
+        "novelty_motive",
+        "persuasion_capacity",
+        "practical",
+        "practice_perfection",
+        "reciprocal_support",
+        "reflection",
+        "resource_control",
+        "risk",
+        "self_restraint",
+        "sociability",
+        "timidity",
+        "trust_caution",
+        "unsolicited_recognition",
+        "verbal_group_guidance",
+        "work"
+      ]
+    },
+    "B": {
+      "role": "HELD_OUT",
+      "feature_ids": [
+        "anger",
+        "change_mind",
+        "compassion",
+        "competition_win",
+        "completion_pull",
+        "confrontation",
+        "deliberation",
+        "detail",
+        "experiential_revision",
+        "faith_practice",
+        "faultfinding",
+        "firmness",
+        "frankness",
+        "generosity",
+        "harshness",
+        "inquiry",
+        "meaningful_struggle",
+        "modesty",
+        "narrative_expression",
+        "notice_needs",
+        "persuasion_use",
+        "pleasure",
+        "projection_expectations",
+        "regular_rhythm",
+        "reliability",
+        "selective_disclosure",
+        "solitude",
+        "status_ladder",
+        "talk"
+      ]
+    }
+  },
+  "coverage_is_code_key_balance_not_semantic_equivalence": true,
+  "source_semantic_equivalence_audit_counts": {
+    "all_feature_keys": 37,
+    "ptolemy_vocabulary_keys": 37,
+    "ptolemy_profile_used_keys": 36,
+    "lilly_profile_used_keys": 25,
+    "hd_archetype_used_keys": 26,
+    "keys_used_by_multiple_families": 33,
+    "keys_with_unadjudicated_overlap_pairs": 67
+  },
+  "source_semantic_equivalence_audit": "life_patterns_source_feature_semantic_equivalence_audit_v02.json",
+  "source_semantic_equivalence_status": "UNADJUDICATED_FOR_ALL_CROSS_FAMILY_OVERLAPS",
+  "coverage": {
+    "ptolemy_selector_used_features": {
+      "form_a": 17,
+      "form_b": 18,
+      "total": 35
+    },
+    "lilly_selector_used_features": {
+      "form_a": 12,
+      "form_b": 12,
+      "total": 24
+    },
+    "hd_archetype_only_features": {
+      "form_a": 1,
+      "form_b": 0,
+      "total": 1
+    },
+    "lilly_only_features": {
+      "form_a": 0,
+      "form_b": 0,
+      "total": 0
+    },
+    "hd_archetype_26": {
+      "form_a": 13,
+      "form_b": 13,
+      "total": 26
+    },
+    "hd_specific_22": {
+      "form_a": 11,
+      "form_b": 11,
+      "total": 22
+    },
+    "ptolemy_rational_profile_features": {
+      "form_a": 7,
+      "form_b": 7,
+      "total": 14
+    },
+    "ptolemy_sensory_affective_profile_features": {
+      "form_a": 10,
+      "form_b": 11,
+      "total": 21
+    },
+    "hd_specific_domains": {
+      "communication": {
+        "form_a": 3,
+        "form_b": 3,
+        "total": 6
+      },
+      "motivation": {
+        "form_a": 3,
+        "form_b": 3,
+        "total": 6
+      },
+      "relationship": {
+        "form_a": 2,
+        "form_b": 2,
+        "total": 4
+      },
+      "work": {
+        "form_a": 3,
+        "form_b": 3,
+        "total": 6
+      }
+    }
+  },
+  "western_profile_coverage": {
+    "ptolemy": [
+      {
+        "profile_id": "PT-01",
+        "bodies": [
+          "Saturn",
+          "Saturn"
+        ],
+        "features": 7,
+        "form_a": 3,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-02",
+        "bodies": [
+          "Jupiter",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 3,
+        "form_b": 5
+      },
+      {
+        "profile_id": "PT-03",
+        "bodies": [
+          "Mars",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 4,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-04",
+        "bodies": [
+          "Saturn",
+          "Venus"
+        ],
+        "features": 11,
+        "form_a": 5,
+        "form_b": 6
+      },
+      {
+        "profile_id": "PT-05",
+        "bodies": [
+          "Mercury",
+          "Saturn"
+        ],
+        "features": 8,
+        "form_a": 2,
+        "form_b": 6
+      },
+      {
+        "profile_id": "PT-06",
+        "bodies": [
+          "Jupiter",
+          "Jupiter"
+        ],
+        "features": 7,
+        "form_a": 4,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-07",
+        "bodies": [
+          "Jupiter",
+          "Mars"
+        ],
+        "features": 12,
+        "form_a": 5,
+        "form_b": 7
+      },
+      {
+        "profile_id": "PT-08",
+        "bodies": [
+          "Jupiter",
+          "Venus"
+        ],
+        "features": 14,
+        "form_a": 7,
+        "form_b": 7
+      },
+      {
+        "profile_id": "PT-09",
+        "bodies": [
+          "Jupiter",
+          "Mercury"
+        ],
+        "features": 10,
+        "form_a": 7,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-10",
+        "bodies": [
+          "Mars",
+          "Mars"
+        ],
+        "features": 7,
+        "form_a": 3,
+        "form_b": 4
+      },
+      {
+        "profile_id": "PT-11",
+        "bodies": [
+          "Mars",
+          "Venus"
+        ],
+        "features": 7,
+        "form_a": 5,
+        "form_b": 2
+      },
+      {
+        "profile_id": "PT-12",
+        "bodies": [
+          "Mars",
+          "Mercury"
+        ],
+        "features": 7,
+        "form_a": 4,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-13",
+        "bodies": [
+          "Venus",
+          "Venus"
+        ],
+        "features": 8,
+        "form_a": 5,
+        "form_b": 3
+      },
+      {
+        "profile_id": "PT-14",
+        "bodies": [
+          "Mercury",
+          "Venus"
+        ],
+        "features": 12,
+        "form_a": 6,
+        "form_b": 6
+      },
+      {
+        "profile_id": "PT-15",
+        "bodies": [
+          "Mercury",
+          "Mercury"
+        ],
+        "features": 6,
+        "form_a": 3,
+        "form_b": 3
+      }
+    ],
+    "lilly": [
+      {
+        "profile_id": "LI-01",
+        "body": "Saturn",
+        "features": 9,
+        "form_a": 5,
+        "form_b": 4
+      },
+      {
+        "profile_id": "LI-02",
+        "body": "Jupiter",
+        "features": 5,
+        "form_a": 3,
+        "form_b": 2
+      },
+      {
+        "profile_id": "LI-03",
+        "body": "Mars",
+        "features": 10,
+        "form_a": 5,
+        "form_b": 5
+      },
+      {
+        "profile_id": "LI-04",
+        "body": "Venus",
+        "features": 7,
+        "form_a": 4,
+        "form_b": 3
+      },
+      {
+        "profile_id": "LI-05",
+        "body": "Mercury",
+        "features": 6,
+        "form_a": 2,
+        "form_b": 4
+      }
+    ],
+    "minimum_features_per_profile_per_form": 2
+  },
+  "related_construct_clusters_crossing_forms": {
+    "PLEASURE_AESTHETIC_SPENDING": {
+      "form_a": [
+        "aesthetic",
+        "cheerfulness",
+        "lavish_spending",
+        "self_restraint"
+      ],
+      "form_b": [
+        "deliberation",
+        "pleasure"
+      ]
+    },
+    "ERROR_CONFLICT_AFFECT": {
+      "form_a": [
+        "timidity",
+        "trust_caution",
+        "low_consequence_correction"
+      ],
+      "form_b": [
+        "anger",
+        "confrontation",
+        "detail",
+        "faultfinding",
+        "harshness"
+      ]
+    },
+    "STATUS_ACHIEVEMENT": {
+      "form_a": [
+        "boasting",
+        "aspiration",
+        "unsolicited_recognition"
+      ],
+      "form_b": [
+        "modesty",
+        "status_ladder",
+        "competition_win"
+      ]
+    },
+    "HELP_SUPPORT": {
+      "form_a": [
+        "reciprocal_support"
+      ],
+      "form_b": [
+        "compassion",
+        "generosity",
+        "notice_needs"
+      ]
+    },
+    "INQUIRY_LEARNING_REFLECTION": {
+      "form_a": [
+        "discussion",
+        "invention",
+        "learning",
+        "reflection"
+      ],
+      "form_b": [
+        "faith_practice",
+        "inquiry",
+        "experiential_revision"
+      ]
+    },
+    "COMMUNICATION_INFLUENCE": {
+      "form_a": [
+        "eloquence",
+        "persuasion_capacity"
+      ],
+      "form_b": [
+        "frankness",
+        "persuasion_use",
+        "narrative_expression",
+        "selective_disclosure"
+      ]
+    },
+    "GROUP_DIRECTION": {
+      "form_a": [
+        "leadership",
+        "unsolicited_recognition",
+        "verbal_group_guidance",
+        "resource_control"
+      ],
+      "form_b": [
+        "projection_expectations"
+      ]
+    },
+    "WORK_MASTERY_FOLLOWTHROUGH": {
+      "form_a": [
+        "practical",
+        "work",
+        "practice_perfection",
+        "mastery_as_end"
+      ],
+      "form_b": [
+        "reliability",
+        "completion_pull",
+        "meaningful_struggle"
+      ]
+    },
+    "RHYTHM_NOVELTY_RISK": {
+      "form_a": [
+        "risk",
+        "burst_rest",
+        "novelty_motive"
+      ],
+      "form_b": [
+        "regular_rhythm"
+      ]
+    },
+    "SOCIALITY_TALK_MOOD": {
+      "form_a": [
+        "sociability",
+        "mood_social_expression"
+      ],
+      "form_b": [
+        "solitude",
+        "talk"
+      ]
+    }
+  },
+  "collection_protocol": {
+    "two_separate_chats_or_interviewers": true,
+    "interviewers_do_not_see_other_form_or_transcript": true,
+    "participant_not_shown_feature_ids_model_names_or_partition_roles": true,
+    "form_order": "Counterbalance A/B order across participants; any form collected before selection is sealed and not exposed to the selector until the development receipt is frozen.",
+    "followups": "A follow-up inherits the triggering item’s form. Do not use development answers to choose held-out probes.",
+    "contamination": "If an answer substantively supplies evidence for a feature assigned to the other form, mark that held-out feature contaminated and do not score it from that response.",
+    "prior_knowledge": "After both interviews and after behavioral coding is sealed, collect separate metadata on prior astrology/Human Design familiarity and whether the participant knows their own type/chart. Do not reveal or request chart values.",
+    "skip": "Sensitive items may be skipped; skipped/no-opportunity/unknown/refusal are not negative evidence."
+  },
+  "validation_distinctions": {
+    "feature_key_heldout_candidate": "Each code feature key is assigned to one form only. This is not proof of construct independence: related-construct clusters may cross forms, and Ptolemy/Lilly/HD semantic equivalence is unadjudicated. If cognitive pretesting shows material cross-loading, move the whole related cluster to one form or exclude it from the primary held-out analysis. The development form selects one model (or preserves exact co-winners) per family; the held-out form evaluates only that frozen selection. No second search over all variants on held-out data.",
+    "item_level_replication": "Not provided by this one-item-per-feature design. A separate measurement pretest with alternative indicators or independent informants is needed; it must not be conflated with construct-heldout validation.",
+    "multi_person_validation": "Still requires a fresh independent participant cohort and a permutation test that repeats the full search over all candidate variants."
+  },
+  "requirements_before_freeze": [
+    "Independent review of all 58 candidate wordings and the source-feature definitions.",
+    "Chart-blind cognitive pretests and revision of every candidate item.",
+    "A frozen blinded coding manual with positive, negative, mixed, unknown, no-opportunity and refusal rules.",
+    "Independent adjudication of semantic equivalence for HD-archetype and Western shared feature keys.",
+    "Synthetic full-grid coverage simulation for each HD archetype and HD-specific arm under both feature masks; report per-candidate known-item counts and matched-item sensitivity.",
+    "Implement partition-masked scorers preserving model IDs, denominators, tie tolerance and abstention policy.",
+    "Keep HD contextual/structural baseline separate unless harmonized; keep Western direct-sign baseline as a nonbehavioral control.",
+    "Freeze the selector, held-out evaluator boundary, candidate grid and full-search permutation plan before recruitment."
+  ],
+  "limits": [
+    "This is a code-key coverage-balanced candidate partition, not a validated questionnaire or proof of construct independence.",
+    "The 58 prompts are new wording and have not been cognitively pretested.",
+    "Actual interview burden must be measured in pilot interviews.",
+    "Related-construct clusters may cross forms in this assignment; they require expert review and cognitive pretesting before any construct-heldout claim.",
+    "The selector does not yet accept these feature masks; no scoring is executable from this manifest alone."
+  ]
+}

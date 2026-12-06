@@ -1,0 +1,396 @@
+{
+  "schema": "life-patterns-construct-overlap-audit-v01",
+  "status": "NO_DEFENSIBLE_CONSTRUCT_HELDOUT_PARTITION_FROM_CURRENT_58_FEATURE_VOCABULARY",
+  "date_utc": "2026-12-06",
+  "independent_review": "docs/astrohd/life_patterns_candidate_items_independent_review_20261206.md",
+  "scope": "A conservative semantic leakage graph combining the v03 reviewer-defined clusters with 46 independently identified cross-form links. This graph is a qualitative risk audit, not an empirical correlation matrix.",
+  "counts": {
+    "selfreport_candidate_features": 58,
+    "named_related_construct_clusters": 11,
+    "cross_form_overlap_edges": 46,
+    "connected_components_after_edges": 1,
+    "largest_component_features": 58,
+    "features_in_largest_component": 58
+  },
+  "cross_form_overlap_edges": [
+    {
+      "feature_a": "confrontation",
+      "feature_b": "firmness",
+      "review_strength": "high",
+      "shared_question_situation": "same tense-disagreement situation"
+    },
+    {
+      "feature_a": "confrontation",
+      "feature_b": "change_mind",
+      "review_strength": "high",
+      "shared_question_situation": "same challenge/revision situation"
+    },
+    {
+      "feature_a": "risk",
+      "feature_b": "deliberation",
+      "review_strength": "high",
+      "shared_question_situation": "same consequential-decision situation"
+    },
+    {
+      "feature_a": "persuasion_capacity",
+      "feature_b": "verbal_group_guidance",
+      "review_strength": "high",
+      "shared_question_situation": "self-perceived influence and uptake"
+    },
+    {
+      "feature_a": "persuasion_capacity",
+      "feature_b": "leadership",
+      "review_strength": "high",
+      "shared_question_situation": "self-perceived influence and taking direction"
+    },
+    {
+      "feature_a": "persuasion_use",
+      "feature_b": "verbal_group_guidance",
+      "review_strength": "high",
+      "shared_question_situation": "persuasive framing and group uptake"
+    },
+    {
+      "feature_a": "eloquence",
+      "feature_b": "verbal_group_guidance",
+      "review_strength": "high",
+      "shared_question_situation": "communication effectiveness and uptake"
+    },
+    {
+      "feature_a": "eloquence",
+      "feature_b": "leadership",
+      "review_strength": "high",
+      "shared_question_situation": "communication effectiveness and informal direction"
+    },
+    {
+      "feature_a": "learning",
+      "feature_b": "mastery_as_end",
+      "review_strength": "high",
+      "shared_question_situation": "skill learning and continued mastery"
+    },
+    {
+      "feature_a": "learning",
+      "feature_b": "practice_perfection",
+      "review_strength": "high",
+      "shared_question_situation": "skill learning and repeated refinement"
+    },
+    {
+      "feature_a": "learning",
+      "feature_b": "change_mind",
+      "review_strength": "high",
+      "shared_question_situation": "new information and revision"
+    },
+    {
+      "feature_a": "experiential_revision",
+      "feature_b": "mastery_as_end",
+      "review_strength": "high",
+      "shared_question_situation": "practice adaptation and mastery"
+    },
+    {
+      "feature_a": "experiential_revision",
+      "feature_b": "practice_perfection",
+      "review_strength": "high",
+      "shared_question_situation": "practice adaptation and refinement"
+    },
+    {
+      "feature_a": "experiential_revision",
+      "feature_b": "change_mind",
+      "review_strength": "high",
+      "shared_question_situation": "revision after new evidence"
+    },
+    {
+      "feature_a": "detail",
+      "feature_b": "practice_perfection",
+      "review_strength": "high",
+      "shared_question_situation": "precision and refinement"
+    },
+    {
+      "feature_a": "detail",
+      "feature_b": "work",
+      "review_strength": "high",
+      "shared_question_situation": "careful execution and sustained effort"
+    },
+    {
+      "feature_a": "low_consequence_correction",
+      "feature_b": "practice_perfection",
+      "review_strength": "high",
+      "shared_question_situation": "correcting imperfections and precision practice"
+    },
+    {
+      "feature_a": "low_consequence_correction",
+      "feature_b": "work",
+      "review_strength": "high",
+      "shared_question_situation": "careful effort and task completion"
+    },
+    {
+      "feature_a": "notice_needs",
+      "feature_b": "projection_expectations",
+      "review_strength": "high",
+      "shared_question_situation": "others needing help and expectations of problem solving"
+    },
+    {
+      "feature_a": "notice_needs",
+      "feature_b": "unsolicited_recognition",
+      "review_strength": "high",
+      "shared_question_situation": "others seeking help based on perceived ability"
+    },
+    {
+      "feature_a": "compassion",
+      "feature_b": "projection_expectations",
+      "review_strength": "high",
+      "shared_question_situation": "helping behavior and others expecting help"
+    },
+    {
+      "feature_a": "compassion",
+      "feature_b": "unsolicited_recognition",
+      "review_strength": "high",
+      "shared_question_situation": "helping behavior and others seeking ability"
+    },
+    {
+      "feature_a": "generosity",
+      "feature_b": "lavish_spending",
+      "review_strength": "moderate",
+      "shared_question_situation": "resources spent on other people versus self"
+    },
+    {
+      "feature_a": "burst_rest",
+      "feature_b": "work",
+      "review_strength": "moderate",
+      "shared_question_situation": "activity intensity and sustained effort"
+    },
+    {
+      "feature_a": "burst_rest",
+      "feature_b": "completion_pull",
+      "review_strength": "moderate",
+      "shared_question_situation": "activity rhythm and unfinished work"
+    },
+    {
+      "feature_a": "burst_rest",
+      "feature_b": "self_restraint",
+      "review_strength": "moderate",
+      "shared_question_situation": "activity regulation and self-control"
+    },
+    {
+      "feature_a": "burst_rest",
+      "feature_b": "practical",
+      "review_strength": "moderate",
+      "shared_question_situation": "activity rhythm and carrying out tasks"
+    },
+    {
+      "feature_a": "regular_rhythm",
+      "feature_b": "work",
+      "review_strength": "moderate",
+      "shared_question_situation": "routine maintenance and work consistency"
+    },
+    {
+      "feature_a": "regular_rhythm",
+      "feature_b": "completion_pull",
+      "review_strength": "moderate",
+      "shared_question_situation": "routine and unfinished-task pull"
+    },
+    {
+      "feature_a": "regular_rhythm",
+      "feature_b": "self_restraint",
+      "review_strength": "moderate",
+      "shared_question_situation": "routine and self-regulation"
+    },
+    {
+      "feature_a": "regular_rhythm",
+      "feature_b": "practical",
+      "review_strength": "moderate",
+      "shared_question_situation": "routine and practical organization"
+    },
+    {
+      "feature_a": "anger",
+      "feature_b": "mood_social_expression",
+      "review_strength": "moderate",
+      "shared_question_situation": "affect expression"
+    },
+    {
+      "feature_a": "anger",
+      "feature_b": "cheerfulness",
+      "review_strength": "moderate",
+      "shared_question_situation": "affect expression"
+    },
+    {
+      "feature_a": "timidity",
+      "feature_b": "modesty",
+      "review_strength": "moderate",
+      "shared_question_situation": "self-presentation and inhibition"
+    },
+    {
+      "feature_a": "timidity",
+      "feature_b": "talk",
+      "review_strength": "moderate",
+      "shared_question_situation": "speaking and social inhibition"
+    },
+    {
+      "feature_a": "timidity",
+      "feature_b": "sociability",
+      "review_strength": "moderate",
+      "shared_question_situation": "social approach and inhibition"
+    },
+    {
+      "feature_a": "discussion",
+      "feature_b": "talk",
+      "review_strength": "moderate",
+      "shared_question_situation": "conversation frequency"
+    },
+    {
+      "feature_a": "narrative_expression",
+      "feature_b": "talk",
+      "review_strength": "moderate",
+      "shared_question_situation": "speaking behavior"
+    },
+    {
+      "feature_a": "eloquence",
+      "feature_b": "talk",
+      "review_strength": "moderate",
+      "shared_question_situation": "verbal communication"
+    },
+    {
+      "feature_a": "reciprocal_support",
+      "feature_b": "reliability",
+      "review_strength": "moderate",
+      "shared_question_situation": "keeping reciprocal commitments"
+    },
+    {
+      "feature_a": "novelty_motive",
+      "feature_b": "pleasure",
+      "review_strength": "moderate",
+      "shared_question_situation": "novel experiences and pleasure seeking"
+    },
+    {
+      "feature_a": "novelty_motive",
+      "feature_b": "aesthetic",
+      "review_strength": "moderate",
+      "shared_question_situation": "novel experiences and aesthetic seeking"
+    },
+    {
+      "feature_a": "faith_practice",
+      "feature_b": "solitude",
+      "review_strength": "moderate",
+      "shared_question_situation": "contemplative practice and private time"
+    },
+    {
+      "feature_a": "reflection",
+      "feature_b": "solitude",
+      "review_strength": "moderate",
+      "shared_question_situation": "reflective time and solitude"
+    },
+    {
+      "feature_a": "selective_disclosure",
+      "feature_b": "solitude",
+      "review_strength": "moderate",
+      "shared_question_situation": "privacy and private time"
+    },
+    {
+      "feature_a": "trust_caution",
+      "feature_b": "deliberation",
+      "review_strength": "moderate",
+      "shared_question_situation": "caution and considering consequences"
+    }
+  ],
+  "connected_components": [
+    {
+      "component_id": "LEAK-01",
+      "feature_ids": [
+        "aesthetic",
+        "anger",
+        "aspiration",
+        "boasting",
+        "burst_rest",
+        "change_mind",
+        "cheerfulness",
+        "compassion",
+        "competition_win",
+        "completion_pull",
+        "confrontation",
+        "deliberation",
+        "detail",
+        "discussion",
+        "eloquence",
+        "experiential_revision",
+        "faith_practice",
+        "faultfinding",
+        "firmness",
+        "frankness",
+        "generosity",
+        "harshness",
+        "inquiry",
+        "invention",
+        "lavish_spending",
+        "leadership",
+        "learning",
+        "low_consequence_correction",
+        "mastery_as_end",
+        "meaningful_struggle",
+        "modesty",
+        "mood_social_expression",
+        "narrative_expression",
+        "notice_needs",
+        "novelty_motive",
+        "persuasion_capacity",
+        "persuasion_use",
+        "pleasure",
+        "practical",
+        "practice_perfection",
+        "projection_expectations",
+        "reciprocal_support",
+        "reflection",
+        "regular_rhythm",
+        "reliability",
+        "resource_control",
+        "risk",
+        "selective_disclosure",
+        "self_restraint",
+        "sociability",
+        "solitude",
+        "status_ladder",
+        "talk",
+        "timidity",
+        "trust_caution",
+        "unsolicited_recognition",
+        "verbal_group_guidance",
+        "work"
+      ],
+      "feature_count": 58
+    }
+  ],
+  "current_split_assessment": {
+    "candidate": "tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v03.json",
+    "status": "REJECTED_FOR_CONSTRUCT_HELDOUT_AFTER_INDEPENDENT_REVIEW",
+    "29_29_code_key_balance": "Yes",
+    "whole_current_clusters_preserved": "Yes",
+    "question_situation_cross_loading_controlled": "No",
+    "content_domains_balanced_across_forms": "No; the forms segregate multiple domains.",
+    "form_b_hd_specific_relationship_features": 1,
+    "hd_model_arms_below_two_static_feature_keys": 8,
+    "hd_model_arms_with_zero_static_feature_keys": 0,
+    "static_coverage_is_full_grid": "No",
+    "decision": "Do not use this split to claim construct-heldout validation. Retain only as a historical design candidate or for code-key blinding exercises after the item bank is revised; do not deploy it to participants."
+  },
+  "key_count_reconciliation": {
+    "ptolemy_source_vocabulary_keys": 37,
+    "ptolemy_profile_used_keys_including_deception": 36,
+    "ptolemy_profile_used_keys_excluding_deception": 35,
+    "aspiration": "Present in the 37-key Ptolemy vocabulary and HD archetype map, but not used by current Ptolemy profile rows.",
+    "lilly_profile_used_keys_including_deception": 25,
+    "lilly_profile_used_keys_excluding_deception": 24,
+    "hd_archetype_feature_keys": 26,
+    "hd_specific_feature_keys": 22,
+    "total_features_in_crosswalk_including_deception": 59,
+    "candidate_selfreport_features_excluding_deception": 58
+  },
+  "limits": [
+    "Connectedness is based on expert semantic judgments and may overstate or understate empirical correlation. It is not evidence that all 58 traits are one latent factor.",
+    "The independent review found broad trait factors (e.g. conscientiousness, agreeableness, extraversion, negative affect) and response-style effects may cross any semantic partition; these need empirical assessment.",
+    "The static model-key coverage file is an upper bound across carrier catalogues, not per-chart full-grid coverage."
+  ],
+  "next_steps": [
+    "Do not freeze or recruit on the 29/29 split.",
+    "Revise feature questions to use explicit periods, opportunity denominators and behavior-first scales.",
+    "Separate self-report, informant, observed-task and diary evidence.",
+    "Cognitively pretest the revised items and estimate cross-feature correlations in a chart-blind pilot.",
+    "Use temporal/method holdout and a fresh participant cohort rather than claiming construct independence from the current feature graph."
+  ]
+}

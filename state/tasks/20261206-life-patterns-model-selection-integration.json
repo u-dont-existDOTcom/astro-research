@@ -1,7 +1,7 @@
 {
-  "schema": "astrohd_comprehensive_interview_model_selection_integration_v02",
+  "schema": "astrohd_comprehensive_interview_model_selection_integration_v03",
   "task_id": "astrohd-comprehensive-interview-model-selection-20261206",
-  "status": "V2_DESIGN_AND_COVERAGE_AUDIT_CREATED_NOT_PROSPECTIVELY_FROZEN",
+  "status": "V2_INTERVIEW_DEVELOPMENT_ONLY; V03_FEATURE_BANK_REVIEWED_NOT_READY; 29_29_SPLIT_REJECTED_FOR_CONSTRUCT_HELDOUT; TEMPORAL_METHOD_VALIDATION_PROTOCOL_PROPOSED",
   "canonical_public_repository": "u-dont-existDOTcom/astro-research",
   "parent_outcome": "Improve chart-blind behavioral evidence and test whether a model selected for one person generalizes to held-out evidence without requiring a universal model.",
   "deliverables": [
@@ -11,7 +11,39 @@
     "docs/astrohd/life_patterns_interview_prior_work_scan_20261206.md",
     "tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json",
     "tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json",
-    "tools/astrohd/tests/unit/test_life_patterns_interview_v02_contract.py"
+    "tools/astrohd/tests/unit/test_life_patterns_interview_v02_contract.py",
+    "docs/astrohd/life_patterns_feature_crosswalk_independent_review_20261206.md",
+    "tools/astrohd/reference/research/life_patterns_model_feature_question_crosswalk_v01.json",
+    "tools/astrohd/reference/research/life_patterns_model_feature_question_crosswalk_v02.json",
+    "tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v02.json",
+    "tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v02.json",
+    "tools/astrohd/scripts/build_life_patterns_model_feature_crosswalk_v01.py",
+    "tools/astrohd/scripts/build_life_patterns_model_feature_crosswalk_v02.py",
+    "tools/astrohd/scripts/build_life_patterns_two_form_candidate_v02.py",
+    "tools/astrohd/tests/unit/test_life_patterns_model_feature_crosswalk_v01.py",
+    "tools/astrohd/tests/unit/test_life_patterns_model_feature_crosswalk_v02.py",
+    "tools/astrohd/tests/unit/test_life_patterns_two_form_candidate_v02.py",
+    "docs/astrohd/life_patterns_cognitive_pretest_protocol_v01.md",
+    "docs/astrohd/life_patterns_post_interview_prior_astrology_knowledge_check_v01.md",
+    "tools/astrohd/reference/research/life_patterns_hd_western_semantic_equivalence_audit_v01.json",
+    "tools/astrohd/tests/unit/test_life_patterns_hd_western_semantic_equivalence_v01.py",
+    "tools/astrohd/scripts/build_life_patterns_source_feature_equivalence_audit_v02.py",
+    "tools/astrohd/reference/research/life_patterns_source_feature_semantic_equivalence_audit_v02.json",
+    "tools/astrohd/tests/unit/test_life_patterns_source_feature_semantic_equivalence_v02.py",
+    "docs/astrohd/life_patterns_candidate_items_independent_review_20261206.md",
+    "docs/astrohd/person_specific_model_selection_prospective_validation_protocol_v01.md",
+    "tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v03.json",
+    "tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v03.json",
+    "tools/astrohd/reference/research/life_patterns_source_feature_semantic_equivalence_audit_v03.json",
+    "tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json",
+    "tools/astrohd/reference/research/life_patterns_candidate_model_key_coverage_v02.json",
+    "tools/astrohd/scripts/build_life_patterns_two_form_candidate_v03.py",
+    "tools/astrohd/scripts/build_life_patterns_source_feature_equivalence_audit_v03.py",
+    "tools/astrohd/scripts/build_life_patterns_candidate_model_key_coverage_v02.py",
+    "tools/astrohd/tests/unit/test_life_patterns_two_form_candidate_v03.py",
+    "tools/astrohd/tests/unit/test_life_patterns_source_feature_semantic_equivalence_v03.py",
+    "tools/astrohd/tests/unit/test_life_patterns_construct_overlap_audit_v01.py",
+    "tools/astrohd/tests/unit/test_life_patterns_candidate_model_key_coverage_v02.py"
   ],
   "instrument": {
     "core_tendency_first_questions": 25,
@@ -51,23 +83,23 @@
     "no_individual_model_tags_or_scores": true,
     "participant_records_remain_private": true
   },
-  "next_action": "Freeze the complete researcher-only development/held-out construct manifest and run the overlap/leakage audit; then conduct chart-blind cognitive pretests. No prospective scoring until these gates pass.",
+  "next_action": "Revise 58 candidate items; chart-blind cognitive interviews and feasibility pilot; separate self/informant/observer/diary evidence; estimate reliability, cross-feature relationships and burden; freeze model eligibility/scoring; implement temporal/method holdout; preregister full-search shuffled-chart and non-astrological controls; simulate sample size; only then recruit a fresh cohort. Do not use the 29/29 split with participants.",
   "verification": {
-    "active_repository_check": "PASS",
-    "root_unit_tests": {
-      "command": "python3 -m unittest discover -s tests -v",
-      "result": "144 passed"
+    "active_repository_verifier": "PASS: canonical public astro-research checkout; legacy humandesign write path rejected",
+    "focused_new_tests": {
+      "command": ".venv/bin/python -m unittest tools.astrohd.tests.unit.test_life_patterns_two_form_candidate_v03 tools.astrohd.tests.unit.test_life_patterns_source_feature_semantic_equivalence_v03 tools.astrohd.tests.unit.test_life_patterns_construct_overlap_audit_v01 tools.astrohd.tests.unit.test_life_patterns_candidate_model_key_coverage_v02 -v",
+      "result": "17 passed"
     },
     "astrohd_unit_tests": {
-      "command": "python3 -m unittest discover -s tools/astrohd/tests/unit -p 'test_*.py' -v",
-      "result": "534 passed; 6 skipped because optional Swiss/grid source assets were unavailable"
+      "command": ".venv/bin/python -m unittest discover -s tools/astrohd/tests/unit -p 'test_*.py' -v",
+      "result": "574 passed; 6 skipped because optional Swiss/grid source assets were unavailable"
     },
-    "focused_v2_contract_tests": {
-      "command": "python3 -m unittest tools.astrohd.tests.unit.test_life_patterns_interview_v02_contract -v",
-      "result": "8 passed"
+    "root_unit_tests": {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "result": "144 passed"
     },
     "canonical_audit": {
-      "command": "python3 scripts/audit_codex_github.py --root . --fail-on error",
+      "command": ".venv/bin/python scripts/audit_codex_github.py --root . --fail-on error",
       "result": "0 errors; 4 existing warnings"
     },
     "existing_warnings": [
@@ -76,28 +108,18 @@
       "GitHub push protection unverified",
       "Public repository license missing"
     ],
-    "active_repository_verifier": "PASS",
-    "json_validation": "PASS: all four research/task JSON artifacts parse",
-    "participant_export_schema": "PASS: valid JSON and consent fields default to null",
-    "markdown_fences": "PASS",
-    "local_links": "PASS",
+    "reproducible_builders": "PASS: v03 source-semantic audit, v03 item/split bank, and v02 model-key coverage rebuilt from frozen public source maps",
+    "local_markdown_links": "PASS: 6 changed/entry-point Markdown files checked; 0 missing local links",
+    "privacy_secret_scan": "PASS: no private-key or common provider-token patterns in the new public research artifacts",
     "git_diff_check": "PASS",
-    "targeted_privacy_scan": "PASS: no named participant or personal birth details in new public artifacts",
-    "test_efficiency_summary": {
-      "elapsed_wall_seconds": 1235.19,
-      "observed_test_seconds": 0.68,
-      "forced_redundant_green_reruns": 0
+    "test_efficiency": {
+      "elapsed_wall_seconds": 149.88,
+      "observed_test_seconds": 23.12,
+      "test_time_share_percent": 15.42,
+      "forced_redundant_green_reruns_seconds": 0.0,
+      "redundant_green_runs_skipped": 0
     },
-    "additional_repository_smoke_tests": [
-      {
-        "command": "python3 tools/astrohd/tests/test_century_grid_query_and_interview.py -q",
-        "result": "6 passed"
-      },
-      {
-        "command": "python3 tools/astrohd/tests/test_western_utc_grid_cache_pilot.py -q",
-        "result": "2 passed; 4 skipped because optional source assets were unavailable"
-      }
-    ]
+    "environment_note": "The first AstroHD suite attempt used system Python and failed because system Python lacks NumPy. Re-running with the repository .venv completed successfully; no dependency installation or environment mutation was needed."
   },
   "construct_crosswalk": {
     "path": "tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json",
@@ -109,5 +131,66 @@
     },
     "status": "DEVELOPMENT_COVERAGE_AUDIT_NOT_SCORING_OR_VALIDATION"
   },
-  "prior_work_scan": "docs/astrohd/life_patterns_interview_prior_work_scan_20261206.md"
+  "prior_work_scan": "docs/astrohd/life_patterns_interview_prior_work_scan_20261206.md",
+  "split_design": {
+    "candidate_features": 58,
+    "excluded_from_self_report": [
+      "deception"
+    ],
+    "forms": {
+      "development": 29,
+      "heldout": 29
+    },
+    "status": "REJECTED_FOR_CONSTRUCT_HELDOUT_AFTER_INDEPENDENT_REVIEW",
+    "independent_review": {
+      "reviewer": "Claude Opus via isolated CLI",
+      "date_utc": "2026-12-06",
+      "items": 58,
+      "material_revision_or_split": 54,
+      "minor_edits": 3,
+      "self_report_not_scored": 1,
+      "cross_form_overlap_edges": 46,
+      "connected_components_after_edges": 1,
+      "features_in_largest_component": 58
+    },
+    "coverage": {
+      "HD_behavior_arms": 120,
+      "arms_with_less_than_two_static_feature_keys_in_one_form": 8,
+      "arms_with_zero_static_feature_keys_in_one_form": 0,
+      "form_b_HD_specific_relationship_features": 1,
+      "scope": "catalogue-level upper bound, not full chart grid"
+    },
+    "permitted_use": "historical researcher-only code-key candidate only; not participant-ready and not a construct-heldout validation split"
+  },
+  "independent_review": {
+    "reviewer": "Claude Opus via isolated CLI",
+    "date_utc": "2026-12-06",
+    "result": "Current 83-item bank is not split-ready; v02 crosswalk downgrades overclaimed direct mappings and records unmapped items/source-quality limits."
+  },
+  "critical_open_gates": [
+    "Adjudicate all overlapping Ptolemy III.13, Lilly CVIII and HD-archetype feature keys against exact historical source semantics; all cross-family overlaps remain unadjudicated.",
+    "Cognitive pretest all 58 feature-targeted candidate questions.",
+    "Freeze the feature coding manual and inter-rater calibration rules.",
+    "Simulate full-grid HD feature coverage under both masks.",
+    "Implement partition-masked scorers and freeze model selection before held-out evaluation.",
+    "Run independent multi-person validation with a full-search permutation control."
+  ],
+  "source_key_count_reconciliation": {
+    "ptolemy_vocabulary_keys": 37,
+    "ptolemy_profile_keys_including_deception": 36,
+    "ptolemy_profile_keys_excluding_deception": 35,
+    "lilly_profile_keys_including_deception": 25,
+    "lilly_profile_keys_excluding_deception": 24,
+    "aspiration": "in source vocabulary and HD archetype map, absent from current Ptolemy profile rows",
+    "selfreport_candidates": 58,
+    "shared_vocabulary_candidates": 36,
+    "HD_specific_candidates": 22,
+    "deception_excluded": true
+  },
+  "validation_design": {
+    "status": "PROPOSED_NOT_PREREGISTERED_NO_RECRUITMENT_AUTHORIZATION",
+    "method": "temporal_and_measurement_method_holdout",
+    "sequence": "select from frozen library on baseline behavior; freeze model and predictions; evaluate later diary/EMA and separately consented informant/observed-task evidence without reselection; compare actual chart assignment with a full-search shuffled-chart null and a non-astrological baseline; confirm on a fresh cohort",
+    "protocol": "docs/astrohd/person_specific_model_selection_prospective_validation_protocol_v01.md"
+  }
 }
