@@ -8,7 +8,9 @@
 
 **Verification:** 35 feature sections / 37 question parts / 24 Lilly mappings; Human Design excluded; relative links and targeted privacy scan passed; active repository verifier passed; root unit suite 144 passed; repository audit 0 errors / 4 existing warnings; diff check passed.
 
-**Next action:** commit and push the packet to the existing draft PR, then send Vincent a threaded follow-up email with the direct GitHub link. The first email was sent without an attachment or link; the follow-up has not yet been sent. No personal birth records, participant responses, informant identities, or individual chart scores are included.
+**Sent:** A threaded follow-up was sent to Vincent at 2026-12-06 18:10:18 UTC, message ID 1a24c8cb1e79374e. It includes the direct link to the committed astrology-only packet and explicitly says he is reviewing, not completing, an unvalidated instrument. The packet excludes Human Design and contains no personal birth records, participant responses, informant identities, or individual chart scores.
+
+**Next action:** await Vincent's comments; incorporate any source corrections or questionnaire suggestions without treating his review as psychometric validation.
 
 # Current research state
 
