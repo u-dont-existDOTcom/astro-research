@@ -1,0 +1,1983 @@
+{
+  "schema": "life-patterns-model-feature-candidate-items-v02",
+  "status": "DEVELOPMENT_CANDIDATES_NOT_COGNITIVELY_TESTED",
+  "item_count": 58,
+  "items": [
+    {
+      "question_id": "MFW-AESTHETIC",
+      "feature_id": "aesthetic",
+      "feature_definition": "Regularly pursues art, beauty or aesthetic appreciation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "In the past month, how often have you deliberately made time for art, music or beauty simply because you enjoy it?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "ART"
+      ],
+      "existing_adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-ANGER",
+      "feature_id": "anger",
+      "feature_definition": "Frequently becomes overtly angry quickly in ordinary provocation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_KEY_NO_CROSS_FAMILY_EQUIVALENCE_CLAIM",
+      "candidate_question": "In ordinary frustrating situations, how often do you become visibly angry, if at all?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-ASPIRATION",
+      "feature_id": "aspiration",
+      "feature_definition": "Regularly pursues far-reaching achievements or recognition; do not infer desire for formal office",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_KEY_NO_CROSS_FAMILY_EQUIVALENCE_CLAIM",
+      "candidate_question": "What longer-term goals, if any, have you actively worked toward in recent years?",
+      "reference_period_candidate": "past_three_years",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16"
+      ],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-BOASTING",
+      "feature_id": "boasting",
+      "feature_definition": "Regularly boasts about own achievements or status",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "In everyday conversation, how often do you mention your own achievements or status without being asked?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-BURST_REST",
+      "feature_id": "burst_rest",
+      "feature_definition": "Recurrent alternating stretches of very intensive activity and substantially reduced activity; no claim that recovery is excessive or bodily authority determines choices.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Over the past three months, how would you describe the rhythm of your activity: steady, in bursts with substantial rest, or something else?",
+      "reference_period_candidate": "past_three_months",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G15",
+        "S12",
+        "S13"
+      ],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-CHANGE_MIND",
+      "feature_id": "change_mind",
+      "feature_definition": "Frequently changes a settled view or purpose over time; distinct from revising a method",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Can you recall a view you changed in the past year after new information? What changed your mind? If none, say so.",
+      "reference_period_candidate": "past_year",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "BELIEF_CHANGE"
+      ],
+      "existing_adjacent_question_ids": [
+        "S20"
+      ],
+      "related_construct_clusters": [
+        "BELIEF_CHANGE_FIRMNESS"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-CHEERFULNESS",
+      "feature_id": "cheerfulness",
+      "feature_definition": "Typically behaves cheerfully or playfully during ordinary interactions",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "In ordinary interactions, how often do you express a cheerful or upbeat tone?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-COMPASSION",
+      "feature_id": "compassion",
+      "feature_definition": "Regularly responds to the distress of others with concrete help or consideration",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When someone close to you is distressed, what do you usually do?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "S19"
+      ],
+      "existing_adjacent_question_ids": [
+        "S18"
+      ],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-COMPETITION_WIN",
+      "feature_id": "competition_win",
+      "feature_definition": "Winning or outperforming another person is itself a recurrent motivation, distinct from improving competence and enjoying a challenge.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When you compete with someone, what matters most to you about the outcome?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-COMPLETION_PULL",
+      "feature_id": "completion_pull",
+      "feature_definition": "Unfinished endeavors remain mentally burdensome and motivate closing the cycle even when there is no pressing deadline; distinguish completing useful work from persistence without utility.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When a project is unfinished but has no deadline, what usually happens to it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-M03",
+        "TF1-G22",
+        "S15"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-CONFRONTATION",
+      "feature_id": "confrontation",
+      "feature_definition": "Regularly initiates or sustains confrontations and quarrels in disagreements",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When a disagreement becomes tense, what do you typically do next?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-DELIBERATION",
+      "feature_id": "deliberation",
+      "feature_definition": "Typically considers consequences before consequential decisions rather than acting precipitately",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Think of a recent decision with meaningful consequences. What did you consider before choosing?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S03",
+        "TF1-G01"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-DETAIL",
+      "feature_id": "detail",
+      "feature_definition": "Regularly checks precise details or works painstakingly when undertaking an important task",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you complete a task with important small details, how do you check whether the details are correct?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-DISCUSSION",
+      "feature_id": "discussion",
+      "feature_definition": "Regularly engages in reasoned intellectual discussion",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "How often do you choose to discuss ideas with other people when no practical decision depends on it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "EP-EVIDENCE-REASON"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-ELOQUENCE",
+      "feature_id": "eloquence",
+      "feature_definition": "Can communicate ideas in a fluent, effective manner; not a claim about sales or lying",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you explain an unfamiliar idea, what tends to happen? Do listeners usually understand, ask for clarification, or something else?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-EXPERIENTIAL_REVISION",
+      "feature_id": "experiential_revision",
+      "feature_definition": "Regularly learns what works through attempting, observing failure or feedback, and adapting in practice; distinct from liking novelty, being accident-prone, or general research.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Think of the last time a method did not work as expected. What did you change, if anything, on the next attempt?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "TF1-G01",
+        "S01"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-FAITH_PRACTICE",
+      "feature_id": "faith_practice",
+      "feature_definition": "Regularly engages in religious or contemplative practices; no supernatural accuracy claim",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "What religious, spiritual or contemplative practices, if any, are part of your ordinary life?",
+      "reference_period_candidate": "typical_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "BELIEF"
+      ],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-FAULTFINDING",
+      "feature_id": "faultfinding",
+      "feature_definition": "Regularly criticizes faults in others or their conduct",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you notice a minor flaw in someone else’s work that does not affect the outcome, what do you usually do?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-FIRMNESS",
+      "feature_id": "firmness",
+      "feature_definition": "Typically maintains a settled purpose or position despite ordinary opposition",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When someone challenges a view that matters to you, what do you usually do next?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "BELIEF_CHANGE",
+        "S20"
+      ],
+      "related_construct_clusters": [
+        "BELIEF_CHANGE_FIRMNESS"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-FRANKNESS",
+      "feature_id": "frankness",
+      "feature_definition": "Typically communicates intentions or opinions openly and directly",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you disagree with someone or have a preference, how directly do you usually express it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-F0",
+        "S08",
+        "PRIVACY"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-GENEROSITY",
+      "feature_id": "generosity",
+      "feature_definition": "Regularly gives resources, money or time to others beyond an immediate obligation",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When someone asks for help, what usually determines how much time or resources you offer?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "RECIPROCITY",
+        "TF1-G19",
+        "S17"
+      ],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-HARSHNESS",
+      "feature_id": "harshness",
+      "feature_definition": "Typically treats others sternly or harshly in ordinary conflict",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When someone makes a mistake that affects your work, how do you usually respond to them?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-INQUIRY",
+      "feature_id": "inquiry",
+      "feature_definition": "Regularly seeks explanations or investigates unfamiliar questions beyond immediate necessity",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When a question interests you but has no immediate practical importance, what do you usually do to explore it, if anything?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G01",
+        "TF1-G04",
+        "EP-EVIDENCE-REASON"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-INVENTION",
+      "feature_id": "invention",
+      "feature_definition": "Regularly devises new methods, mechanisms or solutions rather than only following instructions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Can you recall a recent time you devised a new method for doing something rather than using an existing one? What prompted it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "ART"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-LAVISH_SPENDING",
+      "feature_id": "lavish_spending",
+      "feature_definition": "Regularly spends resources lavishly or beyond planned practical limits",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you have discretionary resources, what kinds of purchases or experiences are you most willing to spend more on?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-LEADERSHIP",
+      "feature_id": "leadership",
+      "feature_definition": "Typically takes command or directing authority when a group needs direction",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Think of a recent group situation where no one had been assigned to guide the work. What role, if any, did you take?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "EP-LEADERSHIP-HISTORY",
+        "S09",
+        "S10",
+        "TF1-G06"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-LEARNING",
+      "feature_id": "learning",
+      "feature_definition": "Regularly pursues acquisition of knowledge or sustained study",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Over the past six months, what subjects or skills, if any, have you deliberately pursued beyond immediate requirements?",
+      "reference_period_candidate": "past_six_months",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "LEARNING_HISTORY"
+      ],
+      "existing_adjacent_question_ids": [
+        "S01",
+        "TF1-G01"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-LOW_CONSEQUENCE_CORRECTION",
+      "feature_id": "low_consequence_correction",
+      "feature_definition": "Recurrently feels driven to correct imperfections even with little concrete consequence; distinct from correcting consequential errors.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When you notice a minor factual error that has no practical consequence, what do you usually do?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-G17"
+      ],
+      "existing_adjacent_question_ids": [
+        "S16"
+      ],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-MASTERY_AS_END",
+      "feature_id": "mastery_as_end",
+      "feature_definition": "Pursuit of refined skill or mastery is a recurring goal in itself, beyond the immediate functional project or problem.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Once a practical goal is met, do you tend to keep refining the skill? If so, what draws you to continue?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16",
+        "S01",
+        "S15"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-MEANINGFUL_STRUGGLE",
+      "feature_id": "meaningful_struggle",
+      "feature_definition": "Recurrently accepts substantial difficulty to pursue a personally meaningful aim and distinguishes worthwhile struggles from pointless ones.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Think of a difficult pursuit you continued despite slow progress. What made you continue?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G16",
+        "S15",
+        "S12"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-MODESTY",
+      "feature_id": "modesty",
+      "feature_definition": "Typically avoids elevating own status or displaying superiority",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_KEY_NO_CROSS_FAMILY_EQUIVALENCE_CLAIM",
+      "candidate_question": "When describing a success, what do you tend to say about your own contribution?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-MOOD_SOCIAL_EXPRESSION",
+      "feature_id": "mood_social_expression",
+      "feature_definition": "Within similar interpersonal settings, willingness to talk or engage socially varies substantially with mood; not chronic anger, emotional diagnosis, or decision authority.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "In otherwise similar social settings, how does your willingness to talk or engage change when your mood changes?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-NARRATIVE_EXPRESSION",
+      "feature_id": "narrative_expression",
+      "feature_definition": "Habitually communicates lessons through developed personal-experience stories or narrative rather than only conceptual explanation.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When explaining an important idea, how often do you use a personal story or experience to make the point?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G02",
+        "S08"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-NOTICE_NEEDS",
+      "feature_id": "notice_needs",
+      "feature_definition": "Recurrently notices other people's practical or emotional needs before requests, distinguished from always acting on them or accurately diagnosing hidden motives.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "How often do you notice that someone may need practical or emotional support before they ask?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-NOVELTY_MOTIVE",
+      "feature_id": "novelty_motive",
+      "feature_definition": "Frequently seeks unfamiliar experiences for their novelty itself, distinct from traveling or experimenting for a concrete purpose.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When two options are similarly useful and practical, what tends to influence your choice of the unfamiliar versus the familiar one?",
+      "reference_period_candidate": "past_six_months",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-PERSUASION_CAPACITY",
+      "feature_id": "persuasion_capacity",
+      "feature_definition": "Reported ability to change another person's understanding or action when deliberately adapting persuasive framing; not eloquence, persuasion frequency, or an independently verified success rate.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Think of a recent time you deliberately tried to change someone’s view. What happened afterward, and what makes you think your explanation influenced them?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-G05"
+      ],
+      "existing_adjacent_question_ids": [
+        "S07"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-PERSUASION_USE",
+      "feature_id": "persuasion_use",
+      "feature_definition": "Regularly chooses persuasive framing to obtain uptake rather than simply informing or explaining, across comparable situations.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When you want someone to agree with a point, how do you usually present it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S05",
+        "S06",
+        "TF1-G05"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-PLEASURE",
+      "feature_id": "pleasure",
+      "feature_definition": "Regularly prioritizes enjoyable or sensory experiences",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "What kinds of enjoyable sensory experiences do you tend to seek out, if any?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "SENSORY_ENJOYMENT"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-PRACTICAL",
+      "feature_id": "practical",
+      "feature_definition": "Regularly organizes practical affairs and translates plans into implemented actions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Think of a recent ordinary task that involved several steps. How did you decide what to do first and what to do next?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G04",
+        "S02",
+        "S03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-PRACTICE_PERFECTION",
+      "feature_id": "practice_perfection",
+      "feature_definition": "Regularly repeats a defined skill or pattern to improve its precision or execution after attaining basic competence, distinguished from knowledge acquisition.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "After you can perform a skill adequately, what do you usually do to improve it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-D0",
+        "S01"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-PROJECTION_EXPECTATIONS",
+      "feature_id": "projection_expectations",
+      "feature_definition": "Repeatedly encounters others assigning broad practical problem-solving expectations beyond an explicitly accepted role; measure others' stated expectations and consequences, not the respondent's self-image.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "In the past year, what kinds of help, if any, have people asked you for without you offering first?",
+      "reference_period_candidate": "past_year",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-RECIPROCAL_SUPPORT",
+      "feature_id": "reciprocal_support",
+      "feature_definition": "In ongoing cooperative relationships weighs reciprocal support and fairness of agreed contributions; not general generosity or a requirement for all help to be repaid.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "In an ongoing relationship, how do you and the other person usually decide what support or contribution is fair?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S17",
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "RECIPROCITY"
+      ],
+      "related_construct_clusters": [
+        "HELP_SUPPORT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-REFLECTION",
+      "feature_id": "reflection",
+      "feature_definition": "Regularly engages in sustained reflection on important or abstract questions rather than accepting an immediate answer",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "What kinds of important or abstract questions, if any, do you deliberately set aside time to think about?",
+      "reference_period_candidate": "typical_week",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "related_construct_clusters": [
+        "INQUIRY_LEARNING_REFLECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-REGULAR_RHYTHM",
+      "feature_id": "regular_rhythm",
+      "feature_definition": "Maintains recurring self-chosen daily or weekly rhythms across ordinary circumstances, not merely ability to schedule.",
+      "source_domains": [
+        "work"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "What recurring routines, if any, do you maintain in a typical week?",
+      "reference_period_candidate": "typical_week",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-RELIABILITY",
+      "feature_id": "reliability",
+      "feature_definition": "Typically keeps agreements and promises even when inconvenient",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Think of the most recent time a commitment became inconvenient. What did you do?",
+      "reference_period_candidate": "past_six_months",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-M03",
+        "EP-PROJECT-FOLLOWTHROUGH"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-RESOURCE_CONTROL",
+      "feature_id": "resource_control",
+      "feature_definition": "Recurrently seeks control over allocation of material resources in a domain, rather than merely using resources effectively.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When a group has shared resources, how involved do you prefer to be in deciding how they are allocated?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G20",
+        "TF1-M11",
+        "S17"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-RISK",
+      "feature_id": "risk",
+      "feature_definition": "Regularly chooses ventures with meaningful uncertainty or potential loss",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Think of a recent decision where one option involved a meaningful chance of loss or failure. How did you choose?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "RHYTHM_NOVELTY_RISK"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-SELECTIVE_DISCLOSURE",
+      "feature_id": "selective_disclosure",
+      "feature_definition": "Recurrently withholds or selects disclosure of past personal experiences according to audience and relationship, distinguished from seeking solitude.",
+      "source_domains": [
+        "relationship"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "When deciding whether to share a personal experience, what influences what you tell different people?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "PRIVACY",
+        "TF1-F0"
+      ],
+      "related_construct_clusters": [
+        "COMMUNICATION_INFLUENCE"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-SELF_RESTRAINT",
+      "feature_id": "self_restraint",
+      "feature_definition": "Typically restrains strong immediate desires or impulses when they conflict with commitments",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "SINGLE_FAMILY_KEY_NO_CROSS_FAMILY_EQUIVALENCE_CLAIM",
+      "candidate_question": "When an immediate desire conflicts with a commitment you have made, what do you usually do?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "TF1-G19",
+        "TF1-M03"
+      ],
+      "related_construct_clusters": [
+        "PLEASURE_AESTHETIC_SPENDING"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-SOCIABILITY",
+      "feature_id": "sociability",
+      "feature_definition": "Regularly seeks or readily engages in friendly company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you have free time and no plans, how often do you actively look for company?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-A0"
+      ],
+      "existing_adjacent_question_ids": [
+        "TF1-G18"
+      ],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-SOLITUDE",
+      "feature_id": "solitude",
+      "feature_definition": "Regularly prefers time alone over company",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you have free time and no plans, how often do you choose to spend it on your own?",
+      "reference_period_candidate": "past_month",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "DIRECT_BUT_LIMITED",
+      "existing_direct_question_ids": [
+        "TF1-A0"
+      ],
+      "existing_adjacent_question_ids": [
+        "EP-CHOSEN-REFLECTION"
+      ],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-STATUS_LADDER",
+      "feature_id": "status_ladder",
+      "feature_definition": "Recurring desire for advancement in a material or organizational hierarchy, distinct from resources for autonomy and ambitious goals for others.",
+      "source_domains": [
+        "motivation"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Have you actively pursued advancement in rank or formal responsibility in the past few years? What happened? None is valid.",
+      "reference_period_candidate": "past_three_years",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-TALK",
+      "feature_id": "talk",
+      "feature_definition": "Typically speaks at length in ordinary interactions",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "In an ordinary conversation, what is your usual balance between speaking and listening?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "B",
+      "partition_role": "HELD_OUT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "SOCIALITY_TALK_MOOD"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-TIMIDITY",
+      "feature_id": "timidity",
+      "feature_definition": "Frequently hesitates to act in ordinary situations primarily because of fear or lack of confidence",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When you want to speak or act but hesitate, what usually holds you back?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-TRUST_CAUTION",
+      "feature_id": "trust_caution",
+      "feature_definition": "Typically suspects possible misconduct or deception before clear proof in ordinary relationships",
+      "source_domains": [
+        "sensory_affective"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "Before relying on someone you do not know well, what do you usually want to know or see?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "SENSITIVE_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "ERROR_CONFLICT_AFFECT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-UNSOLICITED_RECOGNITION",
+      "feature_id": "unsolicited_recognition",
+      "feature_definition": "Others recurrently recognize a particular aptitude and seek its use without the person first soliciting that opportunity; not whether the person waits to initiate.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "Have people ever identified an ability of yours and asked you to use it before you offered? What happened? None is a valid answer.",
+      "reference_period_candidate": "past_three_years",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "NOT_COVERED",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION",
+        "STATUS_ACHIEVEMENT"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MHD-VERBAL_GROUP_GUIDANCE",
+      "feature_id": "verbal_group_guidance",
+      "feature_definition": "Recurrently influences a group's course through proposals that members accept, distinguished from formal command and mere debating ability.",
+      "source_domains": [
+        "communication"
+      ],
+      "model_families": [
+        "hd_specific"
+      ],
+      "feature_definition_source_family": "HD-specific source map",
+      "source_semantic_equivalence_status": "HD_SPECIFIC_SOURCE_FEATURE",
+      "candidate_question": "In a group where you have no formal authority, what tends to happen when you suggest a course of action?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_PERCEPTION_ONLY_OR_RECALLED_OTHERS_REPORT",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S09",
+        "S10",
+        "TF1-G06",
+        "TF1-G23"
+      ],
+      "related_construct_clusters": [
+        "GROUP_DIRECTION"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    },
+    {
+      "question_id": "MFW-WORK",
+      "feature_id": "work",
+      "feature_definition": "Regularly sustains effort on meaningful tasks rather than avoiding labor",
+      "source_domains": [
+        "rational"
+      ],
+      "model_families": [
+        "western_fixed",
+        "western_conditioned",
+        "western_lilly",
+        "hd_archetype"
+      ],
+      "feature_definition_source_family": "Ptolemy III.13 vocabulary key (source equivalence not yet adjudicated)",
+      "source_semantic_equivalence_status": "UNADJUDICATED",
+      "candidate_question": "When a task matters to you but progress is slow, what usually determines whether you continue working on it?",
+      "reference_period_candidate": "recent_relevant_opportunity_or_participant_defined_period",
+      "calibration": "Ask only the one clarification needed: reference period, opportunity denominator, frequency, intensity, context or counterexample. Do not force exact counts.",
+      "form": "A",
+      "partition_role": "DEVELOPMENT",
+      "sensitivity": "ORDINARY_OPTIONAL",
+      "self_report_quality": "SELF_REPORT_BEHAVIORAL_CANDIDATE",
+      "current_v2_coverage_status": "PARTIAL_OR_ADJACENT",
+      "existing_direct_question_ids": [],
+      "existing_adjacent_question_ids": [
+        "S15",
+        "S12",
+        "S13",
+        "TF1-G16"
+      ],
+      "related_construct_clusters": [
+        "WORK_MASTERY_FOLLOWTHROUGH"
+      ],
+      "candidate_status": "NEW_WORDING_NOT_COGNITIVELY_TESTED",
+      "coding_status": "NO_FROZEN_POSITIVE_NEGATIVE_MIXED_UNKNOWN_RULE",
+      "participant_sees_feature_id_or_partition": false,
+      "participant_may_skip": true
+    }
+  ],
+  "excluded_features": [
+    {
+      "feature_id": "deception",
+      "reason": "Intentional misrepresentation for advantage is not admissible from self-report alone; remains unknown unless a separate ethical independent-evidence design is approved."
+    }
+  ]
+}

@@ -41,7 +41,7 @@ The participant-facing file is:
 - [Life Patterns — Comprehensive Chart-Blind Chat Interview v2](life_patterns_comprehensive_participant_chat_v2.md)
 - [Machine-readable comprehensive question bank v2](../../tools/astrohd/reference/research/life_patterns_comprehensive_question_bank_v02.json)
 
-A broader coverage audit is recorded in [the 53-domain cross-system model-readiness crosswalk](../../tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json), alongside the earlier [22-construct HD-specific crosswalk](../../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json). It connects the 25 core, 20 supplemental, 23 optional, eight Experience & Meaning and seven conditional microprobe items to the existing 53-domain audit. Direct, partial, adjacent, absent and outside-scope distinctions remain separate. This is a measurement-coverage diagnostic, not a scoring map or validation result.
+A broader coverage audit is recorded in [the 53-domain cross-system model-readiness crosswalk](../../tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json), alongside the earlier [22-construct HD-specific crosswalk](../../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json). The model-feature-specific audit is now in [the adjudicated 59-feature question crosswalk](../../tools/astrohd/reference/research/life_patterns_model_feature_question_crosswalk_v02.json), with its [independent review and decisions](life_patterns_feature_crosswalk_independent_review_20261206.md). A separate [58-item candidate bank](../../tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v02.json) and [29/29 two-form split candidate](../../tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v02.json) are researcher-only and not participant-ready. Direct, partial, adjacent, absent and outside-scope distinctions remain separate. These are measurement-coverage diagnostics and unvalidated item candidates, not scoring or validation results.
 
 It contains:
 1. **25 tendency-first core questions** — one at a time, no quota.
@@ -81,6 +81,30 @@ A module's existence does not establish that it is suitable for the current mode
 
 ## Person-specific model selection: development versus held-out test
 
+### Feature-specific split rejected; temporal/method holdout proposed
+
+The existing 83-item chat bank is not a construct-disjoint scoring instrument. An independent review of the 59-key feature mapping downgraded several first-pass direct mappings, identified compound items and source-quality problems, and confirmed that the existing interview is not split-ready.
+
+A separate researcher-only v03 bank contains 58 feature-targeted question candidates (deception excluded from self-report). Its exact 29/29 partition preserves ten first-pass related-construct components and has at least two keys from each Western source profile in each form. That mathematical property does **not** establish construct independence. A second isolated review found that 54 of the 58 items need material revision or splitting, three need minor edits, and eloquence should not be scored from self-report alone. It also identified 46 plausible cross-form overlap links; when combined with the first-pass cluster edges, all 58 candidate features form one connected semantic-leakage component. This graph is a conservative qualitative warning, not evidence that all 58 behaviors are one latent trait.
+
+The second review also found that the forms segregate content domains, Form B has only one HD-specific relationship item, and several items measure self-image rather than behavior. The 29/29 split is therefore **rejected for construct-heldout validation** and must not be used with participants. Retain it only as a historical researcher-only code-key partition candidate. The [v03 item bank](../../tools/astrohd/reference/research/life_patterns_model_feature_candidate_items_v03.json), [split record](../../tools/astrohd/reference/research/life_patterns_two_form_split_candidate_v03.json), [independent item review](life_patterns_candidate_items_independent_review_20261206.md), [semantic-equivalence audit](../../tools/astrohd/reference/research/life_patterns_source_feature_semantic_equivalence_audit_v03.json), [construct-overlap audit](../../tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json) and [catalogue-level model-key coverage](../../tools/astrohd/reference/research/life_patterns_candidate_model_key_coverage_v02.json) preserve the findings.
+
+The source-key counts are reconciled: the Ptolemy-derived vocabulary has 37 keys; current Ptolemy profile rows use 36 including deception (35 excluding it); Lilly profile rows use 25 including deception (24 excluding it). Aspiration is in the Ptolemy-derived vocabulary and HD archetype map but is not used by a current Ptolemy profile. The 58 self-report candidates are 36 shared-vocabulary keys plus 22 HD-specific keys; deception is excluded.
+
+The catalogue-level coverage audit checks 120 HD behavioral score variants (40 archetype and 80 HD-specific/combined). Eight have fewer than two static feature keys on one form; none has zero, but Form B has only one HD-specific relationship feature. This is an upper bound from all catalogue carrier rows, not a full 3,506,400-row chart-grid calculation. Western profile coverage also has only two keys at its thinnest. Do not use the provisional two-key floor as a psychometric reliability threshold.
+
+**Replacement design:** do not force a construct-heldout split across broad personality-like behaviors. Use temporal and measurement-method holdout instead. Select the model using a frozen baseline assessment, freeze the selected model and feature-level predictions, then test those predictions against later prospective diary/EMA behavior and separately consented informant or observed-task evidence. Keep interviewers and coders blind to birth data and selected model. Evaluate the actual chart assignment against a shuffled-chart null that repeats the complete search over all eligible variants, plus a non-astrological baseline. Validate the population claim on a fresh cohort. The detailed [prospective validation protocol](person_specific_model_selection_prospective_validation_protocol_v01.md) is a design proposal only; it is not preregistered and does not authorize recruitment.
+
+### Distinct validation questions
+
+- **Code-key holdout:** can protect coders and analysts from model labels; it does not establish construct independence.
+- **Construct-heldout validation:** requires a defensible evidence basis that the held-out constructs are not merely alternate wordings or cross-loaded aspects of the development constructs. The present 58-feature graph does not support this claim.
+- **Item-level replication:** uses alternative indicators of the same construct and tests wording/measurement reproducibility; the present one-item-per-feature bank does not provide this.
+- **Temporal/method holdout:** tests a frozen baseline-selected model against later observations and independent evidence sources. This is the preferred next design, while acknowledging that the underlying behavior domains remain related.
+- **Fresh-participant validation:** tests generalization to people not used for item development, model selection or protocol tuning. This is necessary for a population-level claim that people have person-specific best models.
+
+A top-ranked model always exists in a finite library unless every candidate ties. The meaningful hypotheses are whether the winner is unique and stable, has adequate absolute fit, is person-specific beyond shuffled-chart assignment, and predicts new behavior beyond non-astrological baselines. A #1 rank alone is not evidence of any of those properties.
+
 ### Required sequence
 
 1. **Freeze the candidate model library.** Use the existing declared library and calculation assumptions. Record exact model identities, scoring definitions, birth-grid denominator, tie tolerance, abstention policy and software/source versions. No candidate may be added because a known person's result is disappointing.
@@ -102,6 +126,8 @@ A module's existence does not establish that it is suitable for the current mode
 - A held-out construct already substantively answered in the development interview is marked as overlapping/contaminated for that construct. This applies across TF1, the 20 supplemental prompts, optional topics, Experience & Meaning and microprobes; the same construct cannot become independent merely because it appears under a different question ID. Do not count the same statement twice or silently treat it as independent evidence.
 - Follow-ups inherit the partition of the question that triggered them. Do not use a development answer to decide which held-out construct to probe.
 - Prefer a separate held-out interview context or interviewer that has no access to the development transcript. The participant may remember their earlier answers; record this as a limitation rather than claiming perfect independence.
+- The former two-form candidate is rejected for construct-heldout use and is not to be used with participants. Any revised instrument must be cognitively pretested and its response-coding manual frozen before use. The preferred next design is a temporally later, method-separated assessment; the selected model and predictions must be frozen before prospective data collection.
+- After baseline behavioral coding is sealed, collect prior astrology/Human Design familiarity as separate metadata. Do not ask for birth/chart values or expose model mappings.
 
 ### Model-library selection and multiplicity
 
@@ -162,6 +188,7 @@ Key methodological implications:
 
 - The 25-question tendency-first core is the starting point, not a sufficient claim of exact birth-time recovery.
 - The 20 supplemental prompts in the participant file are newly authored development candidates; they have not been validated or assigned to a held-out block.
+- The 58-item v03 model-feature bank and its 29/29 split were reviewed and rejected for construct-heldout validation; 54 items need material revision or splitting. They are researcher-only artifacts, not participant-ready, and have no frozen coding rubric. The preferred next validation design is temporal/method holdout, not the current construct split.
 - The life-event chronology is separate and optional.
 - Shared Life Topics v3, Experience & Meaning v2 and CF003 retain their existing separate status.
 - The previously prepared case-directed follow-up is not a universal instrument and is not a clean held-out block, because it was designed after reviewing that case's evidence.
@@ -170,14 +197,14 @@ Key methodological implications:
 
 ## Next research actions
 
-1. Complete the item-to-construct crosswalk and content-validity review; the 53-domain audit still contains outside-scope and unmeasured domains.
-2. Add or repair only questions that fill material measurement gaps without increasing burden unnecessarily.
-3. Run chart-blind cognitive pretests with independent participants; freeze comprehension findings before revising wording.
-4. Build a common-domain, source-qualified model registry and adapters before claiming a cross-system selector. Keep unsupported systems unscorable, not zero.
-5. Create a researcher-only matched development/held-out construct manifest; do not expose the split to participants or interviewers.
-6. Audit split coverage, construct overlap, source independence, model-family comparability and burden.
-7. Run synthetic tests for tie-aware selection, both uniqueness axes, large tie plateaus, missing coverage, overlap leakage, source-quality strata and full-search permutation.
-8. Only then freeze the prospective instrument and begin a new independent cohort.
+1. Revise the 58 candidate prompts using the independent item review: state the reference period in the question, record opportunity denominators, use behavior-first closed scales before narrative probes, split compound constructs, and remove leading assumptions.
+2. Separate self-report, participant-recalled comments, independent informant reports, observed tasks and diary/EMA records. Do not treat recalled comments as independent corroboration.
+3. Run chart-blind cognitive interviews across the intended language/cultural versions; then run a chart-blind feasibility pilot to estimate burden, missingness, floor/ceiling effects, test–retest behavior, inter-rater agreement and cross-feature correlations.
+4. Keep cross-family source semantics unadjudicated until the exact Ptolemy/Lilly source clauses and modern HD operational mappings have been compared. Shared keys are not proof of shared historical constructs.
+5. Freeze the model registry, eligibility, scoring, tie/abstention rules and absolute-fit threshold. Keep the HD contextual/structural baseline and Western direct-sign control separate from behavioral feature models.
+6. Implement the temporal/method holdout protocol: select on baseline evidence, freeze the selected model and predictions, then evaluate only on later diary/EMA and independent evidence. Do not refit or reselect on prospective data.
+7. Preregister the complete-search shuffled-chart null, a non-astrological baseline and the primary prospective metrics. Every permutation must repeat the full model search.
+8. Estimate confirmatory sample size by simulation from chart-blind pilot estimates; only then recruit a fresh independent cohort. No recruitment is authorized by this design proposal.
 
 ## Privacy
 
