@@ -1,5 +1,20 @@
 # Current research state
 
+## ACTIVE TASK — 6 December 2026
+
+- **Task ID:** astro-research-timing-controls-20261206
+- **Branch:** research/timing-controls-20261206
+- **Lock:** state/tasks/ACTIVE-TASK.json
+- **Preflight:** python3 scripts/verify_timing_controls_task.py --preflight
+- **Task acceptance:** python3 scripts/verify_timing_controls_task.py --acceptance
+- **Status:** PR #53 is open for the generic public tools/docs; local acceptance passed and the hosted compliance check is pending. The exact 90-method registry audit, interval-aware 300-chart decoy runner, 90-column alert-burden runner, synthetic tests and private owner-confirmed quiet-period run are complete. All per-person results remain in astro-private. No new timing candidates have been admitted or ranked.
+- **Privacy:** personal input, dates, ranges, narratives and result files stay in astro-private. Public code/tests use invented data only.
+- **Suspended competing sources:** PR #52 on its separate branch; historical next-actions in this file; archived humandesign; other worktrees and unrelated roadmaps. Preserve all of them unchanged.
+- **Research boundary:** alert burden and quiet-period alert metrics were computed privately on an initial owner-recalled stable-period sample, with boundary/subset sensitivity runs. These are a non-exhaustive sample, not a lifetime false-positive estimate. Unreported dates remain unknown. Additional stable periods may be added privately. The separate non-astrological DOB/time algorithm idea remains deferred.
+- **Completion rule:** task acceptance requires the artifacts, privacy scan, link checks, active-repository verification, full test suite and GitHub audit. Completion additionally requires the hosted check, review/approval gates if any, protected merge and exact-head readback.
+
+---
+
 ## 5 December 2026 — person-specific top-model hypothesis
 
 **Root outcome OPEN.** Owner proposed that different people may have different interpretations that place their own reported birth chart first. This is not the same as one universal model or universal superiority across all variants. Audited only existing full-grid rank receipts: 121 HD and 1,153 Western candidates, broad and narrow evidence codings. A unique #1 requires zero strictly higher rows and exactly one tied row (the reference itself). The owner-specific result, exact counts, model tags and tie-set sizes remain private. The previously selected HD/Western pair was selected by a separate tie-aware discrimination criterion. No scores recalculated, model library expanded, or transfer profile used for this audit. All individual results remain private. [Method and test design](../docs/astrohd/person_specific_top_model_selection_20261205.md), [task](tasks/20261205-person-specific-top-model-selection.json).

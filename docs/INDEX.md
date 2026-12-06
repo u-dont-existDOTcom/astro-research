@@ -117,3 +117,4 @@ The operating guide is the entry point for Mastro procedures. It records
 corrections made during the training demonstration as well as the initial
 settings, so an earlier demonstration value does not silently override a later
 research-specific correction.
+\n- **6 Dec interval-aware timing controls:** [Coverage audit of the 90-method registry](timing-tests/coverage-audit-20261206.md) and [interval-aware decoy-chart and alert controls](timing-tests/range-controls.md). Generic methods/tests only; personal event data and results remain private.\n
