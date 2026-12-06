@@ -1,6 +1,6 @@
 # Research documentation
 
-- **6 Dec comprehensive chart-blind interview and person-specific model-selection integration:** [Participant chat interview](astrohd/life_patterns_comprehensive_participant_chat_v1.md) and [researcher-only design](astrohd/person_specific_model_selection_interview_integration_20261206.md). Development-only; the matched held-out split is not yet frozen.
+- **6 Dec comprehensive chart-blind interview and person-specific model-selection integration:** [Participant chat interview](astrohd/life_patterns_comprehensive_participant_chat_v1.md) and [researcher-only design](astrohd/person_specific_model_selection_interview_integration_20261206.md). Development-only; the matched held-out split is not yet frozen. [Preliminary 22-construct crosswalk](../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json).
 
 - **5 Dec person-specific top-model hypothesis:** [Unique #1 versus co-top models, tie-set sizes, and a held-out multi-person test](astrohd/person_specific_top_model_selection_20261205.md). Existing rank receipts audited; no unique owner top model; personal counts private.
 
