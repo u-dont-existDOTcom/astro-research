@@ -1,5 +1,7 @@
 # AstroHD public research recovery — 21 November 2026
 
+**6 December Life Patterns validation-design correction:** [Independent review of all 58 feature questions](life_patterns_candidate_items_independent_review_20261206.md), [construct-overlap graph](../../tools/astrohd/reference/research/life_patterns_construct_overlap_audit_v01.json), [catalogue-level model coverage](../../tools/astrohd/reference/research/life_patterns_candidate_model_key_coverage_v02.json) and [prospective temporal/method holdout protocol](person_specific_model_selection_prospective_validation_protocol_v01.md). The 29/29 split is rejected for construct-heldout use; 54 items need material revision or splitting. No participant instrument or recruitment authorization.
+
 **5 December person-specific top-model hypothesis:** [A shared model library, per-person top rank, tie multiplicity and held-out test design](person_specific_top_model_selection_20261205.md). Existing full-grid ranks audited; personal results remain private.
 
 **25 November comparable behavioral evidence:** [Source correction and actual coverage audit](transfer_observation_coverage_20261125.md). Neutral private supplemental questions prepared; answers pending. No additional model selection.

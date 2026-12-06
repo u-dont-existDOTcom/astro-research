@@ -1,0 +1,889 @@
+{
+  "schema": "life-patterns-comprehensive-question-bank-v02",
+  "version": "2.0-development",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN_FOR_CONFIRMATORY_VALIDATION",
+  "source_lineage": {
+    "core_and_supplement": "New v1 chat interview, preserved without replacing prior participant responses",
+    "optional_topics": {
+      "file": "TWENTY-THREE-OPTIONAL-QUESTIONS-v2.json",
+      "status": "EXPERIMENTAL_NOT_LIVE_NOT_SCORED",
+      "source_bank_sha256": "28f184effe30fe4013b6257323ec690b0fbd8825f0226642416599d76ebc70a5"
+    },
+    "experience_module": {
+      "file": "EXPERIENCE-MEANING-PILOT-v1.json",
+      "status": "DEVELOPMENT_OPTIONAL_NOT_LIVE_NOT_SCORED",
+      "sha256": "bd693e6f6a104ce2498f19e2298769117c3c93c67008bcc0f1797ad533a1a20f"
+    },
+    "microprobes": {
+      "file": "LIFE-PATTERNS-ADAPTIVE-SURVEY-v3-CANDIDATE.json",
+      "status": "DEVELOPMENT_OPT_IN_NO_LIVE_OR_CHART_SCORING",
+      "sha256": "fec3d0d18b9463d29842e65c4759fd7ed900a019889531896f89c1b3764e0084"
+    }
+  },
+  "counts": {
+    "core": 25,
+    "supplemental_development": 20,
+    "optional_topics": 23,
+    "experience_items": 8,
+    "conditional_microprobes": 7
+  },
+  "routing_policy": {
+    "core": "Ask one at a time, skip if already adequately answered in consented source material, stop at natural saturation; no fixed quota.",
+    "supplemental": "Use only for unresolved distinctions; not validated and not held-out by default.",
+    "optional_topics": "Participant chooses; at most five new optional topics in a session; decline all allowed.",
+    "experience": "Separate explicit consent; up to eight items are a module, not compulsory; do not merge into personality score by default.",
+    "microprobes": "Only when antecedent is actually present and distinction matters; maximum two additional probes in one session.",
+    "heldout": "No question in this bank is designated held-out until a researcher-only construct split and leakage audit is frozen."
+  },
+  "questions": {
+    "core": [
+      {
+        "id": "TF1-A0",
+        "purpose": "how you balance uninterrupted time on your own with seeking company when your time is yours.",
+        "question": "When your time is your own, do you usually protect uninterrupted time, look for company, or vary depending on who and what is involved?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G19",
+        "purpose": "how you balance helping other people with protecting plans and time you had set aside.",
+        "question": "When someone wants more of your time than you had planned to give, how do you usually balance helping them with your own plans?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-F0",
+        "purpose": "how much you adapt the way you express the same preference to different people.",
+        "question": "Beyond what ordinary politeness calls for, how much do you usually change the way you express the same preference to different people?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G05",
+        "purpose": "how persuasion tends to work for you when you actually try to change someone's view or plan.",
+        "question": "When you actually try to persuade someone, how does it usually go?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-M11",
+        "purpose": "how you negotiate shared work or costs and look for an arrangement both people can accept.",
+        "question": "When sharing work or costs with someone, how do you usually work out an arrangement?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G06",
+        "purpose": "how you enter unassigned group roles—stepping in, offering a contribution, waiting, or another pattern.",
+        "question": "In group work without assigned roles, what do you usually do: step in, offer a particular contribution, wait for a clearer role, or something else?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G01",
+        "purpose": "your usual way of making sense of messy or conflicting information.",
+        "question": "When information is messy or conflicting, what is your usual first move?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G02",
+        "purpose": "how you tailor an explanation once you understand something.",
+        "question": "When explaining something you understand, how do you usually decide what to include for the listener?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-D0",
+        "purpose": "your tolerance for and interest in repetitive, fine-grained practice.",
+        "question": "When practising a skill, how do you usually feel about repeating and refining a small detail?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G10",
+        "purpose": "how much you adapt your own working style to a group's established way of doing things.",
+        "question": "When joining a group with a different way of doing things, how much of your own usual approach tends to change?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-M03",
+        "purpose": "how reliably you follow through on small voluntary commitments after initial enthusiasm fades.",
+        "question": "How do small voluntary commitments usually play out for you after the initial enthusiasm fades?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-B0",
+        "purpose": "how strongly other people's moods tend to affect your own emotional state.",
+        "question": "How do other people's moods usually affect your own?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G15",
+        "purpose": "your usual energy response to different kinds and amounts of activity.",
+        "question": "What kinds of activity tend to leave you energized or drained?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G16",
+        "purpose": "what kinds of meaning or motivation make sustained effort feel worth continuing.",
+        "question": "What usually makes sustained effort feel worth continuing for you?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G18",
+        "purpose": "what drives your need for more social contact versus time alone after being with people.",
+        "question": "After time with people, including company you enjoyed, what usually makes you want more company versus time on your own?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G17",
+        "purpose": "your usual threshold for correcting low-stakes factual errors, and whether practical consequences change that threshold.",
+        "question": "When you notice a minor factual error that has no practical consequence, how much do you usually feel pulled to correct it? Important misinformation can be different; describe that difference only if it helps explain your pattern.",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-STATUS",
+        "purpose": "how intrinsically rewarding other people's recognition is to you when practical benefits are removed.",
+        "question": "How important is recognition from other people to you, apart from its practical benefits?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-ROUTINE-CHANGE",
+        "purpose": "your preference for novelty versus familiarity when both are genuinely available.",
+        "question": "When you genuinely have a choice, do you usually seek new experiences, prefer familiar ones, or have different patterns in different areas?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G23",
+        "purpose": "what you naturally notice first in a group when nobody has assigned you a role.",
+        "question": "In a group where nobody has assigned you a role, what do you usually find yourself noticing first?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G04",
+        "purpose": "how you troubleshoot when an existing method or set of instructions fails.",
+        "question": "When a method or set of instructions fails, how do you usually approach working out what to try next?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G22",
+        "purpose": "how easily you resume focused attention after an interruption.",
+        "question": "When something interrupts an activity you are absorbed in, how do you usually return to it?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-M05",
+        "purpose": "what cues create your sense that something may be off or wrong.",
+        "question": "When you get a sense that something is off, what do you usually notice that gives you that impression?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-G20",
+        "purpose": "what you most want extra money or resources to enable in your life.",
+        "question": "What do you usually want extra money or resources to make possible in your life?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-M01",
+        "purpose": "how external urgency or pressure affects you when the real deadline has not changed.",
+        "question": "How do other people's urgency or pressure usually affect you when the actual deadline has not changed?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "TF1-PREFER-EXCHANGE",
+        "purpose": "how inclined you are to keep negotiating when another person rejects your proposed division of work or costs.",
+        "question": "When someone objects to your proposed division of work or costs, how inclined are you usually to keep negotiating?",
+        "status": "core_development_collection",
+        "source": "new_v1_participant_instrument"
+      }
+    ],
+    "supplemental_development": [
+      {
+        "id": "S01",
+        "label": "Skill practice",
+        "purpose": "what sustains skill practice after initial familiarity.",
+        "question": "When you are learning a skill, what tends to keep you practising after the basics become familiar?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S02",
+        "label": "Self-initiated activity",
+        "purpose": "what prompts you to begin something without an invitation.",
+        "question": "Think of a project or activity you began without being asked. What first led you to start it?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S03",
+        "label": "Invited responsibility",
+        "purpose": "how you respond when another person invites you into a role.",
+        "question": "Think of a time someone invited you into a project or responsibility. What influenced whether you accepted, declined or reshaped the role?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S04",
+        "label": "Ability and opportunity",
+        "purpose": "distinguish what you feel capable of doing from the opportunities you actually have.",
+        "question": "Is there something you feel capable of doing but rarely get an opportunity to do? If so, what usually limits or enables that opportunity?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S05",
+        "label": "Persuasion approach",
+        "purpose": "the method you tend to use when you deliberately try to change someone's view.",
+        "question": "When you deliberately try to change someone's mind, what do you usually do first?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S06",
+        "label": "Persuasion frequency",
+        "purpose": "how often you use persuasion, separately from how well it works.",
+        "question": "How often do you deliberately try to change someone's view, if at all?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S07",
+        "label": "Persuasion outcome",
+        "purpose": "what evidence you use to judge whether persuasion had an effect.",
+        "question": "What, if anything, lets you tell whether your explanation changed someone's view or actions?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S08",
+        "label": "Audience adaptation",
+        "purpose": "how your communication changes across listeners.",
+        "question": "When you need to explain the same point to people with different backgrounds, what usually changes in how you express it?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S09",
+        "label": "Informal group influence",
+        "purpose": "how you influence group decisions without formal authority.",
+        "question": "In a group where you are not formally in charge, how do you usually influence what the group decides, if at all?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S10",
+        "label": "Formal responsibility",
+        "purpose": "whether formal responsibility changes your approach to coordination.",
+        "question": "When you are formally responsible for a group or project, what changes in how you coordinate it, if anything?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S11",
+        "label": "Recognition",
+        "purpose": "what recognition means apart from practical benefits.",
+        "question": "When someone recognizes or praises your work, what matters to you about that recognition, if anything?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S12",
+        "label": "Heavy workload",
+        "purpose": "how your response changes when workload rises substantially.",
+        "question": "How does your energy or effectiveness usually change when your workload becomes substantially heavier than normal?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S13",
+        "label": "Recovery",
+        "purpose": "what helps you recover after demanding periods.",
+        "question": "After a demanding period, what usually helps you recover?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S14",
+        "label": "Routine and flexibility",
+        "purpose": "where you prefer consistency and where you prefer variation.",
+        "question": "Which parts of your everyday life do you prefer to keep consistent, and which do you prefer to vary?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S15",
+        "label": "Slow progress",
+        "purpose": "what determines whether you continue when progress is slow.",
+        "question": "When progress is slow on something you care about, what usually determines whether you keep going?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S16",
+        "label": "Consequential errors",
+        "purpose": "how you respond when an error could materially affect someone.",
+        "question": "When you notice an error that could materially affect someone, what do you usually do?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S17",
+        "label": "Fair contribution",
+        "purpose": "how you judge fairness in shared work or costs.",
+        "question": "When people share work or costs, how do you usually decide what would count as a fair contribution from each person?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S18",
+        "label": "Emotional resonance",
+        "purpose": "what you notice in yourself when someone close to you is distressed.",
+        "question": "When someone close to you is distressed, what do you tend to notice in yourself first?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S19",
+        "label": "Response to emotion",
+        "purpose": "what you tend to do after noticing an emotional reaction.",
+        "question": "After noticing that reaction, what do you usually do next?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      },
+      {
+        "id": "S20",
+        "label": "Stability and change",
+        "purpose": "distinguish important priorities that remain stable from those that change over time.",
+        "question": "Across major changes in your life, which important priorities or ways of approaching things have stayed stable, and which have changed?",
+        "status": "supplemental_development_candidate",
+        "source": "new_v1_participant_instrument"
+      }
+    ],
+    "optional_topics": [
+      {
+        "id": "DREAM",
+        "label": "Dreaming and what dreams mean to you",
+        "question": "In a typical recent month, how often do you remember dreams after waking up, if ever?",
+        "followup": "If you remember them, do particular subjects recur, or do dreams ever influence how you think or act while awake? You can say no or skip.",
+        "dimensions": [
+          "recall_frequency",
+          "vividness_when_remembered_optional",
+          "usual_emotional_tone_optional",
+          "meaning_assigned_optional"
+        ],
+        "time_window": "typical_last_3_months",
+        "privacy_and_source_caution": "Dream recall frequency is not a claim that dreams foretell events. Do not infer dream content from beliefs about omens.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "BELIEF",
+        "label": "Worldview and regular spiritual/religious practice",
+        "question": "What, if anything, plays a regular part in your life: religious observance, meditation or other spiritual practice, philosophical reflection, a secular worldview, or none of these?",
+        "followup": "Do these activities reflect deep personal conviction, routine, community belonging, curiosity, or something else?",
+        "dimensions": [
+          "actual_current_practice_type_optional",
+          "practice_frequency_optional",
+          "current_self_description_optional"
+        ],
+        "time_window": "current_and_past_year",
+        "privacy_and_source_caution": "Do not infer religious identity from a sensed higher power, awe or synchronicity. No identity is assumed; refusal is complete.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "BELIEF_CHANGE",
+        "label": "Important changes in your beliefs or convictions",
+        "question": "Have your most important beliefs or convictions stayed broadly stable, shifted gradually, changed suddenly, or changed several times across your life?",
+        "followup": "If something changed, what would you consider the most significant shift and roughly when?",
+        "dimensions": [
+          "change_pattern",
+          "approximate_age_period_optional",
+          "self_reported_change_domains_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "A change of mind is not necessarily a religious conversion, a revelation or evidence of being guided. Do not force a narrative.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "RENUNCIATION",
+        "label": "Deliberate renunciation, retreat or initiation",
+        "question": "Have there been any significant periods in your life when you deliberately stepped back from worldly goals, possessions, status or ordinary social roles, whether through spiritual/religious commitment, simplicity, retreat or something else?",
+        "followup": "If so, was this a formal commitment or more a personal way of living, and did it last or later change?",
+        "dimensions": [
+          "applicability",
+          "chosen_commitment_vs_external_constraint_optional",
+          "approximate_age_period_optional",
+          "duration_optional",
+          "formal_initiation_optional",
+          "later_return_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Voluntary renunciation and formal initiation are distinct from generalized spiritual experiences, introversion, depression, poverty or enforced isolation. This is not an assumed religious identity or a medical state.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "ART",
+        "label": "Making things creatively versus appreciating beauty",
+        "question": "Over the past year, how often have you actively made, written, designed, performed or invented something for its own sake? Separately, how often have art, music, beauty or aesthetics been important experiences for you?",
+        "followup": "If they differ, what do you create yourself and what do you mostly appreciate or enjoy?",
+        "dimensions": [
+          "creative_production_frequency",
+          "aesthetic_appreciation_frequency",
+          "example_domain_optional",
+          "creative_achievement_optional"
+        ],
+        "time_window": "past_year",
+        "privacy_and_source_caution": "Enjoying art and producing it are different; school/work outputs need not be excluded or automatically counted. Avoid confusing achievement with aesthetic preference.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "MYSTERY",
+        "label": "Interest in hidden, philosophical or unusual questions",
+        "question": "How often, if at all, do you actively explore unresolved philosophical questions, hidden or mysterious subjects, divination, scientific puzzles, or other ways of investigating what you do not yet understand?",
+        "followup": "When you encounter an unusual claim, what tends to convince you it is true or mistaken?",
+        "dimensions": [
+          "actual_activities_frequency",
+          "subject_area_tags_optional",
+          "evidence_evaluation_style_optional"
+        ],
+        "time_window": "past_year_and_long_term",
+        "privacy_and_source_caution": "Interest in omens, interest in science, personal intuition and beliefs about causes are different. Do not collapse into an occult-or-not binary.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "TIMELINE",
+        "label": "Actual turning points and life phases",
+        "question": "If you look across your life, what are up to three changes or turning points that most clearly divide it into a before and after? You may say none or decline.",
+        "followup": "For each event you choose, was the change mostly in external circumstances, your understanding/identity, or both?",
+        "dimensions": [
+          "event_description_optional",
+          "approximate_age_or_year_optional",
+          "external_event_vs_inner_change_optional",
+          "life_domain_optional",
+          "confidence_in_date_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Do not require trauma, death, health events or intimate details. A major inner transformation is distinct from actual marriage, job, family or residence events. Not a live forecasting instrument.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "VOCATION",
+        "label": "Actual work, calling and long-running roles",
+        "question": "What kinds of work or contribution have actually occupied the most of your life so far? Has there been one lasting vocation, several distinct phases, or no clear occupation or calling?",
+        "followup": "If an occupation or calling has changed, what changed and around what period?",
+        "dimensions": [
+          "actual_role_history_optional",
+          "felt_vocation_separate_optional",
+          "approximate_transitions_optional"
+        ],
+        "time_window": "current_and_lifetime",
+        "privacy_and_source_caution": "Actual jobs and public roles are not inferred from how mentally draining computer work feels or a volunteer hypothetical. Unemployment or unpaid care are valid contexts.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "HOME",
+        "label": "Home, family roots and belonging",
+        "question": "Where, with whom, or in what situations have you felt most at home or a sense of belonging, if anywhere? Has that changed over your life?",
+        "followup": "Do family relationships, chosen community, or places themselves play the biggest role, if any?",
+        "dimensions": [
+          "belonging_context_optional",
+          "period_changes_optional",
+          "kinship_vs_place_distinction_optional"
+        ],
+        "time_window": "lifetime_and_current",
+        "privacy_and_source_caution": "Do not presume supportive parents, siblings, a family home or a stable residence. No personal identification details required.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "KINSHIP",
+        "label": "Actual sibling and extended-family roles",
+        "question": "Without naming anyone, what role—if any—have siblings or extended relatives played in your life, and how has that changed?",
+        "followup": "Would you say these ties have been central, occasional, absent, or too variable to summarize?",
+        "dimensions": [
+          "applicability",
+          "actual_relational_role_optional",
+          "change_over_time_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Not everyone has siblings or safe family relationships; skip is not an absence of empathy or attachment.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "BONDS",
+        "label": "Actual long-term friendship and partnership patterns",
+        "question": "Looking at your actual close bonds over time, have long friendships or partnerships tended to last, change, end and begin again, or follow different patterns?",
+        "followup": "Would an answer about friendship be different from one about romantic partnership?",
+        "dimensions": [
+          "friendship_stability_optional",
+          "romantic_history_optional",
+          "approximate_phase_change_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Do not force relationship trauma, marital status, sexuality or specific partner details. Existing hypothetical romance reactions are not actual relationship histories.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "TRAVEL",
+        "label": "Living elsewhere and encounters with different cultures",
+        "question": "How much have actual travel, relocation, languages or living among different cultures shaped your life, if at all?",
+        "followup": "Has this been recurring over many years or concentrated in one period?",
+        "dimensions": [
+          "actual_vs_desired_travel_optional",
+          "duration_or_phase_optional",
+          "felt_impact_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Desire for travel and one hypothetical itinerary are not evidence of actual journeys. No precise addresses requested.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "STATUS",
+        "label": "Changes in public responsibility or recognition",
+        "question": "Have public responsibilities, influence or recognition actually been a major or changing part of your life, or mostly not?",
+        "followup": "Is that different from how much you personally care about recognition?",
+        "dimensions": [
+          "actual_roles_optional",
+          "historical_changes_optional",
+          "desire_for_recognition_separately_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "Separate actual status and responsibility from whether praise feels rewarding (which TF1 already asks).",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "RESOURCES",
+        "label": "Broad material circumstances over time",
+        "question": "Without giving amounts, have your material circumstances generally been stable, improving, worsening, cyclical, or too varied to summarize?",
+        "followup": "Do financial security and material possessions matter to you in the same way, or differently?",
+        "dimensions": [
+          "overall_life_course_pattern_optional",
+          "approximate_phase_optional",
+          "objective_vs_subjective_security_optional"
+        ],
+        "time_window": "lifetime",
+        "privacy_and_source_caution": "No specific income, account data, inherited amounts or debt disclosures requested. Windfall spending preference does not establish actual wealth.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "PARENTING",
+        "label": "Caregiving and parenting when applicable",
+        "question": "Has caring for children or other dependents been part of your actual life? If so, how central has it been and has your role changed?",
+        "followup": "If care matters to you, is it a chosen role, a practical obligation, or both?",
+        "dimensions": [
+          "role_applicability",
+          "role_centrality_optional",
+          "phase_changes_optional"
+        ],
+        "time_window": "current_and_lifetime",
+        "privacy_and_source_caution": "Do not assume children, fertility, caregiving or family plans. Never turn natal fertility/death claims into medical predictions.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "PLAY",
+        "label": "Playfulness and spontaneous enjoyment",
+        "question": "During ordinary life over the past year, how often have you been playful, amused, silly, or spontaneously drawn into enjoyment, if at all?",
+        "followup": "Does playfulness usually arise with other people, on your own, or in both settings?",
+        "dimensions": [
+          "frequency_optional",
+          "typical_context_optional",
+          "social_vs_solitary_optional"
+        ],
+        "time_window": "past_year",
+        "privacy_and_source_caution": "Enjoyment is not necessarily awe, creativity or optimistic mood. Playfulness is historically adjacent, not an established natal predictor of frequency.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-existing-sixteen"
+      },
+      {
+        "id": "LEARNING_HISTORY",
+        "label": "Education Learning History",
+        "question": "Across your life, what subjects, skills or crafts have you actually spent substantial time studying or learning, if any? Was this mainly formal education, self-directed study or hands-on experience?",
+        "followup": "Which subjects have stayed important over years, and which were brief interests?",
+        "dimensions": [
+          "actual_sustained_learning_topics_optional",
+          "formal_vs_self_directed_vs_practical_optional",
+          "period_and_depth_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "No IQ estimate, reading-level ranking, academic pedigree gate or claim about actual intelligence.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "ANGER_REPAIR",
+        "label": "Grievance Duration Repair",
+        "question": "When something genuinely upsets or angers you, how long does that feeling usually matter to you: briefly, hours, days, much longer, rarely, or very differently depending on the situation?",
+        "followup": "If a relationship continues, can you forgive or reconnect before the feeling has fully gone, or does it tend to work differently?",
+        "dimensions": [
+          "typical_duration_and_variability",
+          "time_to_resume_normal_contact_optional",
+          "forgiveness_vs_trust_vs_reconciliation_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "No forced re-telling of harm or abusive experiences; boundaries and forgiveness are not automatically opposites.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "RECIPROCITY",
+        "label": "Giving Receiving Help",
+        "question": "In your actual close relationships or communities, how often do you meaningfully help others, and separately how often do you seek or accept help yourself?",
+        "followup": "Does giving come more easily than accepting support, or is it the other way around? Both or neither are valid.",
+        "dimensions": [
+          "giving_frequency",
+          "receiving_frequency",
+          "practical_vs_emotional_optional",
+          "conditions_that_change_the_balance_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "Frequency of giving is not proof of virtue. Receiving help is included as a design choice, not directly quantified by the cited classical claims.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "CONTENTMENT",
+        "label": "Contentment Satisfaction",
+        "question": "When your basic situation is acceptable, how often do you feel genuinely content with things as they are? Separately, how much do you feel drawn to improve, change or pursue something else?",
+        "followup": "Can you feel content and still strongly motivated to grow, or do those experiences usually pull in different directions?",
+        "dimensions": [
+          "frequency_of_contentment",
+          "frequency_of_desire_for_change",
+          "context_or_time_changes_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "Treat motivation and contentment as independent axes; avoid labeling contentment as passivity or ambition as greed.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "UPBRINGING",
+        "label": "Formative Caregiving Arrangements",
+        "question": "If you want to describe it, did you grow up mainly with one stable set of caregivers or did your living or caregiving arrangements change significantly?",
+        "followup": "If something changed, was it an important turning point for you, or simply a normal part of your childhood?",
+        "dimensions": [
+          "stable_vs_changed_vs_unknown_or_decline",
+          "approximate_period_optional",
+          "impact_on_later_life_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "No assumption of separation, adoption, trauma, parental death, illness or special household type. Respondent may omit any details.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "PRIVACY",
+        "label": "Privacy Self Disclosure",
+        "question": "In everyday relationships, how much of your inner thoughts, feelings and personal life do you generally share, and how much do you prefer to keep private?",
+        "followup": "Does this depend strongly on trust, subject or the other person's response?",
+        "dimensions": [
+          "typical_disclosure_range",
+          "relationship_context_optional",
+          "actual_sharing_vs_desire_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "The old source's 'secretive' passage is pejorative; it is neither evidence of lying nor a moral judgment. Do not ask what actual secrets are.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      },
+      {
+        "id": "SENSORY_ENJOYMENT",
+        "label": "Everyday Sensory Pleasure",
+        "question": "What everyday things bring you noticeable pleasure through the senses—such as food, music, scent, warmth, colors, textures or being in natural places—if any?",
+        "followup": "Do you regularly seek these experiences out, or mostly notice them when they happen?",
+        "dimensions": [
+          "domain_specific_enjoyment_optional",
+          "frequency_and_usual_intensity_optional",
+          "nature_vs_art_vs_food_optional"
+        ],
+        "time_window": "source_specific_optional_timeline",
+        "privacy_and_source_caution": "Do not interpret food pleasure as a nutritional or mental-health diagnosis. Prefer a conditional follow-up over a full independent module.",
+        "status": "optional_topic_candidate_unscored",
+        "source_version": "2026-10-18-second-pass-seven"
+      }
+    ],
+    "experience_and_meaning": [
+      {
+        "id": "EM01",
+        "question": "Over the past year, how often have your own thoughts, feelings, or actions genuinely surprised you?",
+        "purpose": "How unexpected your own reactions feel, separately from what other people do.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM02",
+        "question": "Over the past year, how often have other people or things happening in the world genuinely surprised or shocked you?",
+        "purpose": "Surprise about people and the world, which need not match surprise about yourself.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM03",
+        "question": "In the past year, how often, if at all, have you felt awe or wonder?",
+        "purpose": "How often and intensely you feel awe or wonder; this is different from novelty or positive mood.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM04",
+        "question": "Over the past year, how often have you suddenly realized something important about yourself, another person, or life that you did not see before?",
+        "purpose": "Sudden changes in understanding, without assuming they led to changed behavior.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM05",
+        "question": "Over the past year, how predictable or unpredictable has your day-to-day life felt?",
+        "purpose": "Everyday stability or disruption, separate from sudden changes in perspective.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM06",
+        "question": "In the past year, how often, if ever, has it felt as though something beyond your deliberate plans was guiding events in your life?",
+        "purpose": "The felt sense of being guided, without assuming a religious belief or supernatural cause.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM07",
+        "question": "Over the past year, how often, if ever, have coincidences struck you as unusually meaningful?",
+        "purpose": "Noticing meaningful coincidences, separately from what you believe caused them.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      },
+      {
+        "id": "EM08",
+        "question": "Right now, how meaningful does your life feel to you personally? Separately, how much difference do you feel you make to other people or the world?",
+        "purpose": "How meaningful life feels to you and separately how much difference you feel you make to others.",
+        "followup": null,
+        "status": "separately_consented_experience_module_unscored",
+        "source": "Experience & Meaning v1 pilot"
+      }
+    ],
+    "conditional_microprobes": [
+      {
+        "id": "EP-EVIDENCE-REASON",
+        "question": "When you disagree with someone about a question of fact, how do you usually make your case—by checking reasons or evidence, appealing to expertise or authority, using experience, or something else?",
+        "followup": "What circumstances change that response? If disagreements are rare, say so; examples and precise counts are optional.",
+        "kind": "recurring_tendency",
+        "related_topics": [
+          "MYSTERY",
+          "ANGER_REPAIR"
+        ],
+        "anti_proxy": "Do not claim exact five-incident evidence unless the participant actually recalls five; expertise reliance is not equivalent to gullibility.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-INDEPENDENT-FEEDBACK",
+        "question": "Have two or more people independently remarked on a repeated way you work or interact—whether a strength or difficulty? If so, what did they actually notice?",
+        "followup": "Does their description fit your experience, and when does it or doesn't it?",
+        "kind": "optional_observer_report",
+        "related_topics": [
+          "VOCATION",
+          "ART"
+        ],
+        "anti_proxy": "Do not collapse thoroughness, criticism and perfectionism; labels are opinions, not established objective traits.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-CHOSEN-REFLECTION",
+        "question": "How much time do you normally choose to spend alone for contemplation, studying, or an activity you enjoy? Is it a need, preference, opportunity, or a mixture?",
+        "followup": "How does that differ from being alone because you have to work or lack company? Has it changed over time?",
+        "kind": "recurring_tendency",
+        "related_topics": [
+          "BELIEF",
+          "HOME",
+          "CONTENTMENT"
+        ],
+        "anti_proxy": "Working alone, avoiding people, contemplative practice, and preference for quiet are distinct.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-GROUP-DEPARTURE",
+        "question": "Have you voluntarily stepped away from a group or community you had belonged to for a long time? You can say none, don't know or prefer not to discuss.",
+        "followup": "If so, was the main change in your interests, values, circumstances, or the group itself? Roughly when?",
+        "kind": "optional_actual_life_history",
+        "related_topics": [
+          "BELIEF_CHANGE",
+          "HOME",
+          "BONDS"
+        ],
+        "anti_proxy": "Leaving a group is not automatically rebelliousness, isolation or rejection of community.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-LEADERSHIP-HISTORY",
+        "question": "Across groups you've actually taken part in, how often have you coordinated other people's work? Separately, how often do you prefer that role?",
+        "followup": "Were the responsibilities formal, informal, paid, unpaid or mixed? Do opportunities depend on the group's needs?",
+        "kind": "optional_actual_life_history",
+        "related_topics": [
+          "STATUS",
+          "VOCATION",
+          "RECIPROCITY"
+        ],
+        "anti_proxy": "No formal title does not establish lack of leadership ability or interest.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-PARTNER-PRIORITIES",
+        "question": "What qualities matter most to you in a long-term partner? Choose your own qualities, and rank them only if doing so helps; ties are fine.",
+        "followup": "Does your answer change for different kinds of relationships or at different stages of life? You can leave the order open.",
+        "kind": "optional_preference",
+        "related_topics": [
+          "BONDS"
+        ],
+        "anti_proxy": "Do not infer a value as unimportant just because it ranks fifth among an arbitrarily provided list.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      },
+      {
+        "id": "EP-PROJECT-FOLLOWTHROUGH",
+        "question": "When you choose a substantial personal project, what usually happens over time: completion, deliberate change of aim, pausing, or abandoning it? How common is each across the projects you've had?",
+        "followup": "What tends to decide whether you continue—meaning, novelty, slow progress, available energy, other duties or something else?",
+        "kind": "recurring_tendency",
+        "related_topics": [
+          "VOCATION",
+          "CONTENTMENT",
+          "LEARNING_HISTORY"
+        ],
+        "anti_proxy": "A count of abandoned projects alone says little without the number started and reasons for stopping.",
+        "status": "conditional_probe_candidate_not_mandatory"
+      }
+    ]
+  }
+}
