@@ -24,24 +24,32 @@ The current public method defines:
 - **co-top:** no timestamp scores strictly higher, but the top set contains more than the reference;
 - **not top:** at least one other timestamp scores strictly higher.
 
+Keep two different uniqueness questions separate:
+- **Chart-position uniqueness within one model:** the reported birth instant is the only top-ranked candidate under that model (higher = 0, tied = 1).
+- **Model-selection uniqueness for one person:** exactly one eligible model variant wins the predeclared development selection rule. Several different models may each put the reported birth instant uniquely first; that is not a unique winning model. Conversely, one model may win the development selector while the chart position remains tied. Report both axes and all co-winners.
+
 Always report the complete top tie-set size and its distribution. A broad tie plateau is not a discriminating match. Correlated model variants are not independent votes, and the fraction of variants that fit is not a probability.
 
 The existing development selector chooses among eligible fixed point-score models by minimizing higher + tied counts first, then minimizing strictly higher counts. Preserve all exact co-winners. A deterministic lexical order may identify a display primary, but must not erase co-winners or imply a unique scientific winner. Do not introduce new weights.
 
-The existing library is finite, not exhaustive: the current audit covers 121 HD and 1,153 Western candidate arms. Many observable maps feeding these candidates are explicitly post-exposure generic source hypotheses, not validated trait predictions. For new participants they can be tested prospectively only after their item mappings and scoring rules are frozen before responses; their current status is not empirical validation. Do not expand the library to rescue a disappointing result. The 25 November fixed-model transfer failure remains a result to preserve, not a reason to choose a transfer-favorable replacement. The 5 December audit read existing full-grid rank receipts only; it did not recompute scores or validate the hypothesis across people.
+The existing person-specific selector is narrower than the broader research programme: it currently enumerates 121 HD and 1,153 Western fixed point-score arms. The public repository also contains exploratory BaZi/Zi Wei and Vedic/Saravali observable maps and full-grid comparisons, but these are **not yet integrated into the shared person-specific selector**. Gene Keys and Maya do not currently have executable behavioral scorers in this pipeline. Do not describe the current selector as a complete cross-system model contest. Many observable maps feeding current candidates are explicitly post-exposure generic source hypotheses, not validated trait predictions. For new participants they can be tested prospectively only after their item mappings and scoring rules are frozen before responses; this does not retroactively make prior cases blind. Do not expand the library to rescue a disappointing result. The 25 November fixed-model transfer failure remains a result to preserve, not a reason to choose a transfer-favorable replacement. The 5 December audit read existing full-grid rank receipts only; it did not recompute scores or validate the hypothesis across people.
 
 ## Interview architecture
 
 The participant-facing file is:
 
-- [Life Patterns — Comprehensive Chart-Blind Chat Interview](life_patterns_comprehensive_participant_chat_v1.md)
+- [Life Patterns — Comprehensive Chart-Blind Chat Interview v2](life_patterns_comprehensive_participant_chat_v2.md)
+- [Machine-readable comprehensive question bank v2](../../tools/astrohd/reference/research/life_patterns_comprehensive_question_bank_v02.json)
 
-A first, limited crosswalk is recorded in [the preliminary 22-construct interview crosswalk](../../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json). It maps only the HD-specific observable block, not the full Western, Vedic, Chinese, Gene Keys or other candidate-model library. Of those 22 constructs, the current question set has 2 direct-but-limited matches, 19 partial/adjacent matches and 1 uncovered construct. This is a coverage diagnostic, not a scoring map or validation result.
+A broader coverage audit is recorded in [the 53-domain cross-system model-readiness crosswalk](../../tools/astrohd/reference/research/life_patterns_cross_system_model_readiness_crosswalk_v02.json), alongside the earlier [22-construct HD-specific crosswalk](../../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json). It connects the 25 core, 20 supplemental, 23 optional, eight Experience & Meaning and seven conditional microprobe items to the existing 53-domain audit. Direct, partial, adjacent, absent and outside-scope distinctions remain separate. This is a measurement-coverage diagnostic, not a scoring map or validation result.
 
 It contains:
-1. **25 tendency-first core questions** — a menu, not a quota.
-2. **20 supplemental development prompts** — newly drafted candidate items addressing previously identified coverage gaps; ask only when the distinction remains unresolved.
-3. **Separate life-event chronology** — approximate dates/age ranges, date-source type, confidence and alternative timing. This is a distinct source stream, not automatically behavioral evidence.
+1. **25 tendency-first core questions** — one at a time, no quota.
+2. **20 supplemental development prompts** — newly drafted items for unresolved distinctions; not validated and not automatically held-out.
+3. **23 participant-selected optional life topics** — inherited from the existing V3 candidate, with no more than five new topics per session and refusal allowed.
+4. **Eight Experience & Meaning questions** — separate opt-in, unscored subjective-experience module.
+5. **Seven conditional microprobes** — no more than two per session, only when an actual answer establishes the antecedent.
+6. **Separate life-event chronology** — optional approximate dates/age ranges and source provenance; not automatically behavioral evidence.
 
 The instrument is explicitly development-only. The 20 supplemental prompts are new candidate wording; they are not represented as a recovered or validated copy of a prior case-directed follow-up packet.
 
@@ -91,7 +99,7 @@ A module's existence does not establish that it is suitable for the current mode
 - The behavioral coder never sees model identities, candidate chart ranks or expected directions.
 - The researcher selecting the model sees only the development evidence and the independently sourced birth input required for the rank calculation.
 - The held-out evaluator receives the frozen selected model and held-out evidence, but not permission to change the model.
-- A held-out construct already substantively answered in the development interview is marked as overlapping/contaminated for that construct. Do not count the same statement twice or silently treat it as independent evidence.
+- A held-out construct already substantively answered in the development interview is marked as overlapping/contaminated for that construct. This applies across TF1, the 20 supplemental prompts, optional topics, Experience & Meaning and microprobes; the same construct cannot become independent merely because it appears under a different question ID. Do not count the same statement twice or silently treat it as independent evidence.
 - Follow-ups inherit the partition of the question that triggered them. Do not use a development answer to decide which held-out construct to probe.
 - Prefer a separate held-out interview context or interviewer that has no access to the development transcript. The participant may remember their earlier answers; record this as a limitation rather than claiming perfect independence.
 
@@ -104,6 +112,8 @@ For each participant and each declared model family:
 - preserve all exact co-winners;
 - report unique/co-top/not-top status and tie-set size for each selected model.
 
+A full cross-system claim is not currently executable. The existing selector includes only 121 HD and 1,153 Western fixed arms. Chinese (BaZi/Zi Wei) and Vedic/Saravali have exploratory source maps and comparison artifacts but no shared person-specific selector adapter. Gene Keys and Maya do not have an executable behavioral scorer in this pipeline. Until those systems have source-qualified adapters, comparable construct coverage, a common denominator and independent tests, report them as separate research tracks rather than candidates in the same model-selection contest.
+
 For a multi-person test:
 - use independent participants whose answers did not determine the candidate library or question mappings;
 - apply the identical selection process to every participant;
@@ -115,7 +125,7 @@ Do not compare the observed result with a null that tests only the final selecte
 
 ## Birth-data provenance and time precision
 
-Birth data belongs in a separate trusted researcher intake, not in the participant interview chat or its source export.
+Birth data belongs in a separate trusted researcher intake, not in the participant interview chat or its source export. This interview cannot discover a person's date of birth or exact birth time by itself. The current chart-ranking experiment is conditional on a separately supplied birth date, location and birth-time input/range; the current public grid is a finite 15-minute sampled century at a declared research location, not a universal all-location birth-time search. If the date itself is unknown, a separate evidence-led birth-record recovery problem must be solved first. Birth-time rectification using dated life events is a separate protocol and must not be blended into the behavior-model score.
 
 For each input preserve:
 - source type (official record, contemporaneous family record, family recollection, personal report, other);
@@ -137,6 +147,17 @@ If dated events are used for timing predictions:
 - do not use the same event both to choose a timing method and to validate it;
 - do not let a behavior-model fit choose a birth date/time or vice versa.
 
+## Research-before-reinvention and measurement basis
+
+The design deliberately reuses existing project instruments and established measurement methods rather than inventing another stand-alone questionnaire architecture. A separate [prior-work scan](life_patterns_interview_prior_work_scan_20261206.md) records the evidence and disposition.
+
+Key methodological implications:
+- Experience-sampling and idiographic personality research show that stable person-level distributions can coexist with substantial within-person variation. The interview therefore records conditions, opportunity and exceptions instead of forcing one context-free trait label. Retrospective chat is still not equivalent to real-time EMA.
+- Cognitive interviewing should be used in a separate pretest to learn what participants think each item means and how they retrieve an answer. Interviewer probes used for cognitive testing are not behavioral evidence and should not be mixed into the final scored source.
+- Content-validity review should test relevance, comprehensiveness, comprehensibility, response options and recall periods. A domain appearing in a crosswalk does not prove the question measures it.
+- Self-report, a participant's recollection of what another person said, independent informant ratings and observed behavior are separate evidence channels. Do not upgrade one into another.
+- Model selection must be repeated inside each development/validation split. Reusing the same evidence to choose a model and estimate its performance produces selection optimism.
+
 ## Current instrument and study status
 
 - The 25-question tendency-first core is the starting point, not a sufficient claim of exact birth-time recovery.
@@ -149,12 +170,14 @@ If dated events are used for timing predictions:
 
 ## Next research actions
 
-1. Extend the preliminary HD-specific crosswalk across the full candidate model library, including Western and other source families, while preserving direct, partial and absent distinctions.
-2. Identify constructs that have no adequate neutral question and design matched, independent prompts before any new cohort begins.
-3. Create a researcher-only item manifest that assigns development/held-out roles; do not place those labels in the participant file.
-4. Audit the split for coverage, overlap, construct balance, source independence and participant burden.
-5. Run synthetic tests for tie-aware selection, co-winners, large tie plateaus, missing coverage, overlapping evidence, source-quality strata and full-search permutation.
-6. Only then freeze the prospective instrument and begin a new independent cohort.
+1. Complete the item-to-construct crosswalk and content-validity review; the 53-domain audit still contains outside-scope and unmeasured domains.
+2. Add or repair only questions that fill material measurement gaps without increasing burden unnecessarily.
+3. Run chart-blind cognitive pretests with independent participants; freeze comprehension findings before revising wording.
+4. Build a common-domain, source-qualified model registry and adapters before claiming a cross-system selector. Keep unsupported systems unscorable, not zero.
+5. Create a researcher-only matched development/held-out construct manifest; do not expose the split to participants or interviewers.
+6. Audit split coverage, construct overlap, source independence, model-family comparability and burden.
+7. Run synthetic tests for tie-aware selection, both uniqueness axes, large tie plateaus, missing coverage, overlap leakage, source-quality strata and full-search permutation.
+8. Only then freeze the prospective instrument and begin a new independent cohort.
 
 ## Privacy
 

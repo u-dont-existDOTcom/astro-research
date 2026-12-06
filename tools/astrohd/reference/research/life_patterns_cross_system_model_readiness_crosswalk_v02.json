@@ -1,0 +1,1365 @@
+{
+  "schema": "life-patterns-cross-system-construct-and-model-readiness-crosswalk-v02",
+  "date_utc": "2026-12-06",
+  "status": "DEVELOPMENT_COVERAGE_AUDIT_NOT_SCORING_OR_VALIDATION",
+  "question_bank": {
+    "path": "tools/astrohd/reference/research/life_patterns_comprehensive_question_bank_v02.json",
+    "sha256": "11c841d0495224090891ccea81645379f8c7551248ffb4e28d2e737b38d72a8b",
+    "counts": {
+      "core": 25,
+      "supplemental_development": 20,
+      "optional_topics": 23,
+      "experience_items": 8,
+      "conditional_microprobes": 7
+    }
+  },
+  "domain_registry_source": {
+    "path": "FIFTY-THREE-DOMAIN-CROSSWALK.csv",
+    "source_date": "2026-10-18",
+    "row_count": 53,
+    "status": "HISTORICAL_SOURCE_AUDIT_NOT_VALIDATION"
+  },
+  "items": [
+    {
+      "domain_id": "religious_spiritual_disposition",
+      "human_domain": "Religious and spiritual orientation",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "BELIEF"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Felt guidance is not equivalent to religious belief.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "spiritual_or_ritual_practice",
+      "human_domain": "Actual spiritual or ritual practices",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "BELIEF"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Frequency of meditation or ritual is not measured by awe.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "ascetic_renunciation_and_initiation",
+      "human_domain": "Ascetic commitment and periods of renunciation",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G20",
+        "S14",
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "RENUNCIATION"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Religious practice or awe does not establish deliberate renunciation, vows, or initiation.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "belief_conversion_or_worldview_change",
+      "human_domain": "Changes in religious or philosophical convictions",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "BELIEF_CHANGE"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Life-change insight is not necessarily religious conversion.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "esoteric_interests_omens_divination",
+      "human_domain": "Interest in hidden matters and divination",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-ROUTINE-CHANGE",
+        "S14",
+        "TF1-M05",
+        "S05"
+      ],
+      "optional_topic_question_ids": [
+        "MYSTERY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "novelty_motive"
+      ],
+      "measurement_limit": "Interest in omens differs from interpreting coincidences as meaningful.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "dream_content_and_tone",
+      "human_domain": "Dream content, emotional tone and recurring themes",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "DREAM"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Dream content is not proof that dreams foretell events.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "dream_interpretation_and_beliefs",
+      "human_domain": "Dream recall and interpretation",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "DREAM"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Dream recall and dream interpretation are different measurements.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "cognitive_style_and_learning",
+      "human_domain": "Thinking and learning style",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "direct",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-G01",
+        "TF1-G02"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-D0",
+        "S01",
+        "TF1-G16",
+        "S15",
+        "TF1-G04"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "practice_perfection",
+        "mastery_as_end",
+        "experiential_revision"
+      ],
+      "measurement_limit": "Specific reasoning scenes are not a cognitive ability assessment.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "philosophical_scientific_curiosity",
+      "human_domain": "Sustained philosophical/scientific curiosity",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-ROUTINE-CHANGE",
+        "S14",
+        "TF1-G01",
+        "TF1-G04",
+        "S05"
+      ],
+      "optional_topic_question_ids": [
+        "MYSTERY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "novelty_motive"
+      ],
+      "measurement_limit": "Solving a planning problem is not sustained philosophical investigation.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "creative_production",
+      "human_domain": "Creative production and making",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G02",
+        "S08",
+        "TF1-G16",
+        "S01",
+        "S02"
+      ],
+      "optional_topic_question_ids": [
+        "ART"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "narrative_expression"
+      ],
+      "measurement_limit": "Enjoying beauty does not establish creative production.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "aesthetic_music_engagement",
+      "human_domain": "Art/music/beauty appreciation",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-A0",
+        "TF1-G15"
+      ],
+      "optional_topic_question_ids": [
+        "ART"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Liking art and producing art need separate variables.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "opinion_revision_and_flexibility",
+      "human_domain": "Long-term revision of beliefs and opinions",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G04",
+        "TF1-G01",
+        "S01",
+        "S15",
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "BELIEF_CHANGE"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "experiential_revision"
+      ],
+      "measurement_limit": "Contextual action changes are not global belief transformation.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "play_humor_spontaneous_enjoyment",
+      "human_domain": "Playfulness, humor and enjoyment",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G18",
+        "S18"
+      ],
+      "optional_topic_question_ids": [
+        "PLAY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Awe and creative achievement are not ordinary playfulness.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "personality_emotional_temperament",
+      "human_domain": "Habitual emotional and personality style",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-G17",
+        "TF1-B0",
+        "TF1-G15"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-ROUTINE-CHANGE",
+        "S14",
+        "S12",
+        "S13",
+        "S16",
+        "TF1-G18",
+        "S18",
+        "S19"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "regular_rhythm",
+        "burst_rest",
+        "low_consequence_correction",
+        "mood_social_expression"
+      ],
+      "measurement_limit": "Emotion and recovery scenarios only partially sample temperament.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "moral_values_boundaries",
+      "human_domain": "Moral values and stable standards",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-G17"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "S16",
+        "TF1-G10",
+        "S15"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "competition_win",
+        "low_consequence_correction"
+      ],
+      "measurement_limit": "Conditional behavior is not a complete moral worldview.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "motivation_action_initiation",
+      "human_domain": "Internal drive and initiative",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-G16"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "S15",
+        "S12",
+        "TF1-G06",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "meaningful_struggle"
+      ],
+      "measurement_limit": "CF003 Moon/Mars role constructs are not classical natal equivalences.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "self_expression_and_communication",
+      "human_domain": "Expression and explanation",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-G05",
+        "S05",
+        "S07",
+        "TF1-G02"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "S06",
+        "TF1-PREFER-EXCHANGE",
+        "S08",
+        "TF1-B0",
+        "TF1-G18",
+        "S18",
+        "S19",
+        "TF1-F0"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "persuasion_capacity",
+        "persuasion_use",
+        "narrative_expression",
+        "mood_social_expression"
+      ],
+      "measurement_limit": "Ptolemy's Mercury reason/mind is broader than communication.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "actual_finances_resources",
+      "human_domain": "Actual financial and resource history",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-STATUS",
+        "S11",
+        "TF1-G20",
+        "TF1-M11",
+        "S17"
+      ],
+      "optional_topic_question_ids": [
+        "RESOURCES"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "status_ladder",
+        "resource_control"
+      ],
+      "measurement_limit": "A hypothetical windfall choice cannot establish actual wealth history.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "kinship_siblings",
+      "human_domain": "Relationships with siblings and kin",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "S17",
+        "TF1-B0",
+        "TF1-G06",
+        "S18",
+        "TF1-G19"
+      ],
+      "optional_topic_question_ids": [
+        "KINSHIP"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "reciprocal_support",
+        "notice_needs"
+      ],
+      "measurement_limit": "Not everyone has siblings or wishes to discuss them.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "parents_home_roots",
+      "human_domain": "Family background, household and roots",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "HOME"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Place belonging is a modern extrapolation from parents and household topics.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "parenthood_caregiving",
+      "human_domain": "Actual parenting and caregiving roles",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "S17",
+        "TF1-B0",
+        "TF1-G06",
+        "S18",
+        "TF1-G19"
+      ],
+      "optional_topic_question_ids": [
+        "PARENTING"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "reciprocal_support",
+        "notice_needs"
+      ],
+      "measurement_limit": "No pregnancy, fertility or mandatory parental assumptions.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "actual_marriage_partnership_history",
+      "human_domain": "History of actual romantic and marital relationships",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G19",
+        "TF1-B0",
+        "S18"
+      ],
+      "optional_topic_question_ids": [
+        "BONDS"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Attraction scenarios are not the same as actual relationships.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "actual_foreign_travel_migration",
+      "human_domain": "Actual travel, migration and cross-cultural lives",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-ROUTINE-CHANGE",
+        "S14"
+      ],
+      "optional_topic_question_ids": [
+        "TRAVEL"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Trip planning is not actual travel history.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "actual_public_rank_and_recognition",
+      "human_domain": "Actual social rank, public roles and recognition",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [
+        "TF1-STATUS"
+      ],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G19",
+        "S03",
+        "S11",
+        "S04",
+        "S09",
+        "TF1-G06",
+        "TF1-G23",
+        "S10",
+        "TF1-G20"
+      ],
+      "optional_topic_question_ids": [
+        "STATUS"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "projection_expectations",
+        "unsolicited_recognition",
+        "verbal_group_guidance",
+        "status_ladder",
+        "competition_win"
+      ],
+      "measurement_limit": "Desiring praise is not occupying a public role.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "DIRECT_BUT_LIMITED"
+    },
+    {
+      "domain_id": "actual_occupation_and_vocation",
+      "human_domain": "Occupation, vocation and long-term career",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G19",
+        "S03",
+        "S09",
+        "TF1-G06",
+        "TF1-G23",
+        "S10",
+        "TF1-G16",
+        "S01",
+        "S15",
+        "TF1-ROUTINE-CHANGE",
+        "S14",
+        "TF1-G15",
+        "S12",
+        "S13",
+        "TF1-M03",
+        "TF1-G22",
+        "S02",
+        "S04"
+      ],
+      "optional_topic_question_ids": [
+        "VOCATION"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "projection_expectations",
+        "verbal_group_guidance",
+        "mastery_as_end",
+        "regular_rhythm",
+        "burst_rest",
+        "completion_pull",
+        "meaningful_struggle"
+      ],
+      "measurement_limit": "Work energy or meaningful volunteering is not occupational biography.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "friendship_conflict_longterm",
+      "human_domain": "Actual friendships, durable ties and conflict",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-M11",
+        "TF1-PREFER-EXCHANGE",
+        "S17",
+        "TF1-F0",
+        "TF1-B0",
+        "TF1-G06",
+        "S18",
+        "TF1-G19",
+        "S19"
+      ],
+      "optional_topic_question_ids": [
+        "BONDS"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "reciprocal_support",
+        "selective_disclosure",
+        "notice_needs"
+      ],
+      "measurement_limit": "How one handles a friend is not history of friendships.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "actual_life_turning_points",
+      "human_domain": "Major actual life transitions",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "TIMELINE"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "A hypothetical phase shift is not a dated life event.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "overall_life_circumstances",
+      "human_domain": "Material and biographical fortune over time",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G15",
+        "TF1-G16",
+        "S12",
+        "S13",
+        "S20"
+      ],
+      "optional_topic_question_ids": [
+        "TIMELINE"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "General routine preference does not summarize real external events.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "physical_vitality_appearance",
+      "human_domain": "Physical traits and body constitution",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "No clinical or morphological inference from personality answers.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "high_stakes_health_death_confinement",
+      "human_domain": "Medical, mortality and captivity claims",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "No compulsory clinical, violence or death prediction questions.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "historical_servitude_livestock",
+      "human_domain": "Period-specific servitude and livestock holdings",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Not a universal modern psychological measurement.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "natal_timing_techniques",
+      "human_domain": "Directions, profections, returns, transits",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Calculation rules are not human traits; dated events are separately collected.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "natal_technical_preconditions",
+      "human_domain": "Birth-time rectification and natal prerequisites",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Not a person-facing trait item.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "interpretive_freedom_and_non_determinism",
+      "human_domain": "Historical noncompulsion qualifier",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "outside_scope",
+      "legacy_tf1_coverage": "outside_scope",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "The historical author qualifies celestial causes; do not force self-report.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW"
+    },
+    {
+      "domain_id": "self_surprise",
+      "human_domain": "Being surprised by oneself",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM01"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "No direct natal frequency rule was located in checked passages.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "surprise_people_world",
+      "human_domain": "Surprise about others and the world",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM02"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Not directly attested as a rate in checked natal passages.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "awe_wonder",
+      "human_domain": "Awe and wonder",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM03"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Aesthetics or piety is not an awe intensity rule.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "sudden_realizations",
+      "human_domain": "Sudden revelations and insights",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM04"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Different from a changed opinion or external turning point.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "felt_life_predictability",
+      "human_domain": "Daily felt predictability",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM05"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Different from actual events or astrological timing technique.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "subjective_guidance",
+      "human_domain": "Feeling guided beyond one's plans",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM06"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Subjective feeling is not independent evidence of an external guide.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "meaningful_coincidences",
+      "human_domain": "Meaningful coincidences",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM07"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Not equivalent to practicing divination or omen reading.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "personal_life_meaning",
+      "human_domain": "Personal sense of life's meaning",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM08"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Meaning in life differs from one project's value.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "perceived_contribution",
+      "human_domain": "Perceived benefit to others/the world",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "direct",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [
+        "EM08"
+      ],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Do not collapse perceived impact and private meaning.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "unusual_practical_innovations",
+      "human_domain": "Distinctive nonstandard behaviors and inventions",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-D0",
+        "S01",
+        "TF1-M03",
+        "TF1-G22",
+        "S15",
+        "TF1-G04",
+        "S02"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "practice_perfection",
+        "completion_pull"
+      ],
+      "measurement_limit": "Already covered when the V3 unusual behaviors are directly reported.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "place_sensory_sensitivity",
+      "human_domain": "Ordinary environmental comfort and sensitivity",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-G15",
+        "S13"
+      ],
+      "optional_topic_question_ids": [],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "A room-preference scenario is not evidence of illness.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "community_belonging",
+      "human_domain": "Felt belonging in community",
+      "historical_audit_status": "accepted_prior_46_domain_registry",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-A0",
+        "TF1-G18",
+        "S03",
+        "S09"
+      ],
+      "optional_topic_question_ids": [
+        "HOME"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Felt belonging is not identical to family relationship history.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "formative_caregiving_arrangements",
+      "human_domain": "Early-life caregiving setting and household changes",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "HOME",
+        "KINSHIP",
+        "TIMELINE",
+        "UPBRINGING"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "education_learning_history",
+      "human_domain": "Actual education, training, skills and enduring study subjects",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "MYSTERY",
+        "VOCATION",
+        "LEARNING_HISTORY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "giving_receiving_help",
+      "human_domain": "Giving and accepting practical/emotional support in real life",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "PARENTING",
+        "BELIEF",
+        "RECIPROCITY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "grievance_duration_repair",
+      "human_domain": "Duration of anger and separate forgiveness/reconnection",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "partial",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "BONDS",
+        "ANGER_REPAIR"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "contentment_satisfaction",
+      "human_domain": "Contentment with circumstances and desire for change separately",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "absent",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "CONTENTMENT"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "privacy_self_disclosure",
+      "human_domain": "Inner life disclosure and privacy preferences",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "proxy_only",
+      "legacy_tf1_coverage": "proxy_only",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [
+        "TF1-F0"
+      ],
+      "optional_topic_question_ids": [
+        "BONDS",
+        "PRIVACY"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [
+        "selective_disclosure"
+      ],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    },
+    {
+      "domain_id": "everyday_sensory_pleasure",
+      "human_domain": "Ordinary enjoyment of foods, scents, textures, nature and sensory experience",
+      "historical_audit_status": "new_second_pass_candidate",
+      "legacy_v7_coverage": "partial",
+      "legacy_tf1_coverage": "absent",
+      "legacy_em_v2_coverage": "absent",
+      "core_or_supplement_question_ids_direct_limited": [],
+      "core_or_supplement_question_ids_adjacent": [],
+      "optional_topic_question_ids": [
+        "ART",
+        "PLAY",
+        "HOME",
+        "SENSORY_ENJOYMENT"
+      ],
+      "experience_question_ids": [],
+      "hd_specific_construct_ids": [],
+      "measurement_limit": "Translated traditional description, not a validated natal predictor; use as optional developmental measurement only.",
+      "heldout_status": "NOT_ASSIGNED_NOT_FROZEN",
+      "scoring_status": "NO_SCORING_FROM_CROSSWALK",
+      "v2_question_coverage_status": "PARTIAL_OR_ADJACENT"
+    }
+  ],
+  "model_families": [
+    {
+      "family": "Human Design",
+      "artifact": "tools/astrohd/reference/research/hd_specific_observable_block_v01.json",
+      "source_artifact_status": "POST_EXPOSURE_GENERIC_SOURCE_HYPOTHESES",
+      "candidate_selector_count": 121,
+      "currently_in_person_specific_selector": true,
+      "selection_readiness": "ELIGIBLE_FOR_EXISTING_DEVELOPMENT_SELECTOR_ONLY; NOT PROSPECTIVEALLY VALIDATED",
+      "limits": [
+        "The behavioral mapping was developed after exposure to previous cases.",
+        "New participant predictions must be frozen before their answers are collected.",
+        "The existing finite-grid rank receipt and candidate library are limited to declared methods."
+      ],
+      "observable_row_sources": {
+        "hd_specific_block": 22,
+        "complete_archetype_rules": 118
+      }
+    },
+    {
+      "family": "Western traditional (Ptolemy/Lilly)",
+      "artifact": "tools/astrohd/reference/research/ptolemy_iii13_planet_character_operational_v01.json; tools/astrohd/reference/research/lilly_cviii_planet_character_operational_v01.json",
+      "source_artifact_status": "EXPLORATORY_SOURCE_CONDITIONAL_POST_EXPOSURE_NOT_VALIDATED",
+      "candidate_selector_count": 1153,
+      "currently_in_person_specific_selector": true,
+      "selection_readiness": "ELIGIBLE_FOR_EXISTING_DEVELOPMENT_SELECTOR_ONLY; NOT PROSPECTIVEALLY VALIDATED",
+      "limits": [
+        "Ptolemy and Lilly remain separate source families and conditions.",
+        "The 1,153 arms include distinct fixed scoring variants, not 1,153 independent theories.",
+        "Historical source-completeness and full chart coverage remain bounded."
+      ],
+      "observable_row_sources": {
+        "ptolemy_profiles": 15,
+        "lilly_profiles": 5
+      }
+    },
+    {
+      "family": "Chinese (BaZi/Zi Wei)",
+      "artifact": "tools/astrohd/reference/research/chinese_bazi_ziwei_observable_v01.json",
+      "source_artifact_status": "RETROSPECTIVE_CONDITIONAL_NOT_VALIDATION",
+      "candidate_selector_count": null,
+      "currently_in_person_specific_selector": false,
+      "selection_readiness": "COMPARATIVE_RESEARCH EXISTS; NOT YET INTEGRATED INTO THE SHARED PERSON-SPECIFIC SELECTOR",
+      "limits": [
+        "Do not treat the exploratory comparison arms as a frozen prospective person-specific model library.",
+        "A shared adapter, exact model registry, and full same-denominator selection/validation workflow are still needed."
+      ],
+      "observable_row_sources": {
+        "bazi_elements": 11,
+        "ziwei_main_stars": 14
+      }
+    },
+    {
+      "family": "Vedic (Saravali)",
+      "artifact": "tools/astrohd/reference/research/saravali_xiii_xiv_xxiii_observable_v01.json; tools/astrohd/reference/research/saravali_xv_xvi_shared_observable_v01.json",
+      "source_artifact_status": "EXPLORATORY_POST_EXPOSURE_SOURCE_CONDITIONAL_NOT_VALIDATED",
+      "candidate_selector_count": null,
+      "currently_in_person_specific_selector": false,
+      "selection_readiness": "COMPARATIVE RESEARCH EXISTS; NOT YET INTEGRATED INTO THE SHARED PERSON-SPECIFIC SELECTOR",
+      "limits": [
+        "Source clauses and geometry/condition arms are not one unified validated candidate library.",
+        "A shared adapter and same-denominator selector are needed before a person-specific model claim."
+      ],
+      "observable_row_sources": {
+        "saravali_moon_sign_and_yogas": 48,
+        "saravali_pair_triple_rules": 56
+      }
+    },
+    {
+      "family": "Gene Keys",
+      "artifact": null,
+      "source_artifact_status": "NO_PUBLIC_EXECUTABLE_BEHAVIORAL_MODEL_REGISTERED_IN_CURRENT_SELECTOR",
+      "candidate_selector_count": null,
+      "currently_in_person_specific_selector": false,
+      "selection_readiness": "NOT CURRENTLY SCORABLE IN THIS PIPELINE",
+      "limits": [
+        "Prior source research or interpretive material is not equivalent to an executable behavior-scoring model."
+      ]
+    },
+    {
+      "family": "Maya systems",
+      "artifact": null,
+      "source_artifact_status": "NO_PUBLIC_EXECUTABLE_BEHAVIORAL_MODEL_REGISTERED_IN_CURRENT_SELECTOR",
+      "candidate_selector_count": null,
+      "currently_in_person_specific_selector": false,
+      "selection_readiness": "NOT CURRENTLY SCORABLE IN THIS PIPELINE",
+      "limits": [
+        "Source/calendar research is not equivalent to an executable behavior-scoring model."
+      ]
+    }
+  ],
+  "global_rules": [
+    "Direct, partial and adjacent question matches are not equivalent and must remain distinct.",
+    "No item or source mapping in this crosswalk receives a score.",
+    "Question exposure does not make an item independent or held-out.",
+    "A person-specific model claim requires a predeclared executable model and frozen development/held-out evidence split.",
+    "The existing selector currently covers only the 121 HD and 1,153 Western fixed arms; Chinese and Vedic exploratory comparison artifacts are not integrated into that selector, and Gene Keys/Maya have no executable behavior scorer in this pipeline.",
+    "A unique chart-time top rank and a unique winning model variant are separate outcomes and must be reported separately.",
+    "Life-event chronology is not part of behavioral-model scoring unless a separate timing protocol freezes its rules and held-out events."
+  ],
+  "coverage_summary": {
+    "PARTIAL_OR_ADJACENT": 41,
+    "DIRECT_BUT_LIMITED": 6,
+    "OUTSIDE_SCOPE_FOR_PERSONALITY_INTERVIEW": 6
+  },
+  "coverage_warning": "The 53 rows are a historical domain audit, not 53 validated constructs. Some are explicitly outside the personality interview scope; others remain unmeasured or only adjacent. Presence of a question is not evidence of content validity."
+}
