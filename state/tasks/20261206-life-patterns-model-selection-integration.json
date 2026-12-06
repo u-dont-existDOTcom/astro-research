@@ -6,7 +6,8 @@
   "parent_outcome": "Improve chart-blind behavioral evidence and test whether a model selected for one person generalizes to held-out evidence without requiring a universal model.",
   "deliverables": [
     "docs/astrohd/life_patterns_comprehensive_participant_chat_v1.md",
-    "docs/astrohd/person_specific_model_selection_interview_integration_20261206.md"
+    "docs/astrohd/person_specific_model_selection_interview_integration_20261206.md",
+    "tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json"
   ],
   "instrument": {
     "core_tendency_first_questions": 25,
@@ -31,12 +32,12 @@
     "no_individual_model_tags_or_scores": true,
     "participant_records_remain_private": true
   },
-  "next_action": "Build a source-bound crosswalk from the frozen candidate model library to the interview constructs; design and audit a balanced development/held-out split before any prospective cohort.",
+  "next_action": "Extend the preliminary crosswalk across the full candidate model library; then design and audit balanced development/held-out forms before any prospective cohort.",
   "verification": {
     "active_repository_check": "PASS",
     "unit_tests": {
       "command": "python3 -m unittest discover -s tests -v",
-      "result": "144 passed"
+      "result": "144 passed (15.431s)"
     },
     "canonical_audit": {
       "command": "python3 scripts/audit_codex_github.py --root . --fail-on error",
@@ -52,6 +53,20 @@
     "participant_json_schema": "PASS",
     "markdown_fences": "PASS",
     "targeted_privacy_scan": "PASS: no named participant or personal birth details in new public files",
-    "internal_link_targets": "PASS"
+    "internal_link_targets": "PASS",
+    "crosswalk_validation": "PASS: 22 constructs; all mapped question IDs resolve; 2 direct-but-limited, 19 partial/adjacent, 1 not covered; no scores assigned."
+  },
+  "construct_crosswalk": {
+    "path": "tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json",
+    "source_path": "tools/astrohd/reference/research/hd_specific_observable_block_v01.json",
+    "source_blob_sha": "68f0b1b59024d092e7666bf68f2fa53ad86c51f8",
+    "construct_count": 22,
+    "coverage_counts": {
+      "direct_but_limited": 2,
+      "partial_or_adjacent": 19,
+      "not_covered": 1
+    },
+    "scope": "HD-specific observable block only; not the complete multi-system model library",
+    "status": "PRELIMINARY_DEVELOPMENT_ONLY_NOT_VALIDATED"
   }
 }

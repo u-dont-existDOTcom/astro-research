@@ -28,13 +28,15 @@ Always report the complete top tie-set size and its distribution. A broad tie pl
 
 The existing development selector chooses among eligible fixed point-score models by minimizing higher + tied counts first, then minimizing strictly higher counts. Preserve all exact co-winners. A deterministic lexical order may identify a display primary, but must not erase co-winners or imply a unique scientific winner. Do not introduce new weights.
 
-The existing library is finite, not exhaustive: the current audit covers 121 HD and 1,153 Western candidate arms. Do not expand it to rescue a disappointing result. The 25 November fixed-model transfer failure remains a result to preserve, not a reason to choose a transfer-favorable replacement. The 5 December audit read existing full-grid rank receipts only; it did not recompute scores or validate the hypothesis across people.
+The existing library is finite, not exhaustive: the current audit covers 121 HD and 1,153 Western candidate arms. Many observable maps feeding these candidates are explicitly post-exposure generic source hypotheses, not validated trait predictions. For new participants they can be tested prospectively only after their item mappings and scoring rules are frozen before responses; their current status is not empirical validation. Do not expand the library to rescue a disappointing result. The 25 November fixed-model transfer failure remains a result to preserve, not a reason to choose a transfer-favorable replacement. The 5 December audit read existing full-grid rank receipts only; it did not recompute scores or validate the hypothesis across people.
 
 ## Interview architecture
 
 The participant-facing file is:
 
 - [Life Patterns — Comprehensive Chart-Blind Chat Interview](life_patterns_comprehensive_participant_chat_v1.md)
+
+A first, limited crosswalk is recorded in [the preliminary 22-construct interview crosswalk](../../tools/astrohd/reference/research/life_patterns_interview_observable_construct_crosswalk_v01.json). It maps only the HD-specific observable block, not the full Western, Vedic, Chinese, Gene Keys or other candidate-model library. Of those 22 constructs, the current question set has 2 direct-but-limited matches, 19 partial/adjacent matches and 1 uncovered construct. This is a coverage diagnostic, not a scoring map or validation result.
 
 It contains:
 1. **25 tendency-first core questions** — a menu, not a quota.
@@ -147,7 +149,7 @@ If dated events are used for timing predictions:
 
 ## Next research actions
 
-1. Build a version-bound crosswalk from the frozen candidate library's observable feature definitions to the 25 core and supplemental question bank.
+1. Extend the preliminary HD-specific crosswalk across the full candidate model library, including Western and other source families, while preserving direct, partial and absent distinctions.
 2. Identify constructs that have no adequate neutral question and design matched, independent prompts before any new cohort begins.
 3. Create a researcher-only item manifest that assigns development/held-out roles; do not place those labels in the participant file.
 4. Audit the split for coverage, overlap, construct balance, source independence and participant burden.
