@@ -1,68 +1,69 @@
-# BPHS Chapter 61 — fourfold Ashtakavarga Daya source map
+# BPHS Chapter 61 — Ashtakavarga Daya source map
 
 **Task:** astro-research-timing-method-coverage-20261206  
-**Status:** fourfold taxonomy identified; rule registry and synthetic integrity tests added; no lifespan calculation or personal scoring.
+**Status:** source-bounded Ashtakavarga procedure and output modes registered; no lifespan calculation or personal scoring.
 
 ## Recension and source boundary
 
-This is a separate BPHS chapter-numbering/edition witness from the 97-chapter VedicPupil/Santhanam source map used for BPHS Chapters 66–71. The accessible VedicReader witness labels this passage Chapter 61, *Uttara Ayurdayakathane* (“Further discussion of longevity”), and supplies Sanskrit with an English rendering. Do not silently align its Chapter 61 numbering with the other witness's Chapter 71.
+This is the VedicReader Chapter 61 witness, *Uttara Ayurdayakathane*, verses 1–23. It is a separate chapter-numbering/edition witness from the 97-chapter VedicPupil/Santhanam source map, where the lifespan section is Chapter 71. Preserve the exact chapter and verse numbering of each witness.
 
-The source is not treated as a critical edition. Preserve its exact chapter/verse numbering, its own translation, and the possibility of recension differences. This is a source-family discovery, not proof that the two witnesses are identical.
+The complete seven-family 32-method taxonomy is documented separately in [BPHS Chapter 61 — 32-method Ayurdaya taxonomy](bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md). This document covers the Ashtakavarga branch only.
 
-## Wider 32-method Ayurdaya taxonomy
+## Fourfold Ashtakavargayurdaya procedure
 
-Verses 1–3 classify a wider set of lifespan methods. The translation describes Pinda as twelvefold; Dhruva/Rashmi as twofold; Amsa and Ashtakavarga as fourfold; Vishaya as twofold; and also names Nakshatra and Amsaka. Verse 3 states that there are 32 types in total.
+The fourfold family identified by Iyer's 1885 commentary is:
+1. Standard process + Kritavriddhi;
+2. Standard process + Akritavriddhi;
+3. Prakramanugata process + Kritavriddhi;
+4. Prakramanugata process + Akritavriddhi.
 
-The English syntax does not provide a sufficiently unambiguous complete enumeration of all 32 variants. The Chapter 61 source map therefore admits only the fourfold Ashtakavarga branch that verses 13–15 specify; it does not invent the remaining categories or force their counts to sum to 32. Cataloguing the other Ayurdaya families requires a separate passage-level audit.
+These four procedural variants are **not** the same as the four output/data modes below. Chapter 61 v.13–15 gives the latter; the commentary supplies the fourfold procedural classification.
 
-## Fourfold Ashtakavarga Daya taxonomy
+## Chapter 61 vv.13–15: four output/data modes
 
-Chapter 61, verse 2, describes Ashtakavarga as fourfold. Verses 13–15 supply the visible structure:
-
+The source sequence is:
 1. Place the Ashtakavarga in the zodiacal circle.
-2. Perform Trikona and Ekadhipatya Shodhana.
-3. Multiply by the stated Gunas.
-4. Verse 14 distinguishes:
-   - **Bhinna** (individual/planetary) Ashtakavarga values divided by 30;
-   - **Samudaya** (combined) Ashtakavarga values divided by 27.
-5. Verse 15 adds the corresponding **Karana** calculations alongside the Rekha calculations.
+2. Perform the stated Trikona purification.
+3. Multiply by the Gunas.
+4. For Rekha/Sthana values, calculate Bhinna (individual planetary AV) ÷30 and Samudaya (combined AV) ÷27.
+5. Repeat the Daya procedure with Karana values.
 
-This gives four explicit arms:
+| Output mode | Data | Aggregation | Divisor |
+|---|---|---|---:|
+| Bhinna Rekha | Sthana/Rekha line counts | Each planetary BAV separately | 30 |
+| Samudaya Rekha | Sthana/Rekha line counts | Combined AV | 27 |
+| Bhinna Karana | Bindu/Karana dot counts | Each planetary BAV separately | 30 |
+| Samudaya Karana | Bindu/Karana dot counts | Combined AV | 27 |
 
-| Variant | Aggregation | Value type | Divisor | Current status |
-|---|---|---|---:|---|
-| Bhinna Rekha Daya | Individual planetary AV | Rekha | 30 | Source-defined |
-| Samudaya Rekha Daya | Combined AV | Rekha | 27 | Source-defined |
-| Bhinna Karana Daya | Individual planetary AV | Karana | 30 | Partial; Karana construction unresolved |
-| Samudaya Karana Daya | Combined AV | Karana | 27 | Partial; Karana construction unresolved |
+## Karana is defined by the Ashtakavarga mark key
 
-The source says to multiply by Gunas, but the exact factor table and whether it is identical to the Rashi/Graha Gunakara tables in other Ashtakavarga traditions still need collation from the same recension. Do not import factors from Varahamihira's Bṛhat Jātaka or BPHS Ch.69 without verifying the dependency.
+BPHS Chapter 66 v.72 defines Karana as the Bindu (dot/point) and Sthana as the Rekha (line); the dot is adverse and the line favourable. Each of the eight contributors places one of these two marks in a sign's Ashtakavarga. Therefore `karana_count = 8 - rekha_count` is a mechanical inference from the eight mutually exclusive marks, not a separate equation printed in v.72. Chapter 61 v.15 says to repeat the preceding Daya procedure with Karanas.
 
-## Internal numerical discrepancy
+## Gunakara dependency
 
-Chapter 61, verse 3, says there are 32 kinds of lifespan determination. Verse 15 says the Daya types arising separately are 30. The fourfold Ashtakavarga classification is clear, but the arithmetic relationship between the 32 total and the 30 count in v.15 is not resolved by this passage. Preserve both statements; do not invent the missing two methods or assume a typographical error.
+Chapter 61 v.13 says to multiply by the Gunas but does not print the factor tables in that verse. Iyer's 1885 commentary on the Ashtakavarga Daya supplies the Rasi and Graha Gunakara tables:
 
-The word **Karana** is also not defined in verses 13–15. It may not be silently equated with Bindu/dot counts or another familiar Ashtakavarga quantity. The two Karana arms remain partial until an independent source witness defines how those values are constructed.
+- **Rasi Gunakara, Aries to Pisces:** 7, 10, 8, 4, 10, 5, 7, 8, 9, 5, 11, 12.
+- **Graha Gunakara, Sun to Saturn:** 5, 5, 8, 5, 10, 7, 5.
 
-## Cross-witness check
+The factors are stored with explicit Iyer-1885 commentary provenance in the source registry. They match the existing Sanskrit-source factor set in the generic BAV helper, but that shared numeric content is not used to erase provenance.
 
-A whole-document text search of the 97-chapter Santhanam PDF did not locate the exact English terms “Bhinna Ashtakavarga,” “Karanas,” “32 kinds,” or “Ashtakavargayurdaya.” This is a bounded negative finding about those searched terms in that PDF, not proof that every related concept is absent under other wording. The 97-chapter witness instead has its own Chapter 71 lifespan procedure and should remain separate.
+## The 30 count in verse 15
 
-## Relationship to other longevity candidates
+Chapter 61 vv.3 and 20 state 32 for the full seven-family Ayurdaya taxonomy. Verse 15 states 30 within the Ashtakavarga Daya discussion. These are different scopes, not a reason to change the overall count. A plausible reconstruction is seven planetary Bhinna series × four procedures =28, plus two combined Samudaya output modes (Rekha and Karana) =30. This is explicitly provisional: v.15 does not write out this multiplication. See the full taxonomy document for the seven-family count and unresolved textual detail.
 
-Keep these methods separate:
+## Cross-witness boundary
 
-- **This Chapter 61 witness:** Bhinna/Samudaya × Rekha/Karana Daya; divisors 30/27.
-- **97-chapter BPHS Chapter 71:** Rekha-to-duration lifespan table, with the seven-graha default and its own source/translation variants.
-- **Varahamihira Bṛhat Jātaka IX:** one of four Parashara-attributed Ashtakavargayurdaya variants transmitted in the Iyer translation; weighted BAV and a Saturn-specific lifespan formula.
-- **BPHS Chapter 70:** age-year and transit distress indicators, not an interchangeable lifespan estimator.
-
-The methods may share terms such as Ashtakavarga, Rekha and Shodhana, but their aggregation, divisors, source layers and temporal outputs differ.
+A bounded whole-document search of the 97-chapter Santhanam PDF did not find the exact English terms “Bhinna Ashtakavarga,” “Karanas,” “32 kinds,” or “Ashtakavargayurdaya.” This is a negative result only for those searched English strings, not proof that every related idea is absent under different wording. Its Chapter 71 lifespan procedure remains a separate source method.
 
 ## Implementation status
 
-The source registry is in `tools/timing_tests/bphs_ch61_ashtakavarga_lifespan.py`; invented-data-free integrity tests are in `tests/test_bphs_ch61_ashtakavarga_lifespan.py`. The registry records the four arms and their divisors, while leaving the Karana construction and Gunakara mapping unresolved. No calculator, personal lifespan estimate, transit date or personal event score is implemented.
+- Full taxonomy: `tools/timing_tests/bphs_ch61_ayurdaya_taxonomy.py`; tests: `tests/test_bphs_ch61_ayurdaya_taxonomy.py`.
+- Ashtakavarga output/procedure registry and Gunakara/mark definitions: `tools/timing_tests/bphs_ch61_ashtakavarga_lifespan.py`; tests: `tests/test_bphs_ch61_ashtakavarga_lifespan.py`.
+- No lifespan calculator, transit date, personal lifespan estimate or personal event score is implemented.
 
-## Source
+## Sources
 
-VedicReader, BPHS Chapter 61, *Uttara Ayurdayakathane*, especially verses 1–3 and 13–15: https://vedicreader.com/s/shl?s=45fb1a99283
+1. VedicReader, BPHS Chapter 61, *Uttara Ayurdayakathane*, verses 1–23: https://vedicreader.com/s/shl?s=45fb1a99283
+2. VedicPupil, BPHS Chapter 66, verses 69–72, especially v.72 (Karana/Bindu versus Sthana/Rekha): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-72
+3. Varāhamihira, *Bṛhat Jātaka*, trans. N. Chidambaram Iyer (1885), Chapter IX, printed pp.110–112: https://www.wilbourhall.org/pdfs/the_brihat_jataka_of_varaha_mihira.pdf
