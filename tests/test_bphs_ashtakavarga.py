@@ -132,10 +132,20 @@ class EkadhipatyaShodhanaTests(unittest.TestCase):
         self.assertEqual((both[0], both[7]), (2, 5))
         self.assertEqual(zero, (0,) * 12)
 
-    def test_both_unoccupied_unequal_uses_explicit_common_convention(self):
+    def test_both_unoccupied_unequal_is_preserved_in_source_variant(self):
         row = [2] + [0] * 6 + [5] + [0] * 4
-        out = ekadhipatya_shodhana(row, set())
+        out = ekadhipatya_shodhana(row, set(), "source_verse_68_3_5")
+        self.assertEqual((out[0], out[7]), (2, 5))
+
+    def test_both_unoccupied_unequal_uses_minimum_only_in_common_variant(self):
+        row = [2] + [0] * 6 + [5] + [0] * 4
+        out = ekadhipatya_shodhana(row, set(), "common_software")
         self.assertEqual((out[0], out[7]), (2, 2))
+
+    def test_both_unoccupied_equal_are_zeroed_by_source_rule(self):
+        row = [3] + [0] * 6 + [3] + [0] * 4
+        out = ekadhipatya_shodhana(row, set(), "source_verse_68_3_5")
+        self.assertEqual((out[0], out[7]), (0, 0))
 
     def test_all_dual_lord_pairs_are_processed_separately(self):
         pairs = ((0, 7), (1, 6), (2, 5), (8, 11), (9, 10))
@@ -212,18 +222,19 @@ class PindaAndTransitTargetTests(unittest.TestCase):
 
 
 class AshtakavargaLongevityTests(unittest.TestCase):
-    def test_lifespan_uses_seven_planets_plus_lagna_by_default(self):
+    def test_lifespan_uses_seven_planets_by_default(self):
         bav = {target: [1] * 12 for target in EXPECTED_BAV_TOTALS}
         result = ashtakavarga_lifespan(bav, "sanskrit_vedicpupil")
+        self.assertEqual(len(result.included_targets), 7)
+        self.assertEqual(result.total_years, Decimal(126) / Decimal("365.2425"))
+        self.assertEqual(result.half_total_years, Decimal(63) / Decimal("365.2425"))
+
+    def test_lagna_inclusion_is_an_explicit_sensitivity(self):
+        bav = {target: [1] * 12 for target in EXPECTED_BAV_TOTALS}
+        result = ashtakavarga_lifespan(bav, include_lagna=True)
         self.assertEqual(len(result.included_targets), 8)
         self.assertEqual(result.total_years, Decimal(144) / Decimal("365.2425"))
         self.assertEqual(result.half_total_years, Decimal(72) / Decimal("365.2425"))
-
-    def test_seven_planet_only_variant_is_explicit(self):
-        bav = {target: [1] * 12 for target in EXPECTED_BAV_TOTALS}
-        result = ashtakavarga_lifespan(bav, include_lagna=False)
-        self.assertEqual(len(result.included_targets), 7)
-        self.assertEqual(result.total_years, Decimal(126) / Decimal("365.2425"))
 
     def test_sanskrit_and_translation_line_tables_are_separate(self):
         bav = {target: [0] * 12 for target in EXPECTED_BAV_TOTALS}
