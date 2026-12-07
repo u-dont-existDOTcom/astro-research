@@ -141,5 +141,3 @@ def build_timeline(
 def cycle_length_years() -> int:
     """The eight source durations sum to one 36-year Yogini cycle."""
     return sum(item.years for item in YOGINIS)
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]
