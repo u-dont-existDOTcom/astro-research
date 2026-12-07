@@ -38,7 +38,7 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Evidence / artifacts
 
-- [Timing controls](../docs/timing-tests/range-controls.md)
+- [Timing-test overview](../docs/timing-tests/README.md)
 - [Timing-method overview](../docs/timing-tests/README.md)
 - [AstroHD source research](../docs/astrohd/README.md)
 - [Mastro public-source methods](../docs/mastro/README.md)
