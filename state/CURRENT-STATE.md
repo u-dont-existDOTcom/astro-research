@@ -897,3 +897,14 @@ checks rescored all 282 assembled arms, verified all baseline hashes unchanged,
 confirmed 137 reused/four fresh pairs and four original pilots, checked the
 unchanged-input control and replayed the fixed million-draw counts exactly.
 No source-input choice was made from keyword outcomes.
+
+
+## 7 December 2026 continuation receipt — source coverage, Dasha engines and Zi Wei
+
+- Active public repository verified: `u-dont-existDOTcom/astro-research`; active branch: `research/timing-method-coverage-20261206`; draft PR #54 remains the handoff surface.
+- UDA root instructions, research/source-provenance patterns, task-time activation, cross-account continuity and delivery-budget guidance were loaded and applied. The current task is public source research only; private birth records, interviews and personal scoring are excluded.
+- The original local worktree's repository preflight was run successfully. That worktree was dirty and 122 commits behind the remote branch; it was preserved, not reset or rebased. Relevant local modules/tests were recovered and published through the active remote branch.
+- BPHS Ch.61: seven-family 32-method taxonomy recorded; verse 15's 30 is a narrower Ashtakavarga count. The 7×4+2 arithmetic remains provisional. Karana/Bindu, Gunakara, and the Rashmi source disagreement are documented.
+- BPHS Ch.46: conditional Dasha eligibility and sequence engines added; Sanskrit and English variants remain separate. Unsupported 103-year Shatabdika arm removed.
+- Zi Wei: branch/palace coordinates separated, nominal age is explicit, annual auxiliary-star branch/palace module added; childhood-limit rule is documented but ages 7–14 remain unresolved.
+- Synthetic targeted tests passed in the original worktree before publication. Final combined CI on the latest remote head has not yet been independently confirmed in this receipt; verify PR #54 checks before merging.
