@@ -3,7 +3,7 @@
 **Status:** INCOMPLETE  
 **Working branch:** `research/timing-method-coverage-20261206`  
 **Draft PR:** [#54 — Source-audit timing methods and correct BPHS eligibility rules](https://github.com/u-dont-existDOTcom/astro-research/pull/54)  
-**Validation:** the earlier [workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed on a preceding head. The Varahamihira and Chapter 70 changes are undergoing a fresh workflow run; the immediately preceding Chapter 70 test run exposed one case-sensitive assertion, which was fixed.
+**Validation:** the latest code/test head has not yet received a verified successful workflow result. Earlier CI exposed an import-path typo, a case-sensitive assertion and a wording assertion; those were corrected. The latest-head check remains unverified. The tests use invented inputs only; no personal data or forecast outputs were sent to CI.
 
 ## Research rules
 
