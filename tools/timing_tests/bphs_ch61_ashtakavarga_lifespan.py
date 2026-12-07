@@ -1,9 +1,9 @@
-"""Source-bounded registry for BPHS Chapter 61 Ashtakavarga Daya variants.
+"""Source-bounded registry for BPHS Chapter 61 Ashtakavarga Daya.
 
-This is a separate chapter-numbering/edition witness from the 97-chapter
-VedicPupil/Santhanam source map. It is metadata only: the meaning of Karana
-values and the exact Gunakara multiplier mapping are not yet frozen, so no
-personal or synthetic lifespan calculation is performed here.
+The fourfold Ashtakavarga method family is NOT the same thing as the four
+Bhinna/Samudaya × Rekha/Karana output modes. The former are procedural
+variants (standard/Prakramanugata × Kritavriddhi/Akritavriddhi); the latter
+are data/aggregation modes specified in Chapter 61 verses 13-15.
 """
 from __future__ import annotations
 
@@ -11,96 +11,173 @@ from dataclasses import dataclass
 from typing import Literal
 
 Aggregation = Literal["bhinna", "samudaya"]
-ValueKind = Literal["rekha", "karana"]
-RuleStatus = Literal["source_defined", "partial"]
-
-# Chapter 61 v.3 says 32 total longevity types; v.15 says 30 Daya types.
-# Preserve the source's unresolved arithmetic discrepancy.
-SOURCE_STATED_TOTAL_LIFESPAN_TYPES = 32
-SOURCE_STATED_DAYA_TYPES = 30
+MarkKind = Literal["rekha", "karana"]
+Procedure = Literal["standard", "prakramanugata"]
+IncreasePolicy = Literal["kritavriddhi", "akritavriddhi"]
 
 
 @dataclass(frozen=True)
-class AshtakavargaDayaVariant:
-    rule_id: str
-    chapter: str
-    verses: str
+class AshtakavargaDayaOutputMode:
+    mode_id: str
     aggregation: Aggregation
-    value_kind: ValueKind
+    mark_kind: MarkKind
     divisor: int
-    preprocessing: str
-    calculation: str
-    status: RuleStatus
+    source_verses: str
+    status: str
     notes: str
 
 
-VARIANTS: tuple[AshtakavargaDayaVariant, ...] = (
-    AshtakavargaDayaVariant(
-        rule_id="bhinna_rekha_div30",
-        chapter="61",
-        verses="13-15",
+@dataclass(frozen=True)
+class AshtakavargaProcedureVariant:
+    variant_id: str
+    procedure: Procedure
+    increase_policy: IncreasePolicy
+    source: str
+    status: str
+    notes: str
+
+
+OUTPUT_MODES: tuple[AshtakavargaDayaOutputMode, ...] = (
+    AshtakavargaDayaOutputMode(
+        mode_id="bhinna_rekha_div30",
         aggregation="bhinna",
-        value_kind="rekha",
+        mark_kind="rekha",
         divisor=30,
-        preprocessing="Trikona and Ekadhipatya Shodhana, then multiply by the source-stated Gunas",
-        calculation="Each separate planetary Ashtakavarga's Rekha-derived value divided by 30 gives the corresponding planetary lifespan contribution.",
+        source_verses="BPHS Ch.61 v.13-14",
         status="source_defined",
-        notes="Verse 14 explicitly states the Bhinna (separate) Ashtakavarga and divisor 30. Exact Gunakara mapping is referred to as 'Gunas' and requires collation with the source's preceding tables.",
+        notes="Separate planetary Ashtakavarga (Bhinna) Rekha/Sthana values, after the stated purification and Gunakara steps, divided by 30.",
     ),
-    AshtakavargaDayaVariant(
-        rule_id="samudaya_rekha_div27",
-        chapter="61",
-        verses="13-15",
+    AshtakavargaDayaOutputMode(
+        mode_id="samudaya_rekha_div27",
         aggregation="samudaya",
-        value_kind="rekha",
+        mark_kind="rekha",
         divisor=27,
-        preprocessing="Trikona and Ekadhipatya Shodhana, then multiply by the source-stated Gunas",
-        calculation="The combined Ashtakavarga's Rekha-derived value divided by 27 gives the combined lifespan contribution.",
+        source_verses="BPHS Ch.61 v.14",
         status="source_defined",
-        notes="Verse 14 explicitly distinguishes the combined (Samudaya) Ashtakavarga from the separate Bhinna calculation. The exact Gunakara mapping is not yet frozen.",
+        notes="Combined (Samudaya) Rekha/Sthana values divided by 27.",
     ),
-    AshtakavargaDayaVariant(
-        rule_id="bhinna_karana_div30",
-        chapter="61",
-        verses="15",
+    AshtakavargaDayaOutputMode(
+        mode_id="bhinna_karana_div30",
         aggregation="bhinna",
-        value_kind="karana",
+        mark_kind="karana",
         divisor=30,
-        preprocessing="Same preceding Ashtakavarga placement, Shodhana and Guna steps",
-        calculation="Apply the same Daya calculation to Karana values for the separate planetary Ashtakavargas; divisor 30.",
-        status="partial",
-        notes="Verse 15 explicitly introduces Karana-derived Daya alongside Rekha-derived Daya, but the meaning and construction of the Karana values are not defined in this passage. Do not assume they mean bindu/dot counts without a second witness.",
+        source_verses="BPHS Ch.61 v.15; Ch.66 v.72 for mark semantics",
+        status="source_defined",
+        notes="Separate planetary Ashtakavarga Karana/Bindu counts; v.15 says to repeat the preceding Daya procedure with Karanas.",
     ),
-    AshtakavargaDayaVariant(
-        rule_id="samudaya_karana_div27",
-        chapter="61",
-        verses="15",
+    AshtakavargaDayaOutputMode(
+        mode_id="samudaya_karana_div27",
         aggregation="samudaya",
-        value_kind="karana",
+        mark_kind="karana",
         divisor=27,
-        preprocessing="Same preceding Ashtakavarga placement, Shodhana and Guna steps",
-        calculation="Apply the same Daya calculation to Karana values for the combined Ashtakavarga; divisor 27.",
-        status="partial",
-        notes="Verse 15 introduces the combined Karana-derived Daya but does not define the Karana value construction. Keep it separate from the Rekha/Samudaya arm.",
+        source_verses="BPHS Ch.61 v.15; Ch.66 v.72 for mark semantics",
+        status="source_defined",
+        notes="Combined Samudaya Karana/Bindu counts; v.15 says to repeat the preceding Daya procedure with Karanas.",
     ),
 )
 
+PROCEDURE_VARIANTS: tuple[AshtakavargaProcedureVariant, ...] = (
+    AshtakavargaProcedureVariant(
+        variant_id="standard_kritavriddhi",
+        procedure="standard",
+        increase_policy="kritavriddhi",
+        source="Bṛhat Jātaka IX, Iyer 1885, p.111 commentary on Parashara",
+        status="commentarial_classification",
+        notes="Standard process with the increase rule applied.",
+    ),
+    AshtakavargaProcedureVariant(
+        variant_id="standard_akritavriddhi",
+        procedure="standard",
+        increase_policy="akritavriddhi",
+        source="Bṛhat Jātaka IX, Iyer 1885, p.111 commentary on Parashara",
+        status="commentarial_classification",
+        notes="Standard process without the increase rule.",
+    ),
+    AshtakavargaProcedureVariant(
+        variant_id="prakramanugata_kritavriddhi",
+        procedure="prakramanugata",
+        increase_policy="kritavriddhi",
+        source="Bṛhat Jātaka IX, Iyer 1885, p.111 commentary on Parashara",
+        status="commentarial_classification",
+        notes="Prakramanugata process with the increase rule applied.",
+    ),
+    AshtakavargaProcedureVariant(
+        variant_id="prakramanugata_akritavriddhi",
+        procedure="prakramanugata",
+        increase_policy="akritavriddhi",
+        source="Bṛhat Jātaka IX, Iyer 1885, p.111 commentary on Parashara",
+        status="commentarial_classification",
+        notes="Prakramanugata process without the increase rule.",
+    ),
+)
 
-def get_variant(rule_id: str) -> AshtakavargaDayaVariant:
-    for variant in VARIANTS:
-        if variant.rule_id == rule_id:
+# Chapter 66 v.72 defines Karana as the bindu/dot and Sthana as the rekha/line.
+# In an eight-contributor BAV grid each contributor places one of these marks.
+# Therefore Karana count = 8 - Rekha count is a mechanical inference from the
+# binary mark construction, not a separately printed equation in v.72.
+KARANA_MARK = {
+    "sanskrit_term": "karaṇa",
+    "mark": "bindu",
+    "meaning": "dot/point",
+    "interpretation": "inauspicious",
+    "paired_sthana_mark": "rekha",
+    "paired_sthana_meaning": "line",
+    "paired_sthana_interpretation": "auspicious",
+    "contributors_per_sign": 8,
+    "derived_count_formula": "karana_count = 8 - rekha_count",
+    "formula_status": "derived_from_eight_mutually_exclusive_marks",
+    "source": "BPHS Ch.66 v.69-72; especially v.72",
+}
+
+# The BPHS Ch.61 v.13 says to multiply by Gunas but does not print the factors
+# in that verse. Iyer's 1885 Bṛhat Jātaka IX Ashtakavarga commentary supplies
+# the Rasi and Graha Gunakara tables used for this source interpretation.
+GUNAKARA = {
+    "provenance": "Bṛhat Jātaka IX, N. Chidambaram Iyer translation (1885), pp.111-112",
+    "rasi": {
+        "Aries": 7, "Taurus": 10, "Gemini": 8, "Cancer": 4,
+        "Leo": 10, "Virgo": 5, "Libra": 7, "Scorpio": 8,
+        "Sagittarius": 9, "Capricorn": 5, "Aquarius": 11, "Pisces": 12,
+    },
+    "graha": {
+        "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5,
+        "Jupiter": 10, "Venus": 7, "Saturn": 5,
+    },
+    "status": "commentarially_supplied_for_the_ch61_guna_reference",
+}
+
+
+def get_output_mode(mode_id: str) -> AshtakavargaDayaOutputMode:
+    for mode in OUTPUT_MODES:
+        if mode.mode_id == mode_id:
+            return mode
+    raise KeyError(mode_id)
+
+
+def get_procedure_variant(variant_id: str) -> AshtakavargaProcedureVariant:
+    for variant in PROCEDURE_VARIANTS:
+        if variant.variant_id == variant_id:
             return variant
-    raise KeyError(rule_id)
+    raise KeyError(variant_id)
 
 
 def validate_registry() -> None:
-    ids = [variant.rule_id for variant in VARIANTS]
-    if len(ids) != len(set(ids)):
-        raise ValueError("Chapter 61 Ashtakavarga Daya IDs must be unique")
-    for variant in VARIANTS:
-        expected = 30 if variant.aggregation == "bhinna" else 27
-        if variant.divisor != expected:
-            raise ValueError(f"wrong divisor for {variant.rule_id}")
+    mode_ids = [mode.mode_id for mode in OUTPUT_MODES]
+    if len(mode_ids) != len(set(mode_ids)):
+        raise ValueError("Ashtakavarga Daya output mode IDs must be unique")
+    variant_ids = [variant.variant_id for variant in PROCEDURE_VARIANTS]
+    if len(variant_ids) != len(set(variant_ids)):
+        raise ValueError("Ashtakavarga procedure variant IDs must be unique")
+    for mode in OUTPUT_MODES:
+        expected = 30 if mode.aggregation == "bhinna" else 27
+        if mode.divisor != expected:
+            raise ValueError(f"wrong divisor for {mode.mode_id}")
+    if len(PROCEDURE_VARIANTS) != 4:
+        raise ValueError("Ashtakavargayurdaya has four commentarial procedure variants")
+    if sum(GUNAKARA["rasi"].values()) != 96:
+        raise ValueError("unexpected Rasi Gunakara total")
+    if sum(GUNAKARA["graha"].values()) != 45:
+        raise ValueError("unexpected Graha Gunakara total")
 
 
 validate_registry()
