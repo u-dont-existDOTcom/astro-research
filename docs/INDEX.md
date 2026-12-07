@@ -106,8 +106,8 @@
 | [Lilly original manners: Regiomontanus first house versus rising sign](astrohd/lilly_cvii_regiomontanus_manners_two_branches_20261122.md) | New original-source-ordered first/second branch and full 3.5-million-instant source-verified Regiomontanus first-house grid; previous ASC-sign-only proxy changes eligibility at nearly one-quarter of clock samples. |
 | [Source corrections and protocol](mastro/source-corrections.md) | Source-standardized follow-up, original one-sided endpoint, provenance reuse and clarified warnings. |
 | [Conditional inversion use](mastro/inversion-use-policy.md) | Where inversion is a research option, exact paired procedure and evidence needed for future adoption. |
-| [Forecast curves](mastro/forecast-curves.md) | What is published about the forecast curves, the rule of the five highest peaks, how the Maximums tables were read, and the first test on one person's dated events. |
-| [Timing tests](timing-tests/README.md) | Ninety techniques from seven traditions scored against one person's dates; the four controls; results of the first run. |
+| [Forecast curves](mastro/forecast-curves.md) | Published forecast-curve method, source discrepancies, and software-specific reproducibility gaps; private event outputs remain in astro-private. |
+| [Timing tests](timing-tests/README.md) | 90-method registry, synthetic fixtures, source-review status and interval-aware controls; private per-person scoring remains in astro-private. |
 | [Current-source reanalysis](mastro/reanalysis-results.md) | Completed 141-person results, historical/current comparisons, sensitivities, latitude and limits. |
 | [Mastro Expert operating guide](mastro/operating-guide.md) | Version, files, settings, keyword trees, inversion, CSV exports, evaluator workflow, checks and troubleshooting. |
 | [Mastro research value](mastro/research-value.md) | Where the program can help, evidence status, integration costs and the order of research tasks. |
