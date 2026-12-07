@@ -66,7 +66,7 @@ SANSKRIT_28_STAR_MAPPING = {
 
 # Literal star allocation in the Santhanam English translation table.
 # Chitra is not assigned by that table; it is not filled in by inference.
-SANTHANAM_TABLE_MAPPING = {
+ALTERNATE_ENGLISH_27_STAR_MAPPING = {
     "Ashwini": "Jupiter",
     "Bharani": "Jupiter",
     "Krittika": "Jupiter",
@@ -124,7 +124,7 @@ def build_sequence(
     if variant == "sanskrit_28_star_3_4_alternation":
         mapping = SANSKRIT_28_STAR_MAPPING
     elif variant == "santhanam_nonconsecutive_table":
-        mapping = SANTHANAM_TABLE_MAPPING
+        mapping = ALTERNATE_ENGLISH_27_STAR_MAPPING
     else:
         raise ValueError("unknown Shasthihayani source variant")
 
