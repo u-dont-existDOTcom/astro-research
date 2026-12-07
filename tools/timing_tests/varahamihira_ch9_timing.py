@@ -8,7 +8,9 @@ transit triggers, temporal resolution and unresolved conventions.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Literal
+from typing import Literal, Mapping, Sequence
+
+from bphs_ashtakavarga import GRAHA_MULTIPLIERS, PLANETS, RASHI_MULTIPLIERS
 
 Planet = Literal["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 ValueLayer = Literal["raw_bav", "reduced_bav", "sav", "weighted_bav", "occupied_sign_sav"]
@@ -471,6 +473,126 @@ def validate_registry() -> None:
             raise ValueError(f"Nakshatra remainder needs divisor 27: {rule.rule_id}")
         if rule.timing_unit in {"rashi_remainder", "month_in_death_year"} and rule.divisor != 12:
             raise ValueError(f"Rashi/month remainder needs divisor 12: {rule.rule_id}")
+
+
+
+@dataclass(frozen=True)
+class VarahamiharaAVYearsResult:
+    planet: str
+    rashi_weighted_total: int
+    graha_weighted_total: int
+    weighted_total: int
+    years: int
+    months: int
+    days: int
+    subday_remainder_numerator: int
+
+
+@dataclass(frozen=True)
+class VarahamiharaSaturnLifespanResult:
+    weighted_total: int
+    reduced_bav_total: int
+    eighth_from_lagna_sign: int
+    eighth_house_raw_rekhas: int
+    product: int
+    unadjusted_quotient: int
+    age_band: str
+    adjusted_lifespan: int
+
+
+def _validate_raw_bav_row(row: Sequence[int]) -> tuple[int, ...]:
+    if len(row) != 12:
+        raise ValueError("BAV row must contain exactly 12 signs")
+    values = tuple(row)
+    if any(not isinstance(value, int) or isinstance(value, bool) or not 0 <= value <= 8
+           for value in values):
+        raise ValueError("raw BAV values must be integers in 0..8")
+    return values
+
+
+def _validate_planet_signs(planet_signs: Mapping[str, int]) -> None:
+    if set(planet_signs) != set(PLANETS):
+        raise ValueError("planet_signs must contain exactly the seven classical planets")
+    for planet, sign in planet_signs.items():
+        if not isinstance(sign, int) or isinstance(sign, bool) or not 0 <= sign < 12:
+            raise ValueError(f"{planet} sign must be an integer in 0..11")
+
+
+def calculate_planet_av_years(
+    planet: str,
+    raw_bav_row: Sequence[int],
+    planet_signs: Mapping[str, int],
+) -> VarahamiharaAVYearsResult:
+    """Apply Chapter IX Rasi/Graha Gunakara and 7/27 remainder steps.
+
+    The BAV row is raw (pre-reduction), as the source footnote defines a
+    planet's A.V. house figures. Planetary reductions and final aggregation
+    are separate operations and are not silently applied here.
+    """
+    if planet not in PLANETS:
+        raise ValueError(f"planet must be one of {PLANETS}")
+    row = _validate_raw_bav_row(raw_bav_row)
+    _validate_planet_signs(planet_signs)
+
+    rashi_factors = RASHI_MULTIPLIERS["varahamihira_ch9"]
+    graha_factors = GRAHA_MULTIPLIERS["varahamihira_ch9"]
+    rashi_total = sum(row[index] * rashi_factors[index] for index in range(12))
+    graha_total = sum(
+        row[planet_signs[occupant]] * graha_factors[occupant]
+        for occupant in PLANETS
+    )
+    weighted_total = rashi_total + graha_total
+
+    years, remainder = divmod(weighted_total * 7, 27)
+    months, remainder = divmod(remainder * 12, 27)
+    days, remainder = divmod(remainder * 30, 27)
+    return VarahamiharaAVYearsResult(
+        planet=planet,
+        rashi_weighted_total=rashi_total,
+        graha_weighted_total=graha_total,
+        weighted_total=weighted_total,
+        years=years,
+        months=months,
+        days=days,
+        subday_remainder_numerator=remainder,
+    )
+
+
+def calculate_saturn_specific_lifespan(
+    raw_saturn_bav_row: Sequence[int],
+    reduced_saturn_bav_row: Sequence[int],
+    ascendant_sign: int,
+    planet_signs: Mapping[str, int],
+    age_band: Literal["1_33", "34_66", "67_100"],
+) -> VarahamiharaSaturnLifespanResult:
+    """Implement the separate Saturn-specific Chapter IX lifespan quotient.
+
+    age_band is an external prior classification required by the source;
+    this formula does not determine the band itself. The 8th-house multiplier
+    is the 8th from Lagna in Saturn BAV, not the 8th from Saturn.
+    """
+    if not isinstance(ascendant_sign, int) or isinstance(ascendant_sign, bool) or not 0 <= ascendant_sign < 12:
+        raise ValueError("ascendant_sign must be an integer in 0..11")
+    if age_band not in {"1_33", "34_66", "67_100"}:
+        raise ValueError("age_band must be 1_33, 34_66 or 67_100")
+    raw_row = _validate_raw_bav_row(raw_saturn_bav_row)
+    reduced_row = _validate_raw_bav_row(reduced_saturn_bav_row)
+    weighted = calculate_planet_av_years("Saturn", raw_row, planet_signs).weighted_total
+    eighth_sign = (ascendant_sign + 7) % 12
+    eighth_rekhas = raw_row[eighth_sign]
+    product = (weighted + sum(reduced_row)) * eighth_rekhas
+    quotient = product // 27
+    adjustment = {"1_33": -27, "34_66": 0, "67_100": 27}[age_band]
+    return VarahamiharaSaturnLifespanResult(
+        weighted_total=weighted,
+        reduced_bav_total=sum(reduced_row),
+        eighth_from_lagna_sign=eighth_sign,
+        eighth_house_raw_rekhas=eighth_rekhas,
+        product=product,
+        unadjusted_quotient=quotient,
+        age_band=age_band,
+        adjusted_lifespan=quotient + adjustment,
+    )
 
 
 validate_registry()
