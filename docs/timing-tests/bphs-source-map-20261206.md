@@ -189,10 +189,10 @@ The Chapter 70 review also corrected the earlier description of v.70.13: it says
 
 Primary/source witnesses checked:
 - VedicPupil, BPHS 66.22–23 (Moon BAV Sanskrit and translation): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-22 and https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-23
-- VedicPupil, BPHS 66.53 (Jupiter BAV Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-53
+- VedicPupil, BPHS 66.53–55 (Jupiter BAV Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-53, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-54, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-55
 - VedicPupil, BPHS 66.56–58 (Venus BAV Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-56, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-57, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-58
 - Santhanam English rendering, BPHS PDF printed p.137, verses 53–55: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
-- Independent Parashara/Varahamihira table comparison: https://sanatans.in/astrology/ashtakavarga-calculator/
+- Independent Parashara/Varahamihira table comparison (secondary source; B.V. Raman's Varahamihira table): https://astromaths.com/calculators/ashtakavarga
 - VedicPupil, BPHS 69.1–4 (Pinda requires prior Trikona and Ekadhipatya Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-69/verse-1
 - VedicPupil, BPHS chapter 70 (verses 5–44): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-70
 
