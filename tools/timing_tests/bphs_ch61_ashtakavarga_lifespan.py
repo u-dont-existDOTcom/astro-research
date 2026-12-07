@@ -14,6 +14,11 @@ Aggregation = Literal["bhinna", "samudaya"]
 ValueKind = Literal["rekha", "karana"]
 RuleStatus = Literal["source_defined", "partial"]
 
+# Chapter 61 v.3 says 32 total longevity types; v.15 says 30 Daya types.
+# Preserve the source's unresolved arithmetic discrepancy.
+SOURCE_STATED_TOTAL_LIFESPAN_TYPES = 32
+SOURCE_STATED_DAYA_TYPES = 30
+
 
 @dataclass(frozen=True)
 class AshtakavargaDayaVariant:
