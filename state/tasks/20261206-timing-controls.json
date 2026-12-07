@@ -1,0 +1,19 @@
+{
+  "schema": "source_bound_active_task_v01",
+  "task_id": "astro-research-timing-controls-20261206",
+  "parent_outcome": "Provide interval-aware scoring, shared-shift nulls, chart-decoy controls and false-alert definitions for source-defined timing methods.",
+  "status": "MERGED",
+  "public_execution": "Generic interval normalization, circular-shift controls, decoy-chart aggregation and alert-episode calculations are implemented in the public timing library. Public fixtures are invented and the tests cover interval bounds, event weighting, common shifts, decoy aggregation and quiet-window validation.",
+  "public_artifacts": [
+    "tools/timing_tests/intervals.py",
+    "tools/timing_tests/range_decoys.py",
+    "tools/timing_tests/range_alerts.py",
+    "tests/test_timing_interval_controls.py",
+    "docs/timing-tests/coverage-audit-20261206.md",
+    "docs/timing-tests/range-controls.md"
+  ],
+  "privacy_boundary": "No personal event windows, chart inputs, quiet periods, per-person metrics or private result files are included in this public task record.",
+  "next_action": "Continue source-defined method coverage in task astro-research-timing-method-coverage-20261206.",
+  "pull_request_number": 53,
+  "merge_commit_sha": "49869f21983fdd763f9767b8855bdb8da7bcceea"
+}
