@@ -23,6 +23,8 @@ class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
         self.assertEqual(len(VARIANTS), 4)
         self.assertEqual(SOURCE_STATED_TOTAL_LIFESPAN_TYPES, 32)
         self.assertEqual(SOURCE_STATED_DAYA_TYPES, 30)
+        self.assertNotEqual(SOURCE_STATED_TOTAL_LIFESPAN_TYPES,
+                            SOURCE_STATED_DAYA_TYPES)
         self.assertEqual(
             {v.rule_id for v in VARIANTS},
             {
