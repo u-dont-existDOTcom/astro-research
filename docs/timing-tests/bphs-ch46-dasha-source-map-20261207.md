@@ -60,4 +60,4 @@ The eligibility registry returns unknown when required chart inputs are missing;
 - VedicPupil, BPHS Chapter 46, verse 23 (Ashtottari explicitly named in Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-46/verse-23
 - VedicPupil, BPHS Chapter 46, verse 29 (Panchottari Sanskrit reading): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-46/verse-29
 - VedicPupil, BPHS Chapter 46, verse 38 (Dwisaptati Sanskrit reading): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-46/verse-38
-- Divyachadhava, BPHS Chapter 46 English rendering (alternate v.23, v.29, v.38 and Shasthihayani table readings): https://www.divyachadhava.com/brihat-parashara-hora-shastra/
+- Parallel English rendering consulted for the v.23, v.29, v.38 and Shasthihayani table variants (Divyachadhava); canonical URL not yet verified for archival citation.
