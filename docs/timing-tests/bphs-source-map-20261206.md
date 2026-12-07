@@ -64,7 +64,7 @@ This is a family of source-defined calculations, not one universal Saturn rule. 
 
 Chapter 66 describes eight separate Ashtakavargas: seven planetary BAVs and a separate Lagna BAV. The standard Sarvashtakavarga total is the sum of the seven planetary BAVs, not the Lagna BAV.
 
-The BPHS Sanskrit-source Parashara table gives seven planetary totals of Sun 48, Moon 49, Mars 39, Mercury 54, Jupiter 56, Venus 52 and Saturn 39, for 337. The separate Lagna BAV totals 49. A second, genuinely different Varahamihira contributor table also preserves the 337 total. The differences are four contributor rows and six cells:
+The BPHS Sanskrit-source Parashara table gives seven planetary totals of Sun 48, Moon 49, Mars 39, Mercury 54, Jupiter 56, Venus 52 and Saturn 39, for 337. The separate Lagna BAV totals 49. Varahamihira's Bṛhat Jātaka, Chapter IX, verses 1–7 (N. Chidambaram Iyer's 1885 translation), gives a second, genuinely different seven-planet contributor table that also preserves 337. A secondary calculator mislabels this as Chapter XIII; the primary 1885 translation is headed Chapter IX, “On Ashtakavargas.” The differences are four contributor rows and six cells:
 - Moon BAV: the Moon's own contribution includes the 9th in Parashara but not Varahamihira;
 - Moon BAV: Mars contributes to the 9th in Varahamihira but not Parashara;
 - Moon BAV: Jupiter contributes to the 2nd in Parashara, while Varahamihira places that contribution in the 12th;
@@ -76,24 +76,40 @@ The 54-point Jupiter reading is not currently admitted as a separate Parashara m
 
 The synthetic implementation in tools/timing_tests/bphs_ashtakavarga.py now exposes three explicitly named tables: `parashara_337` (default), `varahamihira_337`, and the non-admissible Santhanam English omission diagnostic. Standard SAV sums the seven planetary BAVs only; Lagna BAV remains separate. Invented-data tests verify all per-house vectors, per-BAV totals and aggregates.
 
-### 4.2 Trikona Shodhana — chapter 67
+### 4.2 Trikona Shodhana — BPHS chapter 67 and Varahamihira Bṛhat Jātaka chapter IX
 
-For each elemental trine:
+**Parashara (BPHS 67.4–5):**
 - If any one of the three signs has zero Rekhas, no Trikona reduction is made.
-- If all three nonzero counts are equal, all three are reduced to zero.
+- If all three counts are equal, all three are reduced to zero.
 - Otherwise, subtract the smallest count from each of the three signs.
 
-This matters for two-zero cases: the source says a zero in any member blocks reduction. One inspected MIT implementation instead zeroes a trine with two zero entries; that behavior is not used in the source-verse implementation here.
+**Varahamihira (Bṛhat Jātaka IX, reduction notes following the BAV tables):**
+- If one sign is empty, no reduction is made.
+- If two signs are empty, the remaining nonzero sign is also reduced to zero.
+- Equal triples are reduced to zero; otherwise subtract the minimum from all three.
 
-### 4.3 Ekadhipatya Shodhana — chapter 68
+The two traditions differ only in the two-zero boundary. The implementation now exposes `parashara_ch67` and `varahamihira_ch9` as separate variants. An inspected MIT implementation's two-zero behavior is no longer treated as an unexplained software exception; it agrees with Varahamihira's source rule.
 
-The reductions apply to the dual-lord sign pairs; Cancer and Leo are single-lord signs.
+### 4.3 Ekadhipatya Shodhana — BPHS chapter 68 and Varahamihira Bṛhat Jātaka chapter IX
 
-The source and modern software differ in a material case. When one sign is occupied and the empty sign has a larger count, the Sanskrit/translation verse reading says to subtract the smaller occupied-sign count from the empty sign. A common software implementation instead sets the empty sign equal to the occupied sign. Both are retained as separate variants.
+The reductions apply to dual-lord sign pairs; Cancer and Leo are single-lord signs.
 
-A second boundary matters: verse 68.5 specifies that when both signs are unoccupied and their counts are equal, both are removed. It does not state what to do when both are unoccupied but unequal. The source-verse implementation therefore preserves that pair unchanged; the common-software variant separately applies the both-to-minimum convention. Do not silently attribute that convention to the Sanskrit verse.
+**Parashara (BPHS 68.1–6):**
+- First perform Trikona Shodhana.
+- If both signs are occupied, do not reduce.
+- If one sign is occupied and the other empty, the Sanskrit verses specify subtracting the occupied sign's smaller value from the empty sign when the empty sign is larger; if the occupied sign is larger, or the values are equal, remove the empty sign's value.
+- If both signs are empty and equal, remove both.
+- The Sanskrit witness does not state the unequal both-empty case. Preserve it unchanged in the source-verse arm rather than importing a later convention.
+- Cancer and Leo remain separate.
 
-When both signs are unoccupied and unequal, the common implementation sets both to the smaller count; the primary text is less explicit about this special case. That convention is labelled, not treated as a settled source fact. The definition of an occupied sign is also explicit input because lineages differ on whether nodes or other points count.
+**Varahamihira (Bṛhat Jātaka IX, Ekadhipatya reduction notes):**
+- If both signs are occupied, do not reduce.
+- If one is occupied and one empty, set the empty sign equal to the occupied sign when the occupied value is smaller; remove the empty value when the occupied sign is greater or equal.
+- If both signs are empty and unequal, set the larger to the smaller; if equal, remove both.
+- If either sign has zero Rekhas, no reduction is made.
+- Cancer and Leo are not subject to this dual-lord reduction.
+
+The implementation exposes three provenance labels: `source_verse_68_3_5` (Parashara Sanskrit), `varahamihira_ch9` (the Bṛhat Jātaka rules), and `common_software` (retained as a software comparator even where its arithmetic matches Varahamihira). The definition of an occupied sign remains explicit input because software lineages differ on whether nodes or other points count.
 
 ### 4.4 Pinda calculations — chapter 69
 
@@ -123,9 +139,9 @@ The chapter assigns natural domains to planets and then gives specific target ho
 | Venus | 7th | Wife, marriage, wealth and land |
 | Saturn | 8th | Longevity |
 
-**Do not confuse the BAV source planet with the transit trigger.** In several event rules the BAV/Pinda comes from one planet, but Saturn is the body whose transit activates the calculated Nakshatra or Rashi.
+**Do not confuse the BAV source planet with the transit trigger.** The BAV/Pinda may come from one planet while Saturn is the body whose transit activates the calculated Nakshatra/Rashi. Some separate favourable rules instead use Mars, Mercury or Venus transiting their own higher-Rekha signs.
 
-Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Shodhana: each reduced sign count is multiplied by its Rashi measure and, where occupied, by the Graha measure; the products are summed to obtain the Pinda. Chapter 70.5–6 then gives the general house-distress procedure: multiply Yoga Pinda by the relevant bhava phala, divide by 27, and observe Saturn at the remainder Nakshatra. The general formula does **not** say that every Chapter 70 house-phala multiplier is itself fully reduced. The house-phala input layer is left unspecified unless a verse states it.
+Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Shodhana: each reduced sign count is multiplied by its Rashi measure and, where occupied, by the Graha measure; the products are summed to obtain the Pinda. Chapter 70.5–6 then gives the general house-distress procedure: multiply Yoga Pinda by the relevant bhava phala, divide by 27, and observe Saturn at the remainder Nakshatra. This defines the Pinda construction, not necessarily the reduction layer of every house-phala multiplier. The house-phala input layer is left unspecified unless a verse or translation states it.
 
 | Verses | Event domain / BAV input | Trigger and source resolution | Additional source condition or unresolved point |
 |---|---|---|---|
@@ -133,25 +149,23 @@ Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Sho
 | 70.7–9 | Sun BAV, 9th from Sun; Sun Yoga Pinda | Saturn at remainder Nakshatra and its trines | House-phala raw/reduced layer not stated |
 | 70.10–11 | Same Sun/9th-from-Sun calculation | Saturn at remainder Rashi after division by 12, or its trine | Afflicting Dasha gates the severe outcome; otherwise hardship |
 | 70.12 | Natal malefic condition: Rahu, Saturn or Mars in 4th from Sun | No BAV transit formula | Jupiter/Venus aspect is the stated exception |
-| 70.13 | Saturn transiting *guru-sthana* from Lagna or Moon | Saturn joined/aspected by malefics | VedicPupil Sanskrit witness preserves *guru-sthana*; Santhanam renders it as 9th from Lagna/Moon; a separate web rendering offers 9th house or Jupiter's occupied sign. Sūryasuta is Saturn, not Mercury |
+| 70.13 | Saturn (*sūryasuta*) transiting *guru-sthāna* from Lagna or Moon | Saturn joined/aspected by malefics | Keep *guru-sthāna* literal; Santhanam renders the place as 9th from Lagna/Moon. The exact meaning of the term remains unresolved |
 | 70.14 | Fourth lord from Lagna | Dasha condition | Unfavourable versus favourable Dasha is explicit |
-| 70.19–20 | Sun BAV | Month/year electional rule: zero versus higher Rekha counts | Threshold for “higher” and month/year assignment not specified |
-| 70.21 | Moon BAV | Avoid auspicious acts when Moon transits signs with “many” zeros | “Many” is not quantified |
-| 70.22–23 | Moon BAV, 4th from Moon; Moon Yoga Pinda | Saturn at remainder Nakshatra and its trines after division by 27 | House-phala input layer not stated |
-| 70.24–27 | Mars BAV, 3rd from Mars; brothers/courage/land | 70.25 uses Trikona-reduced high-result signs; 70.26 Mars through low-result signs; 70.27 Saturn at remainder Nakshatra | 70.27 multiplies Pinda by 3rd-house phala; its raw/reduced layer is not restated |
-| 70.28–29 | Mercury BAV, 4th from Mercury; family/maternal uncles/friends | 70.28 Mercury through higher-result signs; 70.29 Saturn at remainder Nakshatra | 70.29 explicitly says Mercury BAV is reduced, but the precise Shodhana layer and inherited arithmetic need collation |
-| 70.30–33 | Jupiter BAV, 5th from Jupiter; children/dharma/learning | 70.32–33: Pinda × 5th-house phala; Saturn at remainder Nakshatra after division by 27 | 70.31's child-count rule excludes enemy/debilitated planets; exact operation needs collation |
+| 70.19–20 | Sun BAV | Sun/mean Jupiter through a sign with more bindu-dots: avoid; more Rekhas: favourable | The source witnesses differ in how they phrase the avoidance side (zero points versus more dots); do not translate this into a numeric threshold without fixing the bindu/rekha convention and month/year mapping |
+| 70.21 | Moon BAV | Moon through signs with many zero/bindu markers: avoid auspicious acts | “Many” is not quantified |
+| 70.22–23 | Moon BAV, 4th from Moon; Moon Yoga Pinda | Sanskrit witness: Saturn at remainder Nakshatra and its trine after division by 27 | Santhanam adds a second 12-sign remainder and trines; house-phala layer not stated |
+| 70.24–27 | Mars BAV, 3rd from Mars; brothers/courage/land | Sanskrit witness: v.70.27 Saturn at remainder Nakshatra (27). Santhanam adds a separate Rashi remainder (12) and both trines; its v.70.25 rendering also adds Mars transiting high-Rekha signs and v.70.26 zero-Rekha signs | v.70.25's Sanskrit does not explicitly state a transit trigger; the Santhanam transit clauses are retained separately |
+| 70.28–29 | Mercury BAV, 4th from Mercury; family/maternal uncles/friends | Sanskrit witness: v.70.29 Saturn at remainder Nakshatra after reducing Mercury BAV. Santhanam specifies both Trikona and Ekadhipatya Shodhana, plus Nakshatra/Rashi remainders and trines | Keep the two translation-level procedures separate |
+| 70.30–33 | Jupiter BAV, 5th from Jupiter; children/dharma/learning | Sanskrit witness: v.70.32–33 Pinda × 5th-house phala, Saturn at Nakshatra remainder (27). Santhanam adds a separate Rashi remainder (12) and trines | v.70.31's child-count rule excludes enemy/debilitated planets; exact operation needs collation |
 | 70.34 | Enemy/conflict Ashtakavarga | No executable trigger admitted | The Sanskrit identifying the relevant Ashtakavarga is damaged |
-| 70.35–36 | Venus BAV, 7th from Venus and its trines; wife/wealth/land | Pinda multiplied “as before” | General Saturn/Nakshatra mechanics may be inherited from 70.5–6, but v.36 does not restate trigger/divisor; keep partial |
-| 70.37–40 | Age-year illness/enmity/longevity indicators | Sum phala Lagna→Saturn and Saturn→Lagna; results are age-years | BAV source rows and raw/reduced layer are not identified; v.40 adds Dasha-arishta coincidence |
-| 70.41–42 | Saturn BAV, 8th from Saturn | Pinda × 8th-house phala; Saturn at Nakshatra remainder / trine (27) and Rashi remainder / trine (12) | Exact Pinda source and house-phala layer are not fully restated |
+| 70.35–36 | Venus BAV, 7th from Venus and its trines; wife/wealth/land | Santhanam adds Venus transiting higher-Rekha signs; the Pinda calculation is referred to as “as before” | A derived Saturn remainder rule may be inherited, but the local verses do not explicitly restate trigger/divisor; retain as partial only |
+| 70.37–40 | Age-year illness/enmity/longevity indicators | Sum phala along Lagna→Saturn and Saturn→Lagna; their sum is another age-year with a Dasha-arishta gate | Santhanam calls these Rekhas in an Ashtakavarga but does not name which BAV; raw/reduced layer and inclusive sign-count convention remain unresolved |
+| 70.41–42 | 8th from Saturn; Pinda × house phala | Saturn at remainder Nakshatra and trines (27), then remainder Rashi and trines (12) | Context suggests Saturn's Yoga Pinda/BAV, but v.70.41 says only “Pinda”; exact source planet and house-phala layer remain unconfirmed |
 | 70.43–44 | Saturn's own BAV | Saturn through high-Rekha versus Bindu-marked signs | Qualitative; no numerical “high” threshold |
 
-Verse 70.13 uses *sūryasuta*, an established epithet of Saturn, and *guru-sthāne*. The VedicPupil Sanskrit/translation witness identifies Saturn; Monier-Williams also defines *sūryasuta* as Saturn, and Varahamihira's Bṛhat Jātaka 2.6 lists Budha (Mercury) and Sūryasuta (Saturn) separately. One secondary web translation that calls Sūryasuta Mercury is therefore rejected on lexical grounds.
+Verse 70.13 uses *sūryasuta*, an established epithet of Saturn, not Mercury. VedicPupil's Sanskrit and translation identify Saturn; Monier-Williams defines *sūrya-suta* as Saturn, and Varahamihira's Bṛhat Jātaka IX.1 names the Sun and Saturn separately. The meaning of *guru-sthāna* remains unresolved: VedicPupil preserves the term, while Santhanam's English rendering reads it as the 9th from Lagna or Moon and combines verses 70.12–14. These are separate source interpretations; verse 70.14's fourth-lord Dasha gate is not silently merged into the Sanskrit witness.
 
-The meaning of *guru-sthāna* remains open. VedicPupil preserves the literal term; the Santhanam English rendering of 70.12–14 reads it as the 9th from Lagna or Moon and combines the three clauses into a Saturn-transit/Dasha condition. Another online explanation offers the 9th house or Jupiter's occupied sign, but is not a primary source. The registry retains the verse-by-verse Sanskrit reading and the Santhanam composite as separate variants. Verse 70.14's fourth-lord Dasha gate is not silently merged into the VedicPupil reading.
-
-The source-specific registry is in `tools/timing_tests/bphs_ch70_rules.py`, with invented-data-free integrity tests in `tests/test_bphs_ch70_rules.py`. The generic arithmetic helper `derive_transit_target` now requires an explicit house-phala input-layer label and identifies the BAV source planet; it does not infer the transit trigger. The registry carries the actual trigger body and timing unit. This prevents a Sun BAV target from being misread as a Sun transit when the verse specifies Saturn.
+The source-specific registry is in `tools/timing_tests/bphs_ch70_rules.py`, with invented-data integrity tests in `tests/test_bphs_ch70_rules.py`. It separates Sanskrit and Santhanam variants rather than selecting one by outcome. The generic arithmetic helper `derive_transit_target` requires an explicit house-phala input-layer label and identifies the BAV source planet; it does not infer the transit trigger. No ephemerides or personal event scores are calculated.
 
 ### 4.6 Electional and age-level rules — chapter 70
 
@@ -199,6 +213,13 @@ Primary/source witnesses checked:
 - Independent Parashara/Varahamihira table comparison (secondary source; B.V. Raman's Varahamihira table): https://astromaths.com/calculators/ashtakavarga
 - VedicPupil, BPHS 69.1–4 (Pinda requires prior Trikona and Ekadhipatya Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-69/verse-1
 - VedicPupil, BPHS chapter 70 (verses 5–44): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-70
+
+
+### 4.10 Varahamihira source-variant implementation — 7 December 2026
+
+A direct primary-source check of N. Chidambaram Iyer's 1885 English translation of Varahamihira's *Bṛhat Jātaka* confirmed the table and reduction lineage. The work's Ashtakavarga section is Chapter IX, verses 1–8, not Chapter XIII as one secondary calculator page claims. Its reduction notes immediately after the contributor tables specify the distinct two-zero Trikona rule and the dual-lord rules described above. The implementation now carries `varahamihira_ch9` as an explicit Trikona and Ekadhipatya variant, separate from BPHS Ch.67/68 and from a generic software comparator. Tests cover the two-zero trine, both-empty unequal signs, and occupied/empty branches.
+
+Primary source: Varahamihira, *Bṛhat Jātaka*, trans. N. Chidambaram Iyer (1885), Chapter IX, verses 1–8 and reduction notes, printed pp.92–101: https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Brihat_jataka_of_Varaha_Mihira_%28IA_b2488442x%29.pdf
 
 ## 5. Fixed-age natal event rules — BPHS chapter 20
 
