@@ -72,7 +72,7 @@ The full source-bounded inventory is in `tools/timing_tests/varahamihara_ch9_tim
 | SAV, p.104 | Disease/misery year | Sum SAV in signs occupied by Saturn, Lagna and Mars | Age-year rule |
 | SAV, p.104 | Poison/wounds year | Sum SAV in signs occupied by Rahu, Mars and Saturn | Separate age-year rule |
 | SAV, p.104 | Son/wealth year | Sum SAV in signs occupied by benefics | Benefic set should be an explicit input |
-| SAV, p.105 | Month of death | Total of the BAV of the 8th lord × 8th-from-Lagna SAV; divide by 12; remainder gives month from Aries; use 9th/4th for father/mother | Month within the already identified death year; raw/reduced BAV total not specified |
+| SAV, p.105 | Month of death | Raw BAV total of the 8th lord × 8th-from-Lagna SAV; divide by 12; remainder gives month from Aries; use 9th/4th for father/mother | Month within the already identified death year; the source does not explicitly state whether the 8th-lord BAV total is reduced |
 
 These rules are not interchangeable with BPHS chapter 70. In particular:
 - Varahamihira's father and mother formulas multiply the **total of the reduced BAV** by a house value from the **unreduced BAV**, then derive a Nakshatra.
@@ -90,7 +90,11 @@ The notes to Bṛhat Jātaka IX describe a distinct Ashtakavarga lifespan calcul
 4. Apply the listed planetary reductions (conjunction, debilitation, combustion, inimical sign, visible hemisphere, defeat in conjunction, and special Sun/Moon appearance). Where multiple reductions apply, the text says to apply only the largest.
 5. Sum the adjusted planetary years, multiply by 3/4 and divide by 365 for the lifespan result.
 
-The notes then give a Saturn-specific variant: compute the weighted Saturn-BAV total, add the sum of the Trikona/Ekadhipatya-reduced Saturn BAV, multiply by the Saturn-BAV value in the **8th from Lagna**, and divide by 27. The quotient is used directly for ages 34–66, reduced by 27 for ages 1–33, and increased by 27 for ages 67–100; a malefic Dasha is a death condition.
+The notes explicitly say that Ashtakavargayurdaya is one of four variants attributed to Parashara; the Iyer translation presents one variant and refers readers to Parashara Hora for the other Prakramanugata/Kritavriddhi/Akritavriddhi branches. Do not describe the printed formula as Varahamihira's unique invention.
+
+The planetary formula weights the **raw** BAV rows (the source footnote defines a planet's A.V. as the table before reduction), converts the weighted total through the 7/27 quotient/remainder sequence, and then applies the largest applicable planetary reduction. The reduced BAV totals are not substituted into the weighted raw-table step.
+
+The notes then give a Saturn-specific variant: compute the weighted raw Saturn-BAV total, add the sum of the Trikona/Ekadhipatya-reduced Saturn BAV, multiply by the raw Saturn-BAV value in the **8th from Lagna**, and divide by 27. The quotient is used directly for ages 34–66, reduced by 27 for ages 1–33, and increased by 27 for ages 67–100; a malefic Dasha is a death condition.
 
 This is distinct from BPHS chapter 71's Rekha-to-duration table and from BPHS chapter 70's 8th-from-Saturn transit remainder. Do not merge them because they share the name Ashtakavarga.
 
