@@ -203,6 +203,7 @@ BAVInputLayer = Literal[
     "raw_bav",
     "trikona_shodhita_bav",
     "fully_shodhita_bav",
+    "ashtakavarga_shodhita_unspecified_method",
     "source_unspecified",
 ]
 EVENT_HOUSE_FROM_PLANET = {
@@ -458,7 +459,7 @@ def derive_transit_target(
     _validate_sign(planet_signs[planet], planet)
     if input_layer not in {
         "raw_bav", "trikona_shodhita_bav", "fully_shodhita_bav",
-        "source_unspecified",
+        "ashtakavarga_shodhita_unspecified_method", "source_unspecified",
     }:
         raise ValueError("unknown house-phala input layer")
     if not isinstance(yoga_pinda, int) or isinstance(yoga_pinda, bool) or yoga_pinda < 0:
