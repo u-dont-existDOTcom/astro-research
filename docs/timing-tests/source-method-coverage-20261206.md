@@ -1,66 +1,53 @@
-{
-  "schema": "source_bound_active_task_v01",
-  "task_id": "astro-research-timing-method-coverage-20261206",
-  "parent_outcome": "Broaden the astrology timing candidate library using reproducible, source-defined rules, then test frozen candidates without conflating discovery with independent validation.",
-  "owner_request": "Search broadly across source-defined timing methods. Do not dismiss a candidate because it was found among many methods. Selection-adjusted tests quantify the no-signal search null; independent performance of frozen rules on new people or outcomes is the decisive validation.",
-  "status": "INCOMPLETE",
-  "candidate_families": [
-    "BPHS alternative Dasha systems with source-stated eligibility conditions",
-    "Jaimini Chara, Sthira, Shoola and Navamsa sign-Dasha systems",
-    "BPHS Drekkana timing of results within a Dasha",
-    "BPHS Sudarshana Chakra annual and monthly house periods",
-    "BPHS Ashtakavarga-derived planet/domain-specific event timing (Saturn and other transit branches)",
-    "BPHS fixed-age natal event rules and auspicious-action filters",
-    "Zi Wei Dou Shu classical decade/minor-limit/annual-Tai-Sui interactions",
-    "MastroExpert 71-theme forecast-curve procedure (separate from six Godbout-style geometry columns)",
-    "Abu Ma'shar complete Arabic annual-revolution method (PN4; source access pending)",
-    "Human Design Uranus opposition and Chiron return markers; profile-specific lifecycle interpretation pending full source",
-    "Gene Keys only if a reproducible personal timing rule exists"
-  ],
-  "no_admission_without_source_freeze": true,
-  "no_personal_data_in_public_repository": true,
-  "private_boundary": "All personal birth data, event dates/ranges, narratives, per-person scores, and private forecast outputs remain in astro-private. Public artifacts contain only source-safe methods, generic code and invented-data tests.",
-  "source_admission_requirements": [
-    "Identify an authoritative primary source and an accessible edition/translation.",
-    "Record exact chapter/page/section and distinguish the source's wording from later interpretation.",
-    "Specify all inputs, chart dependencies, event domains, timing windows, parameters, timezone/civil-date rules, and failure/abstention conditions.",
-    "Keep genuinely different historical/source interpretations as separate frozen variants; do not choose among them after seeing personal scores.",
-    "Compare each proposed rule with the existing 90-method registry and document whether it is new or duplicates an existing method.",
-    "Do not score any new candidate against personal events until its rule and parameters are frozen.",
-    "If a tradition offers no reproducible event-timing algorithm, record the negative finding and admit no invented substitute.",
-    "For software-specific forecast systems, record the exact software version, manual/algorithm specification, settings, event-theme mapping and forecast-window semantics; do not infer missing rules from personal outcomes.",
-    "For Sanskrit-based BPHS rules, preserve the Sanskrit verse and every translation variant; do not silently resolve a discrepancy by personal fit.",
-    "For source-defined eligibility-gated Dasha systems, calculate eligibility without consulting event dates and omit systems the birth chart does not qualify for.",
-    "For proprietary software, freeze the exact version, parameter values, curve step, ranked-peak rule and event-theme mapping before inspecting personal outputs.",
-    "Do not use unauthorized copies as the sole authority for a copyrighted full text; obtain an authorized copy or record the candidate as pending."
-  ],
-  "validation_policy": [
-    "Broad candidate discovery is permitted; method count does not invalidate a genuine method.",
-    "Report raw method-level evidence and full-search selection-adjusted evidence separately.",
-    "Use the full method/variant family in any maximum-statistic correction.",
-    "A candidate discovered on one person's events must be tested unchanged on independent people or genuinely unused outcomes.",
-    "Do not interpret a selection-adjusted p-value as the probability that the selected method is false."
-  ],
-  "artifacts": [
-    "docs/timing-tests/source-method-coverage-20261206.md",
-    "docs/INDEX.md",
-    "state/CURRENT-STATE.md",
-    "state/tasks/ACTIVE-TASK.json",
-    "state/tasks/20261206-timing-method-coverage.json",
-    "docs/timing-tests/bphs-source-map-20261206.md",
-    "docs/timing-tests/ziwei-source-map-20261206.md",
-    "docs/timing-tests/annual-revolution-source-map-20261206.md",
-    "docs/timing-tests/jaimini-source-map-20261206.md",
-    "tools/timing_tests/bphs_dasha_eligibility.py",
-    "tests/test_bphs_dasha_eligibility.py",
-    "tools/timing_tests/ziwei_classical_cycles.py",
-    "tests/test_ziwei_classical_cycles.py",
-    "tools/timing_tests/bphs_ashtakavarga.py",
-    "tests/test_bphs_ashtakavarga.py",
-    "docs/mastro/forecast-curves.md",
-    "docs/timing-tests/README.md"
-  ],
-  "next_action": "Complete the remaining BPHS BAV/Jupiter source collation and Ch.70 domain/Dasha gates; freeze BPHS alternative-Dasha sequences and Ch.47 Drekkana rules; resolve Ch.74 Sudarshana lower-period arithmetic; complete Jaimini dual-lord, direction and other sign-Dasha variants; finish Zi Wei's remaining annual families and the civil-date-to-virtual-age year boundary; obtain authorized Abu Ma'shar PN4 text. Then freeze the candidate library and create a separate private scoring task. Do not score personal events during this source-review task.",
-  "execution": "Source re-audit corrected BPHS Ch.46 v.17 Ashtottari Rahu polarity, Ch.46 v.23 system attribution (Ashtottari, not Shodshottari), Ch.71 default inclusion (seven grahas; Lagna only as explicit sensitivity), and Ch.68 unequal both-empty handling. The Moon BAV contributor table was corrected against Santhanam Ch.66 vv.46–48 after CI exposed a transcription error; an exact contributor-set regression test was added. Ch.70 v.37–40 is documented as an age-year rule with a Dasha-arishta gate, while its exact BAV/input layer remains unresolved. Jaimini source map now records the Venkatesha exclusive/inclusive duration readings, 1949 translation's proportional Antardasha rule, and separate sequence variants. Zi Wei now implements source-attested annual Tai Sui, four annual flying stars and current-year-stem Lu/Yang/Tuo; the age-one virtual-age reading is primary, with zero-index retained only as a diagnostic. Mastro sources differ on chance arithmetic (paper 5×7≈10%; v7.8 manual 4×7≈8%) and distinguish the observed 7.8.5 UI's 71 rows from public sources' approximate 60 themes/features. Public documentation was sanitized to remove per-person event scores, theme hashes and private forecast outputs; those remain in astro-private. Draft PR #54 is open and workflow run 47733562579 passed all jobs. No personal scoring was performed.",
-  "pullRequest": 54
-}
+# Timing-method source coverage — 6–7 December 2026
+
+**Status:** INCOMPLETE  
+**Working branch:** `research/timing-method-coverage-20261206`  
+**Draft PR:** [#54 — Source-audit timing methods and correct BPHS eligibility rules](https://github.com/u-dont-existDOTcom/astro-research/pull/54)  
+**Validation:** [Workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed all jobs on the code-bearing head.
+
+## Research rules
+
+- Discover broadly. A large method library is not disqualified merely because it contains many candidates.
+- Keep method discovery separate from validation. Selection-adjusted tests quantify the full search null; they do not establish that a discovered method is false.
+- Freeze each source-defined rule and its alternatives before any separate validation.
+- Do not use personal event outcomes to resolve textual ambiguity.
+- This public repository contains source descriptions, generic code and invented-data tests only. Personal birth records, event dates/ranges, narratives, theme mappings, per-person scores and private forecast outputs remain in the private `astro-private` repository.
+
+## Coverage matrix
+
+| Family | Current source coverage | Implementation status | Remaining work |
+|---|---|---|---|
+| BPHS Ch.46 alternative Dashas | Eligibility clauses re-audited; v.17 and v.23 are Ashtottari, v.24 is Shodshottari | Eligibility screener and synthetic tests | Freeze complete period sequences, start rules and remaining eligibility clauses |
+| BPHS Ch.47 Drekkana | Source family identified | Not implemented | Collate exact sign/planet rules and competing translations |
+| BPHS Ch.66 BAV construction | Contributor tables, 337-point and Santhanam variants; Moon BAV contributor list corrected against Ch.66 vv.46–48 | Synthetic BAV builder and table tests | Complete Jupiter 54/56 reconciliation and audit contributor identities across all rows |
+| BPHS Ch.67–68 Shodhana | Trikona and Ekadhipatya rules; unequal both-empty case is explicitly unresolved in the source | Synthetic reductions with separate source/software variants | Finish edge-case collation and verify all lineages |
+| BPHS Ch.69 Pinda | Yoga Pinda and multiplier alternatives mapped | Synthetic Pinda functions | Freeze remaining source-specific multipliers and inputs |
+| BPHS Ch.70 transit/results | Planet-specific target houses, electional filters and age-year verses 37–40 mapped | Partial target derivation | Freeze domain-specific BAV inputs and Dasha-arishta gates |
+| BPHS Ch.71 lifespan | Seven-graha default; Lagna inclusion is a separate sensitivity; raw/reduced input remains open | Synthetic age-level estimator | Resolve raw versus reduced input and translation-specific day tables |
+| BPHS Ch.74 Sudarshana | Annual/monthly/2.5-day lower-period wording identified | No period-index module | Collate Sanskrit grammar and implement only after start/order rules are frozen |
+| Jaimini | 1.1.28 exclusive/inclusive duration readings; 1.1.34 proportional Antardasha; 2.3.28 sequence variants; Navamsa, Sthira and Shoola families mapped | Source map only | Complete dual-lord hierarchy, direction rules and remaining named Dasha systems |
+| Zi Wei Dou Shu | Decade/minor-limit cycles; annual Tai Sui, four flying stars and current-year-stem Lu/Yang/Tuo | Synthetic cycle and annual-star module | Complete remaining annual-star families and civil-date-to-virtual-age year boundary |
+| MastroExpert forecast curves | 2018–19 paper and v7.8 manual collated; paper/manual chance arithmetic differs; 7.8.5 UI observations kept separate | Public method note; no personal output | Obtain exact 7.8.5 settings and freeze rank/tie/plateau and event-theme mapping rules |
+| Abu Ma'shar, Persian Nativities IV | Candidate source identified | Not implemented | Obtain authorized text and complete passage-level source audit |
+
+## Corrections and additions in this pass
+
+1. **BPHS 46.17:** corrected the Rahu condition to Kendra/Trikona from the Lagna lord, excluding Lagna. The previous opposite-polarity reading was wrong.
+2. **BPHS 46.23–24:** verse 46.23 is an Ashtottari clause; verse 46.24 is Shodshottari. The relationship between Ashtottari clauses 46.17 and 46.23 is not explicit, so the screener reports them independently.
+3. **BPHS 68:** the source-verse arm preserves unequal both-empty pairs; the common-software both-to-minimum convention is kept separate.
+4. **BPHS 71:** the default sum uses seven grahas. Lagna inclusion is optional sensitivity, not the default source reading.
+5. **BPHS Moon BAV:** corrected the contributor identities for the 2nd, 9th and 12th houses against Santhanam Ch.66 vv.46–48; added an exact-set regression test.
+6. **Jaimini:** recorded the commentator's preferred exclusive count and the preserved inclusive alternative, plus the 1949 translation's proportional Antardasha rule.
+7. **Zi Wei:** added source-attested annual flying-star and annual Lu/Yang/Tuo placements; the age-one virtual-age rule is primary, with zero-index retained only as a diagnostic.
+8. **Mastro:** recorded the published 5×7≈10% versus 4×7≈8% arithmetic discrepancy while preserving the common top-five rule. Ranked rows versus distinct peaks remain separate operational variants.
+9. **Public/private boundary:** removed per-person event scores, a private theme hash and private forecast outputs from the current public timing documents. Existing Git history was not rewritten.
+
+## Next steps
+
+- Complete BPHS BAV/Jupiter source collation and Ch.70 domain/Dasha gates.
+- Freeze BPHS alternative-Dasha sequences and Ch.47 Drekkana rules.
+- Resolve Ch.74 Sudarshana lower-period arithmetic.
+- Complete Jaimini dual-lord, direction and other sign-Dasha variants.
+- Finish Zi Wei's remaining annual families and the civil-date-to-virtual-age year boundary.
+- Obtain authorized Abu Ma'shar PN4 text.
+- Freeze the candidate library, then create a separate private validation task. No personal event scoring belongs in this source-review task.
