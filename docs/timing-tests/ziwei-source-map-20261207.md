@@ -96,5 +96,5 @@ No personal birth record, personal chart, private interview, or individual event
 
 - Wikisource, *Zi Wei Dou Shu Quan Shu*, Volume II: https://zh.wikisource.org/wiki/紫微斗數全書/卷二
 - Wikisource, *Zi Wei Dou Shu Quan Shu*, Volume III: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
-- Libo parallel transcription/translation: https://www.libo.com.tw/ziweidoushu/ziwei-doushu-quanshu/
+- Libo parallel full-text transcription/translation consulted for the childhood-limit and annual auxiliary-star passages; canonical URL not yet verified for archival citation.
 - Suanqiu Zi Wei Chart v0.1.0 (software comparator only): https://github.com/suanqiu-oss/ziwei-chart
