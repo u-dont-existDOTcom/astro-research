@@ -38,6 +38,10 @@ Chapter 61, verse 3, says there are 32 kinds of lifespan determination. Verse 15
 
 The word **Karana** is also not defined in verses 13–15. It may not be silently equated with Bindu/dot counts or another familiar Ashtakavarga quantity. The two Karana arms remain partial until an independent source witness defines how those values are constructed.
 
+## Cross-witness check
+
+A whole-document text search of the 97-chapter Santhanam PDF did not locate the exact English terms “Bhinna Ashtakavarga,” “Karanas,” “32 kinds,” or “Ashtakavargayurdaya.” This is a bounded negative finding about those searched terms in that PDF, not proof that every related concept is absent under other wording. The 97-chapter witness instead has its own Chapter 71 lifespan procedure and should remain separate.
+
 ## Relationship to other longevity candidates
 
 Keep these methods separate:
