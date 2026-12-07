@@ -1,0 +1,254 @@
+"""Synthetic regression tests for BPHS Ashtakavarga primitives."""
+from __future__ import annotations
+
+import sys
+import unittest
+from decimal import Decimal
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
+
+from bphs_ashtakavarga import (  # noqa: E402
+    EXPECTED_BAV_TOTALS,
+    EXPECTED_BAV_TOTALS_SAN_THANAM,
+    EXPECTED_REKHA_COUNTS_BY_HOUSE,
+    EXPECTED_REKHA_COUNTS_SAN_THANAM,
+    GRAHA_MULTIPLIERS,
+    PLANETS,
+    RASHI_MULTIPLIERS,
+    ashtakavarga_lifespan,
+    compute_bav,
+    compute_pinda,
+    compute_sav,
+    compute_sodhita_bav,
+    derive_transit_target,
+    ekadhipatya_shodhana,
+    trikona_shodhana,
+)
+
+CHART = {
+    "Sun": 0, "Moon": 1, "Mars": 2, "Mercury": 3,
+    "Jupiter": 4, "Venus": 5, "Saturn": 6,
+}
+ASC = 7
+
+
+class BAVConstructionTests(unittest.TestCase):
+    def test_seven_planet_totals_and_separate_lagna_total(self):
+        bav = compute_bav(CHART, ASC)
+        self.assertEqual(set(bav), set(EXPECTED_BAV_TOTALS))
+        for target, expected in EXPECTED_BAV_TOTALS.items():
+            self.assertEqual(sum(bav[target]), expected, target)
+        self.assertEqual(sum(compute_sav(bav)), 337)
+        self.assertEqual(sum(bav["Ascendant"]), 49)
+
+    def test_santhanam_detailed_rekhaprad_jupiter_variant_is_preserved(self):
+        bav = compute_bav(CHART, ASC, "santhanam_rekhaprad_54")
+        for target, expected in EXPECTED_BAV_TOTALS_SAN_THANAM.items():
+            self.assertEqual(sum(bav[target]), expected, target)
+        self.assertEqual(sum(compute_sav(bav)), 335)
+
+    def test_common_table_house_counts_match_the_337_variant(self):
+        all_same_sign = {planet: 0 for planet in PLANETS}
+        bav = compute_bav(all_same_sign, 0, "common_337")
+        for target, expected in EXPECTED_REKHA_COUNTS_BY_HOUSE.items():
+            self.assertEqual(bav[target], expected, target)
+
+    def test_source_house_counts_match_the_santhanam_rekhaprad_list(self):
+        all_same_sign = {planet: 0 for planet in PLANETS}
+        bav = compute_bav(all_same_sign, 0, "santhanam_rekhaprad_54")
+        for target, expected in EXPECTED_REKHA_COUNTS_SAN_THANAM.items():
+            self.assertEqual(bav[target], expected, target)
+
+    def test_sav_excludes_lagna_bav(self):
+        bav = compute_bav(CHART, ASC)
+        sav = compute_sav(bav)
+        expected = tuple(sum(bav[p][sign] for p in PLANETS) for sign in range(12))
+        self.assertEqual(sav, expected)
+        self.assertEqual(sum(sav), 337)
+
+    def test_unknown_bav_table_variant_is_rejected(self):
+        with self.assertRaises(ValueError):
+            compute_bav(CHART, ASC, "not-a-source-variant")
+
+    def test_invalid_or_incomplete_chart_inputs_fail_closed(self):
+        with self.assertRaises(ValueError):
+            compute_bav({"Sun": 0}, ASC)
+        bad = dict(CHART)
+        bad["Mars"] = 12
+        with self.assertRaises(ValueError):
+            compute_bav(bad, ASC)
+        with self.assertRaises(ValueError):
+            compute_bav(CHART, -1)
+
+    def test_invalid_bav_rows_fail_closed(self):
+        with self.assertRaises(ValueError):
+            compute_sav({"Sun": [0] * 11})
+        with self.assertRaises(ValueError):
+            compute_sav({"Sun": [0] * 12})
+
+
+class TrikonaShodhanaTests(unittest.TestCase):
+    def test_subtracts_smallest_from_nonzero_unequal_trine(self):
+        row = [4, 0, 0, 0, 3, 0, 0, 0, 5, 0, 0, 0]
+        out = trikona_shodhana(row)
+        self.assertEqual((out[0], out[4], out[8]), (1, 0, 2))
+
+    def test_one_or_two_zero_values_block_reduction(self):
+        one_zero = [0, 0, 0, 0, 4, 0, 0, 0, 5, 0, 0, 0]
+        two_zero = [0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+        self.assertEqual(trikona_shodhana(one_zero), tuple(one_zero))
+        self.assertEqual(trikona_shodhana(two_zero), tuple(two_zero))
+
+    def test_equal_nonzero_trine_is_zeroed(self):
+        row = [2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0]
+        out = trikona_shodhana(row)
+        self.assertEqual((out[0], out[4], out[8]), (0, 0, 0))
+
+
+class EkadhipatyaShodhanaTests(unittest.TestCase):
+    def test_source_variant_subtracts_smaller_from_empty_sign(self):
+        row = [2] + [0] * 6 + [5] + [0] * 4
+        out = ekadhipatya_shodhana(row, {0}, "source_verse_68_3_5")
+        self.assertEqual((out[0], out[7]), (2, 3))
+
+    def test_common_software_variant_sets_empty_sign_to_occupied_value(self):
+        row = [2] + [0] * 6 + [5] + [0] * 4
+        out = ekadhipatya_shodhana(row, {0}, "common_software")
+        self.assertEqual((out[0], out[7]), (2, 2))
+
+    def test_occupied_sign_higher_or_equal_zeroes_empty_sign(self):
+        higher = [5] + [0] * 6 + [2] + [0] * 4
+        equal = [3] + [0] * 6 + [3] + [0] * 4
+        self.assertEqual((ekadhipatya_shodhana(higher, {0})[0],
+                          ekadhipatya_shodhana(higher, {0})[7]), (5, 0))
+        self.assertEqual(ekadhipatya_shodhana(equal, {0})[7], 0)
+
+    def test_both_occupied_and_zero_input_are_not_reduced(self):
+        row = [2] + [0] * 6 + [5] + [0] * 4
+        both = ekadhipatya_shodhana(row, {0, 7})
+        zero = ekadhipatya_shodhana([0] * 12, set())
+        self.assertEqual((both[0], both[7]), (2, 5))
+        self.assertEqual(zero, (0,) * 12)
+
+    def test_both_unoccupied_unequal_uses_explicit_common_convention(self):
+        row = [2] + [0] * 6 + [5] + [0] * 4
+        out = ekadhipatya_shodhana(row, set())
+        self.assertEqual((out[0], out[7]), (2, 2))
+
+    def test_all_dual_lord_pairs_are_processed_separately(self):
+        pairs = ((0, 7), (1, 6), (2, 5), (8, 11), (9, 10))
+        for first, second in pairs:
+            row = [0] * 12
+            row[first] = 2
+            row[second] = 5
+            out = ekadhipatya_shodhana(row, {first}, "source_verse_68_3_5")
+            self.assertEqual(out[first], 2)
+            self.assertEqual(out[second], 3)
+
+    def test_invalid_occupancy_rejected(self):
+        with self.assertRaises(ValueError):
+            ekadhipatya_shodhana([0] * 12, {12})
+
+    def test_sodhita_pipeline_processes_all_eight_bavs(self):
+        bav = compute_bav(CHART, ASC)
+        reduced = compute_sodhita_bav(bav, set(CHART.values()) | {ASC})
+        self.assertEqual(set(reduced), set(EXPECTED_BAV_TOTALS))
+        self.assertTrue(all(len(row) == 12 for row in reduced.values()))
+
+
+class PindaAndTransitTargetTests(unittest.TestCase):
+    def test_sanskrit_multiplier_tables(self):
+        self.assertEqual(RASHI_MULTIPLIERS["sanskrit_verse"],
+                         (7, 10, 8, 4, 10, 5, 7, 8, 9, 5, 11, 12))
+        self.assertEqual(GRAHA_MULTIPLIERS["sanskrit_verse"]["Mars"], 8)
+        self.assertEqual(GRAHA_MULTIPLIERS["santhanam_prose"]["Mars"], 3)
+
+    def test_pinda_sums_rashi_and_all_occupying_planet_measures(self):
+        row = [1] * 12
+        result = compute_pinda("Sun", row, {p: 0 for p in PLANETS})
+        self.assertEqual(result.rashi_pinda, 96)
+        self.assertEqual(result.graha_pinda, 45)
+        self.assertEqual(result.yoga_pinda, 141)
+
+    def test_multiplier_variants_remain_separate(self):
+        row = [1] * 12
+        sanskrit = compute_pinda("Sun", row, {p: 0 for p in PLANETS}, "sanskrit_verse")
+        prose = compute_pinda("Sun", row, {p: 0 for p in PLANETS}, "santhanam_prose")
+        table = compute_pinda("Sun", row, {p: 0 for p in PLANETS}, "santhanam_table")
+        self.assertEqual((sanskrit.rashi_pinda, sanskrit.graha_pinda), (96, 45))
+        self.assertEqual((prose.rashi_pinda, prose.graha_pinda), (98, 44))
+        self.assertEqual((table.rashi_pinda, table.graha_pinda), (97, 45))
+
+    def test_transit_remainders_map_zero_to_last_item(self):
+        result = derive_transit_target("Sun", CHART, [0] * 12, 0)
+        self.assertEqual(result.nakshatra_index, 27)
+        self.assertEqual(result.rashi_index, 12)
+
+    def test_each_planet_uses_its_chapter_70_target_house(self):
+        expected = {
+            "Sun": 9, "Moon": 4, "Mars": 3, "Mercury": 4,
+            "Jupiter": 5, "Venus": 7, "Saturn": 8,
+        }
+        for planet, house in expected.items():
+            result = derive_transit_target(planet, CHART, [1] * 12, 10)
+            self.assertEqual(result.source_house, house, planet)
+            self.assertEqual(
+                result.target_sign_index,
+                (CHART[planet] + house - 1) % 12,
+                planet,
+            )
+
+    def test_event_house_mapping_and_trines(self):
+        result = derive_transit_target("Sun", CHART, [1] * 12, 28)
+        self.assertEqual(result.source_house, 9)
+        self.assertEqual(result.target_sign_index, 8)
+        self.assertEqual(result.product, 28)
+        self.assertEqual(result.nakshatra_index, 1)
+        self.assertEqual(result.rashi_index, 4)
+        self.assertEqual(result.nakshatra_trine, (1, 10, 19))
+        self.assertEqual(result.rashi_trine, (4, 8, 12))
+
+
+class AshtakavargaLongevityTests(unittest.TestCase):
+    def test_lifespan_uses_seven_planets_plus_lagna_by_default(self):
+        bav = {target: [1] * 12 for target in EXPECTED_BAV_TOTALS}
+        result = ashtakavarga_lifespan(bav, "sanskrit_vedicpupil")
+        self.assertEqual(len(result.included_targets), 8)
+        self.assertEqual(result.total_years, Decimal(144) / Decimal("365.2425"))
+        self.assertEqual(result.half_total_years, Decimal(72) / Decimal("365.2425"))
+
+    def test_seven_planet_only_variant_is_explicit(self):
+        bav = {target: [1] * 12 for target in EXPECTED_BAV_TOTALS}
+        result = ashtakavarga_lifespan(bav, include_lagna=False)
+        self.assertEqual(len(result.included_targets), 7)
+        self.assertEqual(result.total_years, Decimal(126) / Decimal("365.2425"))
+
+    def test_sanskrit_and_translation_line_tables_are_separate(self):
+        bav = {target: [0] * 12 for target in EXPECTED_BAV_TOTALS}
+        for target in EXPECTED_BAV_TOTALS:
+            bav[target][0] = 1
+            bav[target][1] = 4
+        sanskrit = ashtakavarga_lifespan(bav, "sanskrit_vedicpupil")
+        santhanam = ashtakavarga_lifespan(bav, "santhanam_translation")
+        self.assertNotEqual(sanskrit.total_years, santhanam.total_years)
+
+    def test_lifespan_input_layer_is_explicit(self):
+        bav = {target: [5] * 12 for target in EXPECTED_BAV_TOTALS}
+        raw = ashtakavarga_lifespan(bav, input_layer="raw_bav")
+        reduced = ashtakavarga_lifespan(bav, input_layer="shodhita_bav")
+        self.assertEqual(raw.input_layer, "raw_bav")
+        self.assertEqual(reduced.input_layer, "shodhita_bav")
+        self.assertEqual(raw.total_years, reduced.total_years)
+
+    def test_lifespan_rejects_missing_or_invalid_rows(self):
+        with self.assertRaises(ValueError):
+            ashtakavarga_lifespan({"Sun": [1] * 12})
+        bav = {target: [9] * 12 for target in EXPECTED_BAV_TOTALS}
+        with self.assertRaises(ValueError):
+            ashtakavarga_lifespan(bav)
+
+
+if __name__ == "__main__":
+    unittest.main()

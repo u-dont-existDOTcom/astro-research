@@ -1,0 +1,33 @@
+# Western annual-revolution source review — Abu Ma'shar
+
+**Status:** promising candidate family; exact rule admission pending access to the complete authorized text.
+
+## Primary source
+
+Abu Ma'shar's On the Revolutions of the Years of Nativities is the relevant annual-revolution work. Benjamin Dykes' Persian Nativities IV (2019) is the complete English translation from the original Arabic, organized in nine books and 96 chapters. This is the preferred source edition for a new candidate.
+
+Do not confuse it with Persian Nativities III, which translates a partial Latin witness. The publisher's sample explicitly identifies PN3 as incomplete relative to the original Arabic text and says it omits parts of the original. The complete Arabic-based PN4 is the proper reference for freezing the method.
+
+## Method structure to verify in PN4
+
+The annual-revolution method is not merely “cast a solar return chart and look at it.” Its source structure includes:
+1. Age-based profection of the natal Ascendant, one sign per year.
+2. The sign reached by the profected Ascendant and its lord as the Lord of the Year.
+3. The annual revolution chart at the exact return of the Sun to its natal longitude.
+4. Comparison of the annual chart with the natal chart, including the natal promise, the sign of the year, the Lord of the Year, planetary condition, aspects, distributions and transits.
+5. Further annual/monthly and time-lord techniques described in the book.
+
+These components overlap with some existing individual timing methods (profections, transits and planetary periods), but the integrated annual-revolution judgment is a separate candidate family if its exact source procedure is implemented.
+
+## Admission boundary
+
+The official PN3 sample and product description establish the structure and the need to use the complete Arabic version, but the full PN4 text was not available in the local research files during this source pass. Do not freeze a partial method from the incomplete Latin edition and label it the complete Abu Ma'shar system. Do not infer missing rules from a personal event fit.
+
+A separate public transcription of the copyrighted PN4 text is not treated as an authorized source copy. The next source step is to obtain the full PN4 text through an authorized copy or owner-provided file, then record exact book/chapter/section references and preserve genuine textual variants. No personal event data have been used.
+
+## Official references
+
+- Benjamin Dykes, Persian Nativities IV: On the Revolutions of the Years of Nativities (2019): https://bendykes.com/product/persian-nativities-iv-on-the-revolutions-of-the-years-of-nativities/
+- Official sample of the earlier partial Latin translation, PN3: https://bendykes.com/wp-content/uploads/2016/04/PN3-sample.pdf
+
+No candidate has been scored.

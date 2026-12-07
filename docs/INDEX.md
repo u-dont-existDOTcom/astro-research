@@ -117,4 +117,10 @@ The operating guide is the entry point for Mastro procedures. It records
 corrections made during the training demonstration as well as the initial
 settings, so an earlier demonstration value does not silently override a later
 research-specific correction.
-\n- **6 Dec interval-aware timing controls:** [Coverage audit of the 90-method registry](timing-tests/coverage-audit-20261206.md) and [interval-aware decoy-chart and alert controls](timing-tests/range-controls.md). Generic methods/tests only; personal event data and results remain private.\n
+
+- **6 Dec interval-aware timing controls:** [Coverage audit of the 90-method registry](timing-tests/coverage-audit-20261206.md) and [interval-aware decoy-chart and alert controls](timing-tests/range-controls.md). Generic methods/tests only; personal event data and results remain private.\n
+- **6 Dec timing-method source review:** [Source coverage and admission status](timing-tests/source-method-coverage-20261206.md). Broad discovery is permitted; no personal scores have been added.
+- **BPHS timing-source map:** [Alternative Dashas, Drekkana timing, Sudarshana Chakra, Ashtakavarga transit/lifespan rules and fixed-age rules](timing-tests/bphs-source-map-20261206.md). Generic BAV/SAV, Shodhana, Pinda and lifespan code is tested on invented inputs; no personal scoring.
+- **Zi Wei Dou Shu timing-source map:** [Classical decade, minor-limit and annual Tai Sui rules](timing-tests/ziwei-source-map-20261206.md), including the difference between the classical source and the named suanqiu-oss/ziwei-chart 0.1.0 software convention.
+- **Jaimini sign-Dasha source map:** [Chara, Sthira, Shoola and Navamsa timing rules and source variants](timing-tests/jaimini-source-map-20261206.md). No personal scores have been run.
+- **Abu Ma'shar annual revolutions:** [PN4 source-access and method-admission review](timing-tests/annual-revolution-source-map-20261206.md). Full authorized source required before admission.

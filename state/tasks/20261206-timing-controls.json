@@ -3,8 +3,8 @@
   "task_id": "astro-research-timing-controls-20261206",
   "parent_outcome": "Identify whether any source-defined astrological timing method has a stable, chart-specific relationship with reported life-event windows, without conflating this with natal personality fit.",
   "owner_request": "Audit the existing 90-method timing library and implement interval-aware chart-decoy and false-alarm controls before expanding or ranking the candidate library.",
-  "status": "READY_FOR_PROTECTED_MERGE",
-  "execution": "Generic public code and documentation are implemented. The source-level audit confirms 82 chart-dependent methods plus eight sky-only/calendar controls. Synthetic interval/decoy/quiet-window tests pass. The previous private 90-method result was reproduced byte-for-byte. A private 300-decoy interval-aware run found no best-of-82 chart-specific advantage. The owner has now supplied four initial quiet periods; a private alert-burden/quiet-period run was completed across the 90 methods, with boundary and subset sensitivity runs. All per-person metrics, dates and outputs remain in astro-private; no personal data or results were copied here.",
+  "status": "MERGED",
+  "execution": "Generic interval-aware timing code, tests and documentation were merged in PR #53. The source-level audit confirms 82 chart-dependent methods plus eight sky-only/calendar controls. The previous private 90-method result was reproduced byte-for-byte. A private 300-decoy interval-aware run and private owner-confirmed quiet-period alert-burden run were completed. All per-person metrics, dates and outputs remain in astro-private; no personal data or results were copied here.",
   "no_model_bank_expansion": true,
   "no_personal_data_in_public_repository": true,
   "private_boundary": "All birth data, event dates/ranges, narratives, private result files, decoy results and alert dates stay in the authorized private astro-private repository or local private storage. Public code and tests use invented data only.",
@@ -34,6 +34,9 @@
     "Public artifact privacy scan finds no personal dates, names, event labels, birth times, or private paths.",
     "Repository tests, active-repository verification, GitHub audit, diff checks, and relative-link checks pass."
   ],
-  "next_action": "PR #53 is open. Wait for its hosted compliance check. If all checks pass and no human-approval gate is required, merge under repository authority; if a required approval is owner-only, leave this single PR for the owner and record the exact step.",
-  "pull_request_number": 53
+  "next_action": "Continue source-defined method coverage in task astro-research-timing-method-coverage-20261206.",
+  "pull_request_number": 53,
+  "merge_pr_number": 53,
+  "merge_commit_sha": "49869f21983fdd763f9767b8855bdb8da7bcceea",
+  "completed_at": "2026-12-06"
 }
