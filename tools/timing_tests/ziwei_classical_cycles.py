@@ -104,6 +104,11 @@ def _validate(data: ZiWeiCycleInput) -> None:
         raise ValueError("current_age must be a positive virtual age")
     if data.current_year_stem is not None and data.current_year_stem not in range(10):
         raise ValueError("current_year_stem must be in 0..9 when supplied")
+    if (
+        data.current_year_stem is not None
+        and data.current_year_stem % 2 != data.current_year_branch % 2
+    ):
+        raise ValueError("current year stem/branch must form a valid sexagenary pair")
     if data.gender not in {"male", "female"}:
         raise ValueError("gender must be male or female")
     if data.birth_year_polarity not in {"yin", "yang"}:
@@ -171,6 +176,8 @@ def annual_star_positions(
         raise ValueError("current_year_branch must be in 0..11")
     if current_year_stem is not None and current_year_stem not in range(10):
         raise ValueError("current_year_stem must be in 0..9 when supplied")
+    if current_year_stem is not None and current_year_stem % 2 != current_year_branch % 2:
+        raise ValueError("current_year_stem and current_year_branch must form a valid sexagenary pair")
 
     sang_men = (current_year_branch + 2) % 12
     diao_ke = (current_year_branch - 2) % 12
