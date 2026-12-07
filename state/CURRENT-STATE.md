@@ -38,6 +38,10 @@ Broaden the source-defined astrology timing-method library across traditions, pr
 6. Locate an independent primary Badarayana witness.
 7. Continue Chapter 70.37–42 input-layer, *guru-sthana* and inherited-remainder questions; complete Jaimini dual-lord/direction rules and remaining Zi Wei annual/childhood limits.
 
+## Remaining
+
+The source-specific blockers above remain open. Continue primary-witness collation and synthetic implementation checks; do not substitute private event scoring for unresolved source work.
+
 ## Evidence / artifacts
 
 - [Source-method coverage matrix](../docs/timing-tests/source-method-coverage-20261206.md)
