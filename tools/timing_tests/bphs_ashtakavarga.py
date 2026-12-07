@@ -199,6 +199,12 @@ BAVTableVariant = Literal[
 ShodhanaVariant = Literal["source_verse_68_3_5", "common_software"]
 LongevityTableVariant = Literal["sanskrit_vedicpupil", "santhanam_translation"]
 LongevityInputLayer = Literal["raw_bav", "shodhita_bav"]
+BAVInputLayer = Literal[
+    "raw_bav",
+    "trikona_shodhita_bav",
+    "fully_shodhita_bav",
+    "source_unspecified",
+]
 EVENT_HOUSE_FROM_PLANET = {
     "Sun": 9, "Moon": 4, "Mars": 3, "Mercury": 4,
     "Jupiter": 5, "Venus": 7, "Saturn": 8,
@@ -216,7 +222,9 @@ class PindaResult:
 
 @dataclass(frozen=True)
 class TransitTarget:
+    # The planet is the BAV source planet, not necessarily the body that transits.
     planet: str
+    input_layer: BAVInputLayer
     source_house: int
     target_sign_index: int
     rekha_count: int
@@ -427,19 +435,32 @@ def _one_based_remainder(product: int, divisor: int) -> tuple[int, int]:
 def derive_transit_target(
     planet: str,
     planet_signs: Mapping[str, int],
-    reduced_row: Sequence[int],
+    house_phala_row: Sequence[int],
     yoga_pinda: int,
+    input_layer: BAVInputLayer,
 ) -> TransitTarget:
-    """Derive the source-named Nakshatra/Rashi targets for a Ch.70 house."""
+    """Calculate a Chapter 70 remainder target from explicit inputs.
+
+    planet identifies the natal BAV source planet. It does not identify the
+    body whose transit triggers the event rule; see bphs_ch70_rules.py.
+    The source does not state the house-phala input layer consistently, so
+    callers must label raw, Trikona-reduced, fully reduced, or unresolved
+    source input rather than silently treating every row as fully reduced.
+    """
     if planet not in EVENT_HOUSE_FROM_PLANET:
         raise ValueError(f"planet must be one of {PLANETS}")
     if planet not in planet_signs:
         raise ValueError(f"missing natal sign for {planet}")
     _validate_sign(planet_signs[planet], planet)
+    if input_layer not in {
+        "raw_bav", "trikona_shodhita_bav", "fully_shodhita_bav",
+        "source_unspecified",
+    }:
+        raise ValueError("unknown house-phala input layer")
     if not isinstance(yoga_pinda, int) or isinstance(yoga_pinda, bool) or yoga_pinda < 0:
         raise ValueError("yoga_pinda must be a non-negative integer")
 
-    row = _validate_row(reduced_row)
+    row = _validate_row(house_phala_row)
     house = EVENT_HOUSE_FROM_PLANET[planet]
     target_sign = (planet_signs[planet] + house - 1) % 12
     rekhas = row[target_sign]
@@ -450,6 +471,7 @@ def derive_transit_target(
     rashi_trine = tuple(((rashi_index - 1 + offset) % 12) + 1 for offset in (0, 4, 8))
     return TransitTarget(
         planet=planet,
+        input_layer=input_layer,
         source_house=house,
         target_sign_index=target_sign,
         rekha_count=rekhas,
