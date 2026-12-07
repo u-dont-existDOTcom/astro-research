@@ -203,7 +203,7 @@ The new implementation is independently authored from the BPHS source tables and
 
 The earlier 54-versus-56 Jupiter discrepancy was reclassified. BPHS 66.53 Sanskrit includes *jīva* (Jupiter) in Jupiter's 1st and 4th BAV contributor lists. The Santhanam English PDF printed page 137 omits Jupiter in those two lists. The 54-point result is retained only as a diagnostic reproducing that English rendering, not as an established separate Parashara method. The Parashara and Varahamihira 337-point tables are now separate variants; the four differing contributor rows/six cells are recorded in section 4.1.
 
-The Chapter 70 review also corrected the earlier description of v.70.13: it says *guru-sthāne* from Lagna or Moon, not “ninth from Lagna or Moon.” The registry preserves the literal term pending a second witness. It separately records the v.70.11 afflicting-Dasha gate and v.70.14 fourth-lord Dasha condition.
+The Chapter 70 review preserves the Sanskrit *guru-sthāne* wording in v.70.13 and records Santhanam's English rendering as a separate interpretation: the latter reads the place as the 9th from Lagna or Moon and combines vv.70.12–14 into a composite condition. The registry does not present the Santhanam wording as a literal translation of the Sanskrit phrase. It separately records the v.70.11 afflicting-Dasha gate and v.70.14 fourth-lord Dasha condition.
 
 Primary/source witnesses checked:
 - VedicPupil, BPHS 66.22–23 (Moon BAV Sanskrit and translation): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-22 and https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-23
@@ -212,7 +212,11 @@ Primary/source witnesses checked:
 - Santhanam English rendering, BPHS PDF printed p.137, verses 53–55: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
 - Independent Parashara/Varahamihira table comparison (secondary source; B.V. Raman's Varahamihira table): https://astromaths.com/calculators/ashtakavarga
 - VedicPupil, BPHS 69.1–4 (Pinda requires prior Trikona and Ekadhipatya Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-69/verse-1
+- VedicPupil, BPHS chapter 67 (Parashara Trikona Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-67
+- VedicPupil, BPHS chapter 68 (Parashara Ekadhipatya Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-68
+- Varahamihira, *Bṛhat Jātaka*, trans. N. Chidambaram Iyer (1885), Chapter IX, verses 1–8 and reduction notes, printed pp.92–101: https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Brihat_jataka_of_Varaha_Mihira_%28IA_b2488442x%29.pdf
 - VedicPupil, BPHS chapter 70 (verses 5–44): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-70
+- Santhanam English translation, BPHS chapter 70, printed pp.139–140: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
 
 
 ### 4.10 Varahamihira source-variant implementation — 7 December 2026
