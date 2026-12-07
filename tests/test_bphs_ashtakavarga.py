@@ -292,6 +292,13 @@ class PindaAndTransitTargetTests(unittest.TestCase):
     def test_transit_target_requires_a_declared_house_phala_layer(self):
         with self.assertRaises(ValueError):
             derive_transit_target("Sun", CHART, [1] * 12, 28, "guessed_reduced")
+        reduced = derive_transit_target(
+            "Mercury", CHART, [1] * 12, 28,
+            "ashtakavarga_shodhita_unspecified_method",
+        )
+        self.assertEqual(
+            reduced.input_layer, "ashtakavarga_shodhita_unspecified_method"
+        )
 
 
 class AshtakavargaLongevityTests(unittest.TestCase):
