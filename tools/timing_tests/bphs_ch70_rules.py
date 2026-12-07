@@ -35,6 +35,7 @@ DashaGate = Literal[
     "afflicting_dasha_for_severe_result",
     "fourth_lord_unfavourable_vs_favourable",
     "dasha_arishta_coincidence",
+    "shashtashta_dasha_coincidence",
     "not_applicable",
 ]
 RuleStatus = Literal["source_defined", "partial", "text_damaged"]
@@ -640,6 +641,25 @@ CHAPTER70_RULES: tuple[Chapter70Rule, ...] = (
         dasha_gate="dasha_arishta_coincidence",
         status="partial",
         notes="Verse 70.37 names the 8th from Saturn as the longevity sign. Verses 70.38-39 sum phala along the Lagna→Saturn and Saturn→Lagna spans, assigning the two totals to age-years; v.70.40 uses their sum and adds a Dasha-arishta coincidence. Santhanam translates these as Rekhas in an Ashtakavarga but does not name which planetary BAV, the raw/reduced layer, or the inclusive sign-count convention. Do not assume Saturn BAV without further textual support.",
+    ),
+
+    Chapter70Rule(
+        rule_id="longevity_age_years_santhanam",
+        verses="70.37-40",
+        event_domain="illness, enmity and longevity",
+        source_bav_planet=None,
+        source_house_from_planet=None,
+        transit_body=None,
+        timing_kind="age_year",
+        divisor=None,
+        transit_trine_included=False,
+        pinda_basis="not applicable",
+        pinda_input_layer="not applicable",
+        house_phala_layer="source_unspecified",
+        dasha_gate="shashtashta_dasha_coincidence",
+        status="partial",
+        notes="Santhanam translates the two age-year totals as Rekhas in an Ashtakavarga and specifies a 6/8 (shashtashta) Dasha coincidence for the strongest death statement. It does not identify which planetary BAV supplies the path totals or specify the raw/reduced layer and inclusive sign-count convention.",
+        source_variant="Santhanam English translation",
     ),
     Chapter70Rule(
         rule_id="longevity_saturn_nakshatra",
