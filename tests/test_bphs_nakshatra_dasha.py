@@ -85,16 +85,19 @@ class BPHSNakshatraDashaSequenceTests(unittest.TestCase):
         self.assertEqual(result.total_years, 36)
         self.assertEqual([x.years for x in result.periods], list(range(1, 9)))
 
-    def test_shatabdika_keeps_literal_and_standard_duration_variants(self):
-        standard = build_sequence("Shatabdika", 26)
-        literal = build_sequence(
-            "Shatabdika", 26, shatabdika_variant="verse_34_literal_33"
+    def test_shatabdika_uses_the_source_stated_100_year_period_total(self):
+        result = build_sequence("Shatabdika", 26)
+        self.assertEqual(result.total_years, 100)
+        self.assertEqual(result.starting_lord, "Sun")
+        self.assertEqual(
+            [(x.planet, x.years) for x in result.periods],
+            [
+                ("Sun", 5), ("Moon", 5), ("Venus", 10), ("Mercury", 10),
+                ("Jupiter", 20), ("Mars", 20), ("Saturn", 30),
+            ],
         )
-        self.assertEqual(standard.total_years, 100)
-        self.assertEqual(literal.total_years, 103)
-        self.assertEqual(standard.starting_lord, "Sun")
-        self.assertEqual(literal.starting_lord, "Sun")
-        self.assertNotEqual(standard.periods[-1].years, literal.periods[-1].years)
+        with self.assertRaises(ValueError):
+            build_sequence("Shatabdika", 26, shatabdika_variant="verse_34_literal_33")
 
     def test_dedicated_ashtottari_and_shasthihayani_not_misrouted(self):
         with self.assertRaisesRegex(ValueError, "dedicated source-variant engine"):
