@@ -403,7 +403,11 @@ def compute_pinda(
     planet_signs: Mapping[str, int],
     multiplier_variant: str = "sanskrit_verse",
 ) -> PindaResult:
-    """Calculate Rashi Pinda + Graha Pinda = Yoga Pinda for one planetary BAV."""
+    """Calculate Yoga Pinda from one fully Trikona/Ekadhipatya-shodhita BAV.
+
+    Chapter 69 places Pinda after both reductions. The caller must supply the
+    fully shodhita row; raw or merely Trikona-reduced rows are not interchangeable.
+    """
     if planet not in PLANETS:
         raise ValueError(f"planet must be one of {PLANETS}")
     if multiplier_variant not in RASHI_MULTIPLIERS:
