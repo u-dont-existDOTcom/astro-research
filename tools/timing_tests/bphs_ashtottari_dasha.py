@@ -186,5 +186,3 @@ def build_timeline(
 def cycle_length_years() -> int:
     """The eight full Mahadasha durations sum to 108 years."""
     return sum(item.years for item in LORDS)
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]

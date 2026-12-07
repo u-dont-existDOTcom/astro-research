@@ -69,5 +69,3 @@ def build_chakra_dasha(
         )
         for index in range(12)
     )
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]

@@ -151,5 +151,3 @@ def build_sequence(
         variant=variant,
         balance_policy="not_specified_in_BPHS_vv40_41",
     )
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]

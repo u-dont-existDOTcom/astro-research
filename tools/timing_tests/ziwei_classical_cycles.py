@@ -229,5 +229,3 @@ def calculate_cycles(data: ZiWeiCycleInput) -> ZiWeiCycleOutput:
         minor_tai_sui_same_palace=minor_palace_index == tai_sui_palace_index,
         decade_start_variant=data.decade_start_variant,
     )
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]

@@ -175,5 +175,3 @@ def branch_positions_to_palaces(
         else branch_to_palace[annual_stars.dou_jun]
     )
     return result
-
-[executed on device: joel-HP-ProBook-430-G5 (cf376439-4f04-4ddd-aeab-1a1c826fe34c)]
