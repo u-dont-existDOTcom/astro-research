@@ -20,6 +20,7 @@ HoraLord = Literal["Sun", "Moon"]
 class ChartContext:
     lagna_sign: int | None = None
     lagna_lord_sign: int | None = None
+    seventh_lord_sign: int | None = None
     tenth_lord_sign: int | None = None
     sun_sign: int | None = None
     rahu_sign: int | None = None
@@ -41,8 +42,10 @@ class Eligibility:
 
 
 def _valid_sign(value: int | None, name: str) -> None:
-    if value is not None and not 0 <= value < 12:
-        raise ValueError(f"{name} must be a sign index in 0..11")
+    if value is not None and (
+        not isinstance(value, int) or isinstance(value, bool) or value not in range(12)
+    ):
+        raise ValueError(f"{name} must be an integer sign index in 0..11")
 
 
 def _kendra_trikona_from(reference_sign: int, target_sign: int) -> bool:
@@ -58,8 +61,8 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
     negative eligibility result.
     """
     for name in (
-        "lagna_sign", "lagna_lord_sign", "tenth_lord_sign", "sun_sign",
-        "rahu_sign", "lagna_dwadashamsa_sign",
+        "lagna_sign", "lagna_lord_sign", "seventh_lord_sign",
+        "tenth_lord_sign", "sun_sign", "rahu_sign", "lagna_dwadashamsa_sign",
     ):
         _valid_sign(getattr(context, name), name)
 
@@ -103,6 +106,17 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
         "Second Ashtottari eligibility clause; its relation to v.17 remains unresolved, so it is not silently combined.",
     ))
 
+    # A few English translations place v.23 under the Shodashottari heading.
+    # The Sanskrit verse itself names Ashtottari; preserve the English label
+    # only as a translation-level sensitivity, not as the primary assignment.
+    results.append(Eligibility(
+        "Shodshottari (alternate English label)",
+        "translation_v23_section_label_only",
+        paksha_time,
+        "BPHS Ch.46 v.23, alternate English section label in some translations.",
+        "The Sanskrit wording explicitly names Ashtottari. This is not an independent Shodashottari rule and is not combined with v.24.",
+    ))
+
     if context.birth_paksha is None or context.lagna_hora_lord is None:
         paksha_hora = None
     else:
@@ -128,13 +142,23 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
         "BPHS Ch.46: Lagna occupies a Navamsa of Venus.",
     ))
 
-    # Panchottari: Cancer Lagna and Cancer Dwadashamsa.
+    # Panchottari, v.29: Cancer Lagna in the Sun's Navamsa (Sanskrit reading).
     results.append(Eligibility(
         "Panchottari",
-        "cancer_lagna_and_cancer_dwadashamsa",
+        "sanskrit_cancer_lagna_in_sun_navamsa",
+        None if context.lagna_sign is None or context.lagna_navamsa_lord is None
+        else context.lagna_sign == 3 and context.lagna_navamsa_lord.lower() == "sun",
+        "BPHS Ch.46 v.29: Cancer Lagna and Sun's Navamsa.",
+        "Primary Sanskrit reading. The alternative English Dwadashamsa reading is kept separately.",
+    ))
+    # Some English translations render the second factor as Cancer Dwadashamsa.
+    results.append(Eligibility(
+        "Panchottari",
+        "translation_cancer_lagna_and_cancer_dwadashamsa",
         None if context.lagna_sign is None or context.lagna_dwadashamsa_sign is None
         else context.lagna_sign == 3 and context.lagna_dwadashamsa_sign == 3,
-        "BPHS Ch.46: Cancer rising and Cancer Dwadashamsa.",
+        "BPHS Ch.46 v.29, alternate English rendering: Cancer rising and Cancer Dwadashamsa.",
+        "Translation variant; do not collapse it into the Sanskrit Sun-Navamsa reading.",
     ))
 
     results.append(Eligibility(
@@ -156,18 +180,41 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
         "BPHS Ch.46: lord of the tenth house occupies the tenth house.",
     ))
 
-    if context.lagna_sign is None or context.lagna_lord_sign is None:
-        dwisaptati = None
+    # Dwisaptati-sama, v.38: the Sanskrit says Lagna lord in 7th OR
+    # 7th lord in Lagna. Some English translations instead say Lagna lord
+    # in Lagna OR 7th; keep that as a separate translation variant.
+    if (
+        context.lagna_sign is None
+        or context.lagna_lord_sign is None
+        or context.seventh_lord_sign is None
+    ):
+        dwisaptati_sanskrit = None
     else:
         seventh_sign = (context.lagna_sign + 6) % 12
-        dwisaptati = context.lagna_lord_sign in {
+        dwisaptati_sanskrit = (
+            context.lagna_lord_sign == seventh_sign
+            or context.seventh_lord_sign == context.lagna_sign
+        )
+    results.append(Eligibility(
+        "Dwisaptati-sama",
+        "sanskrit_lagna_lord_in_seventh_or_seventh_lord_in_lagna",
+        dwisaptati_sanskrit,
+        "BPHS Ch.46 v.38 Sanskrit reading: Lagna lord occupies the 7th, or 7th lord occupies Lagna.",
+        "Preserves the two distinct lord/house relations in the Sanskrit.",
+    ))
+    if context.lagna_sign is None or context.lagna_lord_sign is None:
+        dwisaptati_english = None
+    else:
+        seventh_sign = (context.lagna_sign + 6) % 12
+        dwisaptati_english = context.lagna_lord_sign in {
             context.lagna_sign, seventh_sign
         }
     results.append(Eligibility(
         "Dwisaptati-sama",
-        "lagna_lord_in_lagna_or_seventh",
-        dwisaptati,
-        "BPHS Ch.46: Lagna lord occupies Lagna or the seventh house.",
+        "translation_lagna_lord_in_lagna_or_seventh",
+        dwisaptati_english,
+        "BPHS Ch.46 v.38, alternate English rendering: Lagna lord occupies Lagna or the 7th.",
+        "Translation variant; do not merge with the Sanskrit two-lord relation.",
     ))
 
     results.append(Eligibility(
