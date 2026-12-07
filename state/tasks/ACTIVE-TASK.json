@@ -4,7 +4,7 @@
   "status": "active",
   "exclusive": true,
   "requiredBranch": "research/timing-method-coverage-20261206",
-  "pullRequest": null,
+  "pullRequest": 54,
   "preflightCommand": "python3 scripts/verify_active_astrology_repository.py --root .",
   "completionCommand": "python3 -m unittest discover -s tests -v && python3 scripts/audit_codex_github.py --root . --fail-on error",
   "suspendedTaskSources": [
