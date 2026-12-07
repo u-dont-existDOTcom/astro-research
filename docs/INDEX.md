@@ -3,8 +3,6 @@
 ## Timing methods
 
 - [Timing-method overview](timing-tests/README.md)
-- [Interval-aware controls](timing-tests/range-controls.md)
-- [Coverage audit](timing-tests/coverage-audit-20261206.md)
 
 ## Western and Human Design source research
 

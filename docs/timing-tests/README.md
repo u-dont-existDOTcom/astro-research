@@ -1,98 +1,40 @@
-# Timing tests: source-defined methods and validation controls
+# Timing tests: source-defined methods and selection controls
 
-This folder contains a registry of ninety timing columns: 82 chart-dependent
-methods plus eight sky-only or calendar controls. The legacy benchmark uses
-exact-day event indexes; the range-aware controls preserve uncertain date
-intervals. The public repository contains generic method definitions, source
-notes, synthetic fixtures and invented-data tests only.
+This directory contains a registry of ninety timing columns: 82 chart-dependent methods plus eight sky-only or calendar controls. The public code, method definitions and synthetic fixtures are research infrastructure; they are not a claim that any method has been validated on human outcomes.
 
-Personal birth records, event dates/ranges, narratives, event-theme mappings,
-per-person scores and private forecast outputs remain in the private
-`astro-private` repository. They are not stored in this repository, its
-fixtures or its CI artifacts. The code is in [`tools/timing_tests`](../../tools/timing_tests);
-`example_person.json` is an invented person with made-up dates for testing.
-The calculation engine is in [`engine`](../../engine).
+`example_person.json` is an invented person with made-up dates for testing. The calculation engine is in [`tools/timing_tests`](../../tools/timing_tests). No real birth records, personal event histories, interview answers, per-person scores or private forecast outputs are included in this public branch.
 
 ## How to run
 
-```
-pip install pyswisseph numpy tzdata
+```bash
+python -m pip install pyswisseph numpy tzdata
 cd tools/timing_tests
-export ASTRO_EPHE=/path/to/ephe          # folder with sepl_18.se1 and semo_18.se1 from the Swiss Ephemeris
-export ASTRO_PERSON=example_person.json  # invented fixture only
-python run_all.py results.json           # every technique, the family-wise check, fit-then-test
-python decoys.py 300 decoys.json         # the person's chart against 300 other charts
-python kinds.py kinds.json               # does a technique point to the kind of event?
-python range_decoys.py --decoys 300 --output decoys-ranges.json
-python range_alerts.py --output alert-burden.json
+export ASTRO_EPHE=/path/to/ephe
+export ASTRO_PERSON=example_person.json
+python run_all.py results.json
+python decoys.py 300 decoys.json
+python kinds.py kinds.json
 ```
-
-The legacy run_all.py, decoys.py and kinds.py use exact-day event indexes. Do not pass interval-coded events to those legacy scripts by converting a range to its start date. The range-aware scripts accept inclusive start/end windows in a ranges array (a one-day event has identical start and end dates). The invented example_person.json remains suitable for smoke-testing the legacy exact-day path. Personal scoring runs belong in the private workspace, not public CI.
 
 ## The four original controls
 
-1. **Shifted dates.** For each technique, a daily "activation" is computed for about fifteen years. Its mean on the person's dates is compared with its mean on the same set of dates moved together through the table, 4,000 times. Moving the dates together keeps their clustering (three events in one month stay three events in one month). Independent random dates do not, and make ordinary results look significant.
-2. **The best of many.** With ninety techniques, a few will look good by luck. For every shifted set of dates the best technique is found, and the person's best technique is compared with those.
-3. **Other people's charts.** The chart-based techniques are computed for 300 other birth moments (same place, born within two years of the person) and scored against the person's real dates. A technique that reads this chart should do better with this chart.
-4. **Fit, then test.** The techniques are weighted by how well they matched the earlier half of the dates, and the weighted system is scored on the later half; then the other way round. This is the direct test of the idea that a system fitted to someone's past will find the rest of their life.
+1. **Shifted dates.** Move the full event-date set together through the daily activation table. This preserves clustering among dates rather than replacing them with independent random dates.
+2. **Best of many.** For each shifted set, repeat the full search across the candidate techniques and compare the observed best result with the best-of-library null distribution.
+3. **Other charts.** Score the same dates against decoy birth moments under the same place and sampling constraints. This checks whether a chart-specific method performs better with its own chart than with other charts.
+4. **Fit, then test.** Fit weights on one portion of the date series and score the frozen weights on the other portion, then reverse the split. This tests whether retrospective fitting generalizes to unused dates.
 
-The interval-aware additions are documented separately in [Range-aware controls](range-controls.md) and the [6 December coverage audit](coverage-audit-20261206.md). They add two safeguards to the generic evaluation design:
+The `kinds.py` control asks a separate question: with dates fixed, does a technique point to the correct area of life? Its null shuffles the areas among the dates.
 
-5. **Chart-specificity with date ranges.** range_decoys.py compares the reference chart against 300 decoy charts using the same inclusive event windows and the same shared circular shifts. It compares the reference chart's best-of-82 result with each decoy's own best-of-82 result. The eight sky-only columns are excluded because they do not vary with birth chart.
-6. **Alert burden and confirmed quiet periods.** range_alerts.py measures how often each of the 90 columns would raise an alert. Unmatched alerts are not called false alarms. A false-alert measure is produced only for intervals explicitly confirmed by the owner as quiet; unreported dates are never treated as quiet.
+## Technique families
 
-`kinds.py` asks a different question: with the dates fixed, does a technique name the right area of life (love, work, home, body and so on)? Its null shuffles the areas among the dates.
+The registry includes transits, planetary cycles, forecast-curve geometry, stations, eclipses, lunations, lunar returns, solar arcs, secondary/tertiary/minor progressions, primary directions, profections, zodiacal releasing, Firdaria, Vimshottari Dasha, Human Design transit markers, BaZi, numerology, Maya day-count, sky-only controls and calendar/biorhythm controls. Exact parameters are recorded in the source code and method registry.
 
-## The techniques
+## Validation and privacy boundary
 
-The table records the current candidate definitions and declared parameters.
-Source-driven additions must be versioned and frozen before any private
-outcome scoring. Orbs are given as the width of a bell curve.
+The candidate library and controls are a broad discovery framework. Any method selected after examining one dataset must be tested unchanged on independent people or genuinely unused outcomes. Repeat the complete method-selection process under each maximum-statistic or permutation null. A selection-adjusted result quantifies the search null; it does not by itself establish that a candidate is true or false.
 
-| Family | Techniques |
-|---|---|
-| Transits | Slow planets to all natal points, hard and soft aspects (1°); Saturn to Pluto to the personal points; each slow planet, the Node and Chiron on their own; slow planets to the angles; Mars; the fast planets; Jupiter and Venus "easy" days; Uranus |
-| Cycles | Returns and quarter-returns of Jupiter, Saturn, the Node, Mars and Venus (2°) |
-| Curves in the manner of Godbout | Counts of transit aspects within 1.32° and of transit contacts to natal midpoints within 0.35°, six variants; also his rule of the year's five highest peaks (`peak_rule` in `base.py`). Geometry only: the keyword side of Mastro is not reproduced here |
-| Stations, eclipses, lunations | Stations within 1.5° of a natal point; eclipses within 3°; New and Full Moons on natal points |
-| The Moon | Lunar return; the Moon on the Sun, Moon or angles; return of the birth Sun-Moon phase |
-| Solar arcs | All directed points to all natal points (0.15°); with half-squares (Ebertin); to natal midpoints; the angles only |
-| Secondary progressions | Progressed Moon aspects, sign changes and phase; progressed inner planets; progressed angles |
-| Tertiary and minor progressions | Inner planets and Moon to natal points |
-| Primary directions | Planets to the four angles by Naibod's and Ptolemy's keys; with zodiacal aspects; direct and converse |
-| Profections | Transits of and to the lord of the year; the profected Ascendant and Midheaven at 30° a year |
-| Zodiacal releasing | Changes of level-2 and level-3 periods from Spirit and Fortune; "peak" days |
-| Firdaria | Changes of sub-period |
-| Vimshottari dasha | Changes of second- and third-level periods, with 365.25-day and 360-day years |
-| Human Design | Open channels completed by the day's transits; the Sun or Earth in a natal gate |
-| BaZi | Officer-star days; days, months and years that clash or combine with the spouse palace; clash days; changes of luck pillar |
-| Numerology | Personal day, month and year 1, 5 or 9 |
-| Maya day-count | Birth day-sign, birth number, return of the birth day |
-| Sky only | Any New or Full Moon; any eclipse; any station; Mercury, Venus and Mars retrograde; waxing Moon |
-| Controls | Biorhythm critical days and emotional extremes; the week of the birthday; weekends |
-
-## Validation status and privacy boundary
-
-This public repository contains no personal chronology, birth record,
-interview, event-theme mapping, per-person score or private forecast output.
-The 90-method registry and its control design are research infrastructure, not
-a claim that the methods have been validated. No personal scoring is part of
-the active source-review task.
-
-The controls address retrospective search and model-selection effects. They do
-not replace independent validation: any candidate discovered on one person's
-record must be frozen unchanged and tested on independent people or genuinely
-unused outcomes. A selection-adjusted result quantifies the full search null;
-it does not by itself establish that a candidate is false or true.
-
-The proprietary Mastro forecast-curve method and its public source gaps are
-documented separately in [Forecast curves](../mastro/forecast-curves.md).
-Personal curves, theme mappings and evaluation results remain private.
-
-## Interval-aware controls
-
-See [range-controls.md](range-controls.md) for the input format, equal-event weighting, shared circular-shift null, decoy-chart statistics, alert thresholds, and the strict requirement for owner-confirmed quiet intervals. See [coverage-audit-20261206.md](coverage-audit-20261206.md) for the executable method-family inventory and gaps not yet tested.
+Personal birth records, event dates/ranges, narratives, theme mappings, individual scores and private forecast outputs remain in the private research environment. Public tests use invented fixtures only.
 
 ## Adding a technique
 
-Write a function that takes a chart (the dictionary built by `chart_of` in `techniques.py`) and returns one number for each day of the table, higher when the technique says the day matters more. Add it to `TECHS` with a name, a family and a flag for birth-time sensitivity. Fix its parameters before running it on anyone's dates.
+Add a function that takes a chart and returns one activation value per day. Register its name, family and birth-time sensitivity in `TECHS`. Freeze its parameters and source interpretation before any separate outcome evaluation. Preserve materially different historical readings as distinct variants rather than choosing among them after seeing results.

@@ -31,6 +31,11 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - Synthetic tests do not establish that an astrological method predicts human outcomes.
 - No independent blinded human predictive validation is certified by this public repository checkpoint.
 
+## Remaining
+
+- Continue the active PR #52 interview-instrument review and keep it separate from the timing-method and validation tasks.
+- Do not recruit or use the draft questionnaire for confirmatory scoring until independent review and cognitive pretesting are complete.
+
 ## Evidence / artifacts
 
 - [Timing controls](../docs/timing-tests/range-controls.md)
