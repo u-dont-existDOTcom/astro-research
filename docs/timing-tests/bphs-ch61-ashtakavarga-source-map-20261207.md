@@ -9,6 +9,12 @@ This is a separate BPHS chapter-numbering/edition witness from the 97-chapter Ve
 
 The source is not treated as a critical edition. Preserve its exact chapter/verse numbering, its own translation, and the possibility of recension differences. This is a source-family discovery, not proof that the two witnesses are identical.
 
+## Wider 32-method Ayurdaya taxonomy
+
+Verses 1–3 classify a wider set of lifespan methods. The translation describes Pinda as twelvefold; Dhruva/Rashmi as twofold; Amsa and Ashtakavarga as fourfold; Vishaya as twofold; and also names Nakshatra and Amsaka. Verse 3 states that there are 32 types in total.
+
+The English syntax does not provide a sufficiently unambiguous complete enumeration of all 32 variants. The Chapter 61 source map therefore admits only the fourfold Ashtakavarga branch that verses 13–15 specify; it does not invent the remaining categories or force their counts to sum to 32. Cataloguing the other Ayurdaya families requires a separate passage-level audit.
+
 ## Fourfold Ashtakavarga Daya taxonomy
 
 Chapter 61, verse 2, describes Ashtakavarga as fourfold. Verses 13–15 supply the visible structure:
