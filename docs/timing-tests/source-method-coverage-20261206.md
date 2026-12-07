@@ -57,3 +57,11 @@
 - Finish Zi Wei's remaining annual families and the civil-date-to-virtual-age year boundary.
 - Obtain authorized Abu Ma'shar PN4 text.
 - Freeze the candidate library, then create a separate private validation task. No personal event scoring belongs in this source-review task.
+
+
+## 7 December 2026 — additional source families and implementations
+
+- **BPHS Chapter 61:** seven-family 32-method Ayurdaya taxonomy registered (Pinda 12, Dhruva 4, Rashmi 4, Amsa 4, Ashtakavarga 4, Vishaya 2, Nakshatramsaka 2). Verse 15's 30 is treated as a local Ashtakavarga count; the 7×4+2 decomposition is provisional. Karana is sourced as Bindu/dot from Ch.66 v.72; Iyer 1885 supplies Gunakara factors. Rashmi sequence disagreement is preserved.
+- **BPHS Chapter 46:** eligibility and sequence engines added for Ashtottari, Shodashottari, Dwadashottari, Panchottari, Chaturashiti, Dwisaptati, Shatabdika and Shattrimshat, plus separate Shasthihayani, Kaala, Chakra and Yogini engines. Sanskrit/translation variants remain distinct; Shatabdika is 100 years per the two checked witnesses.
+- **Zi Wei:** core cycle engine separates branch and natal-palace coordinates, takes nominal age explicitly, and maps Tai Sui/minor limits through a branch-to-palace permutation. A separate annual-star module maps Tian De, Yue De, Jie Shen, Tai Sui-related stars, Flying Three Killers, Dou Jun and a provisional stem-keyed Liu Lu/Yang/Tuo table. Childhood limit is identified but ages 7–14 are not yet operationalized.
+- All new computations are tested with synthetic inputs only; no personal chart, birth record, or event score is published.
