@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "taskId": "astro-research-timing-controls-20261206",
-  "status": "ready_for_hosted_check",
+  "taskId": "astro-research-timing-method-coverage-20261206",
+  "status": "active",
   "exclusive": true,
-  "requiredBranch": "research/timing-controls-20261206",
-  "pullRequest": 53,
-  "preflightCommand": "python3 scripts/verify_timing_controls_task.py --preflight",
-  "completionCommand": "python3 scripts/verify_timing_controls_task.py --acceptance",
+  "requiredBranch": "research/timing-method-coverage-20261206",
+  "pullRequest": null,
+  "preflightCommand": "python3 scripts/verify_active_astrology_repository.py --root .",
+  "completionCommand": "python3 -m unittest discover -s tests -v && python3 scripts/audit_codex_github.py --root . --fail-on error",
   "suspendedTaskSources": [
     "older humandesign repository and all archived worktrees",
     "unrelated global roadmap and historical CURRENT-STATE next actions",
-    "open PR #52 on research/comprehensive-life-patterns-model-selection-20261206; preserve it unchanged",
-    "other astrology research worktrees and branches",
-    "candidate-library expansion until interval-aware decoy and alert-burden controls are implemented and tested"
+    "open draft PR #52 on research/comprehensive-life-patterns-model-selection-20261206; preserve it unchanged",
+    "non-astrological DOB/time algorithm experiment; explicitly deferred by owner",
+    "candidate scoring against personal event data until source rules are documented and frozen"
   ]
 }
