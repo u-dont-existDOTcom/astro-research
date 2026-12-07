@@ -99,4 +99,4 @@ The exact-day decoy script is not sufficient for a chronology containing uncerta
 
 There was no validated false-alarm rate in the previous run. The new range_alerts.py reports alert burden for all 90 columns. It counts an alert as a false alarm only inside an explicitly owner-confirmed quiet interval. Unreported dates and unmatched alert episodes are not assumed to be quiet or false alarms.
 
-**Decision:** do not expand or rank the candidate library yet. Finish the interval-aware decoy comparison and alert-burden/quiet-window controls first. Personal results and private inputs remain outside this public repository.
+**Decision:** the interval-aware decoy and alert-burden/quiet-window controls are complete and merged in PR #53. The next task is source review of the five gaps above. Admit a new method only when its primary source, exact rule, parameters and failure conditions are documented and frozen before scoring. Personal results and private inputs remain outside this public repository.

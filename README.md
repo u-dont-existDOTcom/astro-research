@@ -18,28 +18,11 @@ still points to it. Original personal source records are **not public**.
 
 The public side of an astrology research project: calculation code, method notes and source audits that contain no personal data.
 
-## Status, 17 November 2026
+## Current scope
 
-The [completed Mastro current-source reanalysis](docs/mastro/reanalysis-results.md)
-contains all 141 paired people and 282 current chart outputs. Inversion wins are
-24/73 North and 49/68 South; historical arithmetic gives 26/73 and 48/68.
-The binary hemisphere pattern persists, while historical chart inputs and exact
-keyword-vector equality remain unresolved. The magnitude-based BIO reassignment
-diagnostic is borderline, and no new behavioral accuracy study was run.
+The public repository contains source-audited astrology methods, generic calculation code, synthetic tests and analyses reproducible from public sources. Person-specific chart records, interviews, event histories, private Mastro cohort analyses, individual rankings and forecast outputs are kept in the private research repository and are not reproduced here.
 
-- [Source corrections and original-protocol clarification](docs/mastro/source-corrections.md)
-- [When and how to test inversion](docs/mastro/inversion-use-policy.md)
-- [Mastro operating guide](docs/mastro/operating-guide.md)
-- [Usefulness for our research](docs/mastro/research-value.md)
-- [Aggregate results](docs/mastro/reanalysis-aggregate.json)
-- [Analysis code and reproducibility](tools/mastro/README.md)
-- [Current research state](state/CURRENT-STATE.md)
-
-A first test of the forecasting side is also complete, on one person with 41 dated events:
-
-- [Forecast curves: the published method and a first test](docs/mastro/forecast-curves.md). By the published rule, 2 events of 41 fell near a peak of their theme where chance expects 3.2.
-- [Timing tests](docs/timing-tests/README.md): ninety techniques from seven traditions against the same dates, with four controls. All at chance; a system fitted to half of the dates did worse than chance on the other half.
-- [Calculation engine](engine) and the [test code](tools/timing_tests).
+The active timing-method work is source collation and implementation, not scoring private event histories. See [the timing-method coverage report](docs/timing-tests/source-method-coverage-20261206.md) and [the current research checkpoint](state/CURRENT-STATE.md).
 
 ## What belongs here
 

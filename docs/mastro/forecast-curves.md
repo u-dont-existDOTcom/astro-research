@@ -1,8 +1,8 @@
-# Forecast curves: the published method and a first test
+# Forecast curves: published method and source gaps
 
-Vincent Godbout, a former teacher of mathematics and statistics in Quebec, built the expert system inside the astrology program Mastro (written by François Rouleau, begun in 2009). This note collects what he has published about how it works, in our own words, and records how we put its forecasting side to a test. Material from private conversations is not here.
+Vincent Godbout developed the expert system inside the astrology program Mastro (written by François Rouleau, begun in 2009). This note summarizes publicly available descriptions of the method and records source discrepancies that matter for a reproducible test. Private demonstrations, correspondence and person-specific results are excluded.
 
-The [operating guide](operating-guide.md) covers the natal settings and keyword exports used for the 141-person reanalysis. This document covers the other half of the program, the forecast curves, which that work left untested.
+Public sources describe the natal chart and keyword method; this note focuses on the published description of forecast curves. Private software demonstrations, cohort reanalyses and individual results are excluded.
 
 ## 1. How the expert system reads a chart
 
@@ -22,14 +22,53 @@ Points to keep in mind when reading these. The matching studies use a binomial c
 
 ## 3. Forecast curves
 
-This is the part we tested.
+The public method is described in the 2018–19 NCGR Research Journal paper
+(pp. 88–90) and the official Mastro user manual, version 7.8 (July 2026,
+pp. 43, 53 and 55). Neither source is a complete executable specification.
 
-- **What a curve is.** For a chosen person and period, the program computes a transit chart at regular steps and, for each of about seventy event themes (love, marriage, separation, work, travel, surgery, mourning and so on), a score from the expert system. Each theme gives one curve over time. He works with two charts a day. A set of curves is limited to 640 steps, so a full year needs steps of 14 hours.
-- **Orbs.** 1.32° for aspects and 0.35° for midpoints. These two numbers were found by trying every value from 0° to 2° in steps of a thousandth of a degree and keeping the ones that gave the most "successes" on a few hundred cases. They are therefore fitted values, and any test of the curves needs events that were not part of that search.
-- **The rule of thumb.** Events tend to fall from 4 days before a peak to 3 days after it, and only the five highest peaks of a year mean much. He gives the chance rate as roughly one in ten (five windows of seven days in a year).
-- **What the Maximums table lists.** The program's table gives, for each theme, the highest points of the curve by rank. Two or three neighbouring steps of the same peak often fill several ranks, so "the five highest" can be two or three separate moments.
-- **Other techniques.** He judges progressions and solar arc directions less interesting than plain transits for this purpose.
-- **Evidence published so far.** Worked examples: a "mourning" curve for a singer that peaks a few days after two deaths in her family, a "success" curve for a king that peaks two days before his accession. No statistical test of the curves has been published.
+- **What a curve is.** The program calculates a transit chart at regular
+  intervals. Each point summarizes the full transit-chart analysis for one
+  theme expressed by a keyword. The 2018–19 paper describes about 60 keywords
+  and themes.
+- **Orbs.** The paper reports searching every orb from 0° to 2° in increments
+  of 0.001°, selecting the values that produced the most successes. It reports
+  1.32° for aspects and 0.35° for midpoints. These are outcome-optimized
+  parameters, not independent validation; they must be frozen and tested on
+  genuinely unused outcomes. The v7.8 manual lists the same defaults but does
+  not independently document the optimization search.
+- **Peak window.** The paper and manual describe an event window from four
+  days before a peak (application) through three days after it (separation).
+  Treat this as a seven-day inclusive rule only after specifying the exact
+  timestamp convention and how windows crossing a year boundary are handled.
+- **Peak rank.** Both sources say to consider the five highest peaks in a
+  calendar year. Their chance arithmetic differs: the 2018–19 paper uses
+  5 × 7 = 35 days, roughly 10%; the v7.8 manual says 4 × 7 = 28 days,
+  roughly 8%, despite retaining the top-five rule. Preserve this as a
+  published source discrepancy. Neither percentage is a universal chance
+  rate: calculate the actual union of the frozen event windows for each
+  theme/year, accounting for overlap and the sampling grid.
+- **Ranked rows versus distinct peaks.** The v7.8 manual's Maximums table
+  presents maxima by rank and describes a grouping control for the first
+  three columns. It does not specify whether the top-five rule means five
+  ranked rows or five distinct local peaks after adjacent samples are merged.
+  Keep both as separate operational variants until the author or a technical
+  specification resolves the rule.
+- **Version and theme count.** The 2018 paper describes about 60 keywords/
+  themes; the v7.8 manual says about 60 primary features, which is not
+  necessarily the same unit. The public sources do not provide a complete
+  7.8.5 theme inventory or all curve values.
+- **Sampling resolution.** The public paper and manual do not provide a
+  complete executable specification for the sampling interval. A reproducible
+  test must record the actual interval, timezone, transit location and
+  calculation settings from the version being tested. Private software-demo
+  observations are not reproduced here.
+- **Event-theme mapping.** The published sources say the user selects a
+  keyword/theme, but do not provide a reproducible mapping from arbitrary
+  life events to theme labels. Freeze the mapping before viewing any curve;
+  do not choose or broaden a theme after inspecting peaks.
+- **Published examples.** The paper and manual provide retrospective examples
+  and explicitly discuss false positives. No controlled, independent
+  validation of the forecast-curve method is published in those sources.
 
 ## 4. Birth times
 
@@ -37,40 +76,19 @@ This is the part we tested.
 - The natal portrait changes slowly with the birth time (ten minutes changes little); forecasting is more sensitive.
 - The Mastro team wrote in 2018 that the portraits are precise enough to correct a birth time without using life events, and a technique for finding the birth hour was said to be in development in 2022. No method or test has been published.
 
-## 5. Our test of the curves
+## 5. Source gaps and admission controls
 
-The rule in section 3 is precise enough to check on one person, if three things are done.
+Before this method can enter a frozen candidate library, the following need
+source-backed decisions: the exact 7.8.5 curve interval; timezone and transit
+location behavior; the seven-rank table's tie and plateau handling; whether
+the five ranks are distinct peaks; the exact annual boundary; the event-to-theme
+mapping; and the treatment of missing or unavailable theme curves.
 
-1. **Fix the theme first.** For every dated event, one theme is chosen from the program's list before any curve is looked at, and the list is sealed.
-2. **Use the published rule as it stands.** One set of curves per calendar year (1 January to 1 January, 14-hour steps, transits, the person's birth coordinates, midpoints on, orbs at 100%). An event is a hit if it falls from 4 days before to 3 days after one of the five highest points listed for its theme in its year.
-3. **Compute chance, do not assume it.** For every event, chance is the share of that year's days lying inside the windows of its theme. Two further controls: shuffle the themes among the same dates (does the *theme* matter?), and count how many of all the themes peak around the dates compared with random days of the same years (do the *dates* matter?).
-
-[`tools/mastro/forecast_rule_test.py`](../../tools/mastro/forecast_rule_test.py) does the counting. It needs two private files: the Maximums tables and the list of events with their themes.
-
-### How the tables were obtained
-
-Mastro Expert 7.8.5 (the build used for the reanalysis) was driven on the isolated virtual display. The program stores its curves in a protected database and has no export for the Maximums table, and no printer was available, so each year's table was photographed in two screens and read by OCR three times at different sizes, keeping the majority reading of every cell. Each table holds 71 themes and seven ranks.
-
-### First run: one person, 41 dated events, 2012 to 2026
-
-The person supplied the dates long before the curves were computed. Themes were sealed first (SHA-256 of the sealed list: `3feef732124867866c34034d2a1b5ee165d2bd741873ca9c95b23b2826070da1`).
-
-- **The published rule.** 2 of the 41 events fell inside a window of one of the five highest points of their theme. Chance, computed from the actual windows, expects 3.2 (a rate of 7.9% per event, a little under the quoted one in ten because neighbouring steps of one peak share ranks). The probability of 2 or more by chance is 0.85.
-- **Looser readings of the rule.** Seven highest points: 4 hits where chance expects 4.4. Five separate peaks, with points within three days merged: 4 hits where chance expects 3.9.
-- **Any theme of the event's area of life** (every love and partnership theme for a relationship event, and so on): 13 hits where chance expects 17.5. With the alternate areas of each event added: 24 hits where chance expects 24.8.
-- **Does the theme matter?** Shuffling the themes among the same dates gives 3.3 hits on average, and 87% of shuffles do at least as well as the real pairing.
-- **Do the dates matter?** Over all 71 themes, 262 theme windows fall on the person's dates where random days of the same years give 255; 35% of random sets reach 262.
-
-On this person the curves do not find the events, by the published rule or by its looser readings.
-
-Limits. This is one person. The birth time is an estimate, and the curves use the natal angles and the Moon. The themes were chosen by us, in advance; Vincent might choose differently. The table of one of the fifteen years (three events, all misses) had been seen before the themes were sealed. The Maximums tables were read by OCR; the three readings disagreed on 22 of 7,455 cells and the majority was kept.
-
-## 6. Questions for Vincent
-
-1. In your own tests of the curves, which settings were used (step, place, the list of themes), and does "the five highest peaks" mean five rows of the Maximums table or five separate peaks?
-2. The orbs of 1.32° and 0.35° were chosen to maximise successes. Has the rule been checked on events that were not part of that search, with the theme fixed in advance?
-3. Is there a way to export a curve as numbers? With the values of every step, a test needs no screenshots and can use the whole curve instead of five points.
-4. For the matching studies, would you run the control in which the charts are shuffled among the people?
+The available manual is version 7.8, while the observed software build was
+7.8.5. Do not assume every setting or interface behavior transfers between
+those versions. No personal event dates, event-theme mappings, per-person
+scores, screenshots, curve values or forecast outputs belong in this public
+document; those records remain in the private research repository.
 
 ## Sources
 
