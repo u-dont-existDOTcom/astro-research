@@ -11,9 +11,12 @@ sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 
 from bphs_ashtakavarga import (  # noqa: E402
     EXPECTED_BAV_TOTALS,
-    EXPECTED_BAV_TOTALS_SAN_THANAM,
+    EXPECTED_BAV_TOTALS_VARAHAMIHIRA,
+    EXPECTED_BAV_TOTALS_SAN_THANAM_ENGLISH_OMISSION,
     EXPECTED_REKHA_COUNTS_BY_HOUSE,
-    EXPECTED_REKHA_COUNTS_SAN_THANAM,
+    EXPECTED_REKHA_COUNTS_VARAHAMIHIRA,
+    EXPECTED_REKHA_COUNTS_SAN_THANAM_ENGLISH_OMISSION,
+    REKHA_HOUSES,
     GRAHA_MULTIPLIERS,
     PLANETS,
     RASHI_MULTIPLIERS,
@@ -44,23 +47,41 @@ class BAVConstructionTests(unittest.TestCase):
         self.assertEqual(sum(compute_sav(bav)), 337)
         self.assertEqual(sum(bav["Ascendant"]), 49)
 
-    def test_santhanam_detailed_rekhaprad_jupiter_variant_is_preserved(self):
-        bav = compute_bav(CHART, ASC, "santhanam_rekhaprad_54")
-        for target, expected in EXPECTED_BAV_TOTALS_SAN_THANAM.items():
-            self.assertEqual(sum(bav[target]), expected, target)
-        self.assertEqual(sum(compute_sav(bav)), 335)
-
-    def test_common_table_house_counts_match_the_337_variant(self):
+    def test_parashara_sanskrit_table_totals_and_house_counts(self):
         all_same_sign = {planet: 0 for planet in PLANETS}
-        bav = compute_bav(all_same_sign, 0, "common_337")
+        bav = compute_bav(all_same_sign, 0, "parashara_337")
+        for target, expected in EXPECTED_BAV_TOTALS.items():
+            self.assertEqual(sum(bav[target]), expected, target)
         for target, expected in EXPECTED_REKHA_COUNTS_BY_HOUSE.items():
             self.assertEqual(bav[target], expected, target)
+        self.assertEqual(sum(compute_sav(bav)), 337)
 
-    def test_source_house_counts_match_the_santhanam_rekhaprad_list(self):
+    def test_parashara_jupiter_own_contributor_is_in_first_and_fourth(self):
+        self.assertIn(1, REKHA_HOUSES["Jupiter"]["Jupiter"])
+        self.assertIn(4, REKHA_HOUSES["Jupiter"]["Jupiter"])
+        bav = compute_bav(CHART, ASC, "parashara_337")
+        self.assertEqual(sum(bav["Jupiter"]), 56)
+
+    def test_varahamihira_table_preserves_distinct_moon_and_venus_rows(self):
         all_same_sign = {planet: 0 for planet in PLANETS}
-        bav = compute_bav(all_same_sign, 0, "santhanam_rekhaprad_54")
-        for target, expected in EXPECTED_REKHA_COUNTS_SAN_THANAM.items():
+        bav = compute_bav(all_same_sign, 0, "varahamihira_337")
+        for target, expected in EXPECTED_BAV_TOTALS_VARAHAMIHIRA.items():
+            self.assertEqual(sum(bav[target]), expected, target)
+        for target, expected in EXPECTED_REKHA_COUNTS_VARAHAMIHIRA.items():
             self.assertEqual(bav[target], expected, target)
+        self.assertEqual(sum(compute_sav(bav)), 337)
+
+    def test_santhanam_english_omission_is_diagnostic_not_a_source_variant(self):
+        all_same_sign = {planet: 0 for planet in PLANETS}
+        bav = compute_bav(
+            all_same_sign, 0, "santhanam_english_omission_54_diagnostic"
+        )
+        for target, expected in EXPECTED_BAV_TOTALS_SAN_THANAM_ENGLISH_OMISSION.items():
+            self.assertEqual(sum(bav[target]), expected, target)
+        for target, expected in EXPECTED_REKHA_COUNTS_SAN_THANAM_ENGLISH_OMISSION.items():
+            self.assertEqual(bav[target], expected, target)
+        self.assertEqual(sum(bav["Jupiter"]), 54)
+        self.assertEqual(sum(compute_sav(bav)), 335)
 
     def test_moon_bav_contributors_match_santhanam_chapter_66(self):
         expected = {
