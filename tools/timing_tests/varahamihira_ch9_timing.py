@@ -104,7 +104,7 @@ RULES: tuple[VarahamihiraRule, ...] = (
         dasha_gate="none_stated",
         timing_unit="month_in_death_year",
         status="source_defined",
-        notes="This is explicitly a month within the person's death year, not a standalone prediction of which year death occurs.",
+        notes="This is the month within an already identified death year; it is not a standalone prediction of which year death occurs.",
     ),
     VarahamihiraRule(
         rule_id="moon_mother_saturn_nakshatra",
