@@ -174,6 +174,22 @@ class TrikonaShodhanaTests(unittest.TestCase):
         out = trikona_shodhana(row)
         self.assertEqual((out[0], out[4], out[8]), (0, 0, 0))
 
+    def test_varahamihira_trikona_removes_the_only_value_when_two_are_zero(self):
+        two_zero = [0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+        one_zero = [0, 0, 0, 0, 4, 0, 0, 0, 5, 0, 0, 0]
+        self.assertEqual(
+            trikona_shodhana(two_zero, "parashara_ch67"),
+            tuple(two_zero),
+        )
+        self.assertEqual(
+            trikona_shodhana(two_zero, "varahamihira_ch9"),
+            (0,) * 12,
+        )
+        self.assertEqual(
+            trikona_shodhana(one_zero, "varahamihira_ch9"),
+            tuple(one_zero),
+        )
+
 
 class EkadhipatyaShodhanaTests(unittest.TestCase):
     def test_source_variant_subtracts_smaller_from_empty_sign(self):
@@ -214,6 +230,29 @@ class EkadhipatyaShodhanaTests(unittest.TestCase):
         row = [3] + [0] * 6 + [3] + [0] * 4
         out = ekadhipatya_shodhana(row, set(), "source_verse_68_3_5")
         self.assertEqual((out[0], out[7]), (0, 0))
+
+    def test_varahamihira_ekadhipatya_matches_brihat_jataka_ch9_rules(self):
+        both_empty = [2] + [0] * 6 + [5] + [0] * 4
+        occupied_lower = [2] + [0] * 6 + [5] + [0] * 4
+        occupied_higher = [5] + [0] * 6 + [2] + [0] * 4
+        self.assertEqual(
+            ekadhipatya_shodhana(
+                both_empty, set(), "varahamihira_ch9"
+            )[0:8:7],
+            (2, 2),
+        )
+        self.assertEqual(
+            ekadhipatya_shodhana(
+                occupied_lower, {0}, "varahamihira_ch9"
+            )[0:8:7],
+            (2, 2),
+        )
+        self.assertEqual(
+            ekadhipatya_shodhana(
+                occupied_higher, {0}, "varahamihira_ch9"
+            )[0:8:7],
+            (5, 0),
+        )
 
     def test_all_dual_lord_pairs_are_processed_separately(self):
         pairs = ((0, 7), (1, 6), (2, 5), (8, 11), (9, 10))
