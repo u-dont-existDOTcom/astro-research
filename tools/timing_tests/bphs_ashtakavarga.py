@@ -173,11 +173,16 @@ EKADHIPATYA_PAIRS = ((0, 7), (1, 6), (2, 5), (8, 11), (9, 10))
 
 RASHI_MULTIPLIERS = {
     "sanskrit_verse": (7, 10, 8, 4, 10, 5, 7, 8, 9, 5, 11, 12),
+    "varahamihira_ch9": (7, 10, 8, 4, 10, 5, 7, 8, 9, 5, 11, 12),
     "santhanam_prose": (7, 10, 8, 4, 10, 6, 7, 8, 9, 6, 11, 12),
     "santhanam_table": (7, 10, 8, 4, 10, 6, 7, 8, 9, 5, 11, 12),
 }
 GRAHA_MULTIPLIERS = {
     "sanskrit_verse": {
+        "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5,
+        "Jupiter": 10, "Venus": 7, "Saturn": 5,
+    },
+    "varahamihira_ch9": {
         "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5,
         "Jupiter": 10, "Venus": 7, "Saturn": 5,
     },
