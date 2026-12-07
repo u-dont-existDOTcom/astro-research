@@ -449,8 +449,9 @@ def derive_transit_target(
     planet identifies the natal BAV source planet. It does not identify the
     body whose transit triggers the event rule; see bphs_ch70_rules.py.
     The source does not state the house-phala input layer consistently, so
-    callers must label raw, Trikona-reduced, fully reduced, or unresolved
-    source input rather than silently treating every row as fully reduced.
+    callers must label raw, Trikona-reduced, fully reduced, reduced with
+    method unspecified, or unresolved source input rather than silently
+    treating every row as fully reduced.
     """
     if planet not in EVENT_HOUSE_FROM_PLANET:
         raise ValueError(f"planet must be one of {PLANETS}")
