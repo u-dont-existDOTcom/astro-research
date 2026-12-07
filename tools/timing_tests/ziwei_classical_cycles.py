@@ -1,12 +1,11 @@
-"""Source-based Zi Wei Dou Shu decade/minor-limit/Tai Sui cycle indexing.
+"""Source-based Zi Wei Dou Shu decade/minor-limit and annual-star rules.
 
-This module implements cycle indexes only. It does not calculate stars,
+This module implements cycle indexes plus the source-attested annual Tai Sui,
+four flying stars, and annual Lu/Yang/Tuo positions. It does not calculate
 brightness, transformations, aspects, palace strength or event predictions.
 Classical and modern decade-start conventions are explicit variants.
-The source gives the minor-limit start palace and direction. A separate
-transcription/commentary identifies that starting palace as age one and uses
-virtual age; the zero-at-start mode below is only an off-by-one diagnostic,
-not a source-backed candidate.
+The minor-limit start palace is age one under the source-backed virtual-age
+reading; the zero-at-start mode is only an off-by-one diagnostic.
 """
 from __future__ import annotations
 
