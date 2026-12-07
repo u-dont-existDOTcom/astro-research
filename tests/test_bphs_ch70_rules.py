@@ -66,10 +66,23 @@ class Chapter70RegistryIntegrityTests(unittest.TestCase):
         self.assertEqual(natal.timing_kind, "natal_condition")
         self.assertIsNone(natal.transit_body)
         self.assertEqual(guru.status, "partial")
+        self.assertEqual(guru.transit_body, "Saturn")
+        self.assertEqual(guru.timing_kind, "sign_transit")
         self.assertIn("guru-sthana", guru.notes)
+        self.assertIn("not Mercury", guru.notes)
         self.assertEqual(dasha.dasha_gate,
                          "fourth_lord_unfavourable_vs_favourable")
         self.assertIsNone(dasha.source_bav_planet)
+
+    def test_santhanam_father_composite_is_a_separate_translation_variant(self):
+        rule = get_rule("father_santhanam_composite_70_12_14")
+        self.assertEqual(rule.source_variant, "Santhanam English translation")
+        self.assertEqual(rule.transit_body, "Saturn")
+        self.assertEqual(rule.timing_kind, "sign_transit")
+        self.assertTrue(rule.transit_trine_included)
+        self.assertEqual(rule.dasha_gate,
+                         "fourth_lord_unfavourable_vs_favourable")
+        self.assertIn("do not silently merge", rule.notes)
 
     def test_mother_brother_and_children_rules_preserve_trigger_bodies(self):
         mother = get_rule("mother_saturn_nakshatra")
