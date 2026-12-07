@@ -1,0 +1,103 @@
+{
+  "schema": "astro_research_completion_claims_scope_v01",
+  "current_utc_date": "2026-12-07",
+  "root_owner_goal": "Historically source-qualified, reproducible Human Design + Western + Vedic + Chinese + Gene Keys research, with honest source variants, reproducible methods and independent validation where claimed.",
+  "root_status": "OPEN",
+  "root_completion_certified": false,
+  "explanation": "A completed source passage, finite astronomical scan or synthetic test is a limited milestone; it is not a complete historical algorithm, person-level behavioral ranking or independent validation.",
+  "coverage_layers": [
+    {
+      "id": "source_documentary_intake",
+      "status": "PARTIAL_OVERALL",
+      "subscope": "Selected public primary and secondary source passages have been collated; this is not a complete all-tradition source corpus.",
+      "evidence_path": "docs/astrohd/ptolemy_i24_wolf_1559_original_commentary_orb_adjudication_20261122.md",
+      "missing": "Critical manuscript variants, complete source coverage for other traditions and unresolved interpretive rules."
+    },
+    {
+      "id": "western_planetary_grid",
+      "status": "COMPLETE_DECLARED_FINITE_GRID_ONLY",
+      "subscope": "A finite quarter-hour UTC grid for the declared century at one fixed-location research site; not all world locations or continuous birth instants.",
+      "evidence_path": "tools/astrohd/reference/research/lilly_1647_house_accidental_fortitude_full_century_public_v01.json",
+      "mechanical_samples": 3506400,
+      "missing": "All geographic locations, continuous times and variable birth-clock errors."
+    },
+    {
+      "id": "hd_structural_join",
+      "status": "COMPLETE_DECLARED_FINITE_GRID_WITH_ABSTENTIONS",
+      "subscope": "HD structural state intervals joined to the declared finite UTC grid; unresolved boundary samples abstain and carry no psychological meaning.",
+      "evidence_path": "tools/astrohd/reference/research/lilly_1647_house_accidental_fortitude_full_century_public_v01.json",
+      "structural_intervals": 288908,
+      "unknown_sample_count": 125,
+      "missing": "Independent empirical HD personality/outcome validation."
+    },
+    {
+      "id": "ptolemy_iii13_full_governor",
+      "status": "PARTIAL_SOURCE_CONDITIONAL_ONLY",
+      "subscope": "Source-conditional candidate geometry and separately labeled sensitivity variants; not a complete historical governor.",
+      "evidence_path": "docs/astrohd/ptolemy_iii13_five_mode_aspect_and_sect_20261123.md",
+      "mechanical_consensus_samples": 4553,
+      "missing": "Historical fifth phase/aspect, contrary testimony, sect/condition strength and decisive tie policy."
+    },
+    {
+      "id": "lilly_cvii_full_manners_significator",
+      "status": "PARTIAL_SOURCE_CONDITIONAL_ONLY",
+      "subscope": "Source-conditioned stage and strength components with historical variants preserved; not a complete historical manners significator.",
+      "evidence_path": "docs/astrohd/lilly_1647_original_fortitudes_debilities_source_coverage_20261122.md",
+      "missing": "Original mutual reception and negative dignities, all accidental strengths, ambiguity in earlier stages and final source arbitration."
+    },
+    {
+      "id": "whole_century_behavioral_scorer",
+      "status": "NOT_RUN",
+      "subscope": "A complete source-qualified, preregistered all-system behavioral scorer is not part of this public source/method task.",
+      "evidence_path": "docs/astrohd/README.md",
+      "missing": "A separately authorized, privacy-preserving protocol and independent held-out outcome validation; no participant records belong in public Git."
+    },
+    {
+      "id": "independent_human_accuracy",
+      "status": "NOT_ESTABLISHED",
+      "subscope": "No independent blinded human predictive validation is established by source review, synthetic tests or finite astronomical scans.",
+      "evidence_path": "docs/astrohd/README.md",
+      "missing": "Consent, sealed outcomes and independent holdout testing in the private research environment."
+    },
+    {
+      "id": "global_first_rank_chart",
+      "status": "NOT_DETERMINED",
+      "subscope": "No unique global first-ranked natal chart is established across the full candidate universe.",
+      "evidence_path": "state/CURRENT-STATE.md",
+      "missing": "Complete source-qualified candidate coverage and a separately validated outcome model."
+    }
+  ],
+  "prior_misleading_phrasing": [
+    {
+      "reported": "Ptolemy Book III completely read/extracted",
+      "proper_scope": "Documentary extraction for that pass only.",
+      "result": "Not a finished historical governor or all-system model."
+    },
+    {
+      "reported": "Full century same-instant comparison completed",
+      "proper_scope": "Finite quarter-hour fixed-location alignment and structural astronomical census.",
+      "result": "Not all locations, all times or validated astrology."
+    },
+    {
+      "reported": "Five-dignity source consensus winner identified",
+      "proper_scope": "Conditional positive essential-dignity components under declared table and aggregation variants.",
+      "result": "Not complete essential plus accidental planetary strength."
+    },
+    {
+      "reported": "All historical computations complete",
+      "proper_scope": "A sequence of narrowly defined source-dependent calculations.",
+      "result": "Root historical arbitration and independent prediction remain open."
+    }
+  ],
+  "rules": {
+    "no_unqualified_complete_word_on_partial_milestone": true,
+    "completion_label_must_name_object_method_population_and_validation_boundary": true,
+    "incomplete_source_variants_are_unknown_not_false": true,
+    "no_runtime_claim_from_documentary_or_test_pass": true,
+    "no_private_natal_or_interview_to_public": true,
+    "no_personality_rank_from_geometric_rarity": true,
+    "old_results_preserved_not_rewritten": true
+  },
+  "next_safe_action": "Continue BPHS Chapter 61 source collation; keep source readings distinct, resolve the thirty-kind enumeration and record unresolved clauses as unknown. Do not score private events during source review.",
+  "provenance": "This public scope contract contains only source/method status and public-source geometric artifacts. Participant-derived evidence and person-specific results are maintained privately."
+}
