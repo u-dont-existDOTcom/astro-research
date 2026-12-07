@@ -24,6 +24,7 @@
 | BPHS Ch.69 Pinda | Yoga Pinda and multiplier alternatives mapped | Synthetic Pinda functions | Freeze remaining source-specific multipliers and inputs |
 | BPHS Ch.70 transit/results | Sanskrit and Santhanam arms separated for verses 5–44, including 27/12 remainders, trines, positive transit rules, Dasha gates and age-year rules | Source-bounded registry and synthetic tests; source planet, transit trigger and BAV input layers are explicit | Resolve guru-sthana; Mercury and Venus inherited arithmetic; BAV/sign-count semantics for 70.37–42 |
 | BPHS Ch.71 lifespan | Seven-graha default; Lagna inclusion is a separate sensitivity; raw/reduced input remains open | Synthetic age-level estimator | Resolve raw versus reduced input and translation-specific day tables |
+| Varahamihira Bṛhat Jātaka IX | Independent Sun/Moon Pinda-remainder transits, Mars/Mercury zero-Rekha Saturn triggers, Venus maximum-Rekha transit, Saturn/Mars age-year sums, SAV event-year rules and Ashtakavargayurdaya lifespan methods | Source-bounded registry; no ephemerides or personal scoring | Resolve age-year endpoint inclusivity, weighted-lifespan reductions/calendar conversion and Sanskrit witness |
 | BPHS Ch.74 Sudarshana | Annual/monthly/2.5-day lower-period wording identified | No period-index module | Collate Sanskrit grammar and implement only after start/order rules are frozen |
 | Jaimini | 1.1.28 exclusive/inclusive duration readings; 1.1.34 proportional Antardasha; 2.3.28 sequence variants; Navamsa, Sthira and Shoola families mapped | Source map only | Complete dual-lord hierarchy, direction rules and remaining named Dasha systems |
 | Zi Wei Dou Shu | Decade/minor-limit cycles; annual Tai Sui, four flying stars and current-year-stem Lu/Yang/Tuo | Synthetic cycle and annual-star module | Complete remaining annual-star families and civil-date-to-virtual-age year boundary |
@@ -38,6 +39,7 @@
 4. **BPHS 71:** the default sum uses seven grahas. Lagna inclusion is optional sensitivity, not the default source reading.
 5. **BPHS Jupiter BAV:** Sanskrit 66.53 includes Jupiter in its own 1st/4th contributors; Santhanam's English rendering omits Jupiter, creating the 54-point diagnostic. This is no longer treated as an alternative source method. The Parashara and Varahamihira 337 tables are separately encoded and tested. Varahamihira's primary witness is Bṛhat Jātaka IX.1–8, not Chapter XIII.
 6. **Varahamihira reductions:** added the distinct Bṛhat Jātaka IX Trikona and Ekadhipatya rules, including the two-zero trine case and both-empty unequal sign case.
+7. **Varahamihira timing family:** added a separate registry for Bṛhat Jātaka IX Sun/Moon Nakshatra remainders, month-of-death calculations, Mars/Mercury zero-Rekha transits, Venus maximum-Rekha transit, Saturn/Mars age-year sums, SAV thresholds and year sums, and two Ashtakavargayurdaya lifespan methods.
 6. **Jaimini:** recorded the commentator's preferred exclusive count and the preserved inclusive alternative, plus the 1949 translation's proportional Antardasha rule.
 7. **Zi Wei:** added source-attested annual flying-star and annual Lu/Yang/Tuo placements; the age-one virtual-age rule is primary, with zero-index retained only as a diagnostic.
 8. **Mastro:** recorded the published 5×7≈10% versus 4×7≈8% arithmetic discrepancy while preserving the common top-five rule. Ranked rows versus distinct peaks remain separate operational variants.
@@ -46,7 +48,7 @@
 
 ## Next steps
 
-- Complete the remaining BPHS contributor-row audit and resolve Chapter 70.37–42 input layers, plus the open guru-sthana and Venus inherited-remainder questions.
+- Continue Varahamihira IX source collation for age-year endpoint rules and Ashtakavargayurdaya reductions/calendar conversion; complete the remaining BPHS contributor-row audit and resolve Chapter 70.37–42 input layers, guru-sthana and the Venus inherited-remainder question.
 - Freeze BPHS alternative-Dasha sequences and Ch.47 Drekkana rules.
 - Resolve Ch.74 Sudarshana lower-period arithmetic.
 - Complete Jaimini dual-lord, direction and other sign-Dasha variants.
