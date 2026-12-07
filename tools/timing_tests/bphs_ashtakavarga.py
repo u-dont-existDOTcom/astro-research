@@ -196,7 +196,12 @@ BAVTableVariant = Literal[
     "varahamihira_337",
     "santhanam_english_omission_54_diagnostic",
 ]
-ShodhanaVariant = Literal["source_verse_68_3_5", "common_software"]
+TrikonaVariant = Literal["parashara_ch67", "varahamihira_ch9"]
+ShodhanaVariant = Literal[
+    "source_verse_68_3_5",
+    "common_software",
+    "varahamihira_ch9",
+]
 LongevityTableVariant = Literal["sanskrit_vedicpupil", "santhanam_translation"]
 LongevityInputLayer = Literal["raw_bav", "shodhita_bav"]
 BAVInputLayer = Literal[
@@ -310,12 +315,30 @@ def compute_sav(bav: Mapping[str, Sequence[int]]) -> tuple[int, ...]:
     return tuple(sum(row[i] for row in rows) for i in range(12))
 
 
-def trikona_shodhana(row: Sequence[int]) -> tuple[int, ...]:
-    """BPHS Ch.67: any zero blocks reduction; equal nonzero triples become zero."""
+def trikona_shodhana(
+    row: Sequence[int],
+    variant: TrikonaVariant = "parashara_ch67",
+) -> tuple[int, ...]:
+    """Apply the explicitly selected Parashara or Varahamihira trine rule.
+
+    BPHS Ch.67 leaves a trine unchanged if any sign has no Rekha.
+    Bṛhat Jātaka Ch.9 instead removes the remaining value if two signs
+    have no Rekha; a single empty sign still blocks reduction. Both sources
+    remove equal triples and otherwise subtract the minimum from each.
+    """
+    if variant not in {"parashara_ch67", "varahamihira_ch9"}:
+        raise ValueError(f"unknown Trikona variant: {variant}")
     out = list(_validate_row(row))
     for a, b, c in TRIKONA_GROUPS:
         values = (out[a], out[b], out[c])
-        if 0 in values:
+        zero_count = values.count(0)
+        if zero_count == 3:
+            continue
+        if zero_count == 2:
+            if variant == "varahamihira_ch9":
+                out[a] = out[b] = out[c] = 0
+            continue
+        if zero_count == 1:
             continue
         if values[0] == values[1] == values[2]:
             out[a] = out[b] = out[c] = 0
@@ -343,7 +366,9 @@ def ekadhipatya_shodhana(
     both-to-minimum convention.
     """
     out = list(_validate_row(row))
-    if variant not in {"source_verse_68_3_5", "common_software"}:
+    if variant not in {
+        "source_verse_68_3_5", "common_software", "varahamihira_ch9"
+    }:
         raise ValueError(f"unknown Ekadhipatya variant: {variant}")
     if any(not isinstance(sign, int) or isinstance(sign, bool) or not 0 <= sign < 12
            for sign in occupied_signs):
@@ -360,11 +385,11 @@ def ekadhipatya_shodhana(
         if not first_occupied and not second_occupied:
             if v1 == v2:
                 out[first] = out[second] = 0
-            elif variant == "common_software":
+            elif variant in {"common_software", "varahamihira_ch9"}:
                 minimum = min(v1, v2)
                 out[first] = out[second] = minimum
-            # Source-verse variant preserves unequal empty/empty values:
-            # BPHS Ch.68 does not state a reduction for this case.
+            # The BPHS source-verse arm preserves unequal empty/empty values;
+            # Varahamihira Ch.9.3 explicitly sets both to the smaller value.
             continue
 
         occupied = first if first_occupied else second
@@ -384,13 +409,14 @@ def compute_sodhita_bav(
     bav: Mapping[str, Sequence[int]],
     occupied_signs: set[int],
     variant: ShodhanaVariant = "source_verse_68_3_5",
+    trikona_variant: TrikonaVariant = "parashara_ch67",
 ) -> dict[str, tuple[int, ...]]:
-    """Apply Trikona then Ekadhipatya to all seven planetary and Lagna BAVs."""
+    """Apply selected Trikona then Ekadhipatya variants to all eight BAVs."""
     if set(bav) != set(REKHA_HOUSES):
         raise ValueError("bav must contain seven planetary BAVs and the separate Ascendant BAV")
     return {
         target: ekadhipatya_shodhana(
-            trikona_shodhana(_validate_row(bav[target])),
+            trikona_shodhana(_validate_row(bav[target]), trikona_variant),
             occupied_signs,
             variant,
         )
