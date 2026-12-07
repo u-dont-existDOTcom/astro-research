@@ -87,7 +87,7 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
         "Confirmed by the Sanskrit verse and independent English renderings; the former opposite-polarity reading was incorrect.",
     ))
 
-    # Chapter 46 assigns verse 23 to Ashtottari and verse 24 to Shodshottari.
+    # Chapter 46 assigns verse 23 to Ashtottari and verse 24 to Shodashottari.
     # Keep both clauses separate. The text's relation between v.17 and v.23
     # is not made explicit here, so do not silently combine them.
     if context.birth_day_night is None or context.birth_paksha is None:
@@ -110,7 +110,7 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
     # The Sanskrit verse itself names Ashtottari; preserve the English label
     # only as a translation-level sensitivity, not as the primary assignment.
     results.append(Eligibility(
-        "Shodshottari (alternate English label)",
+        "Shodashottari (alternate English label)",
         "translation_v23_section_label_only",
         paksha_time,
         "BPHS Ch.46 v.23, alternate English section label in some translations.",
@@ -126,7 +126,7 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
             (context.birth_paksha == "shukla" and context.lagna_hora_lord == "Sun")
         )
     results.append(Eligibility(
-        "Shodshottari",
+        "Shodashottari",
         "verse_46_24_paksha_plus_lagna_hora",
         paksha_hora,
         "BPHS Ch.46 v.24: Krishna Paksha with Lagna in Moon Hora, or Shukla Paksha with Lagna in Sun Hora.",
