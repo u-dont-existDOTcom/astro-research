@@ -77,7 +77,8 @@ class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
         # The full 32-family count is catalogued in a separate taxonomy module.
         self.assertEqual(len(PROCEDURE_VARIANTS), 4)
         self.assertEqual(len(OUTPUT_MODES), 4)
-        self.assertIn("thirty", get_output_mode("bhinna_karana_div30").notes.lower())
+        self.assertEqual(get_output_mode("bhinna_karana_div30").divisor, 30)
+        self.assertEqual(get_output_mode("samudaya_karana_div27").divisor, 27)
 
 
 if __name__ == "__main__":
