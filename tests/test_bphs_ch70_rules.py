@@ -66,8 +66,9 @@ class Chapter70RegistryIntegrityTests(unittest.TestCase):
         self.assertEqual(natal.timing_kind, "natal_condition")
         self.assertIsNone(natal.transit_body)
         self.assertEqual(guru.status, "partial")
-        self.assertEqual(guru.transit_body, "Saturn")
-        self.assertEqual(guru.timing_kind, "sign_transit")
+        self.assertIsNone(guru.transit_body)
+        self.assertEqual(guru.timing_kind, "natal_condition")
+        self.assertIn("natal placement", guru.notes)
         self.assertIn("guru-sthana", guru.notes)
         self.assertIn("not Mercury", guru.notes)
         self.assertEqual(dasha.dasha_gate,
