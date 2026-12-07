@@ -298,6 +298,15 @@ class PindaAndTransitTargetTests(unittest.TestCase):
         self.assertEqual((prose.rashi_pinda, prose.graha_pinda), (98, 44))
         self.assertEqual((table.rashi_pinda, table.graha_pinda), (97, 45))
 
+    def test_varahamihira_ch9_pinda_multipliers_are_source_named(self):
+        row = [1] * 12
+        signs = {p: 0 for p in PLANETS}
+        parashara = compute_pinda("Sun", row, signs, "sanskrit_verse")
+        varahamihira = compute_pinda("Sun", row, signs, "varahamihira_ch9")
+        self.assertEqual(varahamihira.rashi_pinda, parashara.rashi_pinda)
+        self.assertEqual(varahamihira.graha_pinda, parashara.graha_pinda)
+        self.assertEqual(varahamihira.multiplier_variant, "varahamihira_ch9")
+
     def test_transit_remainders_map_zero_to_last_item(self):
         result = derive_transit_target("Sun", CHART, [0] * 12, 0, "source_unspecified")
         self.assertEqual(result.nakshatra_index, 27)
