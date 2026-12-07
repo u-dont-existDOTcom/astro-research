@@ -133,7 +133,7 @@ Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Sho
 | 70.7–9 | Sun BAV, 9th from Sun; Sun Yoga Pinda | Saturn at remainder Nakshatra and its trines | House-phala raw/reduced layer not stated |
 | 70.10–11 | Same Sun/9th-from-Sun calculation | Saturn at remainder Rashi after division by 12, or its trine | Afflicting Dasha gates the severe outcome; otherwise hardship |
 | 70.12 | Natal malefic condition: Rahu, Saturn or Mars in 4th from Sun | No BAV transit formula | Jupiter/Venus aspect is the stated exception |
-| 70.13 | Natal/transit condition involving Saturn in *guru-sthana* from Lagna or Moon | Saturn joined/aspected by malefics | Preserve *guru-sthana* literally; its exact house/sign meaning needs a second witness |
+| 70.13 | Saturn transiting *guru-sthana* from Lagna or Moon | Saturn joined/aspected by malefics | VedicPupil Sanskrit witness preserves *guru-sthana*; Santhanam renders it as 9th from Lagna/Moon; a separate web rendering offers 9th house or Jupiter's occupied sign. Sūryasuta is Saturn, not Mercury |
 | 70.14 | Fourth lord from Lagna | Dasha condition | Unfavourable versus favourable Dasha is explicit |
 | 70.19–20 | Sun BAV | Month/year electional rule: zero versus higher Rekha counts | Threshold for “higher” and month/year assignment not specified |
 | 70.21 | Moon BAV | Avoid auspicious acts when Moon transits signs with “many” zeros | “Many” is not quantified |
@@ -147,7 +147,9 @@ Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Sho
 | 70.41–42 | Saturn BAV, 8th from Saturn | Pinda × 8th-house phala; Saturn at Nakshatra remainder / trine (27) and Rashi remainder / trine (12) | Exact Pinda source and house-phala layer are not fully restated |
 | 70.43–44 | Saturn's own BAV | Saturn through high-Rekha versus Bindu-marked signs | Qualitative; no numerical “high” threshold |
 
-The earlier summary incorrectly described verse 70.13 as Saturn in the ninth from Lagna or Moon. The Sanskrit says *guru-sthāne*; the source map now preserves that phrase without guessing a house number. Verse 70.14 is a separate fourth-lord Dasha gate. These clauses are not merged into one assumed conjunction.
+Verse 70.13 uses *sūryasuta*, an established epithet of Saturn, and *guru-sthāne*. The VedicPupil Sanskrit/translation witness identifies Saturn; Monier-Williams also defines *sūryasuta* as Saturn, and Varahamihira's Bṛhat Jātaka 2.6 lists Budha (Mercury) and Sūryasuta (Saturn) separately. One secondary web translation that calls Sūryasuta Mercury is therefore rejected on lexical grounds.
+
+The meaning of *guru-sthāna* remains open. VedicPupil preserves the literal term; the Santhanam English rendering of 70.12–14 reads it as the 9th from Lagna or Moon and combines the three clauses into a Saturn-transit/Dasha condition. Another online explanation offers the 9th house or Jupiter's occupied sign, but is not a primary source. The registry retains the verse-by-verse Sanskrit reading and the Santhanam composite as separate variants. Verse 70.14's fourth-lord Dasha gate is not silently merged into the VedicPupil reading.
 
 The source-specific registry is in `tools/timing_tests/bphs_ch70_rules.py`, with invented-data-free integrity tests in `tests/test_bphs_ch70_rules.py`. The generic arithmetic helper `derive_transit_target` now requires an explicit house-phala input-layer label and identifies the BAV source planet; it does not infer the transit trigger. The registry carries the actual trigger body and timing unit. This prevents a Sun BAV target from being misread as a Sun transit when the verse specifies Saturn.
 
@@ -241,6 +243,10 @@ No new candidate has been scored against a personal chronology. The exact source
 - VedicPupil, BPHS chapter 68: https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-68
 - VedicPupil, BPHS chapter 69: https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-69
 - VedicPupil, BPHS chapter 70: https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-70
+- Monier-Williams, *sūrya-suta* (son of the Sun; Saturn): https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw1244-sUryavaMzya.pdf
+- Varahamihira, *Bṛhat Jātaka* 2.6 (Budha and Sūryasuta named separately): https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501589.html
+- Santhanam English translation of BPHS 70.12–14, PDF printed p.140: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
+- Secondary alternate rendering of *guru-sthāna* (its Mercury gloss is lexically incorrect): https://vedicjyotishpro.in/scriptures/bphs/verse/70/13
 - VedicPupil, BPHS chapter 71: https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-71
 - VedicPupil, BPHS chapter 74: https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-74
 - Separate English rendering: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
