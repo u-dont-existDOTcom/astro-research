@@ -158,12 +158,12 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
         ).eligible)
 
     def test_dwisaptati_sanskrit_and_translation_conditions_are_not_collapsed(self):
-        # Lagna Aries; Lagna lord in the 7th, 7th lord not in Lagna:
+        # Lagna Aries; 7th lord in Lagna, Lagna lord in neither 1st nor 7th:
         # Sanskrit is eligible, while the alternative English arm is not.
         sanskrit_only = evaluate_eligibility(ChartContext(
             lagna_sign=0,
-            lagna_lord_sign=6,
-            seventh_lord_sign=8,
+            lagna_lord_sign=2,
+            seventh_lord_sign=0,
         ))
         self.assertTrue(by_name(
             sanskrit_only, "Dwisaptati-sama",
