@@ -2,6 +2,10 @@
 
 **Task:** astro-research-timing-method-coverage-20261206  
 **Status:** source-bounded Ashtakavarga procedure and output modes registered; no lifespan calculation or personal scoring.
+## Edition and verse-numbering boundary
+
+The chapter/verse locators in this map follow the specific VedicReader witness linked below. They are not assumed to match the numbering in other translations, editions or recensions. A verse-by-verse concordance to the Iyer and Santhanam witnesses has not yet been established. Any comparison across editions must be anchored by the Sanskrit incipit and surrounding verse sequence, not chapter number alone.
+
 
 ## Recension and source boundary
 
