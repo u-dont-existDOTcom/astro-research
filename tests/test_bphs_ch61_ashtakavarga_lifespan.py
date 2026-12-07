@@ -1,4 +1,4 @@
-"""Integrity tests for the separate BPHS Chapter 61 Ashtakavarga Daya taxonomy."""
+"""Integrity tests for the BPHS Chapter 61 Ashtakavarga Daya source model."""
 from __future__ import annotations
 
 import sys
@@ -9,24 +9,32 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 
 from bphs_ch61_ashtakavarga_lifespan import (  # noqa: E402
-    SOURCE_STATED_DAYA_TYPES,
-    SOURCE_STATED_TOTAL_LIFESPAN_TYPES,
-    VARIANTS,
-    get_variant,
+    GUNAKARA,
+    KARANA_MARK,
+    OUTPUT_MODES,
+    PROCEDURE_VARIANTS,
+    get_output_mode,
+    get_procedure_variant,
     validate_registry,
 )
 
 
 class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
-    def test_fourfold_taxonomy_is_explicit(self):
+    def test_four_procedural_variants_are_distinct_from_four_output_modes(self):
         validate_registry()
-        self.assertEqual(len(VARIANTS), 4)
-        self.assertEqual(SOURCE_STATED_TOTAL_LIFESPAN_TYPES, 32)
-        self.assertEqual(SOURCE_STATED_DAYA_TYPES, 30)
-        self.assertNotEqual(SOURCE_STATED_TOTAL_LIFESPAN_TYPES,
-                            SOURCE_STATED_DAYA_TYPES)
+        self.assertEqual(len(PROCEDURE_VARIANTS), 4)
         self.assertEqual(
-            {v.rule_id for v in VARIANTS},
+            {v.variant_id for v in PROCEDURE_VARIANTS},
+            {
+                "standard_kritavriddhi",
+                "standard_akritavriddhi",
+                "prakramanugata_kritavriddhi",
+                "prakramanugata_akritavriddhi",
+            },
+        )
+        self.assertEqual(len(OUTPUT_MODES), 4)
+        self.assertEqual(
+            {v.mode_id for v in OUTPUT_MODES},
             {
                 "bhinna_rekha_div30",
                 "samudaya_rekha_div27",
@@ -35,30 +43,41 @@ class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
             },
         )
 
-    def test_bhinna_and_samudaya_rekha_divisors_are_distinct(self):
-        bhinna = get_variant("bhinna_rekha_div30")
-        samudaya = get_variant("samudaya_rekha_div27")
-        self.assertEqual((bhinna.aggregation, bhinna.value_kind, bhinna.divisor),
+    def test_bhinna_and_samudaya_divisors_are_distinct(self):
+        bhinna = get_output_mode("bhinna_rekha_div30")
+        samudaya = get_output_mode("samudaya_rekha_div27")
+        self.assertEqual((bhinna.aggregation, bhinna.mark_kind, bhinna.divisor),
                          ("bhinna", "rekha", 30))
-        self.assertEqual((samudaya.aggregation, samudaya.value_kind, samudaya.divisor),
+        self.assertEqual((samudaya.aggregation, samudaya.mark_kind, samudaya.divisor),
                          ("samudaya", "rekha", 27))
-        self.assertIn("Trikona and Ekadhipatya", bhinna.preprocessing)
 
-    def test_karana_arms_remain_partial_until_value_construction_is_known(self):
-        bhinna = get_variant("bhinna_karana_div30")
-        samudaya = get_variant("samudaya_karana_div27")
-        self.assertEqual((bhinna.value_kind, bhinna.divisor), ("karana", 30))
-        self.assertEqual((samudaya.value_kind, samudaya.divisor), ("karana", 27))
-        self.assertEqual(bhinna.status, "partial")
-        self.assertEqual(samudaya.status, "partial")
-        self.assertIn("not defined", bhinna.notes)
-        self.assertIn("does not define", samudaya.notes)
+    def test_karana_is_bindu_and_count_complement_is_labeled_as_derived(self):
+        bhinna = get_output_mode("bhinna_karana_div30")
+        samudaya = get_output_mode("samudaya_karana_div27")
+        self.assertEqual((bhinna.mark_kind, bhinna.divisor), ("karana", 30))
+        self.assertEqual((samudaya.mark_kind, samudaya.divisor), ("karana", 27))
+        self.assertEqual(KARANA_MARK["mark"], "bindu")
+        self.assertEqual(KARANA_MARK["paired_sthana_mark"], "rekha")
+        self.assertEqual(KARANA_MARK["contributors_per_sign"], 8)
+        self.assertEqual(KARANA_MARK["derived_count_formula"],
+                         "karana_count = 8 - rekha_count")
+        self.assertEqual(KARANA_MARK["formula_status"],
+                         "derived_from_eight_mutually_exclusive_marks")
 
-    def test_source_count_discrepancy_is_not_resolved_by_registry(self):
-        # The source witness says 32 total lifespan types in v.3 but 30
-        # in the v.15 Daya discussion; this registry does not infer the missing two.
-        self.assertEqual(get_variant("bhinna_rekha_div30").chapter, "61")
-        self.assertIn("15", get_variant("bhinna_karana_div30").verses)
+    def test_gunakara_factors_are_provenanced_and_sum_to_expected_totals(self):
+        self.assertEqual(GUNAKARA["rasi"]["Leo"], 10)
+        self.assertEqual(GUNAKARA["rasi"]["Virgo"], 5)
+        self.assertEqual(GUNAKARA["graha"]["Jupiter"], 10)
+        self.assertEqual(sum(GUNAKARA["rasi"].values()), 96)
+        self.assertEqual(sum(GUNAKARA["graha"].values()), 45)
+        self.assertIn("Iyer", GUNAKARA["provenance"])
+
+    def test_30_count_is_not_misrepresented_as_the_four_method_variants(self):
+        # The 30 count is a separate local Chapter 61 v.15 statement.
+        # The full 32-family count is catalogued in a separate taxonomy module.
+        self.assertEqual(len(PROCEDURE_VARIANTS), 4)
+        self.assertEqual(len(OUTPUT_MODES), 4)
+        self.assertIn("thirty", get_output_mode("bhinna_karana_div30").notes.lower())
 
 
 if __name__ == "__main__":
