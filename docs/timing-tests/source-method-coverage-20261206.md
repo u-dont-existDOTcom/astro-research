@@ -3,7 +3,7 @@
 **Status:** INCOMPLETE  
 **Working branch:** `research/timing-method-coverage-20261206`  
 **Draft PR:** [#54 — Source-audit timing methods and correct BPHS eligibility rules](https://github.com/u-dont-existDOTcom/astro-research/pull/54)  
-**Validation:** [Workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed all jobs on the code-bearing head.
+**Validation:** [Workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed all jobs on the preceding code-bearing head. Subsequent commits added this human-readable report and sexagenary stem/branch input validation; a fresh CI result for the latest head has not yet been verified.
 
 ## Research rules
 
