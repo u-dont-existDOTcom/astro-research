@@ -59,9 +59,6 @@ class BPHSChapter61AyurdayaTaxonomyTests(unittest.TestCase):
                 "akritaharana",
             },
         )
-        self.assertIn("does not explicitly map", get_method(
-            "pinda_badaryana_neechardhaharana"
-        ).notes) if False else None
 
     def test_dhruva_and_rashmi_each_have_four_reduction_variants(self):
         self.assertEqual(family_count("dhruva"), 4)
