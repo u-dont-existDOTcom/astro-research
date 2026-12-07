@@ -14,6 +14,7 @@ from bphs_ch61_ayurdaya_taxonomy import (  # noqa: E402
     IYER_1885_GRAHA_GUNAKARA,
     IYER_1885_RASI_GUNAKARA,
     METHODS,
+    PINDAYURDAYA_SCHOOL_SOURCE_REFERENCES,
     RASHMI_VALUES,
     SOURCE_STATED_ASHTAKAVARGA_DAYA_COUNT,
     SOURCE_STATED_TOTAL_TYPES,
@@ -60,6 +61,19 @@ class BPHSChapter61AyurdayaTaxonomyTests(unittest.TestCase):
             },
         )
 
+    def test_pinda_school_cross_references_point_to_brihat_jataka_chapter_vii(self):
+        yavanacharya = get_method("pinda_yavanacharya_neechardhaharana")
+        jeevasarma = get_method("pinda_jeevasarma_neechardhaharana")
+        badarayana = get_method("pinda_badarayana_neechardhaharana")
+        self.assertIn("Bṛhat Jātaka VII.1", yavanacharya.source_reference)
+        self.assertIn("BPHS Ch.61 vv.3-5", yavanacharya.source_reference)
+        self.assertIn("multiple authorities", yavanacharya.notes)
+        self.assertIn("Bṛhat Jātaka VII.9", jeevasarma.source_reference)
+        self.assertIn("one-seventh-of-maximum-lifespan", jeevasarma.notes)
+        self.assertIn("one-seventh of a 100-year maximum", badarayana.notes)
+        self.assertNotIn("BPHS Ch.7", yavanacharya.notes)
+        self.assertIn("Bṛhat Jātaka VII.1", PINDAYURDAYA_SCHOOL_SOURCE_REFERENCES["yavanacharya"])
+
     def test_dhruva_and_rashmi_each_have_four_reduction_variants(self):
         self.assertEqual(family_count("dhruva"), 4)
         self.assertEqual(family_count("rashmi"), 4)
@@ -102,19 +116,8 @@ class BPHSChapter61AyurdayaTaxonomyTests(unittest.TestCase):
     def test_32_total_and_30_local_ashtakavarga_count_are_different_scopes(self):
         self.assertEqual(SOURCE_STATED_TOTAL_TYPES, 32)
         self.assertEqual(SOURCE_STATED_ASHTAKAVARGA_DAYA_COUNT, 30)
-        self.assertEqual(ASHTAKAVARGA_30_COUNT_DECOMPOSITION["total"], 30)
-        self.assertEqual(
-            ASHTAKAVARGA_30_COUNT_DECOMPOSITION["status"],
-            "plausible_not_proven",
-        )
-        self.assertEqual(
-            ASHTAKAVARGA_30_COUNT_DECOMPOSITION["planetary_bhinna_variants"],
-            28,
-        )
-        self.assertEqual(
-            ASHTAKAVARGA_30_COUNT_DECOMPOSITION["combined_samudaya_modes"],
-            2,
-        )
+        self.assertEqual(ASHTAKAVARGA_30_COUNT_DECOMPOSITION["status"], "unresolved")
+        self.assertIn("Karana repeat", ASHTAKAVARGA_30_COUNT_DECOMPOSITION["notes"])
 
     def test_rashmi_value_disagreement_is_preserved_between_witnesses(self):
         vedicreader = RASHMI_VALUES["vedicreader_ch61_v7"]
@@ -133,11 +136,19 @@ class BPHSChapter61AyurdayaTaxonomyTests(unittest.TestCase):
         self.assertEqual(sum(IYER_1885_RASI_GUNAKARA), 96)
         self.assertEqual(sum(IYER_1885_GRAHA_GUNAKARA.values()), 45)
 
+    def test_ashtakavarga_thirty_count_remains_unresolved_after_karana_repeat(self):
+        candidate = ASHTAKAVARGA_30_COUNT_DECOMPOSITION
+        self.assertEqual(candidate["candidate_formula"], "7*4+2=30")
+        self.assertEqual(candidate["alternative_scope_hypothesis"], "30_per_mark_table_60_total")
+        self.assertEqual(candidate["status"], "unresolved")
+        self.assertIn("Karana repeat", candidate["notes"])
+
     def test_vishaya_is_named_only_and_bhava_daya_is_separate_auxiliary_rule(self):
         self.assertEqual(get_method("vishaya_parashara").specification,
                          "named_only_in_ch61")
         self.assertEqual(get_method("vishaya_prakriyamala").specification,
                          "named_only_in_ch61")
+        self.assertIn("grammar treatise", get_method("vishaya_prakriyamala").notes)
         self.assertIn("not supplied", get_method("vishaya_parashara").notes)
 
 

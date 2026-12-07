@@ -63,6 +63,11 @@ class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
                          "karana_count = 8 - rekha_count")
         self.assertEqual(KARANA_MARK["formula_status"],
                          "derived_from_eight_mutually_exclusive_marks")
+        self.assertEqual(KARANA_MARK["formula_stage"],
+                         "raw_marks_before_trikona_shodhana")
+        self.assertIn("Ch.66 v.69", KARANA_MARK["source"])
+        self.assertIn("vv.70-72", KARANA_MARK["source"])
+        self.assertIn("Parashara convention", KARANA_MARK["nomenclature_note"])
 
     def test_gunakara_factors_are_provenanced_and_sum_to_expected_totals(self):
         self.assertEqual(GUNAKARA["rasi"]["Leo"], 10)

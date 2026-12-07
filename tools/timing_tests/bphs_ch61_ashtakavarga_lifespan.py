@@ -111,10 +111,12 @@ PROCEDURE_VARIANTS: tuple[AshtakavargaProcedureVariant, ...] = (
     ),
 )
 
-# Chapter 66 v.72 defines Karana as the bindu/dot and Sthana as the rekha/line.
-# In an eight-contributor BAV grid each contributor places one of these marks.
-# Therefore Karana count = 8 - Rekha count is a mechanical inference from the
-# binary mark construction, not a separately printed equation in v.72.
+# BPHS Ch.66 v.69 defines Karana as Bindu (dot) and Sthana as Rekha (line);
+# vv.70-72 describe the grid construction and placement of these marks.
+# Under Parashara nomenclature, Karana/Bindu is inauspicious and Sthana/Rekha
+# auspicious; some later regional/software conventions reverse the labels.
+# With eight contributors placing mutually exclusive marks, the complement
+# applies to raw counts before Trikona Shodhana, not to the purified values.
 KARANA_MARK = {
     "sanskrit_term": "karaṇa",
     "mark": "bindu",
@@ -126,7 +128,12 @@ KARANA_MARK = {
     "contributors_per_sign": 8,
     "derived_count_formula": "karana_count = 8 - rekha_count",
     "formula_status": "derived_from_eight_mutually_exclusive_marks",
-    "source": "BPHS Ch.66 v.69-72; especially v.72",
+    "formula_stage": "raw_marks_before_trikona_shodhana",
+    "nomenclature_note": (
+        "Parashara convention: karana/bindu is the inauspicious dot and "
+        "sthana/rekha is the auspicious line; some later regional conventions reverse them."
+    ),
+    "source": "BPHS Ch.66 v.69 (definition); vv.70-72 (grid construction and mark placement)",
 }
 
 # The BPHS Ch.61 v.13 says to multiply by Gunas but does not print the factors

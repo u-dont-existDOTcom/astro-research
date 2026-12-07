@@ -50,6 +50,35 @@ PINDAYURDAYA_SCHOOLS = (
     "badarayana",
 )
 
+PINDAYURDAYA_SCHOOL_SOURCE_REFERENCES = {
+    "yavanacharya": (
+        "Bṛhat Jātaka VII.1; Iyer 1885, Bṛhat Jātaka IX, p.110; "
+        "BPHS Ch.61 vv.3-5"
+    ),
+    "jeevasarma": "Bṛhat Jātaka VII.9; Iyer 1885, Bṛhat Jātaka IX, p.110",
+    "badarayana": "Iyer 1885, Bṛhat Jātaka IX, p.110 (commentarial attribution)",
+}
+
+PINDAYURDAYA_SCHOOL_NOTES = {
+    "yavanacharya": (
+        "Iyer's commentary cross-references Yavanacharya to Bṛhat Jātaka VII.1. "
+        "The seven exaltation-year values in that stanza match BPHS Ch.61 vv.3-4 "
+        "exactly (19, 25, 15, 12, 15, 21, 20), strongly mapping the Ch.61 schedule "
+        "to this school. This is a commentarial cross-reference plus exact value "
+        "match, not an exclusive attribution in VII.1, which lists multiple authorities. "
+        "The separate 100/120-year wording in Ch.61 v.5 still needs interpretation."
+    ),
+    "jeevasarma": (
+        "Iyer cross-references Jeevasarma to Bṛhat Jātaka VII.9, which gives a "
+        "one-seventh-of-maximum-lifespan rule. Keep this distinct from the planetary "
+        "base-value schedule in BPHS Ch.61 vv.3-5."
+    ),
+    "badarayana": (
+        "Iyer describes Badarayana's rule as one-seventh of a 100-year maximum. "
+        "No independent primary witness for this school was located in this pass."
+    ),
+}
+
 AMSAKAYURDAYA_PROCEDURES = (
     "standard",
     "prakramanugata",
@@ -67,8 +96,11 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         family_name="Pindayurdaya",
         variant_name=f"{school} / {reduction}",
         specification="commentarial_classification",
-        source_reference="Bṛhat Jātaka IX, Iyer 1885, pp.110-111; BPHS Ch.61 v.3-5 gives one Pinda value schedule",
-        notes="The three schools are Yavanacharya (BPHS Ch.7 v.1), Jeevasarma (Ch.7 v.9) and Badarayana. Each is combined with one of four reduction policies. Ch.61 v.3-5 does not explicitly map its own schedule to one of these schools.",
+        source_reference=PINDAYURDAYA_SCHOOL_SOURCE_REFERENCES[school],
+        notes=(
+            f"{PINDAYURDAYA_SCHOOL_NOTES[school]} "
+            "Each school is combined with one of four reduction policies."
+        ),
     )
     for school in PINDAYURDAYA_SCHOOLS
     for reduction in REDUCTION_POLICIES
@@ -80,7 +112,7 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         variant_name=reduction,
         specification="commentarial_classification",
         source_reference="Bṛhat Jātaka IX, Iyer 1885, p.111; BPHS Ch.61 v.6 gives Naisargika base years",
-        notes="The four reductions are inherited from the four policies listed under Pinda; the Chapter 61 verse gives the seven planetary base values.",
+        notes="The four reductions are inherited from the four policies listed under Pinda; Chapter 61 v.6 gives the seven planetary base values.",
     )
     for reduction in REDUCTION_POLICIES
 ) + tuple(
@@ -91,7 +123,13 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         variant_name=reduction,
         specification="commentarial_classification",
         source_reference="Bṛhat Jātaka IX, Iyer 1885, p.111; BPHS Ch.61 v.7 gives Rashmi base years",
-        notes="The four reductions are inherited from the Pinda policies. BPHS Ch.61 v.7 and Iyer 1885 give materially different planetary sequences; retain both source readings separately.",
+        notes=(
+            "The four reductions are inherited from the Pinda policies. BPHS Ch.61 v.7 "
+            "and Iyer 1885 give materially different planetary sequences; retain both. "
+            "A modern secondary discovery lead appears to agree with the VedicReader "
+            "Mars=1 sequence, but the accessible copy is not authorized and is not "
+            "admitted as a source."
+        ),
     )
     for reduction in REDUCTION_POLICIES
 ) + tuple(
@@ -102,7 +140,13 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         variant_name=f"{procedure} / {increase}",
         specification="commentarial_classification",
         source_reference="Bṛhat Jātaka IX, Iyer 1885, p.111; BPHS Ch.61 v.8-12 gives Navamsa/Amsa arithmetic and adjustment clauses",
-        notes="Two procedures (standard/Satyacharya and Prakramanugata), each with Kritavriddhi or Akritavriddhi. The exact mapping of every Ch.61 v.12 half/double clause to these four labels still requires collation.",
+        notes=(
+            "Two procedures (standard/Satyacharya and Prakramanugata), each with "
+            "Kritavriddhi or Akritavriddhi. Chapter 61 v.12 has half/double and "
+            "add/subtract clauses, but the available translation does not identify the "
+            "quantity or map each clause unambiguously to these four labels. Preserve "
+            "the clause as unresolved rather than deriving an operational rule."
+        ),
     )
     for procedure in AMSAKAYURDAYA_PROCEDURES
     for increase in INCREASE_POLICIES
@@ -114,7 +158,13 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         variant_name=f"{procedure} / {increase}",
         specification="commentarial_classification",
         source_reference="Bṛhat Jātaka IX, Iyer 1885, p.111; BPHS Ch.61 v.13-15 gives the Bhinna/Samudaya Rekha/Karana procedure",
-        notes="The commentary says the standard and Prakramanugata procedures each divide into Kritavriddhi and Akritavriddhi. Ch.61 v.13-15 gives a base procedure and four aggregation/mark output modes, but does not operationally spell out all four procedural variants.",
+        notes=(
+            "The commentary says the standard and Prakramanugata procedures each divide "
+            "into Kritavriddhi and Akritavriddhi. Ch.61 v.13-15 gives a base procedure "
+            "and four aggregation/mark output modes, but does not operationally spell "
+            "out all four procedural variants. The v.15 count of 30 remains a local "
+            "count whose exact thirty-kind enumeration remains unresolved."
+        ),
     )
     for procedure in AMSAKAYURDAYA_PROCEDURES
     for increase in INCREASE_POLICIES
@@ -135,7 +185,12 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         variant_name="Prakriyamala",
         specification="named_only_in_ch61",
         source_reference="BPHS Ch.61 v.2; Bṛhat Jātaka IX, Iyer 1885, p.112",
-        notes="The commentary identifies the second method as belonging to Prakriyamala. The exact work/witness and calculation remain to be acquired.",
+        notes=(
+            "The 1905 scan prints the name Prakriyamala. No matching Jyotisha text or "
+            "manuscript witness was located in this pass. A same-title catalogue record "
+            "inspected is a grammar treatise and is not evidence for this method. Keep "
+            "this as named-only until a matching witness is acquired."
+        ),
     ),
     AyurdayaMethod(
         method_id="nakshatramsaka_kalachakra",
@@ -165,7 +220,13 @@ FAMILIES: tuple[AyurdayaFamily, ...] = (
         methods=tuple(m.method_id for m in METHODS if m.family_id == "pinda"),
         ch61_reference="verses 1, 3-5",
         status="partly_specified",
-        notes="Three schools × four reduction policies. Ch.61 v.3-5 gives one planetary value schedule, half at debility and proportion in between; it does not identify which of the three schools the schedule represents.",
+        notes=(
+            "Three schools × four reduction policies. The Ch.61 vv.3-4 planetary "
+            "exaltation-year sequence exactly matches Bṛhat Jātaka VII.1; Iyer p.110 "
+            "identifies Yavanacharya by that cross-reference, strongly mapping the "
+            "Ch.61 schedule to Yavanacharya. The attribution is commentarial, and the "
+            "separate 100/120-year wording in v.5 remains unresolved."
+        ),
     ),
     AyurdayaFamily(
         family_id="dhruva",
@@ -226,14 +287,21 @@ FAMILIES: tuple[AyurdayaFamily, ...] = (
 SOURCE_STATED_TOTAL_TYPES = 32
 SOURCE_STATED_ASHTAKAVARGA_DAYA_COUNT = 30
 
-# Plausible arithmetic reconciliation only: seven planetary Bhinna series ×
-# four procedural variants = 28, plus two combined Samudaya mark modes = 30.
-# The source does not explicitly spell out this exact enumeration.
+# The source states thirty Daya kinds and separately says to repeat the
+# procedure with Karana. The earlier 7*4+2 count fails to account for that
+# repeat and cannot be treated as the enumeration. A per-mark-table count is
+# another possibility, but neither interpretation is established.
 ASHTAKAVARGA_30_COUNT_DECOMPOSITION = {
-    "planetary_bhinna_variants": 7 * 4,
-    "combined_samudaya_modes": 2,
-    "total": 30,
-    "status": "plausible_not_proven",
+    "candidate_formula": "7*4+2=30",
+    "alternative_scope_hypothesis": "30_per_mark_table_60_total",
+    "status": "unresolved",
+    "notes": (
+        "The 7*4+2 candidate counts seven planetary Bhinna outputs across four "
+        "procedural variants plus two aggregate outputs, but it does not account "
+        "for the explicit Karana repeat or establish whether thirty applies per "
+        "mark table or across both. Thirty per mark table (sixty across both) is "
+        "also possible but unproven. Neither candidate is an implementation count."
+    ),
 }
 
 RASHMI_VALUES = {
@@ -286,10 +354,8 @@ def validate_taxonomy() -> None:
             raise ValueError(f"wrong method count for {family.family_id}")
         if set(family.methods) != {m.method_id for m in members}:
             raise ValueError(f"family method list mismatch for {family.family_id}")
-    if ASHTAKAVARGA_30_COUNT_DECOMPOSITION["total"] != SOURCE_STATED_ASHTAKAVARGA_DAYA_COUNT:
-        raise ValueError("the provisional 30-count arithmetic does not sum")
-    if ASHTAKAVARGA_30_COUNT_DECOMPOSITION["status"] != "plausible_not_proven":
-        raise ValueError("the 30-count decomposition must remain provisional")
+    if ASHTAKAVARGA_30_COUNT_DECOMPOSITION["status"] != "unresolved":
+        raise ValueError("the 30-count enumeration must remain unresolved")
 
 
 validate_taxonomy()
