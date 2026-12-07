@@ -141,6 +141,58 @@ class Chapter70RegistryIntegrityTests(unittest.TestCase):
         self.assertTrue(nak.transit_trine_included)
         self.assertTrue(rashi.transit_trine_included)
 
+    def test_santhanam_adds_separate_rashi_remainders_not_in_sanskrit_witness(self):
+        pairs = [
+            ("mother_saturn_nakshatra", "mother_saturn_rashi_santhanam"),
+            ("brothers_saturn_nakshatra", "brothers_saturn_rashi_santhanam"),
+            ("family_saturn_nakshatra", "family_saturn_rashi_santhanam"),
+            ("children_saturn_nakshatra", "children_saturn_rashi_santhanam"),
+            ("wife_saturn_remainder", "wife_saturn_rashi_santhanam"),
+        ]
+        for sanskrit_id, santhanam_id in pairs:
+            sanskrit = get_rule(sanskrit_id)
+            santhanam = get_rule(santhanam_id)
+            self.assertEqual(sanskrit.divisor, 27, sanskrit_id)
+            self.assertEqual(santhanam.divisor, 12, santhanam_id)
+            self.assertEqual(santhanam.source_variant,
+                             "Santhanam English translation")
+            self.assertEqual(santhanam.transit_body, "Saturn")
+            self.assertEqual(santhanam.timing_kind, "rashi_remainder")
+
+    def test_santhanam_mars_and_venus_positive_transits_are_distinct(self):
+        mars_high = get_rule("mars_transit_high_rekha_santhanam")
+        mars_zero = get_rule("mars_transit_zero_rekha_santhanam")
+        venus_high = get_rule("wife_venus_high_rekha_santhanam")
+        self.assertEqual(mars_high.transit_body, "Mars")
+        self.assertEqual(mars_zero.transit_body, "Mars")
+        self.assertEqual(venus_high.transit_body, "Venus")
+        self.assertEqual(mars_high.source_variant,
+                         "Santhanam English translation")
+        self.assertIn("threshold", mars_high.notes)
+        self.assertIn("zero only", mars_zero.notes)
+        self.assertIn("not calibrated", venus_high.notes)
+
+    def test_santhanam_reduction_variants_are_explicit_for_mercury(self):
+        mercury = get_rule("family_saturn_nakshatra_santhanam")
+        self.assertEqual(mercury.house_phala_layer, "fully_shodhita_bav")
+        self.assertEqual(mercury.source_variant,
+                         "Santhanam English translation")
+        self.assertIn("Trikona and Ekadhipatya", mercury.notes)
+
+    def test_chapter_70_38_to_40_does_not_guess_the_bav_source(self):
+        rule = get_rule("longevity_age_years")
+        self.assertIsNone(rule.source_bav_planet)
+        self.assertEqual(rule.house_phala_layer, "source_unspecified")
+        self.assertIn("does not name which planetary BAV", rule.notes)
+        self.assertIn("inclusive sign-count", rule.notes)
+        self.assertEqual(rule.dasha_gate, "dasha_arishta_coincidence")
+
+    def test_chapter_70_41_pinda_identity_is_a_contextual_inference(self):
+        rule = get_rule("longevity_saturn_nakshatra")
+        self.assertEqual(rule.source_bav_planet, "Saturn")
+        self.assertIn("context suggests Saturn's Yoga Pinda", rule.pinda_basis)
+        self.assertIn("does not explicitly identify", rule.notes)
+
 
 if __name__ == "__main__":
     unittest.main()
