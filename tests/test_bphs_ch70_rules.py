@@ -82,7 +82,7 @@ class Chapter70RegistryIntegrityTests(unittest.TestCase):
         self.assertTrue(rule.transit_trine_included)
         self.assertEqual(rule.dasha_gate,
                          "fourth_lord_unfavourable_vs_favourable")
-        self.assertIn("do not silently merge", rule.notes)
+        self.assertIn("Do not silently merge", rule.notes)
 
     def test_mother_brother_and_children_rules_preserve_trigger_bodies(self):
         mother = get_rule("mother_saturn_nakshatra")
