@@ -30,7 +30,7 @@ The Venkatesha commentary and modern technical implementations explain the relev
 
 ### Sign-period duration
 
-Jaimini Upadesa Sutras 1.1.28, “nathantah samah prayena”, gives the years generally up to the sign occupied by the sign's lord. The Venkatesha commentary explains the count as running from the sign being timed to the sign occupied by its lord, with the destination sign excluded. If the lord is in its own sign, a special twelve-year period is used rather than zero.
+Jaimini Upadesa Sutras 1.1.28, “nathantah samah prayena”, gives the years generally up to the sign occupied by the sign's lord. The Venkatesha commentary explicitly presents two readings. Its preferred first reading counts from the sign being timed to the sign occupied by its lord, excluding the destination sign; the own-sign case receives a special twelve-year period rather than zero. The commentary then preserves an inclusive-count alternative, counting the lord's sign as well, but says the first explanation is more appropriate. Keep both as frozen duration variants; do not choose between them by fit.
 
 BPHS chapter 46, verses 155–166, also gives a sign-to-lord count for the Chara/Narayana-type Dasha. The two sources should be implemented as separate arms if their direction or lord-selection details differ.
 
@@ -54,7 +54,9 @@ A further rule adds one year for an exalted sign lord and subtracts one for a de
 
 ### Antardashas
 
-Jaimini Sutras Adhyaya 2, Pada 4 contains further sign-period and subperiod rules; the exact Antardasha sutra references require collation across editions. Separately, BPHS chapter 51, verses 5–9, gives a length and order rule:
+The 1949 Jaimini Sutras translation gives an additional subperiod rule at Adhyaya 1, Pada 1, Sutra 34. It reads the Rasi Dasha as divided into twelve subperiods, distributed among the twelve signs in proportion to their Rasi-Dasha durations; the translation also gives an order convention tied to whether Lagna is odd or even. This is not the same as assigning every Antardasha an equal one-twelfth. Preserve it as a Jaimini-specific source arm, with the translation's wording and numbering attached.
+
+Separately, BPHS chapter 51, verses 5–9, gives a length and order rule:
 - each Antardasha is one-twelfth of its Mahadasha;
 - the starting sign is the stronger of the Mahadasha sign or its seventh;
 - the progression pattern depends on whether the Mahadasha sign is movable, fixed or dual;
@@ -65,13 +67,20 @@ The BPHS length rule and Jaimini sign-order rules are separate source layers. Pr
 ## 2. Other Jaimini sign-Dasha systems
 
 The 1949 Jaimini Sutras translation and Sanjay Rath's Jaimini Upadesa Sutra book describe additional sign-Dasha systems, including:
-- Sthira Dasha, with seven/eight/nine-year periods for movable/fixed/dual signs and a starting point based on Brahma;
-- Shoola Dasha, used for event and longevity/death-related timing;
-- Navamsa Dasha;
+- Navamsa Dasha (Adhyaya 2, Pada 3, Sutras 1–2), with separate starting-sign rules for odd and even/Abhimukha signs;
+- Sthira Dasha (2.3.3–4), with seven/eight/nine-year periods for movable/fixed/dual signs and a starting point based on Brahma;
+- Shoola Dasha (2.3.18–20 and 2.3.38–43 in the 1949 translation), used for event and longevity/death-related timing;
 - Narayana/Padakrama Dasha;
 - Brahma, Varnada, Mandooka, Paryaya/Gochara, Kendradi and other named systems.
 
 These are not interchangeable labels for Chara Dasha. Each requires its own source extraction and exact sequence, duration, eligibility and event-domain rules. Shoola Dasha in particular should be kept as its own source-defined candidate, not merged into Chara.
+
+
+### 1.1 Source collation update — 7 December 2026
+
+The 1949 translation gives the global sequence rule at Adhyaya 2, Pada 3, Sutra 28: start from Lagna; the ninth sign from Lagna determines regular versus reverse order. Its translation describes the condition as odd/even sign. The Venkatesha commentary and later technical readings use the odd-footed/even-footed (Vishama-pada/Sama-pada) classification. These are not guaranteed to be identical groupings, so retain them as separate sequence variants until a critical-edition reading settles the terminology.
+
+The Venkatesha commentary on 1.1.28 preserves both exclusive and inclusive sign-to-lord counts, while preferring the exclusive reading. It also contains special Scorpio/Aquarius dual-lord rules; the complete hierarchy and its interaction with exaltation/debilitation still require a line-by-line source transcription before implementation. The 1949 translation's 1.1.34 supplies a Jaimini subperiod rule that was previously missing from this map: twelve sign subperiods are distributed proportionally to their Rasi-Dasha lengths, with an odd/even-Lagna order convention. Do not collapse this into the separate BPHS 51 equal-twelfth rule.
 
 ## 3. Reference implementation and licensing
 
