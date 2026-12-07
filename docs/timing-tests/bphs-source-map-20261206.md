@@ -36,6 +36,26 @@ The same chapter names other systems attributed to other sages, including Chara,
 
 **Eligibility rule:** determine applicability from the natal chart without consulting event dates. Run each eligible, source-specified Dasha as a separate candidate. Do not force ineligible systems onto a chart. Record each system's sequence, balance-at-birth calculation and year-length convention separately. The synthetic screener is in tools/timing_tests/bphs_dasha_eligibility.py; it returns unknown when required inputs are missing. It does not calculate Dasha sequences or score events.
 
+### 1.1 Chapter 46 source-variant and implementation update — 7 December 2026
+
+The Chapter 46 eligibility registry and sequence engines now preserve the primary Sanskrit reading separately from translation-level alternatives.
+
+- **Ashtottari v.23:** VedicPupil's Sanskrit explicitly names Ashtottari. Divyachadhava's English rendering places the same verse under its Shodashottari heading; the registry preserves this as a translation-label sensitivity only. It is not merged with Shodashottari v.24.
+- **Panchottari v.29:** primary Sanskrit reading is Cancer Lagna in the Sun's Navamsa; the alternate English rendering says Cancer Dwadashamsa. Both remain separate.
+- **Dwisaptati v.38:** Sanskrit reads Lagna lord in the 7th OR 7th lord in Lagna; an alternate English rendering says Lagna lord in Lagna or the 7th. These are not equivalent, so both remain separate.
+- **Shatabdika v.33–34:** the two checked translations give 5, 5, 10, 10, 20, 20, 30 years (100 total). The previously drafted 103-year variant is not source-supported and has been removed.
+- **Shasthihayani vv.40–41:** the Sanskrit 28-star grouping (3,4,3,4,3,4,3,4) and a different 27-star English table are kept as separate variants.
+
+Implemented source-bounded engines:
+- `bphs_ashtottari_dasha.py`: 28-unit Ardra sequence including Abhijit, eight lords and birth balance.
+- `bphs_nakshatra_dasha.py`: Shodashottari, Dwadashottari, Panchottari, Chaturashiti, Dwisaptati, Shatabdika and Shattrimshat sequence selectors.
+- `bphs_shasthihayani_dasha.py`: 60-year cycle with Sanskrit and alternate English star mappings.
+- `bphs_kaala_dasha.py`: Purna/Mugdha/Khanda/Sudha Ghatika arithmetic and nine-planet order.
+- `bphs_chakra_dasha.py`: day/night/Sandhya starting-sign rules and ten years per sign; direction is not stated in vv.50–51 and is kept as a separate sensitivity.
+- `bphs_yogini_dasha.py`: eight-Yogini, 36-year sequence and birth balance (vv.195–200).
+
+The eligibility evaluator returns unknown when required chart inputs are absent. No personal birth data or event outcomes are part of these tests. Kala Chakra Dasha remains a separate, unimplemented system; do not confuse it with the ten-year-per-sign Chakra Dasha of vv.50–51.
+
 ## 2. Dasha-phase timing by Drekkana — BPHS chapter 47, verses 3–4
 
 The text assigns a planet's Dasha results to the beginning, middle or end of the Dasha according to whether the planet occupies the first, middle or third Drekkana. For a retrograde planet, the sequence is reversed.
