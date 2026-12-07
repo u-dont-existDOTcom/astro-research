@@ -3,7 +3,7 @@
 **Status:** INCOMPLETE  
 **Working branch:** `research/timing-method-coverage-20261206`  
 **Draft PR:** [#54 — Source-audit timing methods and correct BPHS eligibility rules](https://github.com/u-dont-existDOTcom/astro-research/pull/54)  
-**Validation:** [Workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed all jobs on the preceding code-bearing head. Subsequent commits added this human-readable report and sexagenary stem/branch input validation; a fresh CI result for the latest head has not yet been verified.
+**Validation:** the earlier [workflow run 47733562579](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47733562579) passed on a preceding code-bearing head. The latest BAV and Chapter 70 registry changes are awaiting a fresh workflow run.
 
 ## Research rules
 
@@ -19,10 +19,10 @@
 |---|---|---|---|
 | BPHS Ch.46 alternative Dashas | Eligibility clauses re-audited; v.17 and v.23 are Ashtottari, v.24 is Shodshottari | Eligibility screener and synthetic tests | Freeze complete period sequences, start rules and remaining eligibility clauses |
 | BPHS Ch.47 Drekkana | Source family identified | Not implemented | Collate exact sign/planet rules and competing translations |
-| BPHS Ch.66 BAV construction | Contributor tables, 337-point and Santhanam variants; Moon BAV contributor list corrected against Ch.66 vv.46–48 | Synthetic BAV builder and table tests | Complete Jupiter 54/56 reconciliation and audit contributor identities across all rows |
+| BPHS Ch.66 BAV construction | Sanskrit Parashara 337 and Varahamihira 337 tables separated; Santhanam English Jupiter omission retained only as a 54-point diagnostic | Three explicit BAV table variants with invented-data vector/total tests | Verse-audit remaining contributor rows and confirm textual lineage/edition details |
 | BPHS Ch.67–68 Shodhana | Trikona and Ekadhipatya rules; unequal both-empty case is explicitly unresolved in the source | Synthetic reductions with separate source/software variants | Finish edge-case collation and verify all lineages |
 | BPHS Ch.69 Pinda | Yoga Pinda and multiplier alternatives mapped | Synthetic Pinda functions | Freeze remaining source-specific multipliers and inputs |
-| BPHS Ch.70 transit/results | Planet-specific target houses, electional filters and age-year verses 37–40 mapped | Partial target derivation | Freeze domain-specific BAV inputs and Dasha-arishta gates |
+| BPHS Ch.70 transit/results | Verses 5–44 mapped by event domain, BAV source, transit trigger, divisor, trines, Dasha gates and unresolved phala layers | Source-bounded rule registry and synthetic integrity tests; arithmetic helper requires explicit input layer | Resolve guru-sthana, Mercury reduction/Pinda inheritance, Venus trigger/divisor, and Ch.70.37–42 Pinda/house-phala inputs |
 | BPHS Ch.71 lifespan | Seven-graha default; Lagna inclusion is a separate sensitivity; raw/reduced input remains open | Synthetic age-level estimator | Resolve raw versus reduced input and translation-specific day tables |
 | BPHS Ch.74 Sudarshana | Annual/monthly/2.5-day lower-period wording identified | No period-index module | Collate Sanskrit grammar and implement only after start/order rules are frozen |
 | Jaimini | 1.1.28 exclusive/inclusive duration readings; 1.1.34 proportional Antardasha; 2.3.28 sequence variants; Navamsa, Sthira and Shoola families mapped | Source map only | Complete dual-lord hierarchy, direction rules and remaining named Dasha systems |
@@ -36,15 +36,16 @@
 2. **BPHS 46.23–24:** verse 46.23 is an Ashtottari clause; verse 46.24 is Shodshottari. The relationship between Ashtottari clauses 46.17 and 46.23 is not explicit, so the screener reports them independently.
 3. **BPHS 68:** the source-verse arm preserves unequal both-empty pairs; the common-software both-to-minimum convention is kept separate.
 4. **BPHS 71:** the default sum uses seven grahas. Lagna inclusion is optional sensitivity, not the default source reading.
-5. **BPHS Moon BAV:** corrected the contributor identities for the 2nd, 9th and 12th houses against Santhanam Ch.66 vv.46–48; added an exact-set regression test.
+5. **BPHS Jupiter BAV:** Sanskrit 66.53 includes Jupiter in its own 1st/4th contributors; Santhanam's English rendering omits Jupiter, creating the 54-point diagnostic. This is no longer treated as an alternative source method. The Parashara and Varahamihira 337 tables are separately encoded and tested.
 6. **Jaimini:** recorded the commentator's preferred exclusive count and the preserved inclusive alternative, plus the 1949 translation's proportional Antardasha rule.
 7. **Zi Wei:** added source-attested annual flying-star and annual Lu/Yang/Tuo placements; the age-one virtual-age rule is primary, with zero-index retained only as a diagnostic.
 8. **Mastro:** recorded the published 5×7≈10% versus 4×7≈8% arithmetic discrepancy while preserving the common top-five rule. Ranked rows versus distinct peaks remain separate operational variants.
-9. **Public/private boundary:** removed per-person event scores, a private theme hash and private forecast outputs from the current public timing documents. Existing Git history was not rewritten.
+9. **BPHS Chapter 70:** added a source-bounded rule registry separating the BAV source planet from the transit trigger, 27-Nakshatra from 12-Rashi remainders, positive transit clauses, electional filters and Dasha gates. Verse 70.13's *guru-sthana* wording is preserved literally, not misreported as ninth from Lagna/Moon.
+10. **Public/private boundary:** removed per-person event scores, a private theme hash and private forecast outputs from the current public timing documents. Existing Git history was not rewritten.
 
 ## Next steps
 
-- Complete BPHS BAV/Jupiter source collation and Ch.70 domain/Dasha gates.
+- Resolve the remaining BPHS Chapter 70 textual/input-layer questions and audit the remaining BAV contributor rows.
 - Freeze BPHS alternative-Dasha sequences and Ch.47 Drekkana rules.
 - Resolve Ch.74 Sudarshana lower-period arithmetic.
 - Complete Jaimini dual-lord, direction and other sign-Dasha variants.
