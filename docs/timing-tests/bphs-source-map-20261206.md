@@ -70,7 +70,9 @@ The BPHS Sanskrit-source Parashara table gives seven planetary totals of Sun 48,
 - Moon BAV: Jupiter contributes to the 2nd in Parashara, while Varahamihira places that contribution in the 12th;
 - Venus BAV: Mars contributes to the 4th in Parashara, while Varahamihira places it in the 5th.
 
-**The 54-point Jupiter reading is not currently admitted as a separate Parashara method.** The Santhanam English PDF (printed p.137, verses 53–55) lists Lagna, Mars, Sun and Mercury in Jupiter's 1st and 4th, omitting Jupiter. The Sanskrit witness at BPHS 66.53 includes *jīva* (Jupiter) in those houses and VedicPupil's translation explicitly includes Jupiter. The English omission alone creates a 54-point Jupiter row and a 335-point aggregate. We preserve that only as `santhanam_english_omission_54_diagnostic`, for literal reproduction of that English rendering; the source-backed Parashara table remains 56.
+**The VedicPupil page supplies a Sanskrit witness and its own explanatory reading, but explicitly notes that its explanation is transcribed from Sanskrit alone and may be wrong; it is not a critical edition. Here the decisive evidence is the Sanskrit token *jīva* in 66.53, which the page's translation identifies as Jupiter. The Santhanam English rendering remains a separate translation witness, not proof of a separate textual lineage.
+
+The 54-point Jupiter reading is not currently admitted as a separate Parashara method.** The Santhanam English PDF (printed p.137, verses 53–55) lists Lagna, Mars, Sun and Mercury in Jupiter's 1st and 4th, omitting Jupiter. The Sanskrit witness at BPHS 66.53 includes *jīva* (Jupiter) in those houses and VedicPupil's translation explicitly includes Jupiter. The English omission alone creates a 54-point Jupiter row and a 335-point aggregate. We preserve that only as `santhanam_english_omission_54_diagnostic`, for literal reproduction of that English rendering; the source-backed Parashara table remains 56.
 
 The synthetic implementation in tools/timing_tests/bphs_ashtakavarga.py now exposes three explicitly named tables: `parashara_337` (default), `varahamihira_337`, and the non-admissible Santhanam English omission diagnostic. Standard SAV sums the seven planetary BAVs only; Lagna BAV remains separate. Invented-data tests verify all per-house vectors, per-BAV totals and aggregates.
 
@@ -151,7 +153,7 @@ The source-specific registry is in `tools/timing_tests/bphs_ch70_rules.py`, with
 
 ### 4.6 Electional and age-level rules — chapter 70
 
-Verses 19–21 concern deliberately scheduled auspicious acts, not spontaneous life-turning points. They contrast signs with more Bindus/dots in the Sun or Moon Ashtakavarga (avoidance testimony) with signs having more Rekhas (favourable testimony). The earlier summary that described this as a zero-point rule was too narrow and is corrected here.
+Verses 19–21 concern deliberately scheduled auspicious acts, not spontaneous life-turning points. They contrast zero or many-zero signs in the Sun/Moon Ashtakavarga (avoidance testimony) with signs having higher Rekha counts in the Sun BAV (favourable testimony). The exact threshold for "higher" and "many" is not specified.
 
 Verse 70.37 identifies the eighth sign from Saturn as the death/longevity sign. Verses 70.38–39 separately sum the *phala* from Lagna through Saturn and from Saturn through Lagna, assigning each total to an age-year for illness, enmity or health distress. Verse 70.40 uses the sum of both totals and adds a Dasha-arishta coincidence as a further gate for the strongest death statement. The Sanskrit says *phala*, but these verses do not identify a specific BAV (Saturn BAV, SAV, or another layer) or explicitly state raw versus reduced input. Keep the arithmetic and input layer unresolved rather than assuming a generic Saturn-BAV count.
 
