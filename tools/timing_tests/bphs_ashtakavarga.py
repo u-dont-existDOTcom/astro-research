@@ -25,8 +25,10 @@ from typing import Literal, Mapping, Sequence
 PLANETS = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")
 SOURCES = PLANETS + ("Ascendant",)
 
-# BPHS Ch.66 Rekha (line) houses, transcribed into one-based house numbers.
-# The BAV target rows are seven planets plus the separate Lagna Ashtakavarga.
+# BPHS Ch.66 Sanskrit-source Parashara Rekha (line) houses, transcribed into
+# one-based house numbers. The BAV target rows are seven planets plus the
+# separate Lagna Ashtakavarga. The Varahamihira differences are kept below
+# as a distinct, same-total source variant.
 REKHA_HOUSES: dict[str, dict[str, tuple[int, ...]]] = {
     "Sun": {
         "Sun": (1, 2, 4, 7, 8, 9, 10, 11),
@@ -81,7 +83,7 @@ REKHA_HOUSES: dict[str, dict[str, tuple[int, ...]]] = {
     "Venus": {
         "Sun": (8, 11, 12),
         "Moon": (1, 2, 3, 4, 5, 8, 9, 11, 12),
-        "Mars": (3, 5, 6, 9, 11, 12),
+        "Mars": (3, 4, 6, 9, 11, 12),
         "Mercury": (3, 5, 6, 9, 11),
         "Jupiter": (5, 8, 9, 10, 11),
         "Venus": (1, 2, 3, 4, 5, 8, 9, 10, 11),
@@ -114,19 +116,36 @@ REKHA_HOUSES: dict[str, dict[str, tuple[int, ...]]] = {
 # contributor in the 1st and 4th of its own BAV. The Santhanam PDF's detailed
 # Ch.66 Rekhaprada list omits Jupiter in those two houses, yielding 54 instead
 # of 56 Jupiter bindus. Keep both tables as explicit source/implementation arms.
-SAN_THANAM_REKHAPRAD_HOUSES = {
+VARAHAMIHIRA_REKHAPRAD_HOUSES = {
     target: dict(contributors) for target, contributors in REKHA_HOUSES.items()
 }
-SAN_THANAM_REKHAPRAD_HOUSES["Jupiter"]["Jupiter"] = (2, 3, 7, 8, 10, 11)
+VARAHAMIHIRA_REKHAPRAD_HOUSES["Moon"]["Moon"] = (1, 3, 6, 7, 10, 11)
+VARAHAMIHIRA_REKHAPRAD_HOUSES["Moon"]["Mars"] = (2, 3, 5, 6, 9, 10, 11)
+VARAHAMIHIRA_REKHAPRAD_HOUSES["Moon"]["Jupiter"] = (1, 4, 7, 8, 10, 11, 12)
+VARAHAMIHIRA_REKHAPRAD_HOUSES["Venus"]["Mars"] = (3, 5, 6, 9, 11, 12)
+
+# Diagnostic only: reproduces the omission of Jupiter in the 1st and 4th
+# houses in the Santhanam English rendering of BPHS 66.53. The Sanskrit
+# witness includes Jiva (Jupiter) in both houses, so this is not admitted as
+# a separate source-defined method.
+SAN_THANAM_ENGLISH_OMISSION_DIAGNOSTIC_HOUSES = {
+    target: dict(contributors) for target, contributors in REKHA_HOUSES.items()
+}
+SAN_THANAM_ENGLISH_OMISSION_DIAGNOSTIC_HOUSES["Jupiter"]["Jupiter"] = (
+    2, 3, 7, 8, 10, 11
+)
 BAV_TABLE_VARIANTS = {
-    "common_337": REKHA_HOUSES,
-    "santhanam_rekhaprad_54": SAN_THANAM_REKHAPRAD_HOUSES,
+    "parashara_337": REKHA_HOUSES,
+    "varahamihira_337": VARAHAMIHIRA_REKHAPRAD_HOUSES,
+    "santhanam_english_omission_54_diagnostic":
+        SAN_THANAM_ENGLISH_OMISSION_DIAGNOSTIC_HOUSES,
 }
 EXPECTED_BAV_TOTALS = {
     "Sun": 48, "Moon": 49, "Mars": 39, "Mercury": 54,
     "Jupiter": 56, "Venus": 52, "Saturn": 39, "Ascendant": 49,
 }
-EXPECTED_BAV_TOTALS_SAN_THANAM = {
+EXPECTED_BAV_TOTALS_VARAHAMIHIRA = dict(EXPECTED_BAV_TOTALS)
+EXPECTED_BAV_TOTALS_SAN_THANAM_ENGLISH_OMISSION = {
     **EXPECTED_BAV_TOTALS,
     "Jupiter": 54,
 }
@@ -140,7 +159,12 @@ EXPECTED_REKHA_COUNTS_BY_HOUSE = {
     "Saturn": (2, 1, 4, 2, 3, 7, 1, 2, 1, 4, 8, 4),
     "Ascendant": (5, 3, 6, 5, 2, 7, 1, 2, 2, 7, 7, 2),
 }
-EXPECTED_REKHA_COUNTS_SAN_THANAM = {
+EXPECTED_REKHA_COUNTS_VARAHAMIHIRA = {
+    **EXPECTED_REKHA_COUNTS_BY_HOUSE,
+    "Moon": (3, 1, 7, 3, 4, 5, 5, 3, 2, 7, 8, 1),
+    "Venus": (3, 3, 6, 4, 7, 2, 0, 6, 7, 3, 8, 3),
+}
+EXPECTED_REKHA_COUNTS_SAN_THANAM_ENGLISH_OMISSION = {
     **EXPECTED_REKHA_COUNTS_BY_HOUSE,
     "Jupiter": (4, 7, 3, 4, 5, 4, 5, 3, 5, 6, 7, 1),
 }
@@ -167,7 +191,11 @@ GRAHA_MULTIPLIERS = {
     },
 }
 
-BAVTableVariant = Literal["common_337", "santhanam_rekhaprad_54"]
+BAVTableVariant = Literal[
+    "parashara_337",
+    "varahamihira_337",
+    "santhanam_english_omission_54_diagnostic",
+]
 ShodhanaVariant = Literal["source_verse_68_3_5", "common_software"]
 LongevityTableVariant = Literal["sanskrit_vedicpupil", "santhanam_translation"]
 LongevityInputLayer = Literal["raw_bav", "shodhita_bav"]
@@ -228,12 +256,14 @@ def _validate_row(values: Sequence[int]) -> tuple[int, ...]:
 def compute_bav(
     planet_signs: Mapping[str, int],
     ascendant_sign: int,
-    table_variant: BAVTableVariant = "common_337",
+    table_variant: BAVTableVariant = "parashara_337",
 ) -> dict[str, tuple[int, ...]]:
     """Compute seven planetary BAVs plus the separate Lagna BAV.
 
-    table_variant selects the common 337-point table or the detailed
-    Santhanam Rekhaprada reading whose Jupiter row differs in houses 1 and 4.
+    The default is the BPHS Sanskrit-source Parashara table. The
+    Varahamihira contributor variants are a separate 337-point table.
+    santhanam_english_omission_54_diagnostic reproduces the missing-Jupiter
+    wording in one English rendering only; it is not an admitted source method.
     """
     if table_variant not in BAV_TABLE_VARIANTS:
         raise ValueError(f"unknown BAV table variant: {table_variant}")
