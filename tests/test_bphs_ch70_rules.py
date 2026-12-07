@@ -187,6 +187,13 @@ class Chapter70RegistryIntegrityTests(unittest.TestCase):
         self.assertIn("inclusive sign-count", rule.notes)
         self.assertEqual(rule.dasha_gate, "dasha_arishta_coincidence")
 
+    def test_santhanam_age_year_rule_preserves_specific_6_8_dasha_gate(self):
+        rule = get_rule("longevity_age_years_santhanam")
+        self.assertEqual(rule.source_variant, "Santhanam English translation")
+        self.assertEqual(rule.dasha_gate, "shashtashta_dasha_coincidence")
+        self.assertIsNone(rule.source_bav_planet)
+        self.assertEqual(rule.timing_kind, "age_year")
+
     def test_chapter_70_41_pinda_identity_is_a_contextual_inference(self):
         rule = get_rule("longevity_saturn_nakshatra")
         self.assertEqual(rule.source_bav_planet, "Saturn")
