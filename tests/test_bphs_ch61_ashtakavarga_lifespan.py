@@ -52,7 +52,7 @@ class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
         self.assertEqual(bhinna.status, "partial")
         self.assertEqual(samudaya.status, "partial")
         self.assertIn("not defined", bhinna.notes)
-        self.assertIn("not defined", samudaya.notes)
+        self.assertIn("does not define", samudaya.notes)
 
     def test_source_count_discrepancy_is_not_resolved_by_registry(self):
         # The source witness says 32 total lifespan types in v.3 but 30
