@@ -50,7 +50,7 @@ The code exposes `source_verse_68_3_5`, `varahamihara_ch9`, and `common_software
 
 ## Event and timing rules
 
-The full source-bounded inventory is in `tools/timing_tests/varahamihara_ch9_timing.py`. It deliberately separates the BAV source, the table layer, the multiplier, the transit trigger, the temporal resolution and Dasha conditions.
+The full source-bounded inventory is in `tools/timing_tests/varahamihira_ch9_timing.py`. It deliberately separates the BAV source, the table layer, the multiplier, the transit trigger, the temporal resolution and Dasha conditions.
 
 | Source passage | Domain | Rule and temporal resolution | Important limit |
 |---|---|---|---|
@@ -102,7 +102,7 @@ This is distinct from BPHS chapter 71's Rekha-to-duration table and from BPHS ch
 
 - BAV contributor tables: Parashara and Varahamihira variants implemented in `bphs_ashtakavarga.py`.
 - Trikona and Ekadhipatya: separate Parashara and Varahamihira variants implemented and edge-tested.
-- Timing/lifespan rules: source registry in `varahamihara_ch9_timing.py`; tests in `test_varahamihara_ch9_timing.py`.
+- Timing/lifespan rules: source registry in `varahamihira_ch9_timing.py`; tests in `test_varahamihira_ch9_timing.py`.
 - No ephemerides, transit dates, lifespan values, or personal event scores are calculated by this registry.
 - Remaining work: collation against a Sanskrit witness/commentary; exact sign-endpoint conventions for Saturn/Mars path sums; detailed reduction order and calendar conversion for the Ashtakavargayurdaya method; explicit source variant for the benefic set; and independent review of the age-class adjustment.
 
