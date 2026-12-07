@@ -57,6 +57,7 @@ class Chapter70Rule:
     dasha_gate: DashaGate
     status: RuleStatus
     notes: str
+    source_variant: str = "VedicPupil Sanskrit witness"
 
 
 CHAPTER70_RULES: tuple[Chapter70Rule, ...] = (
@@ -135,7 +136,7 @@ CHAPTER70_RULES: tuple[Chapter70Rule, ...] = (
         source_bav_planet=None,
         source_house_from_planet=None,
         transit_body="Saturn",
-        timing_kind="natal_condition",
+        timing_kind="sign_transit",
         divisor=None,
         transit_trine_included=False,
         pinda_basis="not applicable",
@@ -143,7 +144,25 @@ CHAPTER70_RULES: tuple[Chapter70Rule, ...] = (
         house_phala_layer="not_applicable",
         dasha_gate="none_stated",
         status="partial",
-        notes="Saturn in 'guru-sthana' from Lagna or Moon, joined/aspected by malefics. Preserve the source phrase; the exact house/sign meaning needs a second translation witness. Do not substitute 9th or 5th by guess.",
+        notes="Saturn (Suryasuta) transiting 'guru-sthana' from Lagna or Moon, with malefic association/aspect. Suryasuta is Saturn, not Mercury. A separate Santhanam translation renders guru-sthana as the 9th from Lagna/Moon; another online rendering offers the 9th house or Jupiter's occupied sign. Keep these readings separate pending a stronger source witness.",
+    ),
+    Chapter70Rule(
+        rule_id="father_santhanam_composite_70_12_14",
+        verses="70.12-14",
+        event_domain="father/longevity",
+        source_bav_planet=None,
+        source_house_from_planet=None,
+        transit_body="Saturn",
+        timing_kind="sign_transit",
+        divisor=None,
+        transit_trine_included=True,
+        pinda_basis="not applicable",
+        pinda_input_layer="not applicable",
+        house_phala_layer="not_applicable",
+        dasha_gate="fourth_lord_unfavourable_vs_favourable",
+        status="partial",
+        notes="Separate Santhanam English rendering combines the clauses: Rahu/Saturn/Mars occupy the 4th from Sun; Saturn transits those signs/trines; severe father loss additionally depends on Saturn being in the 9th from Lagna or Moon with malefic association/aspect and/or the 4th-lord Dasha. A favourable Dasha cancels the death result. Do not silently merge this composite reading with the verse-by-verse Sanskrit witness.",
+        source_variant="Santhanam English translation",
     ),
     Chapter70Rule(
         rule_id="father_fourth_lord_dasha",
