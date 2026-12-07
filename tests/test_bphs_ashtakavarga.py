@@ -238,7 +238,7 @@ class PindaAndTransitTargetTests(unittest.TestCase):
         self.assertEqual((table.rashi_pinda, table.graha_pinda), (97, 45))
 
     def test_transit_remainders_map_zero_to_last_item(self):
-        result = derive_transit_target("Sun", CHART, [0] * 12, 0)
+        result = derive_transit_target("Sun", CHART, [0] * 12, 0, "source_unspecified")
         self.assertEqual(result.nakshatra_index, 27)
         self.assertEqual(result.rashi_index, 12)
 
@@ -248,7 +248,7 @@ class PindaAndTransitTargetTests(unittest.TestCase):
             "Jupiter": 5, "Venus": 7, "Saturn": 8,
         }
         for planet, house in expected.items():
-            result = derive_transit_target(planet, CHART, [1] * 12, 10)
+            result = derive_transit_target(planet, CHART, [1] * 12, 10, "source_unspecified")
             self.assertEqual(result.source_house, house, planet)
             self.assertEqual(
                 result.target_sign_index,
@@ -257,7 +257,8 @@ class PindaAndTransitTargetTests(unittest.TestCase):
             )
 
     def test_event_house_mapping_and_trines(self):
-        result = derive_transit_target("Sun", CHART, [1] * 12, 28)
+        result = derive_transit_target("Sun", CHART, [1] * 12, 28, "source_unspecified")
+        self.assertEqual(result.input_layer, "source_unspecified")
         self.assertEqual(result.source_house, 9)
         self.assertEqual(result.target_sign_index, 8)
         self.assertEqual(result.product, 28)
