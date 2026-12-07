@@ -8,13 +8,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 
-from bphs_ch61_ashtakavarga_lifespan import VARIANTS, get_variant, validate_registry  # noqa: E402
+from bphs_ch61_ashtakavarga_lifespan import (  # noqa: E402
+    SOURCE_STATED_DAYA_TYPES,
+    SOURCE_STATED_TOTAL_LIFESPAN_TYPES,
+    VARIANTS,
+    get_variant,
+    validate_registry,
+)
 
 
 class BPHSChapter61AshtakavargaDayaTests(unittest.TestCase):
     def test_fourfold_taxonomy_is_explicit(self):
         validate_registry()
         self.assertEqual(len(VARIANTS), 4)
+        self.assertEqual(SOURCE_STATED_TOTAL_LIFESPAN_TYPES, 32)
+        self.assertEqual(SOURCE_STATED_DAYA_TYPES, 30)
         self.assertEqual(
             {v.rule_id for v in VARIANTS},
             {
