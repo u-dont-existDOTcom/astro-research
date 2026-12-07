@@ -65,27 +65,28 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
 
     results: list[Eligibility] = []
 
-    # Ashtottari: the Sanskrit/English grammar concerning Rahu and the
-    # Lagna-lord's Kendra/Trikona is preserved as one explicit reading.
+    # BPHS 46.17: Rahu is in a Kendra/Trikona from the Lagna lord, but not
+    # in Lagna itself. The Sanskrit (lagneshat kendrakonasthé rahau
+    # lagnaṃ vinā sthite) and independent translations agree on this polarity.
     required = (context.lagna_sign, context.lagna_lord_sign, context.rahu_sign)
     if any(x is None for x in required):
         eligible = None
     else:
         eligible = (
             context.rahu_sign != context.lagna_sign
-            and not _kendra_trikona_from(context.lagna_lord_sign, context.rahu_sign)
+            and _kendra_trikona_from(context.lagna_lord_sign, context.rahu_sign)
         )
     results.append(Eligibility(
         "Ashtottari",
-        "rahu_not_lagna_or_kendra_trikona_from_lagna_lord",
+        "verse_46_17_rahu_in_kendra_trikona_except_lagna",
         eligible,
-        "BPHS Ch.46: Rahu is not in Lagna and not in a Kendra/Trikona from the Lagna lord.",
-        "Preliminary grammar reading; retain alternate readings if a second edition supports them.",
+        "BPHS Ch.46 v.17: Rahu is in a Kendra/Trikona from the Lagna lord, excluding Lagna.",
+        "Confirmed by the Sanskrit verse and independent English renderings; the former opposite-polarity reading was incorrect.",
     ))
 
-    # Chapter 46 gives two separate Shodshottari eligibility clauses.
-    # Verse 23 uses day/night plus Paksha. Verse 24 uses Paksha plus Hora,
-    # without repeating a day/night condition; do not silently combine them.
+    # Chapter 46 assigns verse 23 to Ashtottari and verse 24 to Shodshottari.
+    # Keep both clauses separate. The text's relation between v.17 and v.23
+    # is not made explicit here, so do not silently combine them.
     if context.birth_day_night is None or context.birth_paksha is None:
         paksha_time = None
     else:
@@ -95,11 +96,11 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
             (context.birth_day_night == "night" and context.birth_paksha == "shukla")
         )
     results.append(Eligibility(
-        "Shodshottari",
-        "verse_23_day_night_plus_paksha",
+        "Ashtottari",
+        "verse_46_23_day_night_plus_paksha",
         paksha_time,
         "BPHS Ch.46 v.23: day birth in Krishna Paksha or night birth in Shukla Paksha.",
-        "Independent verse-23 eligibility clause.",
+        "Second Ashtottari eligibility clause; its relation to v.17 remains unresolved, so it is not silently combined.",
     ))
 
     if context.birth_paksha is None or context.lagna_hora_lord is None:
@@ -112,7 +113,7 @@ def evaluate_eligibility(context: ChartContext) -> list[Eligibility]:
         )
     results.append(Eligibility(
         "Shodshottari",
-        "verse_24_paksha_plus_lagna_hora",
+        "verse_46_24_paksha_plus_lagna_hora",
         paksha_hora,
         "BPHS Ch.46 v.24: Krishna Paksha with Lagna in Moon Hora, or Shukla Paksha with Lagna in Sun Hora.",
         "Independent verse-24 clause; no additional day/night condition appears in this verse.",
