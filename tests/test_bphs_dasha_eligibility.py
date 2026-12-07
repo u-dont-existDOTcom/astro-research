@@ -22,7 +22,7 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
             lagna_lord_sign=9,
             tenth_lord_sign=0,
             sun_sign=3,
-            rahu_sign=7,
+            rahu_sign=0,
             lagna_navamsa_lord="Venus",
             lagna_dwadashamsa_sign=3,
             lagna_vargottama=True,
@@ -31,9 +31,9 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
             lagna_hora_lord="Moon",
         )
         rows = evaluate_eligibility(c)
-        self.assertTrue(by_name(rows, "Ashtottari", "rahu_not_lagna_or_kendra_trikona_from_lagna_lord").eligible)
-        self.assertTrue(by_name(rows, "Shodshottari", "verse_23_day_night_plus_paksha").eligible)
-        self.assertTrue(by_name(rows, "Shodshottari", "verse_24_paksha_plus_lagna_hora").eligible)
+        self.assertTrue(by_name(rows, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna").eligible)
+        self.assertTrue(by_name(rows, "Ashtottari", "verse_46_23_day_night_plus_paksha").eligible)
+        self.assertTrue(by_name(rows, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora").eligible)
         self.assertTrue(by_name(rows, "Dwadashottari", "lagna_navamsa_lord_venus").eligible)
         self.assertTrue(by_name(rows, "Panchottari", "cancer_lagna_and_cancer_dwadashamsa").eligible)
         self.assertTrue(by_name(rows, "Shatabdika", "lagna_vargottama").eligible)
@@ -54,19 +54,19 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
 
     def test_missing_inputs_are_unknown_not_ineligible(self):
         rows = evaluate_eligibility(ChartContext())
-        self.assertIsNone(by_name(rows, "Ashtottari", "rahu_not_lagna_or_kendra_trikona_from_lagna_lord").eligible)
+        self.assertIsNone(by_name(rows, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna").eligible)
         self.assertIsNone(by_name(rows, "Dwadashottari", "lagna_navamsa_lord_venus").eligible)
         self.assertIsNone(by_name(rows, "Chaturashiti-sama", "tenth_lord_in_tenth").eligible)
         self.assertIsNone(by_name(rows, "Kaala Dasha", "twilight_and_ghatika_rule").eligible)
 
-    def test_shodshottari_verse_23_and_24_are_independent(self):
+    def test_ashtottari_verse_23_and_shodshottari_verse_24_are_independent(self):
         rows = evaluate_eligibility(ChartContext(
             birth_day_night="day",
             birth_paksha="krishna",
             lagna_hora_lord="Sun",
         ))
-        verse_23 = by_name(rows, "Shodshottari", "verse_23_day_night_plus_paksha")
-        verse_24 = by_name(rows, "Shodshottari", "verse_24_paksha_plus_lagna_hora")
+        verse_23 = by_name(rows, "Ashtottari", "verse_46_23_day_night_plus_paksha")
+        verse_24 = by_name(rows, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora")
         self.assertTrue(verse_23.eligible)
         self.assertFalse(verse_24.eligible)
 
@@ -83,21 +83,35 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
                 lagna_hora_lord="Sun",
             ))
             self.assertTrue(by_name(
-                krishna, "Shodshottari", "verse_24_paksha_plus_lagna_hora"
+                krishna, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora"
             ).eligible)
             self.assertTrue(by_name(
-                shukla, "Shodshottari", "verse_24_paksha_plus_lagna_hora"
+                shukla, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora"
             ).eligible)
 
-    def test_ashtottari_rejects_rahu_in_lagna_or_kendra_trikona_from_lagna_lord(self):
+    def test_ashtottari_rejects_rahu_in_lagna_or_outside_kendra_trikona(self):
         in_lagna = evaluate_eligibility(ChartContext(
             lagna_sign=0, lagna_lord_sign=1, rahu_sign=0
         ))
-        self.assertFalse(by_name(in_lagna, "Ashtottari", "rahu_not_lagna_or_kendra_trikona_from_lagna_lord").eligible)
-        from_lord = evaluate_eligibility(ChartContext(
-            lagna_sign=0, lagna_lord_sign=1, rahu_sign=4
+        self.assertFalse(by_name(
+            in_lagna, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna"
+        ).eligible)
+        outside = evaluate_eligibility(ChartContext(
+            lagna_sign=0, lagna_lord_sign=1, rahu_sign=3
         ))
-        self.assertFalse(by_name(from_lord, "Ashtottari", "rahu_not_lagna_or_kendra_trikona_from_lagna_lord").eligible)
+        self.assertFalse(by_name(
+            outside, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna"
+        ).eligible)
+
+    def test_ashtottari_accepts_rahu_in_kendra_or_trikona_except_lagna(self):
+        for rahu_sign in (4, 5, 7, 9, 10):
+            rows = evaluate_eligibility(ChartContext(
+                lagna_sign=0, lagna_lord_sign=1, rahu_sign=rahu_sign
+            ))
+            self.assertTrue(by_name(
+                rows, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna"
+            ).eligible)
+
 
     def test_invalid_sign_index_is_rejected(self):
         with self.assertRaises(ValueError):
