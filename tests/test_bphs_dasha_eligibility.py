@@ -34,7 +34,7 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
         rows = evaluate_eligibility(c)
         self.assertTrue(by_name(rows, "Ashtottari", "verse_46_17_rahu_in_kendra_trikona_except_lagna").eligible)
         self.assertTrue(by_name(rows, "Ashtottari", "verse_46_23_day_night_plus_paksha").eligible)
-        self.assertTrue(by_name(rows, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora").eligible)
+        self.assertTrue(by_name(rows, "Shodashottari", "verse_46_24_paksha_plus_lagna_hora").eligible)
         self.assertTrue(by_name(rows, "Dwadashottari", "lagna_navamsa_lord_venus").eligible)
         self.assertTrue(by_name(rows, "Panchottari", "translation_cancer_lagna_and_cancer_dwadashamsa").eligible)
         self.assertFalse(by_name(rows, "Panchottari", "sanskrit_cancer_lagna_in_sun_navamsa").eligible)
@@ -69,7 +69,7 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
             lagna_hora_lord="Sun",
         ))
         verse_23 = by_name(rows, "Ashtottari", "verse_46_23_day_night_plus_paksha")
-        verse_24 = by_name(rows, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora")
+        verse_24 = by_name(rows, "Shodashottari", "verse_46_24_paksha_plus_lagna_hora")
         self.assertTrue(verse_23.eligible)
         self.assertFalse(verse_24.eligible)
 
@@ -86,10 +86,10 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
                 lagna_hora_lord="Sun",
             ))
             self.assertTrue(by_name(
-                krishna, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora"
+                krishna, "Shodashottari", "verse_46_24_paksha_plus_lagna_hora"
             ).eligible)
             self.assertTrue(by_name(
-                shukla, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora"
+                shukla, "Shodashottari", "verse_46_24_paksha_plus_lagna_hora"
             ).eligible)
 
     def test_ashtottari_rejects_rahu_in_lagna_or_outside_kendra_trikona(self):
@@ -125,7 +125,7 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
             rows, "Ashtottari", "verse_46_23_day_night_plus_paksha"
         )
         translation = by_name(
-            rows, "Shodshottari (alternate English label)",
+            rows, "Shodashottari (alternate English label)",
             "translation_v23_section_label_only",
         )
         self.assertTrue(primary.eligible)
