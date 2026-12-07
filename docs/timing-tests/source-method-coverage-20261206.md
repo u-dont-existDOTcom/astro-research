@@ -45,7 +45,7 @@
 6. **Jaimini:** recorded the commentator's preferred exclusive count and the preserved inclusive alternative, plus the 1949 translation's proportional Antardasha rule.
 7. **Zi Wei:** added source-attested annual flying-star and annual Lu/Yang/Tuo placements; the age-one virtual-age rule is primary, with zero-index retained only as a diagnostic.
 8. **Mastro:** recorded the published 5×7≈10% versus 4×7≈8% arithmetic discrepancy while preserving the common top-five rule. Ranked rows versus distinct peaks remain separate operational variants.
-10. **BPHS Chapter 70:** added separate Sanskrit and Santhanam translation arms for the 27-Nakshatra and 12-Rashi procedures, trines, positive transit clauses and Dasha gates. Verse 70.13's *guru-sthana* wording remains literal in the Sanskrit arm; Santhanam's ninth-house reading is separate. The BAV source for 70.37–40 and exact Pinda identity for 70.41–42 remain unresolved.
+10. **BPHS Chapter 70:** added separate Sanskrit and Santhanam translation arms for the 27-Nakshatra and 12-Rashi procedures, trines, positive transit clauses and Dasha gates. Sanskrit v.70.13 describes Saturn's natal placement in *guru-sthana* and does not itself state a transit trigger; Santhanam's composite 70.12–14 reading adds a Saturn transit and interprets the place as the 9th from Lagna/Moon. The BAV source for 70.37–40 and exact Pinda identity for 70.41–42 remain unresolved.
 10. **Public/private boundary:** removed per-person event scores, a private theme hash and private forecast outputs from the current public timing documents. Existing Git history was not rewritten.
 
 ## Next steps
