@@ -17,6 +17,7 @@ from bphs_ashtakavarga import (  # noqa: E402
     GRAHA_MULTIPLIERS,
     PLANETS,
     RASHI_MULTIPLIERS,
+    REKHA_HOUSES,
     ashtakavarga_lifespan,
     compute_bav,
     compute_pinda,
@@ -60,6 +61,31 @@ class BAVConstructionTests(unittest.TestCase):
         bav = compute_bav(all_same_sign, 0, "santhanam_rekhaprad_54")
         for target, expected in EXPECTED_REKHA_COUNTS_SAN_THANAM.items():
             self.assertEqual(bav[target], expected, target)
+
+    def test_moon_bav_contributors_match_santhanam_chapter_66(self):
+        expected = {
+            1: {"Mercury", "Moon", "Jupiter"},
+            2: {"Jupiter", "Mars"},
+            3: {"Mercury", "Sun", "Moon", "Mars", "Saturn", "Venus", "Ascendant"},
+            4: {"Jupiter", "Venus", "Mercury"},
+            5: {"Mars", "Mercury", "Venus", "Saturn"},
+            6: {"Sun", "Moon", "Mars", "Saturn", "Ascendant"},
+            7: {"Sun", "Moon", "Jupiter", "Mercury", "Venus"},
+            8: {"Sun", "Mercury", "Jupiter"},
+            9: {"Venus", "Moon"},
+            10: {"Sun", "Mercury", "Jupiter", "Venus", "Moon", "Ascendant", "Mars"},
+            11: set(PLANETS) | {"Ascendant"},
+            12: set(),
+        }
+        actual = {
+            house: {
+                contributor
+                for contributor, houses in REKHA_HOUSES["Moon"].items()
+                if house in houses
+            }
+            for house in range(1, 13)
+        }
+        self.assertEqual(actual, expected)
 
     def test_sav_excludes_lagna_bav(self):
         bav = compute_bav(CHART, ASC)
