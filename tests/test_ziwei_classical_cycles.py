@@ -13,6 +13,7 @@ from ziwei_classical_cycles import (  # noqa: E402
     calculate_cycles,
     decade_start_and_direction,
     minor_start_and_direction,
+    annual_star_positions,
 )
 
 
@@ -70,6 +71,18 @@ class ZiWeiMinorLimitTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             minor_start_and_direction(0, "other")
 
+    def test_age_zero_is_not_a_valid_virtual_age(self):
+        common = dict(
+            life_palace=0,
+            gender="male",
+            birth_year_polarity="yang",
+            five_element_bureau=2,
+            birth_year_branch=2,
+            current_year_branch=0,
+        )
+        with self.assertRaises(ValueError):
+            calculate_cycles(ZiWeiCycleInput(current_age=0, **common))
+
 
 class ZiWeiCycleOutputTests(unittest.TestCase):
     def test_decade_boundary_and_five_year_split(self):
@@ -111,7 +124,7 @@ class ZiWeiCycleOutputTests(unittest.TestCase):
             **common, minor_age_variant="age_one_at_start"
         ))
         age_zero = calculate_cycles(ZiWeiCycleInput(
-            **common, minor_age_variant="age_zero_at_start"
+            **common, minor_age_variant="age_zero_diagnostic"
         ))
         self.assertEqual(age_one.minor_palace, 4)
         self.assertEqual(age_zero.minor_palace, 5)
@@ -127,6 +140,29 @@ class ZiWeiCycleOutputTests(unittest.TestCase):
             current_year_branch=6,
         ))
         self.assertEqual(result.tai_sui_palace, 6)
+
+    def test_four_flying_stars_use_the_source_offsets(self):
+        result = annual_star_positions(current_year_branch=0)
+        self.assertEqual(result.tai_sui_palace, 0)
+        self.assertEqual(result.sang_men_palace, 2)
+        self.assertEqual(result.diao_ke_palace, 10)
+        self.assertEqual(result.bai_hu_palace, 8)
+        self.assertEqual(result.guan_fu_palace, 4)
+        self.assertIsNone(result.liu_lu_palace)
+        self.assertIsNone(result.liu_yang_palace)
+        self.assertIsNone(result.liu_tuo_palace)
+
+    def test_annual_lu_yang_tuo_use_current_year_stem(self):
+        # The Complete Book's example: Ji-Chou year -> Lu Horse, Yang Goat,
+        # Tuo Snake.
+        result = annual_star_positions(current_year_branch=1, current_year_stem=5)
+        self.assertEqual(result.liu_lu_palace, 6)
+        self.assertEqual(result.liu_yang_palace, 7)
+        self.assertEqual(result.liu_tuo_palace, 5)
+
+    def test_invalid_current_year_stem_rejected(self):
+        with self.assertRaises(ValueError):
+            annual_star_positions(current_year_branch=0, current_year_stem=10)
 
     def test_classical_and_modern_decade_palaces_are_distinct(self):
         common = dict(
