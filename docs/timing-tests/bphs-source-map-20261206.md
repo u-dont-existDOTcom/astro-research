@@ -64,9 +64,15 @@ This is a family of source-defined calculations, not one universal Saturn rule. 
 
 Chapter 66 describes eight separate Ashtakavargas: seven planetary BAVs and a separate Lagna BAV. The standard Sarvashtakavarga total is the sum of the seven planetary BAVs, not the Lagna BAV.
 
-The common seven-planet totals are Sun 48, Moon 49, Mars 39, Mercury 54, Jupiter 56, Venus 52 and Saturn 39, for 337. The separate Lagna BAV totals 49. There is one material table discrepancy: the Santhanam PDF's detailed Rekhaprada list for Jupiter omits Jupiter itself from the 1st and 4th houses, yielding a 54-point Jupiter BAV and a 335-point seven-planet total. The common 337 table includes those two entries. Both are retained as separate BAV-table variants; the source discrepancy is not silently resolved.
+The BPHS Sanskrit-source Parashara table gives seven planetary totals of Sun 48, Moon 49, Mars 39, Mercury 54, Jupiter 56, Venus 52 and Saturn 39, for 337. The separate Lagna BAV totals 49. A second, genuinely different Varahamihira contributor table also preserves the 337 total. The differences are four contributor rows and six cells:
+- Moon BAV: the Moon's own contribution includes the 9th in Parashara but not Varahamihira;
+- Moon BAV: Mars contributes to the 9th in Varahamihira but not Parashara;
+- Moon BAV: Jupiter contributes to the 2nd in Parashara, while Varahamihira places that contribution in the 12th;
+- Venus BAV: Mars contributes to the 4th in Parashara, while Varahamihira places it in the 5th.
 
-The synthetic implementation in tools/timing_tests/bphs_ashtakavarga.py calculates all eight rows from the chapter's contributor-house tables. It exposes the common_337 and santhanam_rekhaprad_54 Jupiter variants, calculates standard SAV from the seven planetary BAVs only, and keeps Lagna BAV separate. Tests use invented chart placements and verify the per-house Rekha vectors, per-BAV totals and each aggregate.
+**The 54-point Jupiter reading is not currently admitted as a separate Parashara method.** The Santhanam English PDF (printed p.137, verses 53–55) lists Lagna, Mars, Sun and Mercury in Jupiter's 1st and 4th, omitting Jupiter. The Sanskrit witness at BPHS 66.53 includes *jīva* (Jupiter) in those houses and VedicPupil's translation explicitly includes Jupiter. The English omission alone creates a 54-point Jupiter row and a 335-point aggregate. We preserve that only as `santhanam_english_omission_54_diagnostic`, for literal reproduction of that English rendering; the source-backed Parashara table remains 56.
+
+The synthetic implementation in tools/timing_tests/bphs_ashtakavarga.py now exposes three explicitly named tables: `parashara_337` (default), `varahamihira_337`, and the non-admissible Santhanam English omission diagnostic. Standard SAV sums the seven planetary BAVs only; Lagna BAV remains separate. Invented-data tests verify all per-house vectors, per-BAV totals and aggregates.
 
 ### 4.2 Trikona Shodhana — chapter 67
 
@@ -105,32 +111,43 @@ The synthetic engine preserves all three arms. The Sanskrit verse is the primary
 
 The chapter assigns natural domains to planets and then gives specific target houses:
 
-| Planet | Target house from that planet | Main domain |
+| BAV source planet | Target house from that planet | Main domain |
 |---|---:|---|
 | Sun | 9th | Father |
 | Moon | 4th | Mother |
 | Mars | 3rd | Siblings, courage and land |
 | Mercury | 4th | Family, maternal uncles and friends |
-| Jupiter | 5th | Learning, religion and children |
-| Venus | 7th | Marriage, enjoyment, wealth and vehicles |
+| Jupiter | 5th | Learning, dharma and children |
+| Venus | 7th | Wife, marriage, wealth and land |
 | Saturn | 8th | Longevity |
 
-For several domains, the reduced Rekha count in the target house is multiplied by that planet's Yoga Pinda; division by 27 gives a Nakshatra and division by 12 gives a Rashi. Saturn's transit through the derived Nakshatra/Rashi or its trines is an adverse timing indicator in multiple clauses.
+**Do not confuse the BAV source planet with the transit trigger.** In several event rules the BAV/Pinda comes from one planet, but Saturn is the body whose transit activates the calculated Nakshatra or Rashi.
 
-There are also distinct positive transit clauses. Mars, Mercury and Venus have rules involving their own BAV signs with more Rekhas; these must not be collapsed into the Saturn-transit rule. The chapter's domain clauses and Dasha conditions are separate gates and must be extracted verse by verse.
+Chapter 69.1–4 says Pinda is calculated only after Trikona and Ekadhipatya Shodhana: each reduced sign count is multiplied by its Rashi measure and, where occupied, by the Graha measure; the products are summed to obtain the Pinda. Chapter 70.5–6 then gives the general house-distress procedure: multiply Yoga Pinda by the relevant bhava phala, divide by 27, and observe Saturn at the remainder Nakshatra. The general formula does **not** say that every Chapter 70 house-phala multiplier is itself fully reduced. The house-phala input layer is left unspecified unless a verse states it.
 
-The father rule in verses 7–14 is the clearest example:
-- Verses 7–9 use the Sun's BAV, the ninth sign from the Sun, its reduced Rekha count and the Sun's Yoga Pinda. The derived Nakshatra and its trines are linked to Saturn-transit distress.
-- Verses 10–11 derive a Rashi target; Saturn's transit through that sign or its trines is linked to father-related distress. The text distinguishes severe outcomes in an inauspicious Dasha from lesser suffering in a favourable Dasha.
-- Verses 13–14 add configurations involving Saturn in the ninth from Lagna or Moon with malefic association/aspect, and a Dasha condition involving the fourth lord from Lagna. The logical relationship among these clauses is not collapsed into an assumed conjunction.
+| Verses | Event domain / BAV input | Trigger and source resolution | Additional source condition or unresolved point |
+|---|---|---|---|
+| 70.5–6 | General bhava phala × relevant Yoga Pinda | Saturn at remainder Nakshatra after division by 27 | General formula; no trine stated here |
+| 70.7–9 | Sun BAV, 9th from Sun; Sun Yoga Pinda | Saturn at remainder Nakshatra and its trines | House-phala raw/reduced layer not stated |
+| 70.10–11 | Same Sun/9th-from-Sun calculation | Saturn at remainder Rashi after division by 12, or its trine | Afflicting Dasha gates the severe outcome; otherwise hardship |
+| 70.12 | Natal malefic condition: Rahu, Saturn or Mars in 4th from Sun | No BAV transit formula | Jupiter/Venus aspect is the stated exception |
+| 70.13 | Natal/transit condition involving Saturn in *guru-sthana* from Lagna or Moon | Saturn joined/aspected by malefics | Preserve *guru-sthana* literally; its exact house/sign meaning needs a second witness |
+| 70.14 | Fourth lord from Lagna | Dasha condition | Unfavourable versus favourable Dasha is explicit |
+| 70.19–20 | Sun BAV | Month/year electional rule: zero versus higher Rekha counts | Threshold for “higher” and month/year assignment not specified |
+| 70.21 | Moon BAV | Avoid auspicious acts when Moon transits signs with “many” zeros | “Many” is not quantified |
+| 70.22–23 | Moon BAV, 4th from Moon; Moon Yoga Pinda | Saturn at remainder Nakshatra and its trines after division by 27 | House-phala input layer not stated |
+| 70.24–27 | Mars BAV, 3rd from Mars; brothers/courage/land | 70.25 uses Trikona-reduced high-result signs; 70.26 Mars through low-result signs; 70.27 Saturn at remainder Nakshatra | 70.27 multiplies Pinda by 3rd-house phala; its raw/reduced layer is not restated |
+| 70.28–29 | Mercury BAV, 4th from Mercury; family/maternal uncles/friends | 70.28 Mercury through higher-result signs; 70.29 Saturn at remainder Nakshatra | 70.29 explicitly says Mercury BAV is reduced, but the precise Shodhana layer and inherited arithmetic need collation |
+| 70.30–33 | Jupiter BAV, 5th from Jupiter; children/dharma/learning | 70.32–33: Pinda × 5th-house phala; Saturn at remainder Nakshatra after division by 27 | 70.31's child-count rule excludes enemy/debilitated planets; exact operation needs collation |
+| 70.34 | Enemy/conflict Ashtakavarga | No executable trigger admitted | The Sanskrit identifying the relevant Ashtakavarga is damaged |
+| 70.35–36 | Venus BAV, 7th from Venus and its trines; wife/wealth/land | Pinda multiplied “as before” | General Saturn/Nakshatra mechanics may be inherited from 70.5–6, but v.36 does not restate trigger/divisor; keep partial |
+| 70.37–40 | Age-year illness/enmity/longevity indicators | Sum phala Lagna→Saturn and Saturn→Lagna; results are age-years | BAV source rows and raw/reduced layer are not identified; v.40 adds Dasha-arishta coincidence |
+| 70.41–42 | Saturn BAV, 8th from Saturn | Pinda × 8th-house phala; Saturn at Nakshatra remainder / trine (27) and Rashi remainder / trine (12) | Exact Pinda source and house-phala layer are not fully restated |
+| 70.43–44 | Saturn's own BAV | Saturn through high-Rekha versus Bindu-marked signs | Qualitative; no numerical “high” threshold |
 
-Other domain rules must be implemented separately:
-- Mother: fourth from Moon.
-- Siblings: third from Mars; Mars's own transit through signs with more Rekhas is a separate positive clause.
-- Family/maternal uncle/friends: fourth from Mercury.
-- Children/learning/religion: fifth from Jupiter.
-- Marriage/wealth/vehicles: seventh from Venus; Venus's own transit through signs with more Rekhas is a separate positive clause.
-- Longevity: eighth from Saturn.
+The earlier summary incorrectly described verse 70.13 as Saturn in the ninth from Lagna or Moon. The Sanskrit says *guru-sthāne*; the source map now preserves that phrase without guessing a house number. Verse 70.14 is a separate fourth-lord Dasha gate. These clauses are not merged into one assumed conjunction.
+
+The source-specific registry is in `tools/timing_tests/bphs_ch70_rules.py`, with invented-data-free integrity tests in `tests/test_bphs_ch70_rules.py`. The generic arithmetic helper `derive_transit_target` now requires an explicit house-phala input-layer label and identifies the BAV source planet; it does not infer the transit trigger. The registry carries the actual trigger body and timing unit. This prevents a Sun BAV target from being misread as a Sun transit when the verse specifies Saturn.
 
 ### 4.6 Electional and age-level rules — chapter 70
 
@@ -161,7 +178,23 @@ A bounded GitHub scan found two usable references:
 - adarshj322/dashaflow, MIT-licensed, version 1.5.3, file src/dashaflow/ashtakavarga.py (retrieved commit f7be0f04e820b73230c6ca38b36271fa8ba7ff0c). It implements seven BAV tables, SAV, reductions and Pinda. Its BAV totals match the standard 337 aggregate, but its Trikona handling of two zero values and its one-occupied Ekadhipatya branch differ from the source-verse reading. Its tests check aggregate totals but do not settle the source variants.
 - arunmax1-oss/Ashtakavarga-timeline, file vedic/ashtakavarga.py. Its BAV table matches the first implementation. No repository licence was found, so it is a reference only; no code was copied.
 
-The new implementation is independently authored from the BPHS source tables and keeps the material variants explicit. It is in tools/timing_tests/bphs_ashtakavarga.py with invented-data tests in tests/test_bphs_ashtakavarga.py. It implements the common 337-point and Santhanam detailed Rekhaprada BAV variants, SAV, separate Lagna BAV, Trikona and Ekadhipatya variants, Pinda multiplier variants, target derivation and the Ch.71 lifespan conversion. The source-verse Ekadhipatya arm preserves unequal both-empty pairs; only the common-software arm applies both-to-minimum. The Ch.71 default sums seven grahas, with Lagna inclusion available only as an explicit sensitivity. It does not calculate planetary ephemerides, transit windows, qualitative house strength or personal event scores.
+The new implementation is independently authored from the BPHS source tables and keeps the material variants explicit. It is in tools/timing_tests/bphs_ashtakavarga.py with invented-data tests in tests/test_bphs_ashtakavarga.py. It implements the Parashara and Varahamihira 337-point BAV tables plus the non-admissible Santhanam English omission diagnostic, SAV, separate Lagna BAV, Trikona and Ekadhipatya variants, Pinda multiplier variants, target arithmetic and the Ch.71 lifespan conversion. The source-verse Ekadhipatya arm preserves unequal both-empty pairs; only the common-software arm applies both-to-minimum. The Ch.71 default sums seven grahas, with Lagna inclusion available only as an explicit sensitivity. The Chapter 70 source-specific registry is in tools/timing_tests/bphs_ch70_rules.py. These modules do not calculate planetary ephemerides or personal event scores.
+
+
+### 4.9 Chapter 66/70 source collation update — 7 December 2026
+
+The earlier 54-versus-56 Jupiter discrepancy was reclassified. BPHS 66.53 Sanskrit includes *jīva* (Jupiter) in Jupiter's 1st and 4th BAV contributor lists. The Santhanam English PDF printed page 137 omits Jupiter in those two lists. The 54-point result is retained only as a diagnostic reproducing that English rendering, not as an established separate Parashara method. The Parashara and Varahamihira 337-point tables are now separate variants; the four differing contributor rows/six cells are recorded in section 4.1.
+
+The Chapter 70 review also corrected the earlier description of v.70.13: it says *guru-sthāne* from Lagna or Moon, not “ninth from Lagna or Moon.” The registry preserves the literal term pending a second witness. It separately records the v.70.11 afflicting-Dasha gate and v.70.14 fourth-lord Dasha condition.
+
+Primary/source witnesses checked:
+- VedicPupil, BPHS 66.22–23 (Moon BAV Sanskrit and translation): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-22 and https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-23
+- VedicPupil, BPHS 66.53 (Jupiter BAV Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-53
+- VedicPupil, BPHS 66.56–58 (Venus BAV Sanskrit): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-56, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-57, https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-66/verse-58
+- Santhanam English rendering, BPHS PDF printed p.137, verses 53–55: https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf
+- Independent Parashara/Varahamihira table comparison: https://sanatans.in/astrology/ashtakavarga-calculator/
+- VedicPupil, BPHS 69.1–4 (Pinda requires prior Trikona and Ekadhipatya Shodhana): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-69/verse-1
+- VedicPupil, BPHS chapter 70 (verses 5–44): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-70
 
 ## 5. Fixed-age natal event rules — BPHS chapter 20
 
