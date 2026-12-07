@@ -142,7 +142,7 @@ METHODS: tuple[AyurdayaMethod, ...] = tuple(
         family_id="nakshatramsaka",
         family_name="Nakshatramsakayurdaya",
         variant_name="Kalachakra",
-        specification="specified_in_ch61",
+        specification="named_only_in_ch61",
         source_reference="BPHS Ch.61 v.2; BPHS Ch.65 Kalachakra Dasha; Bṛhat Jātaka IX, Iyer 1885, p.112",
         notes="The commentary names Kalachakra as one of the two Nakshatramsaka methods. Its procedure is cross-referenced to the separate Kalachakra chapter, not rederived in Ch.61 v.17-19.",
     ),
