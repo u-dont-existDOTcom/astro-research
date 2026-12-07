@@ -20,6 +20,7 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
         c = ChartContext(
             lagna_sign=3,
             lagna_lord_sign=9,
+            seventh_lord_sign=3,
             tenth_lord_sign=0,
             sun_sign=3,
             rahu_sign=0,
@@ -35,10 +36,12 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
         self.assertTrue(by_name(rows, "Ashtottari", "verse_46_23_day_night_plus_paksha").eligible)
         self.assertTrue(by_name(rows, "Shodshottari", "verse_46_24_paksha_plus_lagna_hora").eligible)
         self.assertTrue(by_name(rows, "Dwadashottari", "lagna_navamsa_lord_venus").eligible)
-        self.assertTrue(by_name(rows, "Panchottari", "cancer_lagna_and_cancer_dwadashamsa").eligible)
+        self.assertTrue(by_name(rows, "Panchottari", "translation_cancer_lagna_and_cancer_dwadashamsa").eligible)
+        self.assertFalse(by_name(rows, "Panchottari", "sanskrit_cancer_lagna_in_sun_navamsa").eligible)
         self.assertTrue(by_name(rows, "Shatabdika", "lagna_vargottama").eligible)
         self.assertTrue(by_name(rows, "Chaturashiti-sama", "tenth_lord_in_tenth").eligible)
-        self.assertTrue(by_name(rows, "Dwisaptati-sama", "lagna_lord_in_lagna_or_seventh").eligible)
+        self.assertTrue(by_name(rows, "Dwisaptati-sama", "sanskrit_lagna_lord_in_seventh_or_seventh_lord_in_lagna").eligible)
+        self.assertTrue(by_name(rows, "Dwisaptati-sama", "translation_lagna_lord_in_lagna_or_seventh").eligible)
         self.assertTrue(by_name(rows, "Shasthayani", "sun_in_lagna").eligible)
         self.assertFalse(by_name(rows, "Shattrimshat-sama", "day_sun_hora_or_night_moon_hora").eligible)
 
@@ -113,9 +116,100 @@ class BPHSAlternativeDashaEligibilityTests(unittest.TestCase):
             ).eligible)
 
 
+    def test_ashtottari_verse_23_translation_label_does_not_override_sanskrit(self):
+        rows = evaluate_eligibility(ChartContext(
+            birth_day_night="day",
+            birth_paksha="krishna",
+        ))
+        primary = by_name(
+            rows, "Ashtottari", "verse_46_23_day_night_plus_paksha"
+        )
+        translation = by_name(
+            rows, "Shodshottari (alternate English label)",
+            "translation_v23_section_label_only",
+        )
+        self.assertTrue(primary.eligible)
+        self.assertTrue(translation.eligible)
+        self.assertIn("Sanskrit wording explicitly names Ashtottari", translation.note)
+        self.assertNotEqual(primary.system, translation.system)
+
+    def test_panchottari_sanskrit_sun_navamsa_and_english_dwadashamsa_are_separate(self):
+        sanskrit = evaluate_eligibility(ChartContext(
+            lagna_sign=3,
+            lagna_navamsa_lord="Sun",
+            lagna_dwadashamsa_sign=4,
+        ))
+        english = evaluate_eligibility(ChartContext(
+            lagna_sign=3,
+            lagna_navamsa_lord="Moon",
+            lagna_dwadashamsa_sign=3,
+        ))
+        self.assertTrue(by_name(
+            sanskrit, "Panchottari", "sanskrit_cancer_lagna_in_sun_navamsa"
+        ).eligible)
+        self.assertFalse(by_name(
+            sanskrit, "Panchottari", "translation_cancer_lagna_and_cancer_dwadashamsa"
+        ).eligible)
+        self.assertFalse(by_name(
+            english, "Panchottari", "sanskrit_cancer_lagna_in_sun_navamsa"
+        ).eligible)
+        self.assertTrue(by_name(
+            english, "Panchottari", "translation_cancer_lagna_and_cancer_dwadashamsa"
+        ).eligible)
+
+    def test_dwisaptati_sanskrit_and_translation_conditions_are_not_collapsed(self):
+        # Lagna Aries; Lagna lord in the 7th, 7th lord not in Lagna:
+        # Sanskrit is eligible, while the alternative English arm is not.
+        sanskrit_only = evaluate_eligibility(ChartContext(
+            lagna_sign=0,
+            lagna_lord_sign=6,
+            seventh_lord_sign=8,
+        ))
+        self.assertTrue(by_name(
+            sanskrit_only, "Dwisaptati-sama",
+            "sanskrit_lagna_lord_in_seventh_or_seventh_lord_in_lagna",
+        ).eligible)
+        self.assertFalse(by_name(
+            sanskrit_only, "Dwisaptati-sama",
+            "translation_lagna_lord_in_lagna_or_seventh",
+        ).eligible)
+
+        # Lagna lord in Lagna is eligible only under the alternate English arm.
+        translation_only = evaluate_eligibility(ChartContext(
+            lagna_sign=0,
+            lagna_lord_sign=0,
+            seventh_lord_sign=8,
+        ))
+        self.assertFalse(by_name(
+            translation_only, "Dwisaptati-sama",
+            "sanskrit_lagna_lord_in_seventh_or_seventh_lord_in_lagna",
+        ).eligible)
+        self.assertTrue(by_name(
+            translation_only, "Dwisaptati-sama",
+            "translation_lagna_lord_in_lagna_or_seventh",
+        ).eligible)
+
+    def test_missing_seventh_lord_keeps_sanskrit_dwisaptati_unknown(self):
+        rows = evaluate_eligibility(ChartContext(
+            lagna_sign=0,
+            lagna_lord_sign=6,
+        ))
+        self.assertIsNone(by_name(
+            rows, "Dwisaptati-sama",
+            "sanskrit_lagna_lord_in_seventh_or_seventh_lord_in_lagna",
+        ).eligible)
+        self.assertTrue(by_name(
+            rows, "Dwisaptati-sama",
+            "translation_lagna_lord_in_lagna_or_seventh",
+        ).eligible)
+
     def test_invalid_sign_index_is_rejected(self):
         with self.assertRaises(ValueError):
             evaluate_eligibility(ChartContext(lagna_sign=12))
+
+    def test_boolean_is_not_a_valid_sign_index(self):
+        with self.assertRaises(ValueError):
+            evaluate_eligibility(ChartContext(lagna_sign=True))
 
 
 if __name__ == "__main__":
