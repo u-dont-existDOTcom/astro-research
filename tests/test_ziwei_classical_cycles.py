@@ -164,6 +164,10 @@ class ZiWeiCycleOutputTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             annual_star_positions(current_year_branch=0, current_year_stem=10)
 
+    def test_invalid_sexagenary_year_pair_rejected(self):
+        with self.assertRaises(ValueError):
+            annual_star_positions(current_year_branch=0, current_year_stem=5)
+
     def test_classical_and_modern_decade_palaces_are_distinct(self):
         common = dict(
             life_palace=5,
