@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 from bphs_shasthihayani_dasha import (  # noqa: E402
     LORD_ORDER,
     SANSKRIT_28_STAR_MAPPING,
-    SANTHANAM_TABLE_MAPPING,
+    ALTERNATE_ENGLISH_27_STAR_MAPPING,
     build_sequence,
 )
 
@@ -24,11 +24,11 @@ class ShasthihayaniTests(unittest.TestCase):
         self.assertEqual(counts, [3, 4, 3, 4, 3, 4, 3, 4])
 
     def test_santhanam_table_variant_preserves_nonconsecutive_assignment(self):
-        self.assertEqual(len(SANTHANAM_TABLE_MAPPING), 27)
-        self.assertNotIn("Chitra", SANTHANAM_TABLE_MAPPING)
-        self.assertEqual(SANTHANAM_TABLE_MAPPING["Punarvasu"], "Jupiter")
-        self.assertEqual(SANTHANAM_TABLE_MAPPING["Uttara Ashadha"], "Sun")
-        self.assertEqual(SANTHANAM_TABLE_MAPPING["Revati"], "Mars")
+        self.assertEqual(len(ALTERNATE_ENGLISH_27_STAR_MAPPING), 27)
+        self.assertNotIn("Chitra", ALTERNATE_ENGLISH_27_STAR_MAPPING)
+        self.assertEqual(ALTERNATE_ENGLISH_27_STAR_MAPPING["Punarvasu"], "Jupiter")
+        self.assertEqual(ALTERNATE_ENGLISH_27_STAR_MAPPING["Uttara Ashadha"], "Sun")
+        self.assertEqual(ALTERNATE_ENGLISH_27_STAR_MAPPING["Revati"], "Mars")
 
     def test_sanskrit_variant_sequence_and_duration(self):
         result = build_sequence("Ashwini")
