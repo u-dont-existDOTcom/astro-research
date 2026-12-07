@@ -8,7 +8,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 
-from varahamihira_ch9_timing import RULES, get_rule, validate_registry  # noqa: E402
+from varahamihira_ch9_timing import (  # noqa: E402
+    RULES,
+    calculate_planet_av_years,
+    calculate_saturn_specific_lifespan,
+    get_rule,
+    validate_registry,
+)
 
 
 class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
@@ -120,6 +126,39 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
         self.assertEqual(rule.dasha_gate, "malefic_dasha_for_death")
         self.assertEqual(rule.timing_unit, "lifespan_estimate")
         self.assertIn("8th from Lagna", rule.notes)
+
+    def test_planet_av_years_uses_raw_bav_and_exact_7_27_remainders(self):
+        row = [1] * 12
+        signs = {planet: 0 for planet in
+                 ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")}
+        result = calculate_planet_av_years("Sun", row, signs)
+        self.assertEqual(result.rashi_weighted_total, 96)
+        self.assertEqual(result.graha_weighted_total, 45)
+        self.assertEqual(result.weighted_total, 141)
+        self.assertEqual((result.years, result.months, result.days), (36, 6, 20))
+        self.assertEqual(result.subday_remainder_numerator, 0)
+
+    def test_saturn_specific_lifespan_uses_eighth_from_lagna_and_age_band_input(self):
+        raw = [3] * 12
+        reduced = [1] * 12
+        signs = {planet: 0 for planet in
+                 ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")}
+        early = calculate_saturn_specific_lifespan(raw, reduced, 0, signs, "1_33")
+        middle = calculate_saturn_specific_lifespan(raw, reduced, 0, signs, "34_66")
+        late = calculate_saturn_specific_lifespan(raw, reduced, 0, signs, "67_100")
+        self.assertEqual(early.eighth_from_lagna_sign, 7)
+        self.assertEqual(early.eighth_house_raw_rekhas, 3)
+        self.assertEqual(early.unadjusted_quotient, 48)
+        self.assertEqual((early.adjusted_lifespan, middle.adjusted_lifespan,
+                          late.adjusted_lifespan), (21, 48, 75))
+
+    def test_saturn_specific_lifespan_rejects_unknown_age_band(self):
+        raw = [3] * 12
+        reduced = [1] * 12
+        signs = {planet: 0 for planet in
+                 ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")}
+        with self.assertRaises(ValueError):
+            calculate_saturn_specific_lifespan(raw, reduced, 0, signs, "unknown")
 
 
 if __name__ == "__main__":
