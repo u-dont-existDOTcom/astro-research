@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from typing import Literal
 
 
-ShatabdikaYearVariant = Literal["standard_100_year", "verse_34_literal_33"]
+ShatabdikaYearVariant = Literal["standard_100_year"]
 BalancePolicy = Literal[
     "explicit_vimshottari_style_balance_but_fraction_rule_pending",
     "not_specified_in_cited_verses",
@@ -146,13 +146,9 @@ def build_sequence(
     _validate_nakshatra(birth_nakshatra_index, "birth_nakshatra_index")
 
     if system == "Shatabdika":
-        if shatabdika_variant not in {"standard_100_year", "verse_34_literal_33"}:
+        if shatabdika_variant != "standard_100_year":
             raise ValueError("unknown Shatabdika year variant")
-        years = (
-            (5, 5, 10, 10, 20, 20, 30)
-            if shatabdika_variant == "standard_100_year"
-            else (5, 5, 10, 10, 20, 20, 33)
-        )
+        years = (5, 5, 10, 10, 20, 20, 30)
         periods = tuple(
             DashaLord(planet, duration)
             for planet, duration in zip(
