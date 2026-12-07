@@ -1,42 +1,19 @@
 {
   "schema": "source_bound_active_task_v01",
   "task_id": "astro-research-timing-controls-20261206",
-  "parent_outcome": "Identify whether any source-defined astrological timing method has a stable, chart-specific relationship with reported life-event windows, without conflating this with natal personality fit.",
-  "owner_request": "Audit the existing 90-method timing library and implement interval-aware chart-decoy and false-alarm controls before expanding or ranking the candidate library.",
+  "parent_outcome": "Provide interval-aware scoring, shared-shift nulls, chart-decoy controls and false-alert definitions for source-defined timing methods.",
   "status": "MERGED",
-  "execution": "Generic interval-aware timing code, tests and documentation were merged in PR #53. The source-level audit confirms 82 chart-dependent methods plus eight sky-only/calendar controls. The previous private 90-method result was reproduced byte-for-byte. A private 300-decoy interval-aware run and private owner-confirmed quiet-period alert-burden run were completed. All per-person metrics, dates and outputs remain in astro-private; no personal data or results were copied here.",
-  "no_model_bank_expansion": true,
-  "no_personal_data_in_public_repository": true,
-  "private_boundary": "All birth data, event dates/ranges, narratives, private result files, decoy results and alert dates stay in the authorized private astro-private repository or local private storage. Public code and tests use invented data only.",
-  "artifacts": [
+  "public_execution": "Generic interval normalization, circular-shift controls, decoy-chart aggregation and alert-episode calculations are implemented in the public timing library. Public fixtures are invented and the tests cover interval bounds, event weighting, common shifts, decoy aggregation and quiet-window validation.",
+  "public_artifacts": [
     "tools/timing_tests/intervals.py",
     "tools/timing_tests/range_decoys.py",
     "tools/timing_tests/range_alerts.py",
     "tests/test_timing_interval_controls.py",
     "docs/timing-tests/coverage-audit-20261206.md",
-    "docs/timing-tests/range-controls.md",
-    "scripts/verify_timing_controls_task.py",
-    "state/tasks/ACTIVE-TASK.json",
-    "state/tasks/20261206-timing-controls.json",
-    "state/CURRENT-STATE.md",
-    "docs/INDEX.md",
-    "README.md",
-    "docs/timing-tests/README.md"
+    "docs/timing-tests/range-controls.md"
   ],
-  "acceptance": [
-    "Interval means preserve each event window's width and weight each event equally.",
-    "Circular shifts move all windows by the same offset and preserve their relative clustering.",
-    "Decoy charts use the same location and a reproducible birth-moment sampling rule, with the same event windows and shifted-window null.",
-    "Best-of-all-methods chart specificity is compared against the full decoy distribution.",
-    "Alert burden is reported separately from alerts inside owner-confirmed quiet intervals; unreported dates are never assumed quiet.",
-    "False-alert episodes are counted within each confirmed quiet interval, even when a global alert run also overlaps a scored event.",
-    "Synthetic unit tests cover interval bounds, circular shifts, decoy aggregation, alert episodes, quiet-window validation and event-spanning alerts.",
-    "Public artifact privacy scan finds no personal dates, names, event labels, birth times, or private paths.",
-    "Repository tests, active-repository verification, GitHub audit, diff checks, and relative-link checks pass."
-  ],
+  "privacy_boundary": "No personal event windows, chart inputs, quiet periods, per-person metrics or private result files are included in this public task record.",
   "next_action": "Continue source-defined method coverage in task astro-research-timing-method-coverage-20261206.",
   "pull_request_number": 53,
-  "merge_pr_number": 53,
-  "merge_commit_sha": "49869f21983fdd763f9767b8855bdb8da7bcceea",
-  "completed_at": "2026-12-06"
+  "merge_commit_sha": "49869f21983fdd763f9767b8855bdb8da7bcceea"
 }

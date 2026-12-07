@@ -1,294 +1,92 @@
 {
   "schema": "astro_research_completion_claims_scope_v01",
-  "current_utc_date": "2026-11-22",
-  "root_owner_goal": "Historically source-qualified, reproducible Human Design + Western + Vedic + Chinese + Gene Keys synthesis and non-bespoke, fair full-century chart-to-observable-behavior comparison with independent validation, preserving private evidence",
+  "current_utc_date": "2026-12-07",
+  "root_owner_goal": "Historically source-qualified, reproducible Human Design + Western + Vedic + Chinese + Gene Keys research, with honest source variants, reproducible methods and independent validation where claimed.",
   "root_status": "OPEN",
   "root_completion_certified": false,
-  "explanation": "A historical source page read or a fixed-grid astronomical scan completing its own limited scope must never become a claim that complete source algorithm, personal behavioral ranking, or independent validation are finished.",
+  "explanation": "A completed source passage, finite astronomical scan or synthetic test is a limited milestone; it is not a complete historical algorithm, person-level behavioral ranking or independent validation.",
   "coverage_layers": [
     {
       "id": "source_documentary_intake",
       "status": "PARTIAL_OVERALL",
-      "subscope": "Some sections, including earlier Ptolemy Book III documentary extraction, marked read/extracted by 2026-10-06; reading/extraction is not execution and not a fidelity-critical all-book corpus",
+      "subscope": "Selected public primary and secondary source passages have been collated; this is not a complete all-tradition source corpus.",
       "evidence_path": "docs/astrohd/ptolemy_i24_wolf_1559_original_commentary_orb_adjudication_20261122.md",
-      "missing": "critical manuscript variants; other systems and source completeness"
+      "missing": "Critical manuscript variants, complete source coverage for other traditions and unresolved interpretive rules."
     },
     {
       "id": "western_planetary_grid",
       "status": "COMPLETE_DECLARED_FINITE_GRID_ONLY",
-      "subscope": "1926-11-19 inclusive to 2026-11-19 exclusive, 3,506,400 UTC quarter-hour timestamps at ONE fixed source-neutral research location, not all world locations or continuous birth instants",
+      "subscope": "A finite quarter-hour UTC grid for the declared century at one fixed-location research site; not all world locations or continuous birth instants.",
       "evidence_path": "tools/astrohd/reference/research/lilly_1647_house_accidental_fortitude_full_century_public_v01.json",
       "mechanical_samples": 3506400,
-      "missing": "all geographic locations, continuous times and variable birth-clock errors"
+      "missing": "All geographic locations, continuous times and variable birth-clock errors."
     },
     {
       "id": "hd_structural_join",
       "status": "COMPLETE_DECLARED_FINITE_GRID_WITH_ABSTENTIONS",
-      "subscope": "288,908 structural HD state intervals joined to that one Western UTC clock sample grid; 125 near-boundary UTC samples abstain; no psychological meaning",
+      "subscope": "HD structural state intervals joined to the declared finite UTC grid; unresolved boundary samples abstain and carry no psychological meaning.",
       "evidence_path": "tools/astrohd/reference/research/lilly_1647_house_accidental_fortitude_full_century_public_v01.json",
       "structural_intervals": 288908,
       "unknown_sample_count": 125,
-      "missing": "independent empirical HD personality/outcome validation"
+      "missing": "Independent empirical HD personality/outcome validation."
     },
     {
       "id": "ptolemy_iii13_full_governor",
       "status": "PARTIAL_SOURCE_CONDITIONAL_ONLY",
-      "subscope": "Four-mode Ptolemaic candidate algebra plus five modern sensitivity angles and conditional dual aspect witnesses, not full historical governor",
-      "evidence_path": "docs/astrohd/ptolemy_lilly_hd_same_instant_century_source_arbitration_20261122.md",
+      "subscope": "Source-conditional candidate geometry and separately labeled sensitivity variants; not a complete historical governor.",
+      "evidence_path": "docs/astrohd/ptolemy_iii13_five_mode_aspect_and_sect_20261123.md",
       "mechanical_consensus_samples": 4553,
-      "missing": "historical fifth phase/aspect and contrary testimony, sect/condition strength, decisive tie policy"
+      "missing": "Historical fifth phase/aspect, contrary testimony, sect/condition strength and decisive tie policy."
     },
     {
       "id": "lilly_cvii_full_manners_significator",
       "status": "PARTIAL_SOURCE_CONDITIONAL_ONLY",
-      "subscope": "96 alternative first/second/dispositor/partile/source branch stage paths; final S5 original positive five essential points under 3 terms \u00d7 2 experimental aggregation, plus separate house-only accidental witness",
+      "subscope": "Source-conditioned stage and strength components with historical variants preserved; not a complete historical manners significator.",
       "evidence_path": "docs/astrohd/lilly_1647_original_fortitudes_debilities_source_coverage_20261122.md",
-      "missing": "original mutual reception and negative dignities, all accidental strengths, ambiguity in earlier stage and individual ruler nomination"
+      "missing": "Original mutual reception and negative dignities, all accidental strengths, ambiguity in earlier stages and final source arbitration."
     },
     {
       "id": "whole_century_behavioral_scorer",
       "status": "NOT_RUN",
-      "subscope": "Complete source-qualified, preregistered all-system human behavioral scorer remains NOT_RUN. An explicitly partial, fixed-location century HD + Ptolemy development rubric has now been exhaustively applied; not a full historical or independent human validation.",
-      "evidence_path": "state/CURRENT-STATE.md",
-      "missing": "original algorithm and behavioral mapping, nonastrological baselines, unknown/tie handling",
-      "partial_development_run": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/full_grid_behavior_comparison_20261123.md",
-        "grid_rows": 3506400,
-        "ranked_rows": 3506275,
-        "boundary_unknown": 125,
-        "historical_uncertainty_branches": 64,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_planet_character_run": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/ptolemy_planet_character_comparison_20261123.md",
-        "grid_rows": 3506400,
-        "ranked_rows": 3506275,
-        "boundary_unknown": 125,
-        "historical_uncertainty_branches": 64,
-        "fixed_condition_arms": 6,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_conditioned_character_run": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/ptolemy_conditioned_character_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "ranked_rows": 3506275,
-        "boundary_unknown": 125,
-        "historical_uncertainty_branches": 64,
-        "condition_policies": 2,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_lilly_character_panel": {
-        "status": "EXECUTED_SELECTED_PANEL_ONLY",
-        "evidence_path": "docs/astrohd/lilly_cviii_character_panel_comparison_20261124.md",
-        "panel_units": 15,
-        "historical_variants": 96,
-        "fixed_arms": 4,
-        "frozen_evidence_versions": 2,
-        "full_grid_executed": false,
-        "private_individual_results_published": false
-      },
-      "partial_lilly_character_grid": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/lilly_cviii_character_century_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "ranked_rows": 3506275,
-        "boundary_unknown": 125,
-        "historical_variants": 96,
-        "stage_count_checks": 1056,
-        "fixed_arms": 4,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_saravali_combination_grid": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/saravali_pair_triple_behavior_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "HD_boundary_unknown": 125,
-        "geometry_unknown_with_known_HD_range": [
-          10,
-          19
-        ],
-        "shared_usable_rows": 3506210,
-        "source_configurations": 56,
-        "geometry_arms": 4,
-        "overlap_arms": 4,
-        "mapping_arms": 2,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_saravali_lunar_solar_grid": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/saravali_lunar_solar_behavior_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "shared_usable_rows": 3506238,
-        "source_clauses": 48,
-        "direct_directions": 32,
-        "proxy_directions": 64,
-        "new_arms_per_coding": 80,
-        "replayed_conjunction_arms_per_coding": 4,
-        "frozen_evidence_versions": 2,
-        "private_individual_results_published": false
-      },
-      "partial_chinese_grid": {
-        "status": "EXECUTED_DECLARED_FINITE_GRID_ONLY",
-        "evidence_path": "docs/astrohd/chinese_bazi_ziwei_behavior_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "common_usable_rows": 3505937,
-        "element_condition_clauses": 11,
-        "main_star_entries": 14,
-        "direct_directions": 26,
-        "proxy_directions": 41,
-        "arms_per_coding": 108,
-        "frozen_evidence_versions": 2,
-        "daily_calendar_witness_checks": 36534,
-        "jie_term_pairs": 1236,
-        "ziwei_synthetic_placement_inputs_per_scope": 259200,
-        "private_individual_results_published": false
-      },
-      "partial_multitradition_intersections": {
-        "status": "EXECUTED_FROZEN_POINT_SCORE_INTERSECTIONS_ONLY",
-        "evidence_path": "docs/astrohd/multitradition_same_row_comparison_20261124.md",
-        "grid_rows": 3506400,
-        "shared_usable_rows": 3505900,
-        "point_score_arms_per_coding": 1117,
-        "frozen_evidence_versions": 2,
-        "identical_variant_both_coding_pass_executed": true,
-        "prior_marginals_replayed": true,
-        "private_individual_results_published": false
-      },
-      "partial_multitradition_survivor_diagnostics": {
-        "status": "EXECUTED_FROZEN_SURVIVOR_AND_CONDITIONAL_CLOCK_CONTROL_DIAGNOSTIC",
-        "evidence_path": "docs/astrohd/multitradition_survivor_diagnostics_20261124.md",
-        "source_grid_rows": 3506400,
-        "point_score_arms_per_coding": 1117,
-        "frozen_evidence_versions": 2,
-        "clock_controls": 64,
-        "prior_survivor_identities_replayed": true,
-        "primary_item_score_replay": true,
-        "private_individual_results_published": false
-      },
-      "partial_hd_generic_answer_sensitivity": {
-        "status": "EXECUTED_HYPOTHETICAL_COMPLETE_MAPPED_TOKEN_SPACE_NOT_ACTUAL_ANSWERS",
-        "evidence_path": "docs/astrohd/hd_generic_answer_sensitivity_20261124.md",
-        "source_grid_rows": 3506400,
-        "frozen_evidence_versions": 2,
-        "baseline_replayed": true,
-        "new_personal_observations_admitted": 0,
-        "private_individual_results_published": false
-      },
-      "partial_contextual_hd_evidence": {
-        "status": "EXECUTED_SEPARATE_CONTEXTUAL_ADMISSION_SENSITIVITY",
-        "evidence_path": "docs/astrohd/contextual_hd_observation_admission_20261124.md",
-        "source_grid_rows": 3506400,
-        "original_baseline_replayed": true,
-        "exact_subset_condition_verified": true,
-        "revised_questionnaire_deployed": false,
-        "private_individual_results_published": false
-      },
-      "partial_hd_complete_archetype_comparison": {
-        "status": "EXECUTED_BOUNDED_FULL_CATALOGUE_AND_CROSS_SYSTEM_INTERSECTIONS",
-        "evidence_path": "docs/astrohd/hd_complete_archetype_behavior_comparison_20261124.md",
-        "source_grid_rows": 3506400,
-        "shared_usable_rows": 3505900,
-        "gate_rows": 64,
-        "channel_rows": 36,
-        "ordered_profile_rows": 12,
-        "line_abstraction_rows": 6,
-        "direct_directions": 38,
-        "proxy_directions": 125,
-        "point_score_arms_per_coding": 40,
-        "original_and_contextual_baselines_replayed": true,
-        "full_grid_non_hd_flags_retained_privately": true,
-        "private_individual_results_published": false
-      },
-      "partial_hd_specific_observable_comparison": {
-        "status": "EXECUTED_SOURCE_SPECIFIC_BLOCK_AND_WEIGHT_DIAGNOSTICS",
-        "evidence_path": "docs/astrohd/hd_specific_observable_comparison_20261124.md",
-        "source_grid_rows": 3506400,
-        "shared_usable_rows": 3505900,
-        "generic_items": 22,
-        "domains": 4,
-        "mapped_carrier_entries": 75,
-        "direct_directions": 44,
-        "proxy_directions": 54,
-        "new_point_choices_per_coding": 80,
-        "old_cross_arm_pair_records_replayed": 82,
-        "actual_rival_identity_and_item_trace": true,
-        "weight_policies": 6,
-        "private_individual_results_published": false
-      },
-      "partial_fixed_model_transfer": {
-        "status": "EXECUTED_DEVELOPMENT_SELECTED_FIXED_PAIR_AND_SEPARATE_PERSON_TRANSFER",
-        "evidence_path": "docs/astrohd/fixed_model_development_transfer_20261125.md",
-        "development_HD_choices": 121,
-        "development_Western_choices": 1153,
-        "source_grid_rows": 3506400,
-        "ranked_rows": 3506275,
-        "development_ranks_replayed": true,
-        "universal_interpretation_superiority_required": false,
-        "transfer_validated": false,
-        "private_individual_results_published": false
-      },
-      "partial_transfer_evidence_coverage": {
-        "status": "AUDIT_EXECUTED_PENDING_PARTICIPANT_RESPONSES",
-        "evidence_path": "docs/astrohd/transfer_observation_coverage_20261125.md",
-        "additional_model_selection_authorized_now": false,
-        "private_data_published": false
-      },
-      "partial_person_specific_top_model_audit": {
-        "status": "EXISTING_FULL_GRID_RANKS_AUDITED",
-        "evidence_path": "docs/astrohd/person_specific_top_model_selection_20261205.md",
-        "HD_candidate_models": 121,
-        "Western_candidate_models": 1153,
-        "evidence_profiles": [
-          "broad",
-          "narrow"
-        ],
-        "personal_results_published": false,
-        "new_scores_computed": false
-      }
+      "subscope": "A complete source-qualified, preregistered all-system behavioral scorer is not part of this public source/method task.",
+      "evidence_path": "docs/astrohd/README.md",
+      "missing": "A separately authorized, privacy-preserving protocol and independent held-out outcome validation; no participant records belong in public Git."
     },
     {
       "id": "independent_human_accuracy",
       "status": "NOT_ESTABLISHED",
-      "subscope": "No independent blinded person-matched behavioral validation of the composite score; formal prospective predictive evidence not established",
+      "subscope": "No independent blinded human predictive validation is established by source review, synthetic tests or finite astronomical scans.",
       "evidence_path": "docs/astrohd/README.md",
-      "missing": "complete consented private outcomes and independent holdout testing; do not place records in public Git"
+      "missing": "Consent, sealed outcomes and independent holdout testing in the private research environment."
     },
     {
       "id": "global_first_rank_chart",
       "status": "NOT_DETERMINED",
-      "subscope": "No credible unique natal #1 across full century or all cultures/locations",
+      "subscope": "No unique global first-ranked natal chart is established across the full candidate universe.",
       "evidence_path": "state/CURRENT-STATE.md",
-      "missing": "non-bespoke historical scoring coverage and full universe verification"
+      "missing": "Complete source-qualified candidate coverage and a separately validated outcome model."
     }
   ],
   "prior_misleading_phrasing": [
     {
       "reported": "Ptolemy Book III completely read/extracted",
-      "proper_scope": "book textual-intake extraction done for that pass, not all source-critical astronomical rules executable",
-      "result": "NOT equivalent to finished Ptolemy governor or all-system model"
+      "proper_scope": "Documentary extraction for that pass only.",
+      "result": "Not a finished historical governor or all-system model."
     },
     {
-      "reported": "full century same-instant comparison completed",
-      "proper_scope": "finite quarter-hour fixed-location alignment and structural astronomical census",
-      "result": "NOT equivalent to full chart-behavior scorer, all locations, all times or validated astrology"
+      "reported": "Full century same-instant comparison completed",
+      "proper_scope": "Finite quarter-hour fixed-location alignment and structural astronomical census.",
+      "result": "Not all locations, all times or validated astrology."
     },
     {
-      "reported": "five-dignity source consensus winner identified",
-      "proper_scope": "positive essential dignity components under conditional historical table and place-score aggregation choices",
-      "result": "NOT equivalent to full essential plus accidental planetary strength"
+      "reported": "Five-dignity source consensus winner identified",
+      "proper_scope": "Conditional positive essential-dignity components under declared table and aggregation variants.",
+      "result": "Not complete essential plus accidental planetary strength."
     },
     {
-      "reported": "all historical computations complete",
-      "proper_scope": "a sequence of tightly defined source-dependent geometry/branch experiments",
-      "result": "root historical arbitration and independent prediction remain OPEN"
+      "reported": "All historical computations complete",
+      "proper_scope": "A sequence of narrowly defined source-dependent calculations.",
+      "result": "Root historical arbitration and independent prediction remain open."
     }
   ],
   "rules": {
@@ -300,174 +98,6 @@
     "no_personality_rank_from_geometric_rarity": true,
     "old_results_preserved_not_rewritten": true
   },
-  "next_safe_action": "After the transfer respondent completes the neutral follow-up, apply the frozen candidate library without retuning; report unique/co-top/not-top and tie-set size. For the person-specific hypothesis, use held-out constructs, additional independent people and a full-search permutation control.",
-  "provenance": "Based on verified public source evidence and corrected user feedback. Prior conversation completion language is explicitly distinguished from what the Git artifact actually proves.",
-  "completed_now_limited_source_motion": {
-    "status": "COMPLETE_DECLARED_SOURCE_COMPONENT_ONLY",
-    "source_mode": "original_1647_printing_Lilly_p115_direct_retrograde",
-    "source_output_path": "tools/astrohd/reference/research/lilly_1647_direct_retrograde_full_century_public_v01.json",
-    "source_sha256": "ebc3f97a842e0c01f27a391870b82c7708c60fe5729eac868aaea612799200a8",
-    "original_full_finite_clock_samples": 3506400,
-    "site_scope": "one_fixed_research_location_not_all_birthplaces",
-    "Swiss_speed_controls": 1620,
-    "original_mercury_exact_source_speed_count": 3506398,
-    "source_method": "Mercury actual frozen signed Swiss speed, Venus/Mars/Jupiter/Saturn centered finite difference near station uncertainties; original Sun/Moon not graded",
-    "not_complete_historical_fortitude": true,
-    "not_human_prediction": true
-  },
-  "completed_now_limited_natal_essential_debility_reception_comparison": {
-    "status": "COMPLETE_DECLARED_SOURCE_CONDITIONAL_NATAL_BODY_SUBCOMPONENT_ONLY",
-    "source_original_page": "Lilly 1647 p112 reception/peregrine, p115 detriment/fall/positive reception; original p104 term variants",
-    "source_report": "docs/astrohd/lilly_1647_p112_reception_peregrine_full_century_20261122.md",
-    "numeric_source_aggregate": "tools/astrohd/reference/research/lilly_1647_mutual_reception_peregrine_body_source_century_public_v01.json",
-    "source_aggregate_SHA256": "57bd1cb2970da303dd94384db46b0f564c9b9d500d176c96ec43b622e0c1449d",
-    "one_research_location_finite_clock_samples": 3506400,
-    "historic_printed_term_schemes": 3,
-    "disclosed_unresolved_reception_peregrine_interpretations": 4,
-    "strict_same_unique_partial_body_candidates_all_12_models": 1998041,
-    "historically_actual_matter_significators_identified": false,
-    "Lilly_CVII_final_manners_ruler_resolved": false,
-    "Ptolemy_III13_full_soul_governor_resolved": false,
-    "independent_human_prediction": false
-  },
-  "completed_now_integrated_partial_original_strength_census": {
-    "status": "COMPLETE_DECLARED_SOURCE_CONDITIONAL_COMPOSED_PARTIAL_NATAL_BODY_STRENGTH_ONLY",
-    "source_report": "docs/astrohd/lilly_1647_integrated_partial_fortitude_full_century_20261123.md",
-    "source_aggregate": "tools/astrohd/reference/research/lilly_1647_integrated_partial_fortitude_full_century_public_v01.json",
-    "source_SHA256": "21b814af2379fe55414f3a032bd1374bc34fae21fd1fee4f5131324d6047ba6d",
-    "one_fixed_research_site_quarter_hour_UTC_samples": 3506400,
-    "source_method_variant_count": 72,
-    "same_unique_partial_body_all_source_variants": 1677330,
-    "original_source_actual_manners_significator": false,
-    "original_source_actual_soul_governor": false,
-    "independent_human_personality_predictive_validation": false
-  },
-  "completed_now_original_lilly_CVII_S1_eligibility_bounded": {
-    "status": "COMPLETE_DECLARED_SOURCE_CONDITIONAL_PRIMARY_FIRST_OCCUPANT_STAGE_ONLY",
-    "original_source": "original Lilly Christian Astrology 1647 printed p535; sign/house/intercepted interpretation alternatives",
-    "public_report": "docs/astrohd/lilly_cvii_1647_s1_eligible_partial_strength_century_20261123.md",
-    "public_numerical_aggregate": "tools/astrohd/reference/research/lilly_cvii_s1_eligible_partial_strength_full_century_public_v01.json",
-    "public_source_numerical_SHA256": "aff85e5f7a62300e3204711e645e4da74055788887a83b4789b5580e2d9f2f63",
-    "UTC_samples_at_one_research_location": 3506400,
-    "first_stage_spatial_variants": 3,
-    "partial_strength_source_method_variants_per_spatial_interpretation": 72,
-    "all_spatial_and_partial_strength_models_same_S1_body_clock_samples": 582597,
-    "historical_complete_manners_ruler": false,
-    "human_predictive_validation": false
-  },
-  "completed_now_original_lilly_CVII_S2_joined_candidate_source_census": {
-    "status": "COMPLETE_DECLARED_SOURCE_CONDITIONED_JOINED_PLANET_CANDIDATE_MEMBERSHIP_ONLY",
-    "original_primary_source": "Lilly 1647 first printing CVII p536, original p107 orb alternatives",
-    "public_report": "docs/astrohd/lilly_cvii_1647_second_stage_joining_full_century_20261123.md",
-    "public_aggregate": "tools/astrohd/reference/research/lilly_cvii_s2_original_joining_full_century_public_v01.json",
-    "original_source_numerical_SHA256": "d08bc36e9684ce1757f5aeea6c25ec7061af0d323857d29e0e026860ee23939e",
-    "one_research_location_UTC_samples": 3506400,
-    "original_source_method_variants": 12,
-    "full_historical_strength_and_all_stage_ruler_resolved": false,
-    "actual_human_personality_validated": false
-  },
-  "completed_now_original_lilly_CVII_S2_eligible_partial_fortitude_integrated": {
-    "status": "COMPLETE_DECLARED_ORIGINAL_S2_ELIGIBLE_JOINED_BODY_PARTIAL_FORTITUDE_ONLY",
-    "source_report": "docs/astrohd/lilly_cvii_s2_joined_partial_strength_century_20261123.md",
-    "source_numerical_aggregate": "tools/astrohd/reference/research/lilly_cvii_s2_joined_partial_strength_full_century_public_v01.json",
-    "source_result_SHA256": "f5fb37fefad87f8d63b41f98c2b3eeea062aba94cfaac5e246aea2a3e3177002",
-    "one_location_quarter_hour_UTC_samples": 3506400,
-    "historical_S2_eligibility_variants": 12,
-    "partial_natal_strength_variants": 72,
-    "source_method_cross_product": 864,
-    "same_strict_provisional_joined_body_across_all_methods": 532695,
-    "original_author_complete_manners_ruler": false,
-    "independent_human_predictive_validation": false
-  },
-  "completed_now_original_lilly_CVII_S3_dispositor_and_own_domicile_source_ambiguity": {
-    "status": "COMPLETE_DECLARED_ORIGINAL_S3_AND_SX_SY_SOURCE_CONDITIONAL_GAP_CENSUS_ONLY",
-    "original_source": "Lilly Christian Astrology 1647 original first-print p536, own-dispositor and other-aspector ambiguous stage",
-    "public_report": "docs/astrohd/lilly_cvii_1647_s3_dispositor_self_other_aspect_full_century_20261123.md",
-    "public_anonymous_aggregate": "tools/astrohd/reference/research/lilly_cvii_s3_original_dispositor_self_other_aspect_full_century_public_v01.json",
-    "original_numeric_source_SHA256": "1c2ff1e71a5c59caf0d11da8267cfcf37319e72b5f85b8446ef694f6fb790599",
-    "one_site_quarter_hour_UTC_samples": 3506400,
-    "historical_source_variant_count": 48,
-    "previous_96_source_variants_exactly_conserved": true,
-    "own_dispositor_self_aspecting_source_rule_resolved": false,
-    "other_aspector_without_dispositor_source_rule_resolved": false,
-    "complete_Lilly_original_manners_ruler": false,
-    "independent_human_predictive_validity": false
-  },
-  "completed_now_lilly_1647_CVII_S4_S5_source_conditional_genuine_later": {
-    "status": "COMPLETE_DECLARED_GENUINE_LATER_SOURCE_GEOMETRIC_PARTILE_AND_FIVE_POSITIVE_S5_PLACE_CANDIDATES_ONLY",
-    "original_primary_source": "1647 original first printing Lilly p106 partill, p536 last fallbacks, p104 essential positive points and independent printed term variants",
-    "public_report": "docs/astrohd/lilly_cvii_1647_s4_s5_genuine_later_partile_essential_20261123.md",
-    "public_source_numeric_aggregate": "tools/astrohd/reference/research/lilly_cvii_s4_s5_genuine_later_full_century_public_v01.json",
-    "public_exact_SHA256": "cea74716c630ad6add815a57700e7bf74fc9988358ef865e8ece52b940f20518",
-    "one_research_location_quarter_hour_UTC_samples": 3506400,
-    "prior_stage_historical_source_variants": 48,
-    "partile_source_interpretations": 2,
-    "positive_essential_print_and_aggregation_policies": 6,
-    "source_method_comparison_count": 576,
-    "all48_consistent_genuine_later_UTC": 1823,
-    "all48_no_partile_unique_candidate_across_six_S5_positive_sources": 952,
-    "actual_full_historical_manners_ruler": false,
-    "independent_human_predictive_validation": false
-  },
-  "completed_now_lilly_1647_CVII_first_all_ordered_stage_and_provisional_planet_source_census": {
-    "status": "COMPLETE_FINITE_SOURCE_CONDITIONAL_ORDERED_STAGE_COVERAGE_ONLY",
-    "original_first_print_source": "Lilly Christian Astrology 1647 CVII pp535-536, p106/107 partile moieties, p104 positive rights, p115 forts, original pp178-180 full-worked source strength demonstration",
-    "public_report": "docs/astrohd/lilly_cvii_1647_full_ordered_stage_coverage_20261123.md",
-    "public_aggregate": "tools/astrohd/reference/research/lilly_cvii_ordered_stage_coverage_full_century_public_v01.json",
-    "original_private_numerical_receipt_SHA256": "4c47b0e6a02ed3131ed49686fec825c60fc7ab3946f64e90d4d1080d7614d0c3",
-    "one_fixed_reference_research_site_15minute_UTC_samples": 3506400,
-    "source_conditional_full_ordered_stage_variants": 96,
-    "all96_same_stage_and_provisional_single_primary_planet": 816703,
-    "all96_same_stage_but_no_same_provisional_single_primary_planet": 679971,
-    "all96_different_source_stage": 2009726,
-    "all96_S1_single_primary_stage_but_different_selected_planet": 82533,
-    "source_historical_unique_full_manners_ruler": false,
-    "validated_human_personality_predictor": false
-  },
-  "completed_now_original_lilly_CVII_p535_secondary_dignity_participant_sets": {
-    "status": "COMPLETE_SOURCE_CONDITIONED_POSITIVE_ESSENTIAL_SECONDARY_PARTICIPANT_MEMBERSHIP_ONLY",
-    "original_primary_text": "Lilly original Christian Astrology 1647 p535: principal rising/intercepted occupant and other bodies dignified in the principal position participate",
-    "public_report": "docs/astrohd/lilly_cvii_1647_p535_secondary_dignified_participants_century_20261123.md",
-    "public_numeric_aggregate": "tools/astrohd/reference/research/lilly_cvii_p535_secondary_participants_full_century_public_v01.json",
-    "numeric_aggregate_SHA256": "966316ea217f856ecd724c59e49f6b75844d91ca71165df93a8e9d8be2764962",
-    "one_fixed_research_site_quarter_hour_UTC_samples": 3506400,
-    "S1_spatial_readings": 3,
-    "independent_printed_term_tables": 3,
-    "original_1647_ASC_sign_primary_present": 1428060,
-    "original_1647_ASC_sign_with_certain_secondary": 1423163,
-    "all_nine_same_roles_and_participant_set": 224058,
-    "complete_Lilly_CVII_governor_resolved": false,
-    "empirical_human_prediction_validated": false
-  },
-  "completed_now_existing_behavioral_feature_coverage_reused_and_provenance_gate_fixed": {
-    "status": "COMPLETE_DECLARED_SOURCE_NEUTRAL_DEVELOPMENT_READINESS_AUDIT_NOT_A_HUMAN_SCORER",
-    "frozen_registry_snapshot_SHA256": "c3e8acddfb8948eaaf162bc7172e4b4f262aaf20a545fd7b72195f24049af30a",
-    "source_report": "docs/astrohd/behavioral_source_readiness_and_next_validation_20261123.md",
-    "source_receipt": "tools/astrohd/reference/research/astrohd_behavioral_source_readiness_receipt_20261123_v01.json",
-    "source_receipt_SHA256": "bca265ae18df5c85417ab27a65ee6487391f3390cb3e688be71bc51cb73c2441",
-    "minimal_mechanical_coverage_fields": 6,
-    "historical_governor_and_human_prerequisite_uncertified_fields": 3,
-    "entire_Western_HD_feature_registry_optional_pressure_test_uncertified_fields": 8,
-    "existing_gate_source_null_label_ready_bug_repaired": true,
-    "actual_frozen_behavioral_scoring_model": false,
-    "independent_human_personality_prediction_validated": false,
-    "original_migrated_checker_source_unchanged": true,
-    "original_source_checker_sha256": "0534823d1550877b67994a7c348a7283fdf9affe3280cdfdb26371cf50566f91",
-    "new_active_versioned_checker": "tools/astrohd/scripts/audit_full_chart_feature_coverage_v02.py",
-    "original_migration_inventory_sha_integrity_preserved": true
-  },
-  "completed_now_ptolemy_III13_separate_place_conditional_fifth_aspect_bounds": {
-    "status": "COMPLETE_DECLARED_32_CONDITIONAL_GEOMETRIC_FIFTH_CLAIM_SCENARIOS_ONLY",
-    "report": "docs/astrohd/ptolemy_iii13_five_mode_aspect_and_sect_20261123.md",
-    "anonymous_receipt": "tools/astrohd/reference/research/ptolemy_iii13_five_mode_aspect_century_public_v01.json",
-    "receipt_sha256": "e8acce41f5692255f34852c77ce2d3b82357612b7eaa117daf7f9d2cdcae2108",
-    "samples": 3506400,
-    "all_32_geometry_stable_pair": 139741,
-    "all_32_unknown_phase_bound_stable_pair": 29676,
-    "all_32_unknown_phase_same_body": 8467,
-    "all_32_unknown_phase_different_bodies": 21209,
-    "prior_4553_robust_common_preserved": true,
-    "historically_complete_governor": false,
-    "empirical_validation": false
-  }
+  "next_safe_action": "Continue BPHS Chapter 61 source collation; keep source readings distinct, resolve the thirty-kind enumeration and record unresolved clauses as unknown. Do not score private events during source review.",
+  "provenance": "This public scope contract contains only source/method status and public-source geometric artifacts. Participant-derived evidence and person-specific results are maintained privately."
 }

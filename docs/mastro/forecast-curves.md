@@ -1,8 +1,8 @@
 # Forecast curves: published method and source gaps
 
-Vincent Godbout, a former teacher of mathematics and statistics in Quebec, built the expert system inside the astrology program Mastro (written by François Rouleau, begun in 2009). This note collects what he has published about how it works, in our own words, and records how we put its forecasting side to a test. Material from private conversations is not here.
+Vincent Godbout developed the expert system inside the astrology program Mastro (written by François Rouleau, begun in 2009). This note summarizes publicly available descriptions of the method and records source discrepancies that matter for a reproducible test. Private demonstrations, correspondence and person-specific results are excluded.
 
-The [operating guide](operating-guide.md) covers the natal settings and keyword exports used for the 141-person reanalysis. This document covers the other half of the program, the forecast curves, which that work left untested.
+Public sources describe the natal chart and keyword method; this note focuses on the published description of forecast curves. Private software demonstrations, cohort reanalyses and individual results are excluded.
 
 ## 1. How the expert system reads a chart
 
@@ -55,16 +55,13 @@ pp. 43, 53 and 55). Neither source is a complete executable specification.
   specification resolves the rule.
 - **Version and theme count.** The 2018 paper describes about 60 keywords/
   themes; the v7.8 manual says about 60 primary features, which is not
-  necessarily the same unit. A separate observation of the 7.8.5 interface
-  showed 71 theme rows and seven rank columns. That count is a version-specific
-  UI observation, not a statement in a published 7.8.5 manual. The exact
-  theme labels and all curve values are proprietary/private and are not
-  reproduced in this public repository.
-- **Sampling resolution.** The observed 7.8.5 interface allowed two charts per
-  day and capped a curve set at 640 steps; a full-year view therefore requires
-  approximately 14-hour spacing. This is an observed interface constraint,
-  not a documented source rule. Record the actual interval, timezone, transit
-  location and calculation settings for each future run.
+  necessarily the same unit. The public sources do not provide a complete
+  7.8.5 theme inventory or all curve values.
+- **Sampling resolution.** The public paper and manual do not provide a
+  complete executable specification for the sampling interval. A reproducible
+  test must record the actual interval, timezone, transit location and
+  calculation settings from the version being tested. Private software-demo
+  observations are not reproduced here.
 - **Event-theme mapping.** The published sources say the user selects a
   keyword/theme, but do not provide a reproducible mapping from arbitrary
   life events to theme labels. Freeze the mapping before viewing any curve;
@@ -92,13 +89,6 @@ The available manual is version 7.8, while the observed software build was
 those versions. No personal event dates, event-theme mappings, per-person
 scores, screenshots, curve values or forecast outputs belong in this public
 document; those records remain in the private research repository.
-
-## 6. Questions for Vincent
-
-1. In your own tests of the curves, which settings were used (step, place, the list of themes), and does "the five highest peaks" mean five rows of the Maximums table or five separate peaks?
-2. The orbs of 1.32° and 0.35° were chosen to maximise successes. Has the rule been checked on events that were not part of that search, with the theme fixed in advance?
-3. Is there a way to export a curve as numbers? With the values of every step, a test needs no screenshots and can use the whole curve instead of five points.
-4. For the matching studies, would you run the control in which the charts are shuffled among the people?
 
 ## Sources
 

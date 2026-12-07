@@ -61,10 +61,17 @@
 
 ## 7 December 2026 — additional source families and implementations
 
-- **BPHS Chapter 61:** seven-family 32-method Ayurdaya taxonomy registered (Pinda 12, Dhruva 4, Rashmi 4, Amsa 4, Ashtakavarga 4, Vishaya 2, Nakshatramsaka 2). Verse 15's 30 is treated as a local Ashtakavarga count; the 7×4+2 decomposition is provisional. Karana is sourced as Bindu/dot from Ch.66 v.72; Iyer 1885 supplies Gunakara factors. Rashmi sequence disagreement is preserved.
+- **BPHS Chapter 61:** seven-family 32-method Ayurdaya taxonomy registered (Pinda 12, Dhruva 4, Rashmi 4, Amsa 4, Ashtakavarga 4, Vishaya 2, Nakshatramsaka 2). Verse 15's 30 is a local Ashtakavarga count, but its enumeration is unresolved: the 7×4+2 candidate does not account for the Karana repeat, and per-table versus combined counting remains open. Karana is sourced as Bindu/dot from Ch.66 v.69; Iyer 1885 supplies Gunakara factors. Rashmi sequence disagreement is preserved.
 - **BPHS Chapter 46:** eligibility and sequence engines added for Ashtottari, Shodashottari, Dwadashottari, Panchottari, Chaturashiti, Dwisaptati, Shatabdika and Shattrimshat, plus separate Shasthihayani, Kaala, Chakra and Yogini engines. Sanskrit/translation variants remain distinct; Shatabdika is 100 years per the two checked witnesses.
 - **Zi Wei:** core cycle engine separates branch and natal-palace coordinates, takes nominal age explicitly, and maps Tai Sui/minor limits through a branch-to-palace permutation. A separate annual-star module maps Tian De, Yue De, Jie Shen, Tai Sui-related stars, Flying Three Killers, Dou Jun and a provisional stem-keyed Liu Lu/Yang/Tuo table. Childhood limit is identified but ages 7–14 are not yet operationalized.
 - All new computations are tested with synthetic inputs only; no personal chart, birth record, or event score is published.
 
 
 **Validation:** workflow run [47866021559](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47866021559) passed on an earlier head before the Chapter 46 Dasha and Zi Wei refactors. The new Dasha/Zi Wei modules and tests passed in the source worktree before publication. Final combined GitHub Actions status for the latest remote head remains to be verified before PR #54 is merge-ready.
+
+
+## 2026-12-07 source-collation update
+
+- **Pinda school correction:** Iyer's Chapter IX references to Chapter VII are to *Bṛhat Jātaka* Chapter VII, not BPHS Chapter 7. Bṛhat Jātaka VII.1's seven planetary values exactly match BPHS Chapter 61 vv.3–4, strongly mapping that schedule to Iyer's Yavanacharya school. Jeevasarma is cross-referenced to Bṛhat Jātaka VII.9; Badarayana remains commentarial-only pending a primary witness.
+- **Karana sequence:** BPHS Chapter 66 v.69 defines Karana/Bindu and Sthana/Rekha; vv.70–72 describe grid construction and mark placement. Chapter 61 vv.13–15 supports applying the same Trikona purification, Gunakara multiplication and Daya divisors to the Karana table. The `8 - rekha_count` complement is a raw-mark construction rule only.
+- **Still unresolved:** the v.15 thirty-kind enumeration (the 7×4+2 candidate fails to account for the Karana repeat; per-table versus combined counting is unknown); v.12's half/double/add/subtract mapping; the v.5 100/120-year scale; a matching Jyotisha *Prakriyamala* witness; an independent Badarayana witness; and the Rashmi discrepancy at primary-source level.
