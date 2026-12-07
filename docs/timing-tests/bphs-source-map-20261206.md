@@ -18,9 +18,9 @@ The chapter treats Vimshottari as the general system, but describes other Dasha 
 
 | System | Source-stated eligibility | Current implementation status |
 |---|---|---|
-| Ashtottari | Rahu not in Lagna and not in a Kendra/Trikona from the Lagna lord; exact Sanskrit grammar still needs a second witness | Synthetic eligibility screener; preliminary translation reading |
-| Shodshottari, verse 23 | Day birth in Krishna Paksha or night birth in Shukla Paksha | Implemented as a separate eligibility arm |
-| Shodshottari, verse 24 | Lagna in Moon Hora with Krishna Paksha, or Lagna in Sun Hora with Shukla Paksha | Implemented as a separate arm; verse 24 does not repeat a day/night condition |
+| Ashtottari, v.17 | Rahu in a Kendra/Trikona from the Lagna lord, but not in Lagna itself | Implemented; Sanskrit and independent translations agree on this polarity |
+| Ashtottari, v.23 | Day birth in Krishna Paksha or night birth in Shukla Paksha | Implemented as a separate eligibility clause; relation to v.17 is not explicit |
+| Shodshottari, v.24 | Lagna in Moon Hora with Krishna Paksha, or Lagna in Sun Hora with Shukla Paksha | Implemented separately; verse 24 does not repeat a day/night condition |
 | Dwadashottari | Lagna Navamsha is ruled by Venus | Synthetic eligibility screener |
 | Panchottari | Cancer Lagna and Cancer Dvadashamsha | Synthetic eligibility screener |
 | Shatabdika | Lagna Vargottama | Synthetic eligibility screener |
@@ -83,6 +83,8 @@ The reductions apply to the dual-lord sign pairs; Cancer and Leo are single-lord
 
 The source and modern software differ in a material case. When one sign is occupied and the empty sign has a larger count, the Sanskrit/translation verse reading says to subtract the smaller occupied-sign count from the empty sign. A common software implementation instead sets the empty sign equal to the occupied sign. Both are retained as separate variants.
 
+A second boundary matters: verse 68.5 specifies that when both signs are unoccupied and their counts are equal, both are removed. It does not state what to do when both are unoccupied but unequal. The source-verse implementation therefore preserves that pair unchanged; the common-software variant separately applies the both-to-minimum convention. Do not silently attribute that convention to the Sanskrit verse.
+
 When both signs are unoccupied and unequal, the common implementation sets both to the smaller count; the primary text is less explicit about this special case. That convention is labelled, not treated as a settled source fact. The definition of an occupied sign is also explicit input because lineages differ on whether nodes or other points count.
 
 ### 4.4 Pinda calculations — chapter 69
@@ -134,11 +136,11 @@ Other domain rules must be implemented separately:
 
 Verses 19–21 concern deliberately scheduled auspicious acts, not spontaneous life-turning points. They contrast signs with more Bindus/dots in the Sun or Moon Ashtakavarga (avoidance testimony) with signs having more Rekhas (favourable testimony). The earlier summary that described this as a zero-point rule was too narrow and is corrected here.
 
-Verses 37–40 give additional age-year distress indicators using Rekha counts between Lagna and Saturn. The exact arithmetic, relevant BAV and Dasha conditions need a separate verse-level freeze before implementation.
+Verse 70.37 identifies the eighth sign from Saturn as the death/longevity sign. Verses 70.38–39 separately sum the *phala* from Lagna through Saturn and from Saturn through Lagna, assigning each total to an age-year for illness, enmity or health distress. Verse 70.40 uses the sum of both totals and adds a Dasha-arishta coincidence as a further gate for the strongest death statement. The Sanskrit says *phala*, but these verses do not identify a specific BAV (Saturn BAV, SAV, or another layer) or explicitly state raw versus reduced input. Keep the arithmetic and input layer unresolved rather than assuming a generic Saturn-BAV count.
 
 ### 4.7 Ashtakavarga lifespan estimate — chapter 71
 
-Chapter 71 is especially relevant to lifespan research, but it is an age-level estimator, not an exact death-date or transit-window predictor. Verses 1–4 say to examine the Ashtakavargas of Lagna and all seven planets, assign a duration to each Rekha count, sum the durations and take half the total as the indicated lifespan.
+Chapter 71 is especially relevant to lifespan research, but it is an age-level estimator, not an exact death-date or transit-window predictor. Verse 71.4 uses *sarva-kheta* (all grahas); it does not explicitly name Lagna. The source-default is therefore seven planetary BAVs. Although chapter 66 constructs a separate Lagna BAV, including it in the chapter 71 sum is a distinct sensitivity arm, not the default reading.
 
 The Sanskrit-based VedicPupil rendering gives:
 - 0 Rekhas: 2 days
@@ -151,7 +153,7 @@ The Sanskrit-based VedicPupil rendering gives:
 - 7: 6 years
 - 8: 8 years
 
-The Santhanam translation gives 1 Rekha as 1 day and 4 Rekhas as 7 days. These are separate frozen arms. The year-length convention for converting days into years is also explicit and must not be tuned. The Ch.71 verses do not clearly state whether the raw or reduced Ashtakavargas are the intended input; the synthetic engine therefore labels raw_bav and shodhita_bav input layers separately. It includes both line-conversion tables and makes inclusion of the Lagna BAV explicit.
+The Santhanam translation gives 1 Rekha as 1 day and 4 Rekhas as 7 days. These are separate frozen arms. The year-length convention for converting days into years is also explicit and must not be tuned. The chapter does not clearly state whether raw or reduced Ashtakavargas are intended; the synthetic engine therefore labels raw_bav and shodhita_bav inputs separately. It does not perform Shodhana itself. Lagna inclusion is an explicit optional sensitivity and is off by default.
 
 ### 4.8 Existing implementation scan
 
@@ -159,13 +161,20 @@ A bounded GitHub scan found two usable references:
 - adarshj322/dashaflow, MIT-licensed, version 1.5.3, file src/dashaflow/ashtakavarga.py (retrieved commit f7be0f04e820b73230c6ca38b36271fa8ba7ff0c). It implements seven BAV tables, SAV, reductions and Pinda. Its BAV totals match the standard 337 aggregate, but its Trikona handling of two zero values and its one-occupied Ekadhipatya branch differ from the source-verse reading. Its tests check aggregate totals but do not settle the source variants.
 - arunmax1-oss/Ashtakavarga-timeline, file vedic/ashtakavarga.py. Its BAV table matches the first implementation. No repository licence was found, so it is a reference only; no code was copied.
 
-The new implementation is independently authored from the BPHS source tables and keeps the material variants explicit. It is in tools/timing_tests/bphs_ashtakavarga.py with invented-data tests in tests/test_bphs_ashtakavarga.py. It currently implements the common 337-point and Santhanam detailed Rekhaprada BAV variants, SAV, separate Lagna BAV, Trikona and Ekadhipatya variants, Pinda multiplier variants, target derivation and the Ch.71 lifespan conversion. It does not calculate planetary ephemerides, transit windows, qualitative house strength or personal event scores.
+The new implementation is independently authored from the BPHS source tables and keeps the material variants explicit. It is in tools/timing_tests/bphs_ashtakavarga.py with invented-data tests in tests/test_bphs_ashtakavarga.py. It implements the common 337-point and Santhanam detailed Rekhaprada BAV variants, SAV, separate Lagna BAV, Trikona and Ekadhipatya variants, Pinda multiplier variants, target derivation and the Ch.71 lifespan conversion. The source-verse Ekadhipatya arm preserves unequal both-empty pairs; only the common-software arm applies both-to-minimum. The Ch.71 default sums seven grahas, with Lagna inclusion available only as an explicit sensitivity. It does not calculate planetary ephemerides, transit windows, qualitative house strength or personal event scores.
 
 ## 5. Fixed-age natal event rules — BPHS chapter 20
 
 Chapter 20 contains natal combinations associated with particular ages for father-related events, including ages 1, 2, 3, 6, 7, 12, 16, 18, 19, 25, 26, 33, 35, 41, 44 and 50 across verses 13–25. The ages are tied to different natal configurations, and some verses continue the configuration from the preceding verse.
 
 This is a separate candidate family from Dasha/transit timing: it predicts an age-year directly from natal conditions. It is potentially testable as separate source rules, not as one broad age list. Numeral and translation variants, including the corrupted age-44 reading and disagreement over verse 24, must be collated before admission.
+
+
+### 1.1 Re-audit correction — 7 December 2026
+
+The initial source map and screener had the Rahu polarity in BPHS 46.17 reversed and had assigned verse 46.23 to Shodshottari. The Sanskrit clause is *lagneśāt kendrakoṇasthe rāhau lagnaṃ vinā sthite*: Rahu is in a Kendra/Trikona from the Lagna lord, excluding the Lagna itself. VedicPupil's Sanskrit plus translation and the separate Santhanam English rendering agree. Verse 46.23 is a second Ashtottari clause (day birth in Krishna Paksha or night birth in Shukla Paksha); verse 46.24 is the Shodshottari Hora/Paksha clause. The source does not make explicit whether 46.17 and 46.23 are cumulative or alternative, so the screener reports them independently and does not combine them.
+
+The same re-audit corrected two Ashtakavarga assumptions: unequal both-empty Ekadhipatya pairs are not reduced in the source-verse arm, and chapter 71's *sarva-kheta* wording does not explicitly include Lagna. The code and invented-data tests now reflect these source limits.
 
 ## 6. Source-review decision
 
