@@ -94,7 +94,9 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
         rule = get_rule("sav_death_month")
         self.assertEqual(rule.divisor, 12)
         self.assertEqual(rule.timing_unit, "month_in_death_year")
+        self.assertIsNone(rule.house_from_source)
         self.assertEqual(rule.total_layer, "sav")
+        self.assertIn("8th house from Lagna", rule.notes)
         self.assertIn("already identified death year", rule.notes)
 
     def test_ashtakavarga_lifespan_formula_is_distinct_from_bphs_ch71(self):
@@ -109,7 +111,8 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
     def test_saturn_specific_lifespan_uses_eighth_from_lagna_not_saturn(self):
         rule = get_rule("ashtakavarga_saturn_specific_lifespan")
         self.assertEqual(rule.source_bav_planet, "Saturn")
-        self.assertEqual(rule.house_from_source, 8)
+        self.assertIsNone(rule.house_from_source)
+        self.assertIn("8th from Lagna", rule.calculation)
         self.assertEqual(rule.divisor, 27)
         self.assertEqual(rule.dasha_gate, "malefic_dasha_for_death")
         self.assertIn("8th from Lagna", rule.notes)
