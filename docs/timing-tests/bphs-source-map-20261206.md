@@ -170,6 +170,10 @@ Chapter 20 contains natal combinations associated with particular ages for fathe
 This is a separate candidate family from Dasha/transit timing: it predicts an age-year directly from natal conditions. It is potentially testable as separate source rules, not as one broad age list. Numeral and translation variants, including the corrupted age-44 reading and disagreement over verse 24, must be collated before admission.
 
 
+### 1.2 Moon BAV contributor correction — 7 December 2026
+
+The first pull-request CI run exposed a pre-existing Moon-BAV transcription error: the row totals did not match the detailed contributor list in Santhanam, Ch.66, verses 46–48 (PDF p.136). The source lists Jupiter and Mars in the 2nd; Moon and Venus in the 9th; all eight contributors in the 11th; and none in the 12th. The synthetic table had omitted Jupiter from the 2nd, substituted Mars for Moon in the 9th, and placed Jupiter in the 12th. The contributor table and an exact-set regression test now match the printed source. This is a source-table correction, not a change to any personal score.
+
 ### 1.1 Re-audit correction — 7 December 2026
 
 The initial source map and screener had the Rahu polarity in BPHS 46.17 reversed and had assigned verse 46.23 to Shodshottari. The Sanskrit clause is *lagneśāt kendrakoṇasthe rāhau lagnaṃ vinā sthite*: Rahu is in a Kendra/Trikona from the Lagna lord, excluding the Lagna itself. VedicPupil's Sanskrit plus translation and the separate Santhanam English rendering agree. Verse 46.23 is a second Ashtottari clause (day birth in Krishna Paksha or night birth in Shukla Paksha); verse 46.24 is the Shodshottari Hora/Paksha clause. The source does not make explicit whether 46.17 and 46.23 are cumulative or alternative, so the screener reports them independently and does not combine them.
