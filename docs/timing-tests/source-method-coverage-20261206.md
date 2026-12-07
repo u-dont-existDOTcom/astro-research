@@ -65,3 +65,6 @@
 - **BPHS Chapter 46:** eligibility and sequence engines added for Ashtottari, Shodashottari, Dwadashottari, Panchottari, Chaturashiti, Dwisaptati, Shatabdika and Shattrimshat, plus separate Shasthihayani, Kaala, Chakra and Yogini engines. Sanskrit/translation variants remain distinct; Shatabdika is 100 years per the two checked witnesses.
 - **Zi Wei:** core cycle engine separates branch and natal-palace coordinates, takes nominal age explicitly, and maps Tai Sui/minor limits through a branch-to-palace permutation. A separate annual-star module maps Tian De, Yue De, Jie Shen, Tai Sui-related stars, Flying Three Killers, Dou Jun and a provisional stem-keyed Liu Lu/Yang/Tuo table. Childhood limit is identified but ages 7–14 are not yet operationalized.
 - All new computations are tested with synthetic inputs only; no personal chart, birth record, or event score is published.
+
+
+**Validation:** workflow run [47866021559](https://github.com/u-dont-existDOTcom/astro-research/actions/runs/47866021559) passed on an earlier head before the Chapter 46 Dasha and Zi Wei refactors. The new Dasha/Zi Wei modules and tests passed in the source worktree before publication. Final combined GitHub Actions status for the latest remote head remains to be verified before PR #54 is merge-ready.
