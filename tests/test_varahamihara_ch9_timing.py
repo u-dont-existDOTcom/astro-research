@@ -95,7 +95,8 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
         self.assertEqual(rule.divisor, 12)
         self.assertEqual(rule.timing_unit, "month_in_death_year")
         self.assertIsNone(rule.house_from_source)
-        self.assertEqual(rule.total_layer, "sav")
+        self.assertEqual(rule.value_layer, "sav")
+        self.assertEqual(rule.total_layer, "raw_bav")
         self.assertIn("8th house from Lagna", rule.notes)
         self.assertIn("already identified death year", rule.notes)
 
@@ -104,8 +105,10 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
         self.assertEqual(rule.value_layer, "raw_bav")
         self.assertEqual(rule.total_layer, "weighted_bav")
         self.assertEqual(rule.divisor, 27)
+        self.assertEqual(rule.timing_unit, "lifespan_estimate")
         self.assertIn("multiply by 7", rule.calculation)
         self.assertIn("3/4", rule.calculation)
+        self.assertIn("one of four", rule.notes)
         self.assertIn("Do not merge", rule.notes)
 
     def test_saturn_specific_lifespan_uses_eighth_from_lagna_not_saturn(self):
@@ -115,6 +118,7 @@ class VarahamihiraChapterNineRegistryTests(unittest.TestCase):
         self.assertIn("8th from Lagna", rule.calculation)
         self.assertEqual(rule.divisor, 27)
         self.assertEqual(rule.dasha_gate, "malefic_dasha_for_death")
+        self.assertEqual(rule.timing_unit, "lifespan_estimate")
         self.assertIn("8th from Lagna", rule.notes)
 
 
