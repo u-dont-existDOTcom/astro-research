@@ -267,6 +267,10 @@ class PindaAndTransitTargetTests(unittest.TestCase):
         self.assertEqual(result.nakshatra_trine, (1, 10, 19))
         self.assertEqual(result.rashi_trine, (4, 8, 12))
 
+    def test_transit_target_requires_a_declared_house_phala_layer(self):
+        with self.assertRaises(ValueError):
+            derive_transit_target("Sun", CHART, [1] * 12, 28, "guessed_reduced")
+
 
 class AshtakavargaLongevityTests(unittest.TestCase):
     def test_lifespan_uses_seven_planets_by_default(self):
