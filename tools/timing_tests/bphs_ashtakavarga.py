@@ -299,8 +299,9 @@ def ekadhipatya_shodhana(
     as sign occupants. The source-verse arm subtracts the smaller occupied
     sign count from a larger empty sign. The common software arm sets that
     empty sign equal to the occupied sign instead. For two empty unequal
-    signs, both arms retain the conventional both-to-minimum operation; the
-    primary text is not fully explicit about that special case.
+    signs, the source text gives no reduction: the source-verse arm preserves
+    both values, while the common-software arm applies its separate
+    both-to-minimum convention.
     """
     out = list(_validate_row(row))
     if variant not in {"source_verse_68_3_5", "common_software"}:
@@ -320,9 +321,11 @@ def ekadhipatya_shodhana(
         if not first_occupied and not second_occupied:
             if v1 == v2:
                 out[first] = out[second] = 0
-            else:
+            elif variant == "common_software":
                 minimum = min(v1, v2)
                 out[first] = out[second] = minimum
+            # Source-verse variant preserves unequal empty/empty values:
+            # BPHS Ch.68 does not state a reduction for this case.
             continue
 
         occupied = first if first_occupied else second
@@ -434,15 +437,17 @@ def ashtakavarga_lifespan(
     bav: Mapping[str, Sequence[int]],
     table_variant: LongevityTableVariant = "sanskrit_vedicpupil",
     year_days: Decimal | str | int = Decimal("365.2425"),
-    include_lagna: bool = True,
+    include_lagna: bool = False,
     input_layer: LongevityInputLayer = "raw_bav",
 ) -> LongevityResult:
     """Implement BPHS Ch.71 v.1-4 as an age-level lifespan estimate.
 
-    Ch.71's English witnesses disagree on the 1-Rekha and 4-Rekha day values.
-    The Sanskrit-based VedicPupil reading and Santhanam translation are kept
-    separately. The chapter specifies a half-total rule. This is a lifespan
-    estimate, not an exact death-date or transit-window predictor.
+    The Sanskrit wording in v.4 refers to all grahas; Lagna is not named.
+    The default therefore sums seven planetary BAVs. include_lagna=True is
+    retained only as an explicit sensitivity arm. English witnesses disagree
+    on the 1-Rekha and 4-Rekha day values, so their tables remain separate.
+    input_layer labels caller-supplied raw or reduced rows; this function does
+    not perform Shodhana. This is not an exact death-date predictor.
     """
     required = set(PLANETS) | ({"Ascendant"} if include_lagna else set())
     if not required.issubset(bav):
