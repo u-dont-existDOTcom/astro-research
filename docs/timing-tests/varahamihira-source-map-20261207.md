@@ -98,6 +98,10 @@ The notes then give a Saturn-specific variant: compute the weighted raw Saturn-B
 
 This is distinct from BPHS chapter 71's Rekha-to-duration table and from BPHS chapter 70's 8th-from-Saturn transit remainder. Do not merge them because they share the name Ashtakavarga.
 
+## Cross-witness corroboration
+
+A separate VedicReader BPHS Chapter 61 witness (different chapter numbering/edition from the 97-chapter VedicPupil/Santhanam map) explicitly describes Ashtakavarga as fourfold and gives Bhinna/Samudaya Rekha and Karana Daya arms with divisors 30/27 in verses 13–15. This corroborates the Bṛhat Jātaka note that the printed Ashtakavargayurdaya procedure is one of four Parashara-attributed variants. It does **not** define the Karana values or prove that the two witnesses share an identical recension; those remain separate open questions. See [the Chapter 61 source map](bphs-ch61-ashtakavarga-source-map-20261207.md).
+
 ## Implementation and validation status
 
 - BAV contributor tables: Parashara and Varahamihira variants implemented in `bphs_ashtakavarga.py`.
