@@ -4,17 +4,19 @@
 
 Maintain a broad, source-qualified, reproducible library of astrology and Human Design methods. Preserve materially different historical readings; implement only explicit rules; use synthetic tests for public code; and distinguish discovery, selection adjustment and independent validation.
 
-## Canonical repository
+## Authority / baseline
 
 - Active public repository: `u-dont-existDOTcom/astro-research`.
-- The former `humandesign` repository is archived.
+- The former `humandesign` repository is archived and is not an active destination.
 - Personal birth records, private interviews, event histories, response codings, individual rankings and private forecast outputs remain outside public Git.
+- Public artifacts are limited to source-derived research, generic methods/code and synthetic tests.
 
-## Current status
+## Current checkpoint
 
 - The public main branch contains generic timing controls, source/method documentation and synthetic tests.
-- PR #54 is the active draft for expanded timing-method source coverage. Its detailed source-collation work remains on that branch until reviewed and merged.
-- No private event scoring or personal lifespan calculation is part of the public main branch.
+- PR #52 is a draft containing blank interview instruments and a person-specific model-selection protocol; it contains no participant answers.
+- PR #54 is a draft for expanded timing-method source coverage; its detailed source-collation work remains on that branch until reviewed and merged.
+- No personal event scoring or personal lifespan calculation is part of the public main branch.
 
 ## Completed
 
@@ -23,14 +25,7 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - Mastro public-source method notes distinguish published descriptions from private software demonstrations and person-specific results.
 - Public completion-scope checks distinguish finite source calculations from complete historical algorithms and independent human validation.
 
-## Remaining
-
-- Continue the source-defined timing-method coverage in PR #54.
-- Resolve remaining source and translation variants before implementing disputed rules.
-- Keep the full candidate universe and selection process explicit when comparing many methods.
-- Validate any selected rule on independent people or unused outcomes in the private research environment, without publishing the underlying personal records.
-
-## Blockers / uncertainty
+## Blockers / unresolved
 
 - A source transcription or finite astronomical scan is not a complete historical algorithm.
 - Synthetic tests do not establish that an astrological method predicts human outcomes.
@@ -46,4 +41,4 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Next safe action
 
-Continue public source collation and synthetic implementation tests. Keep private person-level evidence outside this repository and do not score private event histories during source review.
+Continue public source collation and synthetic implementation tests on the active task branch. Keep private person-level evidence outside this repository and do not score private event histories during source review.
