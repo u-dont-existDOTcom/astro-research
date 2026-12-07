@@ -101,10 +101,11 @@ This is distinct from BPHS chapter 71's Rekha-to-duration table and from BPHS ch
 ## Implementation and validation status
 
 - BAV contributor tables: Parashara and Varahamihira variants implemented in `bphs_ashtakavarga.py`.
-- Trikona and Ekadhipatya: separate Parashara and Varahamihira variants implemented and edge-tested.
-- Timing/lifespan rules: source registry in `varahamihira_ch9_timing.py`; tests in `test_varahamihira_ch9_timing.py`.
-- No ephemerides, transit dates, lifespan values, or personal event scores are calculated by this registry.
-- Remaining work: collation against a Sanskrit witness/commentary; exact sign-endpoint conventions for Saturn/Mars path sums; detailed reduction order and calendar conversion for the Ashtakavargayurdaya method; explicit source variant for the benefic set; and independent review of the age-class adjustment.
+- Trikona and Ekadhipatya: separate Parashara and Varahamihara variants implemented and edge-tested.
+- Timing rules: source registry in `varahamihira_ch9_timing.py`; tests in `test_varahamihira_ch9_timing.py`.
+- Lifespan arithmetic: synthetic helpers implement the raw-BAV Rasi/Graha weighted total, the 7/27 → 12/27 → 30/27 year/month/day conversion, and the Saturn-specific weighted-plus-reduced quotient with explicit age-band input. They do not yet apply the planetary half/third reductions or aggregate all seven planets into the final 3/4 ÷ 365 lifespan.
+- No ephemerides, transit dates, personal lifespan values, or personal event scores are calculated.
+- Remaining work: collation against a Sanskrit witness/commentary; exact sign-endpoint conventions for Saturn/Mars path sums; the full planetary reduction/aggregation order and smaller time-unit conversion; explicit source variant for the benefic set; and independent review of the age-class adjustment.
 
 ## Primary source
 
