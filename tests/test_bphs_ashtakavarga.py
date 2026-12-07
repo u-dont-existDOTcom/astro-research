@@ -70,6 +70,28 @@ class BAVConstructionTests(unittest.TestCase):
             self.assertEqual(bav[target], expected, target)
         self.assertEqual(sum(compute_sav(bav)), 337)
 
+    def test_parashara_varahamihira_tables_differ_in_four_rows_and_six_cells(self):
+        from bphs_ashtakavarga import VARAHAMIHIRA_REKHAPRAD_HOUSES
+
+        changed_rows = set()
+        changed_cells = 0
+        for target in EXPECTED_REKHA_COUNTS_BY_HOUSE:
+            for contributor in REKHA_HOUSES[target]:
+                parashara = set(REKHA_HOUSES[target][contributor])
+                varahamihira = set(
+                    VARAHAMIHIRA_REKHAPRAD_HOUSES[target][contributor]
+                )
+                if parashara != varahamihira:
+                    changed_rows.add((target, contributor))
+                    changed_cells += len(parashara.symmetric_difference(varahamihira))
+        self.assertEqual(changed_rows, {
+            ("Moon", "Moon"),
+            ("Moon", "Mars"),
+            ("Moon", "Jupiter"),
+            ("Venus", "Mars"),
+        })
+        self.assertEqual(changed_cells, 6)
+
     def test_santhanam_english_omission_is_diagnostic_not_a_source_variant(self):
         all_same_sign = {planet: 0 for planet in PLANETS}
         bav = compute_bav(
