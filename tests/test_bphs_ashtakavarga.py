@@ -20,7 +20,6 @@ from bphs_ashtakavarga import (  # noqa: E402
     GRAHA_MULTIPLIERS,
     PLANETS,
     RASHI_MULTIPLIERS,
-    REKHA_HOUSES,
     ashtakavarga_lifespan,
     compute_bav,
     compute_pinda,
