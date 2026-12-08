@@ -17,6 +17,7 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - PR #52 is a draft containing blank interview instruments and a person-specific model-selection protocol; it contains no participant answers.
 - PR #54 is a draft for expanded timing-method source coverage; its detailed source-collation work remains on that branch until reviewed and merged.
 - No personal event scoring or personal lifespan calculation is part of the public main branch.
+- December 8 Mastro checkpoint: public operating notes cover natal synthesis, dominance, chatbot portraits, spreadsheet input and rectification design. The forecast pilot has a reference-run protocol. Numerical export and correspondence of a second engine with native Forecast Curves are open.
 
 ## Completed
 
@@ -42,8 +43,10 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - [Timing-method overview](../docs/timing-tests/README.md)
 - [AstroHD source research](../docs/astrohd/README.md)
 - [Mastro public-source methods](../docs/mastro/README.md)
+- [Mastro research workflows](../docs/mastro/research-workflows.md)
+- [Forecast reference run and pilot](../docs/mastro/forecast-reference-run.md)
 - [Completion-claim audit](COMPLETION-CLAIM-AUDIT-20261122.md)
 
 ## Next safe action
 
-Continue public source collation and synthetic implementation tests on the active task branch. Keep private person-level evidence outside this repository and do not score private event histories during source review.
+For Mastro forecasting, obtain a reference series and the corresponding native maxima, then verify the calculation and window convention before scoring outcomes. Continue public source collation and synthetic implementation tests on the active task branch. Keep private person-level evidence outside this repository and do not score private event histories during source review.
