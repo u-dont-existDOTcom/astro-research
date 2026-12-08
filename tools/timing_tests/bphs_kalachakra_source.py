@@ -62,10 +62,33 @@ ROW_REVERSAL_PAIRS = {
     "S2/1": "A1/4", "S2/2": "A1/3", "S2/3": "A1/2", "S2/4": "A1/1",
 }
 
-# First four Amsa-table cross-checks from the inspected Chapter 64 witness.
-# Later Amsa tables remain a source-collation task; this is not a full crosswalk.
-CH64_VERIFIED_AMSA_ROWS = {
+# Chapter 64's 12 printed Amsa tables (Goud Subhakrishna Vol. II,
+# printed pp. 799-823) contain eight distinct Savya nine-sign templates.
+# Four templates occur twice; Chapter 64 vv.56-58 says the printed tables
+# are Savya and gives separate Apsavya interpretation instructions.
+CH64_AMSA_TABLE_ROWS = {
     "Ar": "S1/1", "Ta": "S1/2", "Ge": "S1/3", "Cn": "S1/4",
+    "Le": "S2/1", "Vi": "S2/2", "Li": "S2/3", "Sc": "S2/4",
+    "Sg": "S1/1", "Cp": "S1/2", "Aq": "S1/3", "Pi": "S1/4",
+}
+CH64_AMSA_TABLE_PRINTED_PAGE = {
+    "Ar": 799, "Ta": 802, "Ge": 804, "Cn": 805,
+    "Le": 807, "Vi": 809, "Li": 811, "Sc": 814,
+    "Sg": 816, "Cp": 818, "Aq": 820, "Pi": 822,
+}
+
+# The Apsavya birth-pada rows in Chapter 46 are exact reversals of the
+# corresponding Savya templates. Chapter 64 does not print a second set of
+# Apsavya tables; vv.56-58 prescribe separate lord-nature interpretation.
+APASAVYA_BASE_SAVYA_ROW = {apsavya: savya for savya, apsavya in ROW_REVERSAL_PAIRS.items()}
+
+# BPHS 46.89's Navamsa-based Purna Ayu is a distinct output from the nine-sign
+# Dasha-row total used in 46.90-93 to calculate the balance at birth.
+PURNA_AYU_BY_NAVAMSA = {
+    "Ar": 100, "Le": 100, "Sg": 100,
+    "Ta": 85, "Vi": 85, "Cp": 85,
+    "Ge": 83, "Li": 83, "Aq": 83,
+    "Cn": 86, "Sc": 86, "Pi": 86,
 }
 
 
@@ -103,6 +126,14 @@ def navamsa_sign_from_nakshatra_pada(nakshatra: int, pada: int) -> str:
         raise ValueError("pada must be an integer from 1 through 4")
     one_based = ((nakshatra - 1) % 3) * 4 + pada
     return SIGNS[one_based - 1]
+
+
+def purna_ayu_from_navamsa_sign(navamsa_sign: str) -> int:
+    """BPHS 46.89's age-level Purna Ayu scale for the calculated Navamsa."""
+    try:
+        return PURNA_AYU_BY_NAVAMSA[navamsa_sign]
+    except (KeyError, TypeError) as exc:
+        raise ValueError("unknown Navamsa sign") from exc
 
 
 def row_for_nakshatra_pada(nakshatra: int, pada: int) -> str:
@@ -146,6 +177,7 @@ class BirthBalance:
     nakshatra: int
     pada: int
     navamsa_sign: str
+    purna_ayu_years: int
     group: str
     row_id: str
     row_signs: tuple[str, ...]
@@ -245,8 +277,9 @@ def longitude_balance(moon_sidereal_longitude: Number) -> BirthBalance:
     located = balance_from_elapsed_years(row_id, elapsed)
     group = row_id.split("/", 1)[0]
     navamsa_sign = navamsa_sign_from_nakshatra_pada(nakshatra, pada)
+    purna_ayu_years = purna_ayu_from_navamsa_sign(navamsa_sign)
     return BirthBalance(
-        nakshatra, pada, navamsa_sign, group, row_id, located["row_signs"], fraction,
+        nakshatra, pada, navamsa_sign, purna_ayu_years, group, row_id, located["row_signs"], fraction,
         located["row_total_years"], elapsed, located["birth_row_position"],
         located["birth_sign"], located["birth_lord"], located["birth_md_full_years"],
         located["elapsed_in_birth_md"], located["birth_md_remaining_years"],
@@ -321,3 +354,89 @@ def validate_source_registry() -> None:
     for savya, apsavya in ROW_REVERSAL_PAIRS.items():
         if ROWS[apsavya] != tuple(reversed(ROWS[savya])):
             raise AssertionError(f"Savya/Apsavya reversal mismatch: {savya}/{apsavya}")
+    if set(CH64_AMSA_TABLE_ROWS) != set(SIGNS):
+        raise AssertionError("Chapter 64 must contain all twelve Amsa tables")
+    if set(CH64_AMSA_TABLE_PRINTED_PAGE) != set(SIGNS):
+        raise AssertionError("every Amsa table needs a source page locator")
+    if any(row_id not in ROWS or not row_id.startswith("S")
+           for row_id in CH64_AMSA_TABLE_ROWS.values()):
+        raise AssertionError("Chapter 64's printed tables must map to Savya rows")
+    if any(row_total(row_id) != PURNA_AYU_BY_NAVAMSA[sign]
+           for sign, row_id in CH64_AMSA_TABLE_ROWS.items()):
+        raise AssertionError("Amsa table row totals disagree with 46.89's scale")
+    expected_templates = {"S1/1": 2, "S1/2": 2, "S1/3": 2, "S1/4": 2,
+                          "S2/1": 1, "S2/2": 1, "S2/3": 1, "S2/4": 1}
+    from collections import Counter
+    if Counter(CH64_AMSA_TABLE_ROWS.values()) != Counter(expected_templates):
+        raise AssertionError("the 12 tables must preserve the eight observed templates")
+    if APASAVYA_BASE_SAVYA_ROW != {apsavya: savya for savya, apsavya in ROW_REVERSAL_PAIRS.items()}:
+        raise AssertionError("Apsavya base-template map disagrees with the source rows")
+
+
+# Chapter 46 defines the Savya/Apsavya row orientations. The Apsavya
+# outcome instructions are Chapter 64 vv.56–58 (Pramana numbers the same
+# 58-verse Antardasha family as Chapter 65 vv.56–58). Do not conflate these
+# with Chapter 46 vv.56–58, which are part of the Nakshatra placement rules.
+APSAVYA_TRANSLATION_NOTES = (
+    {
+        "witness": "Goud Subhakrishna, Volume II",
+        "locator": "printed p.834 prose note following the Chapter 64 outcome verses",
+        "note_type": "TRANSLATOR_EXPLANATORY_PROSE_NOT_A_SANSKRIT_VERSE",
+        "source_rule": "For Apsavya Antardasha results, consider the benefic or malefic nature of the relevant Rasi lords.",
+        "implementation_status": "NOT_COMPUTED",
+        "unresolved_inputs": (
+            "The prose note does not define the natural benefic/malefic classification procedure.",
+            "The prose note does not specify how the broad sign-lord nature instruction combines with the two Sanskrit v.64.58 friendship exceptions.",
+        ),
+    },
+)
+
+APSAVYA_INTERPRETATION_RULES = (
+    {
+        "verse": "64.56",
+        "pramana_verse": "65.56",
+        "rule_id": "apsavya_same_result_framework",
+        "source_rule": "The Kalachakra Dasha and Antardasha result framework applies likewise to reverse-sign (Apsavya) cases.",
+        "implementation_note": "Use the Apsavya row orientation already defined by Chapter 46. Do not reverse an already-Apsavya row or its Antardasha order a second time.",
+    },
+    {
+        "verse": "64.57",
+        "pramana_verse": "65.57",
+        "rule_id": "prior_dharma_adharma_explanatory_statement",
+        "source_rule": "The text attributes the stated results to prior dharma/adharma and says living beings attain them through their own actions.",
+        "operational_status": "EXPLANATORY_NOT_COMPUTABLE",
+        "implementation_note": "Do not add this statement as a chart variable, timing trigger, or score modifier.",
+    },
+    {
+        "verse": "64.58",
+        "pramana_verse": "65.58",
+        "rule_id": "apsavya_friendship_override",
+        "source_rule": "An Antardasha of a friend is auspicious even if naturally malefic; an Antardasha of an enemy is inauspicious even if naturally benefic.",
+        "translation_interpretation": "Goud's Volume II note explains friend/enemy relation as relative to the lord of the parent Dasha.",
+        "unresolved_inputs": (
+            "The source passage does not define the friendship taxonomy or its calculation.",
+            "The natural benefic/malefic classification is not defined in these verses.",
+        ),
+    },
+)
+
+
+def apsavya_friendship_override(
+    antardasha_lord_nature: str,
+    relationship_to_parent_dasha_lord: str,
+) -> str:
+    """Return only the two direction overrides explicitly stated in BPHS 64.58 (Pramana 65.58).
+
+    This helper does not calculate planetary nature or friendship. Those are
+    separate source/parameter inputs. All other combinations remain
+    not_specified rather than being silently treated as neutral.
+    """
+    if antardasha_lord_nature not in {"benefic", "malefic", "unknown"}:
+        raise ValueError("antardasha_lord_nature must be benefic, malefic, or unknown")
+    if relationship_to_parent_dasha_lord not in {"friend", "enemy", "other", "unknown"}:
+        raise ValueError("relationship must be friend, enemy, other, or unknown")
+    if antardasha_lord_nature == "malefic" and relationship_to_parent_dasha_lord == "friend":
+        return "favourable"
+    if antardasha_lord_nature == "benefic" and relationship_to_parent_dasha_lord == "enemy":
+        return "unfavourable"
+    return "not_specified"

@@ -6,18 +6,19 @@
 
 ## 1. Source identity and edition boundary
 
-The online source labelled *Jyotish BPHS Santhanam Vol. 2* is not safely attributable to R. Santhanam by its filename. The Volume II preface in the inspected Scribd scan identifies Gouri Shankar Kapoor as the translator of that volume and says Santhanam translated Volume I. A separate scan of a similarly named Volume II identifies Goud Subhakrishna as its translator. These are separate English witnesses until their text and edition lineages are collated; neither should be relabelled Santhanam merely from a filename.
+The principal Volume II witness used for the Chapter 64 tables is **Goud Subhakrishna**, not R. Santhanam. The PDFRoom catalogue title calls it a Santhanam translation, but the scan's own preface says R. Santhanam translated Volume I and was unavailable for Volume II; Goud Subhakrishna says he undertook the translation of the present volume. The inspected scan is 552 PDF pages, 11,872,488 bytes, SHA-256 `ad7172b615568eb812961c71cff352f354c5676b955bc34cfcfdcf431404cd45`. It contains both the Chapter 64 calculation/Amsa tables (printed pp. 799–823) and the 58-verse Chapter 64 outcome section (printed pp. 823–834). [Direct PDF scan](https://f.openpdfs.org/zk2AqYYy2PJ.pdf); [catalogue page, whose title is superseded by the scan's own preface](https://pdfroom.com/books/brihat-parashar-hora-shastram-translation-by-santhanam-vol-2/zk2AqYYy2PJ).
 
-The source witnesses used here are:
+A separate Volume II scan attributed in its preface to Gouri Shankar Kapoor is also available. [Inspected catalogue/scan record](https://www.scribd.com/document/623154606/Jyotish-BPHS-Santhanam-Vol-2). It is retained as a separate English witness, not merged silently with the Goud Subhakrishna scan. The current Chapter 64 table crosswalk below is transcribed from the Goud scan itself.
 
-- **GK-V2:** Gouri Shankar Kapoor, Volume II scan, BPHS Chapter 46 (printed pp. 505–544 in this scan) and Chapter 64 (printed pp. 799 onward). Its Chapter 64 presentation contains the Antardasha calculation method and Amsa tables. [Inspected scan](https://www.scribd.com/document/623154606/Jyotish-BPHS-Santhanam-Vol-2); its preface identifies the Volume II translator. This is the current table/sequence witness.
-- **GS-V2:** a separate Volume II scan whose preface identifies Goud Subhakrishna. Its Chapter 64 presentation contains the 58 outcome verses. [Direct PDF scan](https://vedic-astro.s3.amazonaws.com/brihat_parasara_hora_shastra.pdf); [catalogue/preface record](https://pdfroom.com/books/brihat-parashar-hora-shastram-translation-by-santhanam-vol-2/zk2AqYYy2PJ). The scan title/filename is not accepted as translator evidence. This is a separate outcome witness, not silently merged with GK-V2's tables.
-- **ELS-64:** Sanskrit Devanagari, IAST, sandhi separation and English rendering for BPHS Chapter 64, verses 1–58. [Chapter 64](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-64/). This is the main working verse-by-verse language witness for the outcome statements.
-- **VP-64:** VedicPupil's Sanskrit and English explanation for BPHS Chapter 64. Its own pages say the explanation is written from Sanskrit alone and may be wrong, so it is a secondary translation cross-check, not a decisive authority. [Chapter 64](https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-64/).
+Additional language witnesses:
 
-The same Chapter 64 label therefore points to different presentations in the two Volume II scans: GK-V2 supplies the Antardasha calculation/tables, while GS-V2 supplies the outcome verses. ELS-64 and VP-64 corroborate the latter verse family. Treat this as an edition/recension concordance problem; do not assume the tables and outcome verses have already been proven to belong to one identical textual witness.
+- **ELS-64:** Sanskrit Devanagari, IAST, sandhi separation and English rendering for BPHS Chapter 64, verses 1–58. [Chapter 64](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-64/). This is a verse-by-verse language witness for the outcome statements.
+- **VP-64:** VedicPupil's Sanskrit and English explanation for the 58-verse Kalachakra Antardasha family, labelled Chapter 64. Its own pages say the explanation is written from Sanskrit alone and may be wrong, so it is a secondary translation cross-check, not a decisive authority. [Chapter 64](https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-64/).
+- **PR-65:** Pramāṇa's Sanskrit and machine-rendered English for the same 58-verse Kalachakra Antardasha family, but labelled Chapter 65. This is a chapter-numbering variant, not the same content as Goud Volume II Chapter 65. [Pramāṇa chapter 65](https://indike.org/pramana/in.astro.hora.yavana.brhatparasara.65).
+- **VP-65:** VedicPupil's 32-verse/108-clause Kalachakra Navamsha Dasha presentation, also labelled Chapter 65, is a parallel witness for the Rasi-Dasha outcome layer. All twelve nine-sign runs align with the Goud Chapter 64 table cycles and Goud Chapter 65 groups when Amsa markers are parsed mid-verse. The v.65.6 marker is vṛṣasya (Taurus); the Mṛga/Capricorn marker is at v.65.26. The earlier heading discordance was a marker-transcription error. [VedicPupil Chapter 65](https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-65/).
+  Notable translation-scope variants are retained for Ar-06 (women/wife), Ta-07 (wife's people/wife), Ge-07 (weapon assault/enemy assault), and Li-07 (woman/wife). The earlier Ge-02 eye-trouble discrepancy was a misassignment: the eye clause is Aquarius Amsa position 2 and agrees with Goud.
 
-**Provenance correction:** the external Moira research packet calls a local file `BPHS-Santhanam-Vol-2.pdf`. Its exact local title page/preface was not available in this worktree, so that filename is not enough to establish its translator. We do not import its attribution as fact. The row arithmetic below is independently tested against the published BPHS examples and the inspected Volume II tables.
+**Prior-work provenance caution:** the external Moira research packet labels a local file `BPHS-Santhanam-Vol-2.pdf`. Its source ledger reports extensive table/arithmetic checks, but its local file was not available for byte-for-byte comparison here. Do not inherit its translator label solely from that filename; if it refers to the 552-page scan above, the scan's own preface identifies Goud Subhakrishna.
 
 ## 2. Chapter 46: source-defined Dasha rows
 
@@ -58,7 +59,9 @@ These are distinct candidates, not interchangeable numerical implementations:
 
 The 46.93 printed example uses Moon longitude 1 sign 4°50′ (34°50′), Krittika-3. There are 90 kalas elapsed within that pada; the relevant row total is 83 years; elapsed row time is 37.35 years. In the S1/3 row (Ta Ar Pi Aq Cp Sg Ar Ta Ge), 37 years are consumed by Ta+Ar+Pi+Aq and 0.35 years of Capricorn have elapsed. The birth balance is therefore 3.65 years in Capricorn. The source's rotated nine-MD window is Cp Sg Ar Ta Ge Ta Ar Pi Aq. This is a synthetic published example, not a participant record.
 
-BPHS 46.87 separately gives a Navamsa calculation: divide the number of past Nakshatras by three, multiply the remainder by four, then add the current pada. This gives Scorpio for Mrigasira-4 and Aquarius for Krittika-3. Do not silently use this result to select the row total. In the 46.90–91 worked Mrigasira-4 example the text uses a 100-year Apsavya row (Deha Aries/Jeeva Sagittarius), while 46.89's 86-year total is assigned to Cancer/Scorpio/Pisces Amsa signs. Krittika-3's Aquarius Navamsa and 83-year row happen to agree with the Gemini/Libra/Aquarius 83-year trine group. The relation among the v.87 Navamsa, the v.89 Amsa-year group and the row selected by v.60–81 needs explicit source collation; the implementation records both the v.87 Navamsa sign and the row total without deriving one from the other.
+BPHS 46.87–89 supplies a separate **Navamsa-based Purna Ayu** output. Verse 46.87 computes the Navamsa sign from the count of past Nakshatras and the current pada; verse 46.89 assigns the age-level scales: Aries/Leo/Sagittarius 100, Taurus/Virgo/Capricorn 85, Gemini/Libra/Aquarius 83, and Cancer/Scorpio/Pisces 86 years. This is not the total of the nine-sign Dasha row.
+
+The nine-sign row total is a different quantity: it is the sum of the nine ordered sign-period weights and is the multiplier used by 46.90–93 to calculate the birth balance. The Mrigasira-4 worked example makes the distinction explicit: the v.87 Navamsa is Scorpio, so the 46.89 Purna Ayu is 86 years; the birth is in Apsavya and its nine-sign row is A2/4 (Sagittarius, Scorpio, Libra, Virgo, Leo, Cancer, Gemini, Taurus, Aries), whose Dasha total is 100 years. The 46.90–91 example uses that 100-year Dasha total to calculate the balance. These two outputs coexist; they are not competing estimates of the same quantity. Krittika-3 yields Aquarius Purna Ayu 83 and an S1/3 Dasha-row total of 83, so the two values happen to coincide in that example.
 
 The code keeps row elapsed time, current-MD elapsed time, current-MD remaining time and the nine-MD coverage as separate quantities. Exact-edge ownership is a half-open engineering convention; it is not claimed to be specified by the verse.
 
@@ -72,7 +75,28 @@ Verses 101–111 attach different outcome statements to Savya and Apsavya Gati. 
 
 ## 5. Chapter 64: Antardasha construction
 
-The inspected Volume II Chapter 64 supplies an example and Amsa tables for Antardashas in Kalachakra Dasha. For a given parent Dasha, the nine AD sign occurrences follow the applicable source Amsa row beginning at the parent occurrence. The AD duration is proportional to the AD sign's source-year weight:
+The inspected Goud Subhakrishna Volume II Chapter 64 (printed pp. 799–823) supplies the Antardasha calculation example and twelve Savya Amsa tables. Comparing the first `Rasi` sequence in each table against the Chapter 46 rows gives the following complete table-template crosswalk:
+
+| Chapter 64 Amsa table | Printed page | Chapter 46 Savya template | Nine ordered signs |
+|---|---:|---|---|
+| Aries | 799 | S1/1 | Ar Ta Ge Cn Le Vi Li Sc Sg |
+| Taurus | 802 | S1/2 | Cp Aq Pi Sc Li Vi Cn Le Ge |
+| Gemini | 804 | S1/3 | Ta Ar Pi Aq Cp Sg Ar Ta Ge |
+| Cancer | 805 | S1/4 | Cn Le Vi Li Sc Sg Cp Aq Pi |
+| Leo | 807 | S2/1 | Sc Li Vi Cn Le Ge Ta Ar Pi |
+| Virgo | 809 | S2/2 | Aq Cp Sg Ar Ta Ge Cn Le Vi |
+| Libra | 811 | S2/3 | Li Sc Sg Cp Aq Pi Sc Li Vi |
+| Scorpio | 814 | S2/4 | Cn Le Ge Ta Ar Pi Aq Cp Sg |
+| Sagittarius | 816 | S1/1 | Ar Ta Ge Cn Le Vi Li Sc Sg |
+| Capricorn | 818 | S1/2 | Cp Aq Pi Sc Li Vi Cn Le Ge |
+| Aquarius | 820 | S1/3 | Ta Ar Pi Aq Cp Sg Ar Ta Ge |
+| Pisces | 822 | S1/4 | Cn Le Vi Li Sc Sg Cp Aq Pi |
+
+Thus twelve Amsa headings reduce to eight distinct Savya nine-sign templates; Aries/Sagittarius, Taurus/Capricorn, Gemini/Aquarius and Cancer/Pisces repeat the same four templates. The prose note at printed p.825 (immediately before “Effects of Antardasas”) says the printed tables show the Savya Chakra and that the same manner applies to Apsavya; it is not Chapter 64 vv.56–58. Chapter 46 supplies the eight Apsavya rows, which are exact reversals of the eight Savya templates as recorded in ROW_REVERSAL_PAIRS. They remain separate orientations and are not silently merged.
+
+The Amsa table label is not automatically interchangeable with the birth Navamsa used for Purna Ayu in 46.87–89. In particular, do not use the Scorpio Purna Ayu value of 86 to replace the 100-year A2/4 Dasha-row total in the Mrigasira-4 birth-balance example.
+
+For a given parent Dasha, the nine AD sign occurrences follow the applicable nine-sign template beginning at the parent occurrence. The AD duration is proportional to the AD sign's source-year weight:
 
 \[
 AD_{i}=MD_{\mathrm{full}}	imesrac{w(AD_i)}{P_{\mathrm{Amsa}}}
@@ -85,15 +109,17 @@ where `P_Amsa` is the unchanged total of that nine-sign Amsa row. It is not reco
 
 The full Antardasha axis must be constructed from the full parent MD start and then clipped at birth. Restarting the first AD at the birth instant changes the source schedule and is rejected. The synthetic implementation tests this explicitly.
 
-The first four Chapter 64 Amsa-table sequences checked against the Chapter 46 row transcription are Aries (100), Taurus (85), Gemini (83) and Cancer (86). The full crosswalk of all 12 Amsa tables against all 16 Chapter 46 group/pada rows has not been completed. Some later table OCR and prose readings need page-image/source-variant collation. No claim is made that the entire 12-to-16 mapping is settled.
+The complete twelve-table to eight-Savya-template mapping is now transcribed from the Goud scan's page images and checked against the Chapter 46 row registry. The eight Apsavya birth rows map to the corresponding reversed Savya templates. This resolves the earlier sequence-template crosswalk task; the remaining source work is the full outcome-clause-to-exact-AD-occurrence mapping, not another table-sequence search.
+
+**Printed table error:** the summary line at printed p.799 gives Scorpio's sign-year value as 17, although Chapter 46's sign-year rule gives Scorpio 7 and the same table states a 100-year total. Using 17 makes the row sum 110. The detailed Aries-Dasha table on printed p.800 and the Chapter 46 sign-year list support 7. The implementation therefore uses Scorpio 7 and records the p.799 `17` as a printed error, not as a separate method variant.
 
 ## 6. Chapter 64: outcome testimony — separate from period arithmetic
 
-GS-V2, ELS-64 and VP-64 preserve a 58-verse Chapter 64 outcome family. Verses 2–55 give Amsa-specific Antardasha outcome statements; 56–58 give general instructions. GK-V2's Chapter 64 table presentation is treated separately until the edition/recension concordance is established. These are source testimony, not validated predictions. The following event-relevant examples preserve the Sanskrit's level of certainty:
+The Goud Subhakrishna Volume II witness itself contains the 58-verse Chapter 64 Antardasha family after its calculation tables. ELS-64, VP-64 and PR-65 provide Sanskrit/translation cross-checks. VedicPupil and EnjoyLearningSanskrit label this family Chapter 64; Pramāṇa labels the same 58-verse family Chapter 65. Do not confuse Pramāṇa Chapter 65 with Goud Volume II Chapter 65, which is a separate Rasi-Dasha-in-Amsa outcome layer. Verses 2–55 contain 54 numbered outcome verses; these yield 58 individual outcome clauses because verses 2, 3 and 6 contain multiple distinct lord/result clauses. Verses 56–58 are general interpretation instructions. These are source testimony, not validated predictions. The complete 58-clause occurrence map is in [the Chapter 64 Antardasha outcome map](bphs-ch64-antardasha-outcome-map-20261208.md).
 
 | Verse | Amsa / subperiod lord | Source-stated theme | Coding caution |
 |---|---|---|---|
-| 6 | Gemini / Sun | Fear from ruler, father's death, fear from relatives | Explicit death wording; keep separate from later fear/distress clauses |
+| 6 | Taurus carry-forward / Gemini split (Sun / Venus) | Sun: ruler fear, father death, kin fear; Venus: wealth and clothing | Sun clause has no local Amsa marker; retain ELS Gemini alternative |
 | 7 | Gemini / Mars | Fear of parents' death, fever, wounds, distant travel | **Fear of death**, not a claim that a parent dies |
 | 8 | Gemini / Jupiter | Increase in intelligence and knowledge, prosperity, honor | Broad learning/recognition testimony |
 | 9 | Gemini / Saturn | Foreign travel, disease, death, loss of wealth or relatives | Several alternatives are listed; do not treat all as certain outcomes |
@@ -105,33 +131,52 @@ GS-V2, ELS-64 and VP-64 preserve a 58-verse Chapter 64 outcome family. Verses 2�
 | 44 | Capricorn / Saturn | Loss of paternal relatives, fever/disease, fear from rulers/enemies | Second Saturn verse; do not collapse with v.41 |
 | 55 | Pisces / Saturn | Wealth loss, mental distress, association with prostitutes, possible country abandonment | The source uses a possibility, not a certainty |
 
-The verse groupings are Aries 2; Taurus 3–5; Gemini 6–10; Cancer 11–16; Leo 17–21; Virgo 22–26; Libra 27–31; Scorpio 32–36; Sagittarius 37–40; Capricorn 41–44; Aquarius 45–49; Pisces 50–55. The exact Sanskrit term and its grammatical relation must be retained in a structured rule record; do not flatten every statement to a planet-only tag if the source distinguishes repeated sign occurrences.
+Verse 6 crosses the Taurus/Gemini boundary: the Sun result precedes the explicit Gemini marker for Venus. Pramana's translation and Goud's Gemini grouping support carrying the Sun clause forward from Taurus; EnjoyLearningSanskrit assigns both clauses to Gemini. The registry preserves the carry-forward as the primary table-aligned reading and the ELS assignment as an alternative.
+
+The verse groupings are Aries v.2; Taurus vv.3–5 plus the Sun clause of v.6; Gemini the Venus clause of v.6 plus vv.7–10; Cancer vv.11–16; Leo vv.17–21; Virgo vv.22–26; Libra vv.27–31; Scorpio vv.32–36; Sagittarius vv.37–40; Capricorn vv.41–44; Aquarius vv.45–49; Pisces vv.50–55. Verse 6 therefore crosses an Amsa boundary; do not assign the whole verse to one group. The exact Sanskrit term and its grammatical relation must be retained in a structured clause record; do not flatten multiple Antardasha-lord/result clauses in one verse into one planet-only tag or one Amsa assignment.
 
 **Translation conflicts requiring preservation:**
 
-- Verse 25 uses `bandhu` in the Sanskrit witness; ELS renders relatives, while other English explanations have treated it as Mercury (`budha`). Do not silently replace the Sanskrit word.
-- Verse 38's `bhārgavenducandrāṇām` is rendered by ELS as Venus and Moon; other explanations may split the compound differently. Keep the translation alternatives until the compound is resolved.
-- Verses 41 and 44 both name Saturn in Capricorn but give different outcomes. They may correspond to separate Saturn-owned AD sign occurrences; their exact occurrence mapping must be checked against the relevant Amsa table.
-- Verse 56 extends the results to reverse-order (Apsavya) signs. Verse 58 is a separate friendship/enmity modifier. The Sanskrit supports a friend's Antardasha being favorable even for a malefic, and an enemy's being unfavorable even for a benefic. ELS's English rendering does not clearly preserve both exceptions; VP-64 does. The Sanskrit, not the weaker paraphrase, governs the unresolved translation comparison.
+- Verse 25: ELS and VedicPupil preserve `bandhu` (kin/relative) in the Sanskrit reading; VedicPupil explicitly notes that `budha` (Mercury) is expected. Pramāṇa's chapter-numbering-variant witness reads `budha`, and Goud's English translation groups Mercury, Venus and Moon. Preserve both readings; do not silently emend.
+- Verse 38: the Sanskrit form `bhārgavenducandrāṇām` is explained by VedicPupil as Venus and Moon, with the expected `induja` (Mercury) reading noted. Goud's English translation and Pramāṇa's rendering include Mercury. Preserve the literal and Mercury-inclusive readings as separate variants.
+- Verses 41 and 44 both name Saturn in Capricorn's Amsa. The corresponding nine-sign sequence contains two Saturn-owned AD occurrences (Capricorn and Aquarius), but the verses do not identify which outcome belongs to which occurrence. Keep both candidate signs for both verses; do not assign them by order or event fit.
+- Chapter 46 defines the Apsavya row orientation; the outcome instructions are Chapter 64 vv.56–58 (Pramana vv.65.56–65.58). Verse 56 applies the same outcome framework to reverse-sign cases; use the Apsavya row already defined by Chapter 46 and do not reverse it twice. Verse 57 is explanatory, not a computable chart input. Verse 58 states that a friend's Antardasha is favourable even if naturally malefic, while an enemy's is unfavourable even if naturally benefic. Goud explains friend/enemy relative to the parent Dasha lord; the friendship taxonomy and natural benefic/malefic classification remain unspecified. ELS's English translation fails to preserve the Sanskrit exception accurately; VedicPupil and Pramana preserve it.
 
-Chapters 49 and 65 provide separate Rasi/Amsha Dasha-result material in the inspected Volume II witness. They are not the Chapter 64 Antardasha outcome layer and must not be mixed into it.
+### Separate Goud Chapter 65 layer: Rasi-Dasha outcomes in Amsa
+
+Goud Subhakrishna Volume II Chapter 65 (printed pp. 835–841) gives the results of the Rasi-Dasha periods in twelve Amsa categories: nine ordered Rasi outcomes per Amsa, 108 slots in total. These are distinct from Chapter 64's 54 Antardasha outcome verses. The full source-located transcription and neutral domain coding are in [the Goud Chapter 65 Rasi-Dasha outcome map](bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md). The chapter-numbering variant in Pramāṇa must not be confused with this Goud Chapter 65 layer.
+
+Chapters 49 and other Dasha-result chapters remain separate. Do not combine them with Chapter 64 Antardasha outcomes or Goud Chapter 65 Rasi-Dasha-in-Amsa outcomes.
+
+## 6A. Clause-level outcome registry and Apsavya rule provenance
+
+The 54 numbered Antardasha outcome verses yield 58 outcome clauses: verse 2 has three distinct lord/result groups, verse 3 has two, and verse 6 has two. Each clause is separately linked to its Amsa, source-lord set, candidate AD sign occurrences and neutral outcome domains. Multiple planets grouped under one shared result remain one clause. See bphs-ch64-antardasha-outcome-map-20261208.md and tools/timing_tests/bphs_kalachakra_outcomes.json.
+
+The VedicPupil Chapter 65 Navamsha Dasha witness has 32 numbered verses and 108 sign-specific outcome clauses. Its Amsa markers close nine-clause runs and may occur mid-verse. The marker coordinates and all 108 clause positions are stored separately; no whole verse is assigned mechanically to a single Amsa.
+
+Apsavya source boundary: Chapter 46 supplies the Apsavya row orientation. The outcome instructions are Chapter 64 vv.56–58 in Goud, VedicPupil and ELS; Pramana numbers this same Antardasha family Chapter 65 vv.56–58. Verse 56 applies the same outcome framework to reverse-sign cases; use the Apsavya row already defined by Chapter 46 and do not reverse it twice. Verse 57 is explanatory, not a computable chart input. Verse 58 supplies two friendship/nature overrides. Goud’s separate English prose note on printed p.834 advises considering the benefic/malefic nature of Rasi lords; this is translator explanatory prose, not a Sanskrit verse. Its classification procedure and interaction with the two v.58 exceptions remain unspecified and are not computed.
 
 ## 7. Candidate status and validation boundary
 
-The new synthetic module implements the 16 row sequences, sign-year weights, longitude balance, the two time-fraction formulae, nine-MD windows and Chapter 64 proportional AD partitioning. Tests use only invented/published source examples. No personal birth record, event history, event coding, individual score or forecast output is present in this repository.
+The synthetic module implements the 16 row sequences, the 12 Chapter 64 Savya Amsa-table templates, their eight Savya/Apsavya reversal pairs, sign-year weights, the separate Navamsa-based Purna Ayu scale, longitude balance, the two time-fraction formulae, nine-MD windows and proportional Chapter 64 AD partitioning. The focused BPHS suite tests all 144 parent-MD/AD rotations across the 16 rows. Tests use only invented/published source examples. No personal birth record, event history, event coding, individual score or forecast output is present in this repository.
 
-This establishes source-rule transcription and arithmetic integrity only. It does not establish predictive accuracy. Before personal validation, the following must be frozen:
+This establishes source-rule transcription and arithmetic integrity only. It does not establish predictive accuracy. The 58 Chapter 64 outcome clauses (from 54 numbered verses), 108 Goud Chapter 65 Rasi-Dasha clauses and 108 VedicPupil Chapter 65 Navamsha-Dasha clauses are indexed in separate source maps and a machine-readable registry. Before personal validation, the following must be frozen:
 
-1. The exact edition/translation identity of each Volume II witness; filenames are insufficient.
-2. The full 12 Amsa-table to 16 row crosswalk and all table/prose conflicts.
-3. The complete 54-verse outcome registry, including the AD sign occurrence associated with each verse and the Sanskrit/translation alternatives.
-4. The choice among the three birth-balance methods as separate candidates, not a post-hoc winner.
-5. The exact ayanamsa, astronomical ephemeris and time-scale convention for any chart-derived Moon longitude; these are separate parameter choices, not part of the source Dasha rule.
-6. The exact temporal resolution and event definitions before any outcome is examined.
+1. The Chapter 64 v.6 Sun Amsa alternative and the Capricorn-Amsa Sun result not stated in vv.41–44; do not infer missing or extra outcomes.
+2. The exact Capricorn/Aquarius assignment, if any, for the two Saturn verses 41 and 44; the current source wording does not disambiguate them.
+3. The v.25 `bandhu`/`budha` and v.38 `indu`/`induja` variants; preserve all witnesses rather than choosing by event fit.
+4. The Chapter 64 v.56 same-result application to Apsavya and the two v.58 friendship/nature overrides; do not apply a second reversal or invent the undefined friendship/nature classifications.
+5. The choice among the three birth-balance methods as separate candidates, not a post-hoc winner.
+6. The exact ayanamsa, astronomical ephemeris and time-scale convention for any chart-derived Moon longitude; these are separate parameter choices, not part of the source Dasha rule.
+7. The exact temporal resolution and event definitions before any outcome is examined.
 
 ## 8. Reusable implementation and tests
 
 - `tools/timing_tests/bphs_kalachakra_source.py`
 - `tests/test_bphs_kalachakra_source.py`
+- `tools/timing_tests/bphs_kalachakra_outcomes.json`
+- `tests/test_bphs_kalachakra_outcomes.py`
+- [Chapter 64 Antardasha outcome map](bphs-ch64-antardasha-outcome-map-20261208.md)
+- [Goud Chapter 65 Rasi-Dasha outcome map](bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
 
-The tests verify all 27 Nakshatra memberships, 16 nine-sign rows, row totals, the BPHS 46.93 Krittika-3 example, distinct fixed-15/actual-quarter balance formulas, proportional Chapter 64 AD durations and full-parent clipping before birth.
+The calculation tests verify all 27 Nakshatra memberships, 16 nine-sign rows, all 12 Chapter 64 Amsa-table templates, eight exact Savya/Apsavya reversal pairs, the separate 46.89 Purna Ayu scale, row totals, the published Krittika-3 and Mrigasira-4 examples, distinct fixed-15/actual-quarter balance formulas, all 144 parent-MD/AD rotations, proportional Chapter 64 AD durations and full-parent clipping before birth. The outcome-registry tests verify all 58 Chapter 64 outcome clauses across 54 numbered verses, all 108 Goud Chapter 65 Rasi-Dasha slots, all 108 VedicPupil Chapter 65 clause coordinates, twelve Amsa markers including five mid-verse boundaries, candidate sign occurrences, translation variants and unresolved table/outcome coverage differences.

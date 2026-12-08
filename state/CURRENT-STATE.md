@@ -21,12 +21,17 @@ Broaden the source-defined astrology timing-method library across traditions, pr
 - Zi Wei separates branch coordinates from natal palace indexes and has synthetic tests for classical decade/minor-limit and selected annual-star placements.
 - Jaimini sign-Dasha duration, Antardasha and sequence variants are mapped; dual-lord hierarchy and direction rules remain incomplete.
 - Generic timing controls use invented fixtures only.
+- BPHS Kalachakra Dasha has a synthetic source calculator and 144 parent-MD/AD rotation checks. Chapter 64 now has 58 individual outcome-clause records across 54 numbered verses; the separate Goud and VedicPupil Chapter 65 witnesses each have 108 sign clauses with explicit verse/clause coordinates and all twelve Amsa boundaries mapped. Five VedicPupil Amsa markers occur mid-verse.
 
 ## Completed
+
+- Apsavya outcome instructions are correctly attributed to Chapter 64 vv.56–58 (Pramana Chapter 65 vv.56–58), separate from Chapter 46 row orientation. The same result framework applies to Apsavya; an already-Apsavya row is not reversed twice. The friend/malefic and enemy/benefic overrides have synthetic tests; the friendship taxonomy and natural benefic/malefic classification remain unresolved.
 
 - Iyer's Chapter VII cross-references are to *Bṛhat Jātaka* Chapter VII, not BPHS Chapter 7. The Yavanacharya planetary values match *Bṛhat Jātaka* VII.1; Jeevasarma is cross-referenced to VII.9. Badarayana remains commentarial-only pending a primary witness.
 - BPHS Chapter 66 v.69 defines Karana/Bindu and Sthana/Rekha; vv.70–72 describe construction and mark placement. The complement applies only to raw marks before purification.
 - Interval-aware timing controls, common circular-shift nulls, chart-decoy aggregation and alert-burden calculations are implemented and tested with invented inputs.
+
+- Latest exact-branch validation: 162 focused BPHS tests passed; the full repository suite passed 355 tests under the Python 3.12 project virtual environment; repository audit returned zero errors and four existing warnings; local documentation links, privacy scan, Python compilation and whitespace checks passed.
 
 ## Blockers / unresolved
 
@@ -45,6 +50,10 @@ The source-specific blockers above remain open. Continue primary-witness collati
 ## Evidence / artifacts
 
 - [Source-method coverage matrix](../docs/timing-tests/source-method-coverage-20261206.md)
+- [BPHS Kalachakra source map](../docs/timing-tests/bphs-kalachakra-source-map-20261207.md)
+- [BPHS Chapter 64 Antardasha outcome map](../docs/timing-tests/bphs-ch64-antardasha-outcome-map-20261208.md)
+- [Goud BPHS Chapter 65 Rasi-Dasha outcome comparison](../docs/timing-tests/bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
+- [Machine-readable Kalachakra outcome registry](../tools/timing_tests/bphs_kalachakra_outcomes.json)
 - [BPHS Chapter 61 Ayurdaya taxonomy](../docs/timing-tests/bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md)
 - [BPHS Chapter 61 Ashtakavarga source map](../docs/timing-tests/bphs-ch61-ashtakavarga-source-map-20261207.md)
 - [Generic interval-aware controls](../docs/timing-tests/range-controls.md)
@@ -52,15 +61,16 @@ The source-specific blockers above remain open. Continue primary-witness collati
 
 ## Next safe action
 
-Continue the Kalachakra source crosswalk: reconcile BPHS 46.87 Navamsa with 46.89 row totals and the 46.90–91 example, compare all 12 Chapter 64 Amsa tables with the 16 Chapter 46 rows, and map all 54 outcome verses to exact Antardasha sign occurrences. Preserve every unresolved textual clause as unknown. Then resume the remaining BPHS source blockers. Do not score private events until the source/parameter freeze is complete.
+Finish the Kalachakra source/parameter freeze without event-fit selection: preserve the Chapter 64 v.6 Sun Amsa alternatives (Taurus carry-forward versus Gemini translations), Capricorn-Amsa Sun as not stated in vv.41–44, separate Saturn clauses 41/44 with both Capricorn/Aquarius AD candidates, v.25 bandhu/budha and v.38 compound variants, and all 26 VedicPupil/Goud Chapter 65 clause-level wording differences. The 108-clause VedicPupil marker concordance is complete, including five mid-verse boundaries. Then freeze the three birth-balance formulas and the remaining Apsavya classification inputs; the Chapter64 v.56–58 rule layer is sourced and synthetically tested, but friendship taxonomy/natural benefic-malefic classification remain unspecified. Do not publish personal event evidence.
 
+## 7–8 December 2026 — Kalachakra Dasha source candidate
 
-## 7 December 2026 — Kalachakra Dasha source candidate
-
-- BPHS Chapter 46/64 Kalachakra is now a separate source-defined candidate, not conflated with the conditional Nakshatra Dasha systems.
-- The public source map records the 16 group/pada rows, three birth-balance methods (fixed-15, actual-quarter, longitude), sign-year weights, Deha/Jeeva, named Gati transitions and Chapter 64 Antardasha arithmetic/outcome testimony.
-- Synthetic implementation/tests cover row membership, the published Krittika-3 34°50′ balance (3.65 years remaining in Capricorn), fixed-15 versus actual-quarter divergence, proportional AD durations and full-parent clipping before birth.
-- Source provenance correction: the online Volume II scan labelled “Santhanam Vol. 2” identifies Gouri Shankar Kapoor as its translator; another scan identifies Goud Subhakrishna. The exact translator of the local file named `BPHS-Santhanam-Vol-2.pdf` remains unverified.
-- Chapter 64 outcomes are not yet ready for scoring. The full 12-Amsa/16-row crosswalk and 54 outcome-to-AD-occurrence mapping remain open; the GK-V2 calculation tables and GS-V2/ELS/VP outcome verses are separate Chapter 64 witnesses pending recension concordance. BPHS 46.87 Navamsa (Mrigasira-4 → Scorpio) does not straightforwardly agree with the 100-year Apsavya row used in the 46.90–91 example; the code records Navamsa separately from row total. Fear of parental death is not actual death; Capricorn/Saturn vv.41 and 44 are separate; v.56 reverse-order instruction and v.58 friendship/enmity rule are distinct.
-- Focused BPHS test suite: 138 tests passed; Python compilation, relative-link checks, `git diff --check`, active-repository preflight and repository audit passed (0 audit errors; 4 existing warnings).
+- BPHS Chapter 46/64 Kalachakra is a separate source-defined candidate, not conflated with the conditional Nakshatra Dasha systems.
+- The Goud Subhakrishna Volume II scan is directly inspected (552 pages; SHA-256 in the source map); its preface identifies Goud as Volume II translator despite the misleading Santhanam catalogue title. This same volume contains both Chapter 64 tables and the 58 outcome verses.
+- The 12 Chapter 64 Savya Amsa tables map to eight nine-sign templates, four repeated; the eight Chapter 46 Apsavya rows are exact reversals and receive the separate v.56–58 sign-lord interpretation. The Aries Amsa summary on printed p.799 misprints Scorpio as 17; the source sign-year rule and stated total100 require 7.
+- BPHS 46.89 Purna Ayu is separate from the nine-sign Dasha-row total used by 46.90–93. Mrigashira-4 gives Scorpio Purna Ayu 86 and Apsavya row A2/4 Dasha total100; Krittika-3 gives Aquarius Purna Ayu83 and S1/3 row total83.
+- The synthetic engine includes the full table crosswalk, Purna Ayu output, three separate birth-balance formulas, Deha/Jeeva, Gati and proportional Antardasha partitioning. All 144 parent-MD/AD rotations are checked with invented data.
+- The 54 numbered Goud Chapter 64 Antardasha outcome verses yield 58 individual outcome clauses indexed with source-lord terms, candidate sign occurrences and neutral event-domain tags. Verses 2 and 3 are also split by their separate lord/result clauses. Verse 6 has two distinct clauses: the Sun clause carries forward to Taurus in the table-aligned reading, while VedicPupil and ELS translations assign it to Gemini; Pramana separates the Sun clause before the Gemini marker, and Goud’s Gemini outcome grouping omits Sun. Venus is explicitly Gemini. This resolves the prior Taurus/Gemini lord-set mismatch without event-fit selection. Capricorn Amsa includes a Sun-ruled table occurrence but no Sun outcome clause appears in vv.41–44; record it as not stated. V.25 bandhu/budha and v.38 indu/induja remain variant-dependent; v.41/v.44 are separate Saturn clauses, each retaining both Capricorn and Aquarius AD occurrences because the source does not assign one uniquely.
+- Goud Volume II Chapter 65 is separately indexed as 108 ordered Rasi-Dasha-in-Amsa outcomes (12 Amsa groups × 9 positions). VedicPupil Chapter 65 supplies a parallel 32-verse/108-clause witness; all twelve nine-sign sequences align with Goud once clause-level Amsa markers are parsed; five markers occur mid-verse and all 108 coordinates are tested. The 26 VedicPupil/Goud clause-level wording differences remain separate, including the substantive Pisces-Cancer-group difference (VedicPupil happiness versus Goud distant travel). V.65.6 is Vṛṣa/Taurus; the Mṛga/Capricorn marker is at v.65.26. Pramana Chapter 65, by contrast, is the 58-verse Antardasha family labelled Chapter 64 by Goud and VedicPupil.
+- Fear of parental death (v.7) is not actual death; Chapter 64 v.56 same-result Apsavya application and v.58 friendship/nature overrides remain distinct; neither is a Chapter 46 vv.56–58 rule.
 - No personal birth record, event history, private evidence, individual score or forecast output has been added to the public repository.

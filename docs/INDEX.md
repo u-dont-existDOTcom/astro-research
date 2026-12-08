@@ -9,6 +9,8 @@
 - [BPHS source map](timing-tests/bphs-source-map-20261206.md)
 - [BPHS Chapter 46 Dasha source map](timing-tests/bphs-ch46-dasha-source-map-20261207.md)
 - [BPHS Kalachakra Dasha source map](timing-tests/bphs-kalachakra-source-map-20261207.md)
+- [Goud BPHS Chapter 65 Rasi-Dasha outcomes in Amsa](timing-tests/bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
+- [BPHS Chapter 64 Kalachakra Antardasha outcome map](timing-tests/bphs-ch64-antardasha-outcome-map-20261208.md)
 - [BPHS Chapter 61 Ashtakavarga source map](timing-tests/bphs-ch61-ashtakavarga-source-map-20261207.md)
 - [BPHS Chapter 61 Ayurdaya taxonomy](timing-tests/bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md)
 - [Jaimini source map](timing-tests/jaimini-source-map-20261206.md)

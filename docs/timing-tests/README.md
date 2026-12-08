@@ -93,6 +93,14 @@ Personal curves, theme mappings and evaluation results remain private.
 
 See [range-controls.md](range-controls.md) for the input format, equal-event weighting, shared circular-shift null, decoy-chart statistics, alert thresholds, and the strict requirement for owner-confirmed quiet intervals. See [coverage-audit-20261206.md](coverage-audit-20261206.md) for the executable method-family inventory and gaps not yet tested.
 
+
+## BPHS Kalachakra source maps
+
+- [Chapter 46/64 calculation and source map](bphs-kalachakra-source-map-20261207.md)
+- [Chapter 64 Antardasha outcome map](bphs-ch64-antardasha-outcome-map-20261208.md)
+- [Goud Chapter 65 Rasi-Dasha outcomes in Amsa](bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
+- [Machine-readable Kalachakra outcome registry](../../tools/timing_tests/bphs_kalachakra_outcomes.json)
+
 ## Adding a technique
 
 Write a function that takes a chart (the dictionary built by `chart_of` in `techniques.py`) and returns one number for each day of the table, higher when the technique says the day matters more. Add it to `TECHS` with a name, a family and a flag for birth-time sensitivity. Fix its parameters before running it on anyone's dates.

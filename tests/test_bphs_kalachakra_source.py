@@ -10,10 +10,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 
 from bphs_kalachakra_source import (  # noqa: E402
-    ROWS, ROW_REVERSAL_PAIRS, SIGN_YEARS, antardasha_window, balance_from_elapsed_years,
+    APASAVYA_BASE_SAVYA_ROW, APSAVYA_INTERPRETATION_RULES, APSAVYA_TRANSLATION_NOTES, CH64_AMSA_TABLE_PRINTED_PAGE, CH64_AMSA_TABLE_ROWS,
+    PURNA_AYU_BY_NAVAMSA, ROWS, ROW_REVERSAL_PAIRS, SIGN_YEARS,
+    antardasha_window, apsavya_friendship_override, balance_from_elapsed_years,
     elapsed_years_actual_quarter, elapsed_years_fixed_15,
     longitude_balance, navamsa_sign_from_nakshatra_pada,
-    row_for_nakshatra_pada, row_total,
+    purna_ayu_from_navamsa_sign, row_for_nakshatra_pada, row_total,
     validate_source_registry,
 )
 
@@ -28,6 +30,84 @@ class KalachakraSourceRegistryTests(unittest.TestCase):
         self.assertEqual(set(ROW_REVERSAL_PAIRS) | set(ROW_REVERSAL_PAIRS.values()), set(ROWS))
         for savya, apsavya in ROW_REVERSAL_PAIRS.items():
             self.assertEqual(ROWS[apsavya], tuple(reversed(ROWS[savya])))
+
+    def test_all_twelve_chapter64_amsa_tables_map_to_eight_savya_templates(self):
+        expected = {
+            "Ar": "S1/1", "Ta": "S1/2", "Ge": "S1/3", "Cn": "S1/4",
+            "Le": "S2/1", "Vi": "S2/2", "Li": "S2/3", "Sc": "S2/4",
+            "Sg": "S1/1", "Cp": "S1/2", "Aq": "S1/3", "Pi": "S1/4",
+        }
+        self.assertEqual(CH64_AMSA_TABLE_ROWS, expected)
+        self.assertEqual(set(CH64_AMSA_TABLE_PRINTED_PAGE), set(expected))
+        self.assertEqual(len(set(CH64_AMSA_TABLE_ROWS.values())), 8)
+        for amsa, row_id in expected.items():
+            self.assertTrue(row_id.startswith("S"))
+            self.assertEqual(row_total(row_id), PURNA_AYU_BY_NAVAMSA[amsa])
+
+    def test_apsavya_rows_are_reverse_templates_not_separately_printed_ch64_tables(self):
+        self.assertEqual(APASAVYA_BASE_SAVYA_ROW, {
+            "A2/4": "S1/1", "A2/3": "S1/2", "A2/2": "S1/3", "A2/1": "S1/4",
+            "A1/4": "S2/1", "A1/3": "S2/2", "A1/2": "S2/3", "A1/1": "S2/4",
+        })
+        for apsavya, savya in APASAVYA_BASE_SAVYA_ROW.items():
+            self.assertEqual(ROWS[apsavya], tuple(reversed(ROWS[savya])))
+
+    def test_apsavya_outcome_rules_use_chapter64_not_chapter46_numbering(self):
+        self.assertEqual([x["verse"] for x in APSAVYA_INTERPRETATION_RULES],
+                         ["64.56", "64.57", "64.58"])
+        self.assertEqual([x["pramana_verse"] for x in APSAVYA_INTERPRETATION_RULES],
+                         ["65.56", "65.57", "65.58"])
+        self.assertEqual(APSAVYA_INTERPRETATION_RULES[0]["rule_id"],
+                         "apsavya_same_result_framework")
+        self.assertIn("Do not reverse", APSAVYA_INTERPRETATION_RULES[0]["implementation_note"])
+        self.assertEqual(APSAVYA_INTERPRETATION_RULES[1]["operational_status"],
+                         "EXPLANATORY_NOT_COMPUTABLE")
+
+    def test_goud_apsavya_sign_lord_nature_note_is_separate_from_sanskrit_verses(self):
+        self.assertEqual(len(APSAVYA_TRANSLATION_NOTES), 1)
+        note=APSAVYA_TRANSLATION_NOTES[0]
+        self.assertEqual(note["locator"], "printed p.834 prose note following the Chapter 64 outcome verses")
+        self.assertEqual(note["note_type"], "TRANSLATOR_EXPLANATORY_PROSE_NOT_A_SANSKRIT_VERSE")
+        self.assertEqual(note["implementation_status"], "NOT_COMPUTED")
+        self.assertEqual(len(note["unresolved_inputs"]), 2)
+
+    def test_apsavya_friendship_rule_applies_only_the_two_stated_overrides(self):
+        self.assertEqual(apsavya_friendship_override("malefic", "friend"), "favourable")
+        self.assertEqual(apsavya_friendship_override("benefic", "enemy"), "unfavourable")
+        self.assertEqual(apsavya_friendship_override("benefic", "friend"), "not_specified")
+        self.assertEqual(apsavya_friendship_override("malefic", "enemy"), "not_specified")
+        self.assertEqual(apsavya_friendship_override("unknown", "friend"), "not_specified")
+        with self.assertRaises(ValueError):
+            apsavya_friendship_override("neutral", "friend")
+
+    def test_all_108_nakshatra_padas_select_savya_table_or_apsavya_reverse(self):
+        module = __import__("bphs_kalachakra_source")
+        checked = 0
+        for group, members in module.GROUPS.items():
+            for nakshatra in members:
+                for pada in range(1, 5):
+                    row_id = f"{group}/{pada}"
+                    longitude = Fraction((nakshatra - 1) * 40, 3) + Fraction((pada - 1) * 10, 3)
+                    balance = longitude_balance(longitude)
+                    self.assertEqual(balance.row_id, row_id)
+                    if group.startswith("S"):
+                        self.assertEqual(CH64_AMSA_TABLE_ROWS[balance.navamsa_sign], row_id)
+                    else:
+                        base = APASAVYA_BASE_SAVYA_ROW[row_id]
+                        self.assertEqual(ROWS[row_id], tuple(reversed(ROWS[base])))
+                    checked += 1
+        self.assertEqual(checked, 27 * 4)
+
+    def test_purna_ayu_scale_has_all_twelve_navamsa_signs(self):
+        expected = {
+            "Ar": 100, "Le": 100, "Sg": 100,
+            "Ta": 85, "Vi": 85, "Cp": 85,
+            "Ge": 83, "Li": 83, "Aq": 83,
+            "Cn": 86, "Sc": 86, "Pi": 86,
+        }
+        self.assertEqual(PURNA_AYU_BY_NAVAMSA, expected)
+        for sign, years in expected.items():
+            self.assertEqual(purna_ayu_from_navamsa_sign(sign), years)
 
     def test_row_membership_and_sign_years(self):
         self.assertEqual(row_for_nakshatra_pada(1, 1), "S1/1")
@@ -46,6 +126,7 @@ class KalachakraSourceRegistryTests(unittest.TestCase):
         result = longitude_balance(Fraction(2090, 60))
         self.assertEqual((result.nakshatra, result.pada, result.row_id), (3, 3, "S1/3"))
         self.assertEqual(result.navamsa_sign, "Aq")
+        self.assertEqual(result.purna_ayu_years, 83)
         self.assertEqual(result.fraction_in_pada, Fraction(90, 200))
         self.assertEqual(result.row_total_years, 83)
         self.assertEqual(result.elapsed_row_years, Fraction(747, 20))  # 37.35
@@ -70,9 +151,12 @@ class KalachakraSourceRegistryTests(unittest.TestCase):
         mrigasira_four = longitude_balance(Fraction(65, 1))
         self.assertEqual((mrigasira_four.nakshatra, mrigasira_four.pada), (5, 4))
         self.assertEqual(mrigasira_four.navamsa_sign, "Sc")
+        self.assertEqual(mrigasira_four.purna_ayu_years, 86)
         # The worked 46.90-91 Mrigasira-4 example uses a 100-year Apsavya row.
-        # Keep that row total separate from the v.87 Navamsa sign until collation.
+        # The 86-year Purna Ayu from 46.89 is a separate age-level output.
+        self.assertEqual(mrigasira_four.row_id, "A2/4")
         self.assertEqual(mrigasira_four.row_total_years, 100)
+        self.assertEqual((mrigasira_four.deha, mrigasira_four.jeeva), ("Ar", "Sg"))
 
     def test_fixed_15_and_actual_quarter_are_distinct_balance_methods(self):
         row = "A2/4"  # Mrigasira-4 source example, 100-year row
@@ -101,8 +185,36 @@ class KalachakraSourceRegistryTests(unittest.TestCase):
         children = antardasha_window(balance, taurus_md)
         self.assertEqual(children[0].sign, "Ta")
         self.assertEqual(children[0].full_years, Fraction(256, 100))
+        aries_md = next(p for p in balance.periods if p.sign == "Ar")
+        aries_children = antardasha_window(balance, aries_md)
+        self.assertEqual(aries_children[0].sign, "Ar")
+        self.assertEqual(aries_children[0].full_years, Fraction(49, 100))
         self.assertEqual([p.sign for p in children],
                          ["Ta", "Ge", "Cn", "Le", "Vi", "Li", "Sc", "Sg", "Ar"])
+
+    def test_all_144_chapter64_antardasha_rotations_conserve_parent_period(self):
+        module = __import__("bphs_kalachakra_source")
+        checked = 0
+        for group, members in module.GROUPS.items():
+            for pada in range(1, 5):
+                nakshatra = members[0]
+                longitude = Fraction((nakshatra - 1) * 40, 3) + Fraction((pada - 1) * 10, 3)
+                balance = longitude_balance(longitude)
+                self.assertEqual(balance.birth_row_position, 0)
+                for md in balance.periods:
+                    children = antardasha_window(balance, md)
+                    self.assertEqual(len(children), 9)
+                    self.assertEqual(sum((child.full_years for child in children), Fraction(0)), md.full_years)
+                    self.assertEqual([child.sign for child in children],
+                                     [balance.row_signs[(md.row_position + i) % 9] for i in range(9)])
+                    self.assertEqual([child.row_position for child in children],
+                                     [(md.row_position + i) % 9 for i in range(9)])
+                    self.assertEqual([child.wrap_index for child in children],
+                                     [(md.row_position + i) // 9 for i in range(9)])
+                    self.assertEqual(children[0].full_start, md.full_start)
+                    self.assertEqual(children[-1].full_end, md.full_end)
+                    checked += 1
+        self.assertEqual(checked, 16 * 9)
 
     def test_birth_md_antardasha_axis_is_clipped_not_restarted(self):
         balance = longitude_balance(Fraction(2090, 60))
