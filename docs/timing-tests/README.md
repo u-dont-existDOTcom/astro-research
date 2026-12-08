@@ -104,3 +104,6 @@ See [range-controls.md](range-controls.md) for the input format, equal-event wei
 ## Adding a technique
 
 Write a function that takes a chart (the dictionary built by `chart_of` in `techniques.py`) and returns one number for each day of the table, higher when the technique says the day matters more. Add it to `TECHS` with a name, a family and a flag for birth-time sensitivity. Fix its parameters before running it on anyone's dates.
+
+- [BPHS Kalachakra candidate specification and scoring boundary](bphs-kalachakra-candidate-spec-20261208.md)
+- [Moira 7.0.0 Kalachakra ayanamsa compatibility](moira-7.0.0-kalachakra-ayanamsa-compatibility-20261208.md)

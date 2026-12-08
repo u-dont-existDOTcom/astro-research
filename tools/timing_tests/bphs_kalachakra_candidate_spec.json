@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "candidate_id": "bphs_kalachakra_dasha_source_family_v1",
+  "candidate_name": "BPHS Kalachakra Dasha",
+  "status": "SOURCE_RULES_FROZEN_WITH_VARIANTS; MOIRA_7_0_0_AYANAMSA_SET_FROZEN; REMAINING_EXTERNAL_PARAMETERS_PENDING; NOT_PREDICTIVELY_VALIDATED",
+  "source_rules_frozen": true,
+  "external_astronomical_parameters_frozen": false,
+  "personal_scoring_authorized": false,
+  "source_witnesses": {
+    "sequence_and_balance": "BPHS Chapter 46; Goud Subhakrishna Volume II, Chapter 64 calculation tables",
+    "antardasha_outcomes": "Goud Subhakrishna Volume II Chapter 64; VedicPupil Chapter 64; EnjoyLearningSanskrit Chapter 64; Pramana Chapter 65 (same 58-verse Antardasha family)",
+    "rasi_dasha_outcomes": "Goud Subhakrishna Volume II Chapter 65, printed pp.835–841",
+    "parallel_navamsa_dasha_outcomes": "VedicPupil Chapter 65, 32 verses / 108 sign-specific clauses"
+  },
+  "calculation_contract": {
+    "birth_chart_input": "Moon ecliptic longitude at the recorded birth instant, derived from declared birth time, location, time zone, ephemeris, time scale and ayanamsa.",
+    "nakshatra_pada": "Derive the Moon Nakshatra and pada from the selected astronomical parameter arm; retain all outcomes if a plausible input interval crosses a boundary.",
+    "sequence_rows": 16,
+    "nakshatra_memberships": 27,
+    "pada_positions": 108,
+    "savya_amsa_tables": 12,
+    "distinct_savya_templates": 8,
+    "apasavya_rows": "Eight Chapter 46 Apsavya rows are exact reversals of the corresponding Savya templates; use the Apsavya row once, without a second reversal.",
+    "deha_jiva": "Retain the source-defined Deha and Jeeva sign assignments as separate outputs.",
+    "gati": "Retain named source-defined Gati transitions; do not interpolate or invent additional transitions.",
+    "antardasha_duration": "For a parent Rasi Dasha, each AD duration is proportional to the source sign-year weight of that AD sign divided by the unchanged total of the applicable nine-sign Amsa row. Repeated sign occurrences remain separate.",
+    "birth_axis": "Construct the AD axis from the full parent-Dasha start and clip the first interval at birth; do not restart the first AD at birth.",
+    "arithmetic": "Use exact rational arithmetic for source proportions; calendar conversion and time-scale conventions are external parameter arms."
+  },
+  "birth_balance_variants": [
+    {
+      "variant_id": "fixed_15_ghatika_divisor",
+      "source_verses": "46.90–46.91",
+      "rule": "Use the source fixed 15-ghatika divisor.",
+      "selected_default": false
+    },
+    {
+      "variant_id": "actual_quarter_duration",
+      "source_verse": "46.92",
+      "rule": "Use the actual duration of the relevant Nakshatra quarter.",
+      "selected_default": false
+    },
+    {
+      "variant_id": "longitude_fraction",
+      "source_verse": "46.93",
+      "rule": "Use the Moon longitude fraction within the relevant Nakshatra quarter.",
+      "selected_default": false
+    }
+  ],
+  "separate_lifespan_output": {
+    "source_verses": "46.87–46.89",
+    "rule": "Navamsa-based Purna Ayu is a separate lifespan output.",
+    "must_not_be_used_as": "The nine-sign Dasha-row denominator or the birth-balance total."
+  },
+  "outcome_families": [
+    {
+      "family_id": "chapter64_antardasha",
+      "source": "Goud/VedicPupil/ELS Chapter 64; Pramana Chapter 65",
+      "records": 58,
+      "unit": "individual Antardasha-lord/result clauses from 54 numbered outcome verses",
+      "timing_window": "The exact Antardasha interval nested in the parent Rasi Dasha."
+    },
+    {
+      "family_id": "goud_chapter65_rasi_dasha_in_amsa",
+      "source": "Goud Subhakrishna Volume II Chapter 65",
+      "records": 108,
+      "unit": "12 Amsa categories × 9 ordered Rasi-Dasha sign occurrences",
+      "timing_window": "The exact Rasi-Dasha sign interval in the applicable nine-sign sequence."
+    },
+    {
+      "family_id": "vedicpupil_chapter65_navamsa_dasha",
+      "source": "VedicPupil Chapter 65",
+      "records": 108,
+      "unit": "32 numbered verses split into 108 sign-specific clauses",
+      "timing_window": "The exact Rasi-Dasha sign interval; each clause has a verse/clause coordinate and marker boundary."
+    }
+  ],
+  "source_variant_axes": [
+    {
+      "axis": "birth_balance_formula",
+      "arms": [
+        "fixed_15_ghatika_divisor",
+        "actual_quarter_duration",
+        "longitude_fraction"
+      ],
+      "status": "ALL_RETAINED_NO_DEFAULT"
+    },
+    {
+      "axis": "verse64_6_sun_amsa",
+      "arms": [
+        "Taurus_carry_forward_table_alignment",
+        "Gemini_translation_assignment"
+      ],
+      "status": "BOTH_RETAINED"
+    },
+    {
+      "axis": "verse64_25_lexical_reading",
+      "arms": [
+        "bandhu_kin_relative",
+        "budha_Mercury"
+      ],
+      "status": "BOTH_RETAINED"
+    },
+    {
+      "axis": "verse64_38_planet_compound",
+      "arms": [
+        "Venus_and_Moon_literal",
+        "Venus_Mercury_and_Moon_induja"
+      ],
+      "status": "BOTH_RETAINED"
+    },
+    {
+      "axis": "verse64_41_44_saturn_occurrence",
+      "arms": [
+        "Capricorn_AD_occurrence",
+        "Aquarius_AD_occurrence"
+      ],
+      "status": "BOTH_CANDIDATE_OCCURRENCES_RETAINED_FOR_EACH_VERSE"
+    },
+    {
+      "axis": "chapter65_outcome_witness",
+      "arms": [
+        "Goud_Subhakrishna_Vol_II",
+        "VedicPupil_Chapter65"
+      ],
+      "status": "SEPARATE_PARALLEL_OUTCOME_WITNESSES; 26 CLAUSE-LEVEL WORDING DIFFERENCES PRESERVED"
+    },
+    {
+      "axis": "ayanamsa",
+      "arms": [
+        "Lahiri",
+        "Fagan-Bradley",
+        "Krishnamurti",
+        "Raman",
+        "Yukteshwar",
+        "Djwhal Khul",
+        "True Chitrapaksha",
+        "De Luce",
+        "Aldebaran (15 Tau)",
+        "True Revati",
+        "True Pushya",
+        "True Mula",
+        "True Chitrapaksha (apparent)",
+        "Aldebaran (15 Tau, apparent)",
+        "True Revati (apparent)",
+        "True Pushya (apparent)",
+        "True Mula (apparent)"
+      ],
+      "status": "MOIRA_7_0_0_17_NAMED_OPTIONS_FROZEN; ALL_RETAINED; NO_DEFAULT; 12_BASE_PLUS_5_APPARENT_VARIANTS",
+      "software_scope": "Moira 7.0.0 Kalachakra API only; any other astronomical engine requires its own predeclared option set."
+    },
+    {
+      "axis": "ephemeris_and_time_scale",
+      "arms": "Exact engine/version, ephemeris, time scale and conversion rules must be declared before scoring.",
+      "status": "EXTERNAL_PARAMETER_MANIFEST_PENDING"
+    },
+    {
+      "axis": "Moira_Kalachakra_profile",
+      "arms": [
+        "bphs_santhanam_longitude_row_cycle_v1",
+        "rao_2000_longitude_continuous_v1"
+      ],
+      "status": "BOTH_ADMITTED_SOFTWARE_PROFILES_RETAINED; OTHER_NAMED_CANDIDATES_NOT_EXECUTABLE",
+      "scope_note": "Santhanam profile implements longitude balance 46.93; fixed-15 and actual-quarter birth-balance variants remain separate candidates."
+    }
+  ],
+  "apsavya_interpretation": {
+    "sequence_source": "Chapter 46",
+    "outcome_source": "Chapter 64 vv.56–58; Pramana vv.65.56–65.58",
+    "verse56": "Same outcome framework applies to reverse-sign cases; use the Chapter 46 Apsavya row once, without reversing it again.",
+    "verse57": "Explanatory prior-dharma/adharma statement; not a computable chart input.",
+    "verse58": "Friend Antardasha favourable even if naturally malefic; enemy Antardasha unfavourable even if naturally benefic.",
+    "goud_prose_note": "Printed p.834 separately advises considering benefic/malefic nature of Rasi lords. This is translator explanatory prose, not a Sanskrit verse.",
+    "unresolved": "Friendship taxonomy, natural benefic/malefic classification and their interaction are not fully specified; do not invent them."
+  },
+  "event_coding_contract": {
+    "domain_tags": "Use the neutral event-domain dictionary in bphs_kalachakra_outcomes.json; retain source certainty and translation differences.",
+    "fear_and_danger": "Fear, danger, possibility and alternative outcomes are not recoded as confirmed events.",
+    "no_harmonization": "Do not merge the Chapter 64 Antardasha family with either Chapter 65 Rasi-Dasha/Navamsha-Dasha outcome family.",
+    "temporal_resolution": "Score at the source-defined MD or AD interval level; do not call a period-level association an exact-day prediction and do not add post-hoc tolerance.",
+    "event_ranges": "Preserve reported event-date ranges and use the repository interval-aware scoring controls; do not collapse uncertain ranges to point dates."
+  },
+  "external_parameter_freeze_required_before_scoring": [
+    "Exact birth-time source and uncertainty interval, held in the authorized private evidence store.",
+    "Birth location coordinates and historical civil-time/UTC conversion, held privately.",
+    "For the Moira 7.0.0 software arm, retain all 17 named options in moira_7_0_0_ayanamsa_contract; if another engine is used, separately predeclare its complete option set. No outcome-based selection.",
+    "Ayanamsa computation mode and star-anchor product; Moira Kalachakra uses true mode, with astrometric base anchors and apparent products for the five apparent variants.",
+    "Ephemeris engine/version and actual reader/kernel identity; record the bound astronomical provenance rather than assuming every installation uses the default provider.",
+    "Time-scale conversion and Delta-T/UT1/TT/TDB provenance.",
+    "Calendar/year-length projection clock; Moira exposes savana_360 and julian_365.25 with no default, and the projection is distinct from source-year arithmetic.",
+    "Source-witness/translation arm selection or full multiverse inclusion rule.",
+    "Event-domain definitions and temporal resolution before inspecting outcomes."
+  ],
+  "validation_contract": {
+    "discovery": "Broad candidate discovery is allowed; method count does not invalidate a genuine source-defined candidate.",
+    "selection_adjustment": "The full declared variant/parameter family must be included in the maximum-statistic or other justified full-search correction.",
+    "independent_validation": "Freeze this candidate unchanged, then test on independent people or genuinely unused outcomes.",
+    "status": "No predictive validation is claimed by source transcription or synthetic tests."
+  },
+  "public_private_boundary": "This public specification contains source rules, neutral event-domain coding, generic calculation contracts and synthetic-test expectations only. Personal birth records, event histories, per-person scores and private forecasts remain in the authorized private evidence store.",
+  "moira_7_0_0_ayanamsa_contract": {
+    "manifest": "tools/timing_tests/moira_7_0_0_kalachakra_options.json",
+    "software": "moira-astro 7.0.0",
+    "repository": "TheDaniel166/moira",
+    "verified_ref": "57cc7e50602d109314f30d52abbfabef8d0c996e",
+    "base_system_count": 12,
+    "apparent_star_anchor_variant_count": 5,
+    "supported_named_option_count": 17,
+    "supported_named_options": [
+      "Lahiri",
+      "Fagan-Bradley",
+      "Krishnamurti",
+      "Raman",
+      "Yukteshwar",
+      "Djwhal Khul",
+      "True Chitrapaksha",
+      "De Luce",
+      "Aldebaran (15 Tau)",
+      "True Revati",
+      "True Pushya",
+      "True Mula",
+      "True Chitrapaksha (apparent)",
+      "Aldebaran (15 Tau, apparent)",
+      "True Revati (apparent)",
+      "True Pushya (apparent)",
+      "True Mula (apparent)"
+    ],
+    "default_selection": "none selected by the source; include all 17 as separate software-supported arms",
+    "mode": "true (fixed by the Kalachakra date-derived astronomy implementation)",
+    "star_anchor_product": "astrometric for the 12 base names; apparent for the five explicit apparent variants",
+    "custom_ayanamsa": "not admitted by the Kalachakra named-option contract",
+    "scope_note": "The Moira README summarizes 12 admitted ayanamsha systems; Ayanamsa.ALL and the Kalachakra catalogue/API contract expose 17 selectable named values when the five apparent star-anchor variants are counted separately.",
+    "input_basis_scope": {
+      "derived_moon": "Selected named ayanamsa applies to the engine-derived apparent geocentric Moon.",
+      "supplied_tropical": "Selected named ayanamsa applies to the supplied tropical Moon longitude.",
+      "supplied_sidereal": "No ayanamsa is applied to an already-sidereal supplied longitude; retain as a separate input-basis arm, not as an eighteenth ayanamsa."
+    },
+    "default_ephemeris_provider": {
+      "provider": "VSOP87+DE441",
+      "coverage_jd_tdb": [
+        2287184.5,
+        2688976.5
+      ],
+      "override": "Explicit SPK reader/kernel path takes precedence; freeze and record the actual reader identity."
+    },
+    "time_scale_policy": {
+      "utc_to_ut1": "EOP-first: use the bundled IERS-style EOP registry when it covers the instant; otherwise use the documented post-1972 atomic-UTC/Delta-T fallback or the pre-1972 historical civil-JD proxy.",
+      "ut1_to_tt": "Use direct EOP-derived Delta-T when covered; otherwise the default hybrid Delta-T resolver. Preserve the exact source product and any ephemeris-basis correction.",
+      "tt_to_tdb": "Pinned NAIF LSK naif0012.tls fixed-point conversion.",
+      "runtime_receipts_required": [
+        "utc_to_ut1_with_truth: source_mode, DUT1, and whether admitted EOP data were applied",
+        "delta_t_from_jd_with_truth: exact Delta-T source product and basis/retarget terms",
+        "KalachakraAstronomy receipt: JD(UTC), JD(UT1), JD(TT), JD(TDB), Delta-T, correction, TDB-TT, ephemeris identity and lunar tidal acceleration"
+      ],
+      "receipt_gap": "The Kalachakra astronomy result includes UT1 numerically but does not itself expose the UTC-to-UT1 source_mode; capture utc_to_ut1_with_truth separately."
+    }
+  },
+  "existing_implementation_scan": {
+    "software": "Moira / moira-astro 7.0.0",
+    "verified_ref": "57cc7e50602d109314f30d52abbfabef8d0c996e",
+    "disposition": "ADAPT_AS_ASTRONOMICAL_INPUT_PROVIDER_AND_EXTERNAL_COMPARATOR; NOT_A_COMPLETE_REPLACEMENT",
+    "implemented_profiles": [
+      "bphs_santhanam_longitude_row_cycle_v1",
+      "rao_2000_longitude_continuous_v1"
+    ],
+    "santhanam_balance": "BPHS 46.93 longitude fraction only",
+    "research_candidate_profiles": [
+      "candidate_sastri_pada_sign",
+      "candidate_rao_2018",
+      "candidate_rath_alternatives",
+      "candidate_software_listed"
+    ],
+    "material_noncoverage": [
+      "BPHS 46.90-91 fixed-15 balance arm",
+      "BPHS 46.92 actual-quarter-duration arm",
+      "the separate Chapter 64 Antardasha, Goud Chapter 65 Rasi-Dasha-in-Amsa and VedicPupil Chapter 65 Navamsha-Dasha outcome registries used here",
+      "personal event prediction/validation"
+    ],
+    "projection_clocks": [
+      "savana_360",
+      "julian_365.25"
+    ],
+    "projection_clock_default": null
+  }
+}

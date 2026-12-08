@@ -4,7 +4,7 @@
 **Canonical repository:** u-dont-existDOTcom/astro-research
 **Branch:** research/timing-method-coverage-20261206
 **PR:** #54 (draft)
-**Current unit:** clause-level outcome concordance and Apsavya rule source correction (8 Dec 2026).
+**Current unit:** external implementation scan and Moira 7.0.0 Kalachakra ayanamsa-option freeze (8 Dec 2026).
 
 ## Owner goal and boundaries
 
@@ -29,8 +29,11 @@ Continue broad source-defined astrology timing-method coverage without scoring p
 - Completed: 12 Chapter64 Amsa tables mapped to eight sequence templates; 16 Chapter46 rows and eight Apsavya reversals; separate 46.89 Purna Ayu from the 46.90–93 Dasha-row total; 58 Chapter64 outcome clauses across 54 numbered verses; 108 Goud Chapter65 Rasi-Dasha clauses; 108 VedicPupil Chapter65 Navamsha Dasha clauses with 12 marker coordinates, including five mid-verse boundaries; 26 VedicPupil/Goud clause wording variants retained.
 - Preserved unresolved: v.6 Sun-clause Amsa assignment (primary Taurus carry-forward; ELS Gemini alternative); Capricorn-Amsa Sun outcome not stated in vv.41–44; separate Saturn verses 41/44 with unresolved Capricorn/Aquarius occurrence assignment; v.25 bandhu/budha; v.38 indu/induja; remaining Goud/VedicPupil wording variants; three balance methods; Apsavya modifier.
 
+- Moira 7.0.0 source check: TheDaniel166/moira main head 57cc7e50602d109314f30d52abbfabef8d0c996e; pyproject.toml confirms version 7.0.0. Ayanamsa.ALL contains 17 names (12 base + 5 apparent star-anchor variants); kalachakra_profiles() and the discovery/OpenAPI test bind the same list. Date-derived Kalachakra uses true mode; base star anchors are astrometric, apparent variants apparent; no custom ayanamsa objects/offsets. Its UTC-to-UT1 path is EOP-first; UT1-to-TT uses direct EOP Delta-T when covered and otherwise the hybrid resolver; TT-to-TDB uses pinned NAIF LSK naif0012.tls. The Kalachakra result omits the UT1 source_mode, so a separate utc_to_ut1_with_truth receipt is required.
+- Moira has two admitted Kalachakra profiles (Santhanam/BPHS longitude-row cycle and Rao 2000 continuous-row cycle). The Santhanam profile uses 46.93 longitude balance only; fixed-15 and actual-quarter formulas remain outside that profile and remain separate source arms here. Projection clocks are explicit savana_360 / julian_365.25, with no default.
+
 ## Current next action
 
-Finish source freeze by preserving the Chapter 64 v.6 clause-level Amsa alternative, the unstated Capricorn Sun outcome, the two distinct Saturn results, and the v.25/v.38 textual alternatives. The Goud/VedicPupil Chapter 65 clause-level sequence concordance is complete; all 108 clause coordinates and 12 Amsa boundaries are explicit; retain all 26 wording variants. Then freeze the three balance methods and Apsavya modifier before any private event scoring.
+Moira 7.0.0 ayanamsa option set is frozen for the software arm (all 17 named values, no default). Remaining private parameter work is to declare the actual ephemeris reader/version, UTC/UT1/TT/TDB/Delta-T policy, projection clock, exact birth-time source/uncertainty, location/time-zone conversion, and event coding before private scoring. Keep Moira as a comparator for the 46.93/Santhanam arm only; retain the two other balance formulas and the separate source outcome families.
 
-- Latest validation: focused BPHS tests 162 passed; full repository tests 355 passed under the Python 3.12 project virtual environment; audit 0 errors and 4 existing warnings; local Markdown links and privacy marker scan passed.
+- Latest validation after Moira 7.0.0 option freeze: focused BPHS tests 171 passed; full repository tests 364 passed; AstroHD unit tests 526 passed (6 optional skips) under the existing Python 3.12.3 project environment; repository audit 0 errors/4 existing warnings; canonical preflight, local Markdown links, privacy-marker scan and git diff checks passed. System Python lacked optional analysis dependencies, so the full run used the existing project virtual environment.

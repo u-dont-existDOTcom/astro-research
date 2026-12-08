@@ -9,6 +9,8 @@
 - [BPHS source map](timing-tests/bphs-source-map-20261206.md)
 - [BPHS Chapter 46 Dasha source map](timing-tests/bphs-ch46-dasha-source-map-20261207.md)
 - [BPHS Kalachakra Dasha source map](timing-tests/bphs-kalachakra-source-map-20261207.md)
+- [Moira 7.0.0 Kalachakra ayanamsa compatibility](timing-tests/moira-7.0.0-kalachakra-ayanamsa-compatibility-20261208.md)
+- [BPHS Kalachakra candidate specification and scoring boundary](timing-tests/bphs-kalachakra-candidate-spec-20261208.md)
 - [Goud BPHS Chapter 65 Rasi-Dasha outcomes in Amsa](timing-tests/bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
 - [BPHS Chapter 64 Kalachakra Antardasha outcome map](timing-tests/bphs-ch64-antardasha-outcome-map-20261208.md)
 - [BPHS Chapter 61 Ashtakavarga source map](timing-tests/bphs-ch61-ashtakavarga-source-map-20261207.md)
