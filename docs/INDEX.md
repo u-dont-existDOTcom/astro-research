@@ -19,6 +19,8 @@
 
 - [Mastro public methods and evidence boundary](mastro/README.md)
 - [Forecast-curve source review](mastro/forecast-curves.md)
+- [Mastro research workflows](mastro/research-workflows.md)
+- [Forecast reference run and pilot](mastro/forecast-reference-run.md)
 - [Inversion-testing methodology](mastro/inversion-testing-methodology.md)
 
 ## Public/private boundary
