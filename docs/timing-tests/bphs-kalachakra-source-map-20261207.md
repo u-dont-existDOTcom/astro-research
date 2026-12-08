@@ -10,10 +10,12 @@ The online source labelled *Jyotish BPHS Santhanam Vol. 2* is not safely attribu
 
 The source witnesses used here are:
 
-- **GK-V2:** Gouri Shankar Kapoor, Volume II scan, BPHS Chapter 46 (printed pp. 505–544 in this scan) and Chapter 64 (printed pp. 799 onward). The Chapter 64 section contains the Antardasha calculation method and Amsa tables. [Inspected scan](https://www.scribd.com/document/623154606/Jyotish-BPHS-Santhanam-Vol-2); its preface identifies the Volume II translator.
-- **GS-V2:** a separate Volume II scan whose preface identifies Goud Subhakrishna. [Inspected catalogue/scan record](https://pdfroom.com/books/brihat-parashar-hora-shastram-translation-by-santhanam-vol-2/zk2AqYYy2PJ). The scan title/filename is not accepted as translator evidence.
+- **GK-V2:** Gouri Shankar Kapoor, Volume II scan, BPHS Chapter 46 (printed pp. 505–544 in this scan) and Chapter 64 (printed pp. 799 onward). Its Chapter 64 presentation contains the Antardasha calculation method and Amsa tables. [Inspected scan](https://www.scribd.com/document/623154606/Jyotish-BPHS-Santhanam-Vol-2); its preface identifies the Volume II translator. This is the current table/sequence witness.
+- **GS-V2:** a separate Volume II scan whose preface identifies Goud Subhakrishna. Its Chapter 64 presentation contains the 58 outcome verses. [Direct PDF scan](https://vedic-astro.s3.amazonaws.com/brihat_parasara_hora_shastra.pdf); [catalogue/preface record](https://pdfroom.com/books/brihat-parashar-hora-shastram-translation-by-santhanam-vol-2/zk2AqYYy2PJ). The scan title/filename is not accepted as translator evidence. This is a separate outcome witness, not silently merged with GK-V2's tables.
 - **ELS-64:** Sanskrit Devanagari, IAST, sandhi separation and English rendering for BPHS Chapter 64, verses 1–58. [Chapter 64](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-64/). This is the main working verse-by-verse language witness for the outcome statements.
 - **VP-64:** VedicPupil's Sanskrit and English explanation for BPHS Chapter 64. Its own pages say the explanation is written from Sanskrit alone and may be wrong, so it is a secondary translation cross-check, not a decisive authority. [Chapter 64](https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-64/).
+
+The same Chapter 64 label therefore points to different presentations in the two Volume II scans: GK-V2 supplies the Antardasha calculation/tables, while GS-V2 supplies the outcome verses. ELS-64 and VP-64 corroborate the latter verse family. Treat this as an edition/recension concordance problem; do not assume the tables and outcome verses have already been proven to belong to one identical textual witness.
 
 **Provenance correction:** the external Moira research packet calls a local file `BPHS-Santhanam-Vol-2.pdf`. Its exact local title page/preface was not available in this worktree, so that filename is not enough to establish its translator. We do not import its attribution as fact. The row arithmetic below is independently tested against the published BPHS examples and the inspected Volume II tables.
 
@@ -87,7 +89,7 @@ The first four Chapter 64 Amsa-table sequences checked against the Chapter 46 ro
 
 ## 6. Chapter 64: outcome testimony — separate from period arithmetic
 
-ELS-64 supplies 58 Sanskrit verses. Verses 2–55 give Amsa-specific Antardasha outcome statements; 56–58 give general instructions. These are source testimony, not validated predictions. The following event-relevant examples preserve the Sanskrit's level of certainty:
+GS-V2, ELS-64 and VP-64 preserve a 58-verse Chapter 64 outcome family. Verses 2–55 give Amsa-specific Antardasha outcome statements; 56–58 give general instructions. GK-V2's Chapter 64 table presentation is treated separately until the edition/recension concordance is established. These are source testimony, not validated predictions. The following event-relevant examples preserve the Sanskrit's level of certainty:
 
 | Verse | Amsa / subperiod lord | Source-stated theme | Coding caution |
 |---|---|---|---|
