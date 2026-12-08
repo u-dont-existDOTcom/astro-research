@@ -19,6 +19,7 @@
 |---|---|---|---|
 | BPHS Ch.46 alternative Dashas | Eligibility clauses re-audited; v.17 and v.23 are Ashtottari, v.24 is Shodshottari | Eligibility screener and synthetic tests | Freeze complete period sequences, start rules and remaining eligibility clauses |
 | BPHS Ch.47 Drekkana | Source family identified | Not implemented | Collate exact sign/planet rules and competing translations |
+| BPHS Ch.46/64 Kalachakra Dasha | 16 source rows, three birth-balance rules, Deha/Jeeva, Gati, proportional Antardashas and verse-level outcome testimony mapped; Volume II translator provenance corrected | Exact-ratio source calculator and synthetic tests; no personal scoring | Complete 12-Amsa/16-row crosswalk, edition concordance and all 54 outcome-to-AD-occurrence mappings; keep three birth-balance arms separate |
 | BPHS Ch.66 BAV construction | Parashara 337 and Varahamihira 337 tables separately transcribed from BPHS Ch.66 and Bṛhat Jātaka IX.1–8; Santhanam English Jupiter omission is only a 54-point diagnostic | Three explicit BAV tables with vector/total tests | Audit all remaining Parashara contributor rows against Sanskrit witnesses and verify edition/transcription differences |
 | BPHS Ch.67–68 Shodhana | Parashara Ch.67/68 and Varahamihira Bṛhat Jātaka IX reduction rules are distinct, especially the two-zero Trikona and empty/empty Ekadhipatya cases | Synthetic Parashara, Varahamihira and software-comparator variants with edge-case tests | Verify remaining lineages and occupancy conventions (nodes/other points) |
 | BPHS Ch.69 Pinda | Yoga Pinda and multiplier alternatives mapped | Synthetic Pinda functions | Freeze remaining source-specific multipliers and inputs |
@@ -75,3 +76,13 @@
 - **Pinda school correction:** Iyer's Chapter IX references to Chapter VII are to *Bṛhat Jātaka* Chapter VII, not BPHS Chapter 7. Bṛhat Jātaka VII.1's seven planetary values exactly match BPHS Chapter 61 vv.3–4, strongly mapping that schedule to Iyer's Yavanacharya school. Jeevasarma is cross-referenced to Bṛhat Jātaka VII.9; Badarayana remains commentarial-only pending a primary witness.
 - **Karana sequence:** BPHS Chapter 66 v.69 defines Karana/Bindu and Sthana/Rekha; vv.70–72 describe grid construction and mark placement. Chapter 61 vv.13–15 supports applying the same Trikona purification, Gunakara multiplication and Daya divisors to the Karana table. The `8 - rekha_count` complement is a raw-mark construction rule only.
 - **Still unresolved:** the v.15 thirty-kind enumeration (the 7×4+2 candidate fails to account for the Karana repeat; per-table versus combined counting is unknown); v.12's half/double/add/subtract mapping; the v.5 100/120-year scale; a matching Jyotisha *Prakriyamala* witness; an independent Badarayana witness; and the Rashmi discrepancy at primary-source level.
+
+
+## 7 December 2026 — Kalachakra source admission
+
+- Added BPHS Chapter 46/64 Kalachakra as a source-defined candidate, separate from the already implemented Ashtottari/other conditional Dasha families.
+- Encoded 16 group/pada rows, 27 Nakshatra memberships, sign-year weights, longitude balance, fixed-15 and actual-quarter balance formulae, Deha/Jeeva, nine-MD occurrence identity and proportional Antardasha partitions.
+- Verified the published Krittika-3 34°50′ example (90 kalas into the pada; 83-year row; 37.35 years elapsed; Capricorn balance 3.65 years) and Chapter 64 Aries/Taurus Amsa Antardasha arithmetic with synthetic tests.
+- Corrected the Volume II translator attribution: the inspected scan labelled “Santhanam Vol. 2” identifies Gouri Shankar Kapoor as Volume II translator; a separate scan identifies Goud Subhakrishna. Do not attribute either to Santhanam without checking the exact source file's preface.
+- Chapter 64's Sanskrit/translation outcome testimony is kept separate from its period arithmetic. Fear of parental death (v.7) is not coded as actual parental death; the two Capricorn/Saturn verses (41 and 44) remain distinct; friendship/enmity (v.58) is not collapsed into the Apsavya reversal rule (v.56).
+- The full 12 Amsa-table to 16 row crosswalk and complete outcome-to-AD-occurrence mapping remain open. No participant data or event scores were added.

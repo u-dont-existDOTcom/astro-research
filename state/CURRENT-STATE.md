@@ -52,4 +52,15 @@ The source-specific blockers above remain open. Continue primary-witness collati
 
 ## Next safe action
 
-Continue BPHS Chapter 61 source collation and preserve every unresolved textual clause as unknown until a source witness resolves it. Do not score private events during source review.
+Continue the Kalachakra source crosswalk: reconcile BPHS 46.87 Navamsa with 46.89 row totals and the 46.90–91 example, compare all 12 Chapter 64 Amsa tables with the 16 Chapter 46 rows, and map all 54 outcome verses to exact Antardasha sign occurrences. Preserve every unresolved textual clause as unknown. Then resume the remaining BPHS source blockers. Do not score private events until the source/parameter freeze is complete.
+
+
+## 7 December 2026 — Kalachakra Dasha source candidate
+
+- BPHS Chapter 46/64 Kalachakra is now a separate source-defined candidate, not conflated with the conditional Nakshatra Dasha systems.
+- The public source map records the 16 group/pada rows, three birth-balance methods (fixed-15, actual-quarter, longitude), sign-year weights, Deha/Jeeva, named Gati transitions and Chapter 64 Antardasha arithmetic/outcome testimony.
+- Synthetic implementation/tests cover row membership, the published Krittika-3 34°50′ balance (3.65 years remaining in Capricorn), fixed-15 versus actual-quarter divergence, proportional AD durations and full-parent clipping before birth.
+- Source provenance correction: the online Volume II scan labelled “Santhanam Vol. 2” identifies Gouri Shankar Kapoor as its translator; another scan identifies Goud Subhakrishna. The exact translator of the local file named `BPHS-Santhanam-Vol-2.pdf` remains unverified.
+- Chapter 64 outcomes are not yet ready for scoring. The full 12-Amsa/16-row crosswalk and 54 outcome-to-AD-occurrence mapping remain open. BPHS 46.87 Navamsa (Mrigasira-4 → Scorpio) does not straightforwardly agree with the 100-year Apsavya row used in the 46.90–91 example; the code records Navamsa separately from row total. Fear of parental death is not actual death; Capricorn/Saturn vv.41 and 44 are separate; v.56 reverse-order instruction and v.58 friendship/enmity rule are distinct.
+- Focused BPHS test suite: 138 tests passed; Python compilation, relative-link checks, `git diff --check`, active-repository preflight and repository audit passed (0 audit errors; 4 existing warnings).
+- No personal birth record, event history, private evidence, individual score or forecast output has been added to the public repository.

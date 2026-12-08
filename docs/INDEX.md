@@ -8,6 +8,7 @@
 - [Coverage audit](timing-tests/coverage-audit-20261206.md)
 - [BPHS source map](timing-tests/bphs-source-map-20261206.md)
 - [BPHS Chapter 46 Dasha source map](timing-tests/bphs-ch46-dasha-source-map-20261207.md)
+- [BPHS Kalachakra Dasha source map](timing-tests/bphs-kalachakra-source-map-20261207.md)
 - [BPHS Chapter 61 Ashtakavarga source map](timing-tests/bphs-ch61-ashtakavarga-source-map-20261207.md)
 - [BPHS Chapter 61 Ayurdaya taxonomy](timing-tests/bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md)
 - [Jaimini source map](timing-tests/jaimini-source-map-20261206.md)
