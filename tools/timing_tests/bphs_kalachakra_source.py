@@ -173,7 +173,7 @@ class Period:
 
 @dataclass(frozen=True)
 class BirthBalance:
-    """Exact longitude-derived birth balance and nine-MD source window."""
+    """Exact source-year birth balance and nine-MD source window."""
     nakshatra: int
     pada: int
     navamsa_sign: str

@@ -94,3 +94,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added generic fractional-day exposure, occurrence-preserving outcome binding and common-shift diagnostics for the frozen Kalachakra longitude subfamily, with invented-data tests. BPHS row-cycle and explicitly experimental Rao cross-row binding remain separate. The three source outcome families, all declared clause alternatives and both projection clocks are separate arms. The two time-based birth-balance methods remain outside this bounded first experiment. No personal inputs or results are published.
 - See [period-exposure experiment](../docs/timing-tests/kalachakra-period-exposure-20261209.md). The actual execution and its receipts belong only in the authorized private store.
+
+## 9 December 2026 — time-based Kalachakra birth-balance adapter
+
+- Added the generic astronomical crossing adapter for BPHS 46.90–92. The textual equal-time Bhabhog/4 partition and true angular-quarter crossings remain separate input conventions, each paired with the fixed-15 or quarter-duration formula. The actual angular-crossing convention is a sensitivity rather than a separate historical rule. Invalid elapsed fractions are reported, not clipped or wrapped.
+- See [source and implementation boundary](../docs/timing-tests/bphs-kalachakra-time-balance-20261209.md). This is source arithmetic with synthetic tests, not individual predictive validation. Next: bind pinned astronomy to both time methods, retain availability, then compare the same frozen event scoring against chart decoys and independent outcomes. Public data boundary unchanged.
