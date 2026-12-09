@@ -18,6 +18,7 @@
 - [Phaladeepika Kalachakra pada-order and mnemonic schools](timing-tests/phaladeepika-kalachakra-source-map-20261209.md)
 - [Phaladeepika shifted-star, Nisarga and solar-year timing](timing-tests/phaladeepika-shifted-stars-nisarga-20261209.md)
 - [Phaladeepika major/subperiod outcomes and placement diagnostics](timing-tests/phaladeepika-outcomes-and-placement-20261209.md)
+- [Phaladeepika house-lord and transit timing gates](timing-tests/phaladeepika-house-lords-transits-20261209.md)
 - [BPHS Sudarshana Chakra timing variants](timing-tests/bphs-sudarshana-source-map-20261209.md)
 - [BPHS Sudarshana period-entry astronomy and house topics](timing-tests/bphs-sudarshana-entry-bridge-20261209.md)
 - [BPHS Sudarshana topical exposure diagnostics](timing-tests/bphs-sudarshana-topical-scoring-20261209.md)

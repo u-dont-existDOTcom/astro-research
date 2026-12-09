@@ -9,7 +9,9 @@ notes, synthetic fixtures and invented-data tests only.
 Personal birth records, event dates/ranges, narratives, event-theme mappings,
 per-person scores and private forecast outputs remain in the private
 `astro-private` repository. They are not stored in this repository, its
-fixtures or its CI artifacts. The code is in [`tools/timing_tests`](../../tools/timing_tests);
+fixtures or its CI artifacts. **Coverage clarification (9 December):** the ninety columns are the original executable benchmark, not an exhaustive library of historical methods. Later source-defined calculations, topic mappings, and transit conditions are tracked in the [source-method coverage matrix](source-method-coverage-20261206.md). Calculator correctness, source-rule coverage, runnable event binding and independent predictive validation are separate milestones. Not every newly added module is wired into the original benchmark.
+
+The code is in [`tools/timing_tests`](../../tools/timing_tests);
 `example_person.json` is an invented person with made-up dates for testing.
 The calculation engine is in [`engine`](../../engine).
 
