@@ -5,6 +5,7 @@
 - [Timing-test overview and synthetic controls](timing-tests/README.md)
 - [Source-method coverage matrix](timing-tests/source-method-coverage-20261206.md)
 - [Range-aware controls](timing-tests/range-controls.md)
+- [Selection adjustment and shift-null validity](timing-tests/selection-adjustment-and-shift-null-validity-20261209.md)
 - [Coverage audit](timing-tests/coverage-audit-20261206.md)
 - [BPHS source map](timing-tests/bphs-source-map-20261206.md)
 - [BPHS Chapter 46 Dasha source map](timing-tests/bphs-ch46-dasha-source-map-20261207.md)
