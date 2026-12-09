@@ -111,3 +111,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added [BPHS 46.96–111 Gati transition binding](../docs/timing-tests/bphs-kalachakra-gati-20261209.md): all 16 fixed rows; named irregular transitions; orientation-specific results; ordered verse 109–111 clauses; separate Sanskrit/English witnesses and row-wrap/birth-entry policies. No personal records or scores.
 - This admits both wheels for this distinct major-period family, without claiming to resolve reverse-wheel Chapter 64/65 event mappings. Next: freeze private Gati scoring and compare both wheels; continue source-defined Sudarshana event/entry binding.
+
+## 9 December 2026 — Sudarshana entry astronomy
+
+- Added [period-entry astronomy and source house-topic bridge](../docs/timing-tests/bphs-sudarshana-entry-bridge-20261209.md), preserving exact unclipped entry boundaries, shared ring snapshots, natural-nature/placement sensitivities and Chapter 11 topics without promoting them to exact events. Moira release verified on invented inputs across all 34 ayanamsa/node combinations, 204 entry assessments.
+- Next: freeze a bounded topical scoring and ring aggregation protocol; preserve full doctrine gaps, especially aspects/strength, event-specific rules and Ashtakavarga corroboration. Continue Chapter 64/65 Apsavya and other source families. Private comparisons and event data remain separate.

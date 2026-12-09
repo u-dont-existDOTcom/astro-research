@@ -16,6 +16,7 @@
 - [BPHS Kalachakra Apsavya outcome-binding boundary](timing-tests/kalachakra-apsavya-binding-boundary-20261209.md)
 - [BPHS Kalachakra Gati transition outcomes](timing-tests/bphs-kalachakra-gati-20261209.md)
 - [BPHS Sudarshana Chakra timing variants](timing-tests/bphs-sudarshana-source-map-20261209.md)
+- [BPHS Sudarshana period-entry astronomy and house topics](timing-tests/bphs-sudarshana-entry-bridge-20261209.md)
 - [Kalachakra period-exposure experiment](timing-tests/kalachakra-period-exposure-20261209.md)
 - [Goud BPHS Chapter 65 Rasi-Dasha outcomes in Amsa](timing-tests/bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
 - [BPHS Chapter 64 Kalachakra Antardasha outcome map](timing-tests/bphs-ch64-antardasha-outcome-map-20261208.md)

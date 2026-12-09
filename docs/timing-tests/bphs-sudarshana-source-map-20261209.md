@@ -45,3 +45,5 @@ The broader rules in vv.7–17 include aspects, lordship, dignity, mixed influen
 - [Synthetic tests](../../tests/test_bphs_sudarshana.py)
 
 The tests cover three-ring coordinates, Lagna-only gate, both clock partitions, all 1,728 shortest-period boundaries in a year under each clock, recursive sequence alternatives, source witness differences and explicit missing-input errors. No personal chart or event record is used.
+
+Update: [the period-entry astronomy and house-topic bridge](bphs-sudarshana-entry-bridge-20261209.md) is now executable and smoke-tested. The strict event mapping, ring aggregation, full chart judgment and Ashtakavarga corroboration remain open.
