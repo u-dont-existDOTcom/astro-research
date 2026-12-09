@@ -99,3 +99,9 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added the generic astronomical crossing adapter for BPHS 46.90–92. The textual equal-time Bhabhog/4 partition and true angular-quarter crossings remain separate input conventions, each paired with the fixed-15 or quarter-duration formula. The actual angular-crossing convention is a sensitivity rather than a separate historical rule. Invalid elapsed fractions are reported, not clipped or wrapped.
 - See [source and implementation boundary](../docs/timing-tests/bphs-kalachakra-time-balance-20261209.md). This is source arithmetic with synthetic tests, not individual predictive validation. Next: bind pinned astronomy to both time methods, retain availability, then compare the same frozen event scoring against chart decoys and independent outcomes. Public data boundary unchanged.
+
+## 9 December 2026 — Sudarshana and reverse-case source frontier
+
+- Added [Sudarshana four-level period calculator and placement flags](../docs/timing-tests/bphs-sudarshana-source-map-20261209.md), preserving the literal 360-day/30-day/2.5-day/12.5-ghatika clock, a normalized 365.25-day sensitivity, three recursive start policies, and explicit English/ELS entry-house translation disagreements. No net score or personal event result.
+- [Apsavya outcome binding](../docs/timing-tests/kalachakra-apsavya-binding-boundary-20261209.md): the English witness corroborates the source friendship exceptions. Reverse-row arithmetic alone does not resolve Amsa/occurrence clause binding or event-type changes under polarity reversal. No Apsavya event-specific scoring admitted.
+- Next: continue source expansion, find worked Apsavya outcome examples, bind Sudarshana entry astronomy and source-specific event semantics, and retain genuine unused-outcome validation. Private experimental progress stays in the authorized private store.

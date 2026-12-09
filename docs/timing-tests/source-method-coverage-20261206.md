@@ -29,7 +29,7 @@
 | BPHS Ch.61 Ayurdaya (separate chapter-numbering witness) | Seven families totaling 32: Pinda 12, Dhruva 4, Rashmi 4, Amsa 4, Ashtakavarga 4, Vishaya 2, Nakshatramsaka 2; v.15's 30 is local to Ashtakavarga Daya | Source taxonomy registry/tests; Ashtakavarga procedure/output modes, Karana mark and Iyer Gunakara tables separately registered; no lifespan calculation | Verify 30-output decomposition, v.12 half/double mapping, Pinda schools, Rashmi variant, Prakriyamala and Karana reduction order |
 | BPHS Ch.61 broader Ayurdaya taxonomy | Verses 1–3 classify 32 lifespan types across Pinda, Dhruva/Rashmi, Amsa, Ashtakavarga, Vishaya, Nakshatra and Amsaka families | Partial taxonomy recorded; only fourfold Ashtakavarga branch currently has a registry | Complete passage-level enumeration of all 32 variants; do not infer missing categories from the stated total |
 | Varahamihira Bṛhat Jātaka IX | Independent Sun/Moon remainder transits, Mars/Mercury zero-Rekha Saturn triggers, Venus maximum-Rekha transit, Saturn/Mars age-year sums and SAV rules; its notes transmit one of four Parashara-attributed Ashtakavargayurdaya variants | Source-bounded registry plus synthetic raw-BAV weighted-year and Saturn-quotient arithmetic; no ephemerides or personal scoring | Resolve age-year endpoint inclusivity, planetary reductions, smaller-unit conversion, final aggregation and Sanskrit witness |
-| BPHS Ch.74 Sudarshana | Annual/monthly/2.5-day lower-period wording identified | No period-index module | Collate Sanskrit grammar and implement only after start/order rules are frozen |
+| BPHS Ch.74 Sudarshana | Four period durations and three start policies kept separate; entry-chart placement readings differ | Synthetic four-level period index and separate placement flags | Bind entry astronomy and source-based event semantics; solar-return clock and Ashtakavarga combination pending |
 | Jaimini | 1.1.28 exclusive/inclusive duration readings; 1.1.34 proportional Antardasha; 2.3.28 sequence variants; Navamsa, Sthira and Shoola families mapped | Source map only | Complete dual-lord hierarchy, direction rules and remaining named Dasha systems |
 | Zi Wei Dou Shu | Decade/minor-limit cycles; annual Tai Sui, four flying stars and current-year-stem Lu/Yang/Tuo | Synthetic cycle and annual-star module | Complete remaining annual-star families and civil-date-to-virtual-age year boundary |
 | MastroExpert forecast curves | 2018–19 paper and v7.8 manual collated; paper/manual chance arithmetic differs; 7.8.5 UI observations kept separate | Public method note; no personal output | Obtain exact 7.8.5 settings and freeze rank/tie/plateau and event-theme mapping rules |
@@ -54,7 +54,7 @@
 
 - Continue Varahamihira IX source collation for age-year endpoint rules and Ashtakavargayurdaya reductions/calendar conversion; complete the remaining BPHS contributor-row audit and resolve Chapter 70.37–42 input layers, guru-sthana and the Venus inherited-remainder question.
 - Freeze BPHS alternative-Dasha sequences and Ch.47 Drekkana rules.
-- Resolve Ch.74 Sudarshana lower-period arithmetic.
+- Bind Ch.74 Sudarshana entry astronomy and event semantics; preserve source-start and solar-return alternatives.
 - Complete Jaimini dual-lord, direction and other sign-Dasha variants.
 - Finish Zi Wei's remaining annual families and the civil-date-to-virtual-age year boundary.
 - Obtain authorized Abu Ma'shar PN4 text.

@@ -74,7 +74,7 @@ The applicability wording in verses 19–20 is more specific than the simplified
 
 Verses 21–23 describe Dashas of the twelve house lords in years and Antardashas beginning at the start of months. The available witnesses are not sufficiently clear about the exact subperiod arithmetic. In particular, the English rendering gives a 2.5-day duration in the lower layer; it should not be relabelled as a two-day Pratyantar or a twelve-Ghatika Vidasa without a Sanskrit/second-edition collation. The annual/monthly boundaries also need a frozen year and month convention.
 
-**Status:** source candidate only. No Sudarshana period-index module has been implemented. The earlier handoff notes claiming that such a module existed were incorrect and are corrected in the private handoff.
+**Updated status (9 December):** a synthetic four-level period calculator and entry-house flags now exist. See [Sudarshana source variants and implementation](bphs-sudarshana-source-map-20261209.md) for the literal 2.5-day/12.5-ghatika durations, competing start and clock conventions, and remaining interpretation/astronomy gaps. The earlier unsupported implementation claim remains superseded by this verified implementation.
 
 ## 4. Ashtakavarga-derived event timing — BPHS chapters 66–71
 
@@ -267,7 +267,7 @@ The same re-audit corrected two Ashtakavarga assumptions: unequal both-empty Eka
 The source-defined BPHS candidate library should include, subject to source freeze:
 - eligible alternative Dasha systems;
 - Drekkana phase timing;
-- Sudarshana Chakra annual/monthly periods, with its subperiod arithmetic still unresolved;
+- Sudarshana Chakra four-level periods, with source/clock variants and entry-chart interpretation still to be bound;
 - BAV/SAV and the separate Lagna BAV;
 - Trikona and Ekadhipatya Shodhana variants;
 - Pinda multiplier variants;
