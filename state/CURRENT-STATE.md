@@ -126,3 +126,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added [Phaladeepika 22 source map and verse-10 pada-order arithmetic](../docs/timing-tests/phaladeepika-kalachakra-source-map-20261209.md). First-period fraction scales a single sign's years, not the BPHS nine-row total. Keep verse 11's mnemonic school, uncertain subperiod start, wrap policy and Bharani-3 printed discrepancy distinct. No outcome scoring.
 - Located Sharma BPHS volume II chapter 66, pp.472–497, as a lead for explicit Savya/Apsavya tables; available OCR cannot verify cells. Obtain a legible edition before claiming a resolved reverse-wheel mapping.
+
+## 9 December 2026 — shifted-star and natural period families
+
+- Implemented [Phaladeepika 19/21/22 shifted-star periods, Nisarga and actual solar-year clock](../docs/timing-tests/phaladeepika-shifted-stars-nisarga-20261209.md). Three alternative starting seeds plus Janma reference, four explicit balance conventions, complete major/subperiod trees, age-only natural sequence, same-lord overlap diagnostic and actual return clock. Source disagreement over fixed 60 versus measured duration and Lagna placement preserved.
+- Synthetic regressions and 162 invented legacy-Janma parity settings passed; real astronomy smoke used only invented epoch and tropical/Lahiri frames. No personal scoring. Next: bind source outcome rules and collate 22.11 mnemonic/subperiod interpretations.

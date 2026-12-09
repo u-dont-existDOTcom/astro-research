@@ -16,6 +16,7 @@
 - [BPHS Kalachakra Apsavya outcome-binding boundary](timing-tests/kalachakra-apsavya-binding-boundary-20261209.md)
 - [BPHS Kalachakra Gati transition outcomes](timing-tests/bphs-kalachakra-gati-20261209.md)
 - [Phaladeepika Kalachakra pada-order and mnemonic schools](timing-tests/phaladeepika-kalachakra-source-map-20261209.md)
+- [Phaladeepika shifted-star, Nisarga and solar-year timing](timing-tests/phaladeepika-shifted-stars-nisarga-20261209.md)
 - [BPHS Sudarshana Chakra timing variants](timing-tests/bphs-sudarshana-source-map-20261209.md)
 - [BPHS Sudarshana period-entry astronomy and house topics](timing-tests/bphs-sudarshana-entry-bridge-20261209.md)
 - [BPHS Sudarshana topical exposure diagnostics](timing-tests/bphs-sudarshana-topical-scoring-20261209.md)
