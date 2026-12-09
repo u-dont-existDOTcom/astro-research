@@ -116,3 +116,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added [period-entry astronomy and source house-topic bridge](../docs/timing-tests/bphs-sudarshana-entry-bridge-20261209.md), preserving exact unclipped entry boundaries, shared ring snapshots, natural-nature/placement sensitivities and Chapter 11 topics without promoting them to exact events. Moira release verified on invented inputs across all 34 ayanamsa/node combinations, 204 entry assessments.
 - Next: freeze a bounded topical scoring and ring aggregation protocol; preserve full doctrine gaps, especially aspects/strength, event-specific rules and Ashtakavarga corroboration. Continue Chapter 64/65 Apsavya and other source families. Private comparisons and event data remain separate.
+
+## 9 December 2026 — Sudarshana topical diagnostics
+
+- Added [vectorized annual/monthly topic masks and explicit ring aggregation](../docs/timing-tests/bphs-sudarshana-topical-scoring-20261209.md), parity-tested against the scalar source adapter. Occupancy, unsigned source flags and direction-sensitive flags remain separate, not exact-event predictions.
+- Next: run the separately frozen private retrospective pilot; retain short-period and full Chapter 74 doctrine gaps. Private evidence stays in the authorized private store.
