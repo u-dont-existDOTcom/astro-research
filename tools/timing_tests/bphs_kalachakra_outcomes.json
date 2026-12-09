@@ -336,7 +336,8 @@
         "Vi",
         "Sc",
         "Cp"
-      ]
+      ],
+      "timing_engine_relation": "The 108 sign-specific outcome clauses are grouped into 12 Amsa runs and all 12 sign sequences align with the Goud Chapter 65 Rasi-Dasha-in-Amsa templates. This outcome map does not establish a separate period-arithmetic engine; retain VedicPupil as a distinct Rasi/Navamsha outcome-witness layer."
     }
   },
   "amsa_table_crosswalk": [
@@ -6491,7 +6492,8 @@
     "Pramana labels the 58-verse Antardasha family Chapter 65; VedicPupil and Goud label that family Chapter 64. VedicPupil Chapter 65 is a distinct 32-verse/108-clause Navamsha Dasha witness.",
     "Pramana 65.41 and 65.44 both explicitly render Saturn in Capricorn own portion; the two outcome verses are distinct, but neither identifies which of the two Saturn-owned AD sign occurrences (Capricorn or Aquarius) carries the result.",
     "The Chapter 64 prose note on printed p.825 says the tables show Savya and the same manner applies to Apsavya; this prose note is distinct from outcome verses 64.56–58. Chapter 46 defines Apsavya row orientation, while Chapter 64 v.56 applies the same outcome framework to reverse-sign cases.",
-    "Goud Volume II printed p.834 contains a separate English translator prose note advising consideration of the benefic/malefic nature of Rasi lords in Apsavya. It is not a Sanskrit verse and is not silently merged with v.64.58; its classification and interaction with the friendship exceptions remain unresolved."
+    "Goud Volume II printed p.834 contains a separate English translator prose note advising consideration of the benefic/malefic nature of Rasi lords in Apsavya. It is not a Sanskrit verse and is not silently merged with v.64.58; its classification and interaction with the friendship exceptions remain unresolved.",
+    "VedicPupil Chapter 65 is explicitly headed Kalachakra Navamsha Dasha. Its 108 clauses across 12 Amsa groups align with the same nine-sign sequence templates as Goud Chapter 65. The witness adds distinct Rasi/Navamsha outcome wording and clause boundaries, not a second independently specified period engine. Keep its outcomes separate and count the wording alternatives as correlated source arms."
   ],
   "chapter65_vedicpupil_group_concordance": [
     {

@@ -10,7 +10,8 @@
     "sequence_and_balance": "BPHS Chapter 46; Goud Subhakrishna Volume II, Chapter 64 calculation tables",
     "antardasha_outcomes": "Goud Subhakrishna Volume II Chapter 64; VedicPupil Chapter 64; EnjoyLearningSanskrit Chapter 64; Pramana Chapter 65 (same 58-verse Antardasha family)",
     "rasi_dasha_outcomes": "Goud Subhakrishna Volume II Chapter 65, printed pp.835–841",
-    "parallel_navamsa_dasha_outcomes": "VedicPupil Chapter 65, 32 verses / 108 sign-specific clauses"
+    "parallel_navamsa_dasha_outcomes": "VedicPupil Chapter 65, 32 verses / 108 sign-specific clauses; its 12 Amsa groups are sequence-aligned with Goud Chapter 65, while its Rasi/Navamsha wording remains a distinct outcome witness.",
+    "vedicpupil_chapter65_timing_relation": "The 108 clause-level outcomes align with the same 12 nine-sign Amsa sequences as Goud Chapter 65. No separate period-arithmetic engine is established by this outcome map; retain it as a distinct interpretation/witness arm over the corresponding Rasi-Dasha sign intervals."
   },
   "calculation_contract": {
     "birth_chart_input": "Moon ecliptic longitude at the recorded birth instant, derived from declared birth time, location, time zone, ephemeris, time scale and ayanamsa.",
@@ -72,7 +73,9 @@
       "source": "VedicPupil Chapter 65",
       "records": 108,
       "unit": "32 numbered verses split into 108 sign-specific clauses",
-      "timing_window": "The exact Rasi-Dasha sign interval; each clause has a verse/clause coordinate and marker boundary."
+      "timing_window": "The exact Rasi-Dasha sign interval; each clause has a verse/clause coordinate and marker boundary.",
+      "timing_engine_relation": "Outcome witness only: all 12 nine-sign Amsa groups are sequence-aligned with Goud Chapter 65; no independent period arithmetic is established by this chapter-level outcome map.",
+      "scoring_relation": "Keep the 108 VedicPupil clauses and all 26 Goud/VedicPupil wording differences as separate correlated outcome-interpretation arms over the aligned Rasi-Dasha intervals; do not count as a second independent timing algorithm."
     }
   ],
   "source_variant_axes": [
@@ -176,9 +179,11 @@
   "event_coding_contract": {
     "domain_tags": "Use the neutral event-domain dictionary in bphs_kalachakra_outcomes.json; retain source certainty and translation differences.",
     "fear_and_danger": "Fear, danger, possibility and alternative outcomes are not recoded as confirmed events.",
-    "no_harmonization": "Do not merge the Chapter 64 Antardasha family with either Chapter 65 Rasi-Dasha/Navamsha-Dasha outcome family.",
+    "no_harmonization": "Do not merge the Chapter 64 Antardasha outcome family with either Chapter 65 outcome witness. Goud and VedicPupil Chapter 65 share sequence-aligned Rasi-Dasha intervals but retain distinct outcome wording and all 26 clause-level differences.",
     "temporal_resolution": "Score at the source-defined MD or AD interval level; do not call a period-level association an exact-day prediction and do not add post-hoc tolerance.",
-    "event_ranges": "Preserve reported event-date ranges and use the repository interval-aware scoring controls; do not collapse uncertain ranges to point dates."
+    "event_ranges": "Preserve reported event-date ranges and use the repository interval-aware scoring controls; do not collapse uncertain ranges to point dates.",
+    "semantic_match": "A broad domain overlap is not a strict event match. Require the same event kind and certainty: fear of a parent’s death is not actual parent death; happiness from children is not child birth; distress to mother is not mother death; relationship happiness is not relationship onset or separation; fear from enemies is not an actual assault.",
+    "strict_vs_broad": "Report strict event-type matches separately from broad domain overlaps. Do not let a broad domain tag turn an unspecified or weaker source clause into a specific event prediction."
   },
   "external_parameter_freeze_required_before_scoring": [
     "Exact birth-time source and uncertainty interval, held in the authorized private evidence store.",
@@ -193,7 +198,7 @@
   ],
   "validation_contract": {
     "discovery": "Broad candidate discovery is allowed; method count does not invalidate a genuine source-defined candidate.",
-    "selection_adjustment": "The full declared variant/parameter family must be included in the maximum-statistic or other justified full-search correction.",
+    "selection_adjustment": "The full declared variant/parameter family must be included in the maximum-statistic or other justified full-search correction. Do not count the two Chapter 65 witnesses as independent timing algorithms; their separate outcome interpretations remain correlated arms in the full-search family.",
     "independent_validation": "Freeze this candidate unchanged, then test on independent people or genuinely unused outcomes.",
     "status": "No predictive validation is claimed by source transcription or synthetic tests."
   },

@@ -105,6 +105,7 @@ class KalachakraOutcomeRegistryTests(unittest.TestCase):
         self.assertEqual(witness["verse_count"], 32)
         self.assertEqual(witness["counted_sign_outcome_clauses"], 108)
         self.assertEqual(witness["alignment_status"], "ALIGNED_ALL_12_AMSA_GROUPS")
+        self.assertIn("does not establish a separate period-arithmetic engine", witness["timing_engine_relation"])
         rows = DATA["chapter65_vedicpupil_outcomes"]
         self.assertEqual(len(rows), 108)
         self.assertEqual(len({x["outcome_id"] for x in rows}), 108)

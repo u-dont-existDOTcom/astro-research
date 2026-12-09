@@ -26,6 +26,8 @@ class KalachakraCandidateSpecTests(unittest.TestCase):
         self.assertEqual(families['chapter64_antardasha']['records'],58)
         self.assertEqual(families['goud_chapter65_rasi_dasha_in_amsa']['records'],108)
         self.assertEqual(families['vedicpupil_chapter65_navamsa_dasha']['records'],108)
+        self.assertIn('no independent period arithmetic', families['vedicpupil_chapter65_navamsa_dasha']['timing_engine_relation'])
+        self.assertIn('correlated outcome-interpretation arms', families['vedicpupil_chapter65_navamsa_dasha']['scoring_relation'])
         self.assertEqual(len(families),3)
 
     def test_source_variant_arms_are_preserved_without_selection(self):
@@ -93,6 +95,8 @@ class KalachakraCandidateSpecTests(unittest.TestCase):
         event=SPEC['event_coding_contract']
         self.assertIn('MD or AD interval',event['temporal_resolution'])
         self.assertIn('do not call',event['temporal_resolution'])
+        self.assertIn('same event kind and certainty',event['semantic_match'])
+        self.assertIn('strict event-type matches',event['strict_vs_broad'])
         self.assertIn('full declared variant/parameter family',SPEC['validation_contract']['selection_adjustment'])
         self.assertIn('independent people',SPEC['validation_contract']['independent_validation'])
 

@@ -11,9 +11,9 @@ Kalachakra Dasha is admitted as a source-defined timing candidate, not as a prov
 1. BPHS Chapter 46 defines the 16 sequence rows, Nakshatra/pada eligibility, sign-year weights, Deha/Jeeva, Gati and birth-balance calculations.
 2. Chapter 64 gives Antardasha outcome clauses. The 54 numbered outcome verses yield 58 individual clauses.
 3. Goud Subhakrishna Volume II Chapter 65 gives 108 Rasi-Dasha-in-Amsa outcomes.
-4. VedicPupil Chapter 65 gives a parallel 32-verse/108-clause Navamsha-Dasha witness. Its clause boundaries are explicitly mapped; five Amsa markers occur mid-verse.
+4. VedicPupil Chapter 65 is headed Kalachakra Navamsha Dasha and gives 32 verses / 108 sign-specific outcome clauses. Its twelve Amsa groups are sequence-aligned with Goud Chapter 65’s twelve nine-sign sequences. It supplies a distinct outcome-witness layer, not a separately specified period engine: the mapped timing windows are the same Rasi-Dasha sign occurrences, while its Rasi/Navamsha outcome wording and clause boundaries remain separate.
 
-These three outcome families are not merged into one dictionary.
+These three outcome layers are not merged into one dictionary. The two Chapter 65 witnesses are separate outcome-interpretation arms over sequence-aligned Rasi-Dasha intervals, not independent period engines.
 
 ## Frozen calculation rules
 
@@ -36,6 +36,7 @@ These three outcome families are not merged into one dictionary.
 - Chapter 64 vv.41 and 44: separate Saturn outcome clauses; both Capricorn and Aquarius AD occurrences remain candidate assignments.
 - Capricorn-Amsa Sun: no Sun outcome is stated in vv.41–44; do not invent one to fill the table.
 - Goud and VedicPupil Chapter 65: retain all 26 clause-level wording differences, including cases where the outcome meaning differs materially.
+- VedicPupil Chapter 65 labels its material Kalachakra Navamsha Dasha; its 108 clauses align to the same twelve nine-sign Amsa sequences as Goud Chapter 65. Treat it as a separate outcome-witness/interpretation layer, not a second independent period engine. Preserve all 26 wording differences.
 - Three birth-balance formulae remain separate; no default is selected.
 - Ayanamsa, ephemeris, time scale and calendar conversion are external parameters, not silently implied by the Sanskrit source.
 
@@ -70,11 +71,11 @@ The exact ordered option set, software ref, profile limits, input-basis distinct
 
 ## Scoring boundary
 
-The source-prescribed temporal unit is a Dasha or Antardasha interval, not an exact day. Score the exact period window and preserve uncertain event-date ranges using the repository's interval-aware controls. Do not add tolerance after seeing events. Fear, danger, possibility and alternative outcomes must not be coded as confirmed events.
+The source-prescribed temporal unit is a Dasha or Antardasha interval, not an exact day. Score the exact period window and preserve uncertain event-date ranges using the repository's interval-aware controls. Do not add tolerance after seeing events. Fear, danger, possibility and alternative outcomes must not be coded as confirmed events. A broad domain overlap is not automatically a strict event match: the clause must describe the same event kind and certainty. Fear of a parent’s death is not an actual parent death; happiness from children is not a child birth; distress to mother is not mother death; relationship happiness is not relationship onset or separation; fear from enemies is not an actual assault.
 
 Before private scoring, declare the complete astronomical parameter grid: exact birth-time source/uncertainty, location coordinates and historical time-zone conversion, all supported ayanamsa arms, ephemeris engine/version, time scale, calendar/year-length conversion, source-witness arms, and event-domain definitions. No arm may be selected by personal event fit.
 
-The full declared variant family must be included in any full-search selection adjustment. Independent performance on new people or genuinely unused outcomes is the decisive validation. Source transcription and synthetic tests establish neither predictive accuracy nor human generalization.
+The full declared variant family must be included in any full-search selection adjustment, including correlated Chapter 65 outcome-witness arms; do not count the Goud and VedicPupil witnesses as independent timing algorithms. Independent performance on new people or genuinely unused outcomes is the decisive validation. Source transcription and synthetic tests establish neither predictive accuracy nor human generalization.
 
 ## Reusable specification
 
