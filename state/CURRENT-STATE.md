@@ -131,3 +131,9 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Implemented [Phaladeepika 19/21/22 shifted-star periods, Nisarga and actual solar-year clock](../docs/timing-tests/phaladeepika-shifted-stars-nisarga-20261209.md). Three alternative starting seeds plus Janma reference, four explicit balance conventions, complete major/subperiod trees, age-only natural sequence, same-lord overlap diagnostic and actual return clock. Source disagreement over fixed 60 versus measured duration and Lagna placement preserved.
 - Synthetic regressions and 162 invented legacy-Janma parity settings passed; real astronomy smoke used only invented epoch and tropical/Lahiri frames. No personal scoring. Next: bind source outcome rules and collate 22.11 mnemonic/subperiod interpretations.
+
+## 9 December 2026 — Phaladeepika ordered outcomes and placement diagnostics
+
+- Added [source-indexed outcome binding and placement diagnostics](../docs/timing-tests/phaladeepika-outcomes-and-placement-20261209.md): separate 12-row general and 9-row Vimshottari lists, all 81 ordered MD/AD positions with a separately conditional 21.4 branch, distinct 21.41 schools, corrected three printed labels, partial witness sensitivity, and explicit unknown facts.
+- Added exact generic 120-year topic exposure; broad spouse and wealth coverage demonstrates why background time must be retained. No individual event, risk, or personal fit score.
+- Added lunar bands, relative sign counting, dignity and combustion, vargottama, and competing dusthana pair readings as separate diagnostic modifiers. Remaining Chapter 20 doctrine, deep hierarchy, and exact outcome semantics are not claimed complete. Next: Chapter 20 house-lord and transit-conditioned rules; preserve independent validation boundary.
