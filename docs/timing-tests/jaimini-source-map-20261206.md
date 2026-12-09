@@ -110,3 +110,7 @@ No candidate in this source map has been scored against a personal event record.
 - External technical reference, Chara Dasha module: https://docs.rs/vedaksha-vedic/latest/vedaksha_vedic/dasha/chara/index.html
 
 The external crate is a secondary implementation reference, not the primary authority for the rules.
+
+## 9 December implementation update
+
+See [bounded sign-period calculation and source corrections](jaimini-sign-periods-20261209.md): executable Chara, supplied-seed Sthira/Yogardha/Trikona, modern Narayana sequence and subperiod arms. Venkatesha and P. V. R. Narasimha Rao both rank dual > fixed > movable in the inspected passages; reverse modality is a sensitivity, not attributed to Rao. 1.1.34 has a twelvefold nested-division reading as well as the older proportional translation. Full strength, seed selection and outcome semantics remain open.
