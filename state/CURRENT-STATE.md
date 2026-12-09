@@ -121,3 +121,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Added [vectorized annual/monthly topic masks and explicit ring aggregation](../docs/timing-tests/bphs-sudarshana-topical-scoring-20261209.md), parity-tested against the scalar source adapter. Occupancy, unsigned source flags and direction-sensitive flags remain separate, not exact-event predictions.
 - Next: run the separately frozen private retrospective pilot; retain short-period and full Chapter 74 doctrine gaps. Private evidence stays in the authorized private store.
+
+## 9 December 2026 — Phaladeepika separate Kalachakra school
+
+- Added [Phaladeepika 22 source map and verse-10 pada-order arithmetic](../docs/timing-tests/phaladeepika-kalachakra-source-map-20261209.md). First-period fraction scales a single sign's years, not the BPHS nine-row total. Keep verse 11's mnemonic school, uncertain subperiod start, wrap policy and Bharani-3 printed discrepancy distinct. No outcome scoring.
+- Located Sharma BPHS volume II chapter 66, pp.472–497, as a lead for explicit Savya/Apsavya tables; available OCR cannot verify cells. Obtain a legible edition before claiming a resolved reverse-wheel mapping.
