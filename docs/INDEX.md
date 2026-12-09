@@ -20,6 +20,7 @@
 - [Phaladeepika major/subperiod outcomes and placement diagnostics](timing-tests/phaladeepika-outcomes-and-placement-20261209.md)
 - [Phaladeepika house-lord and transit timing gates](timing-tests/phaladeepika-house-lords-transits-20261209.md)
 - [Phaladeepika yoga, strength and Gochara timing rules](timing-tests/phaladeepika-yoga-gochara-20261209.md)
+- [Phaladeepika star grids and contributor-specific Ashtakavarga](timing-tests/phaladeepika-star-grids-ashtakavarga-20261209.md)
 - [BPHS Sudarshana Chakra timing variants](timing-tests/bphs-sudarshana-source-map-20261209.md)
 - [BPHS Sudarshana period-entry astronomy and house topics](timing-tests/bphs-sudarshana-entry-bridge-20261209.md)
 - [BPHS Sudarshana topical exposure diagnostics](timing-tests/bphs-sudarshana-topical-scoring-20261209.md)
