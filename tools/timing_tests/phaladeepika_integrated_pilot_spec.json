@@ -1,0 +1,80 @@
+{
+  "id": "phala-integrated-synthetic-20261209-v1",
+  "scope": "Public invented-coordinate software regression only. No person, participant, private chronology, actual event labels, health or mortality predictions.",
+  "source_parent": "6f1ff230f8c060ab02105aa8ab645c4d5517e918",
+  "fixture": {
+    "origin_utc": "2000-01-01T12:00:00+00:00",
+    "coordinates": [0.0, 0.0],
+    "offset_days": [0, 17, 61, 113],
+    "horizon_days": 1461,
+    "ayanamsas": ["Lahiri", "Raman"],
+    "node_mode": "mean",
+    "provider": "moira-astro 7.0.0",
+    "transit_projection": "left-held daily geocentric snapshot; actual period boundaries intersect these day cells before fractional-day union"
+  },
+  "period_grid": {
+    "seeds": ["janma", "kshema", "utpanna", "adhana"],
+    "balances": ["angular_fraction", "full_first_period"],
+    "clocks": ["savana_360", "julian_365.25"],
+    "major_readings": ["general_5_17", "vimshottari_18_26"],
+    "pair_schools": ["first_adverse", "second_auspicious"],
+    "pair_witnesses": ["kapoor_base", "sastri_spot_variants"],
+    "rahu_15_readings": ["both_conditions_sastri", "either_condition_kapoor"],
+    "house_witnesses": ["sastri_local", "kapoor_local"],
+    "house_gates": ["sastri_disjunctive", "kapoor_conservative"],
+    "strength": "unknown; live Shadbala backend failure unchanged",
+    "dignity": "natural lord-to-sign-owner; classical ownership; combustion Kapoor note with unknown motion; no invented strength",
+    "major_and_pair_condition_facts": "all unresolved unless explicitly encoded by the source row; no inferred Sun/Moon/Rahu predicate"
+  },
+  "transit_grid": {
+    "planets": ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"],
+    "table": "sastri_complete",
+    "blocker_universe": "seven_classical",
+    "modes": [
+      {"id":"raw_topics", "phase":false, "vedha":false, "bav_table":null},
+      {"id":"phase_vedha", "phase":true, "vedha":true, "bav_table":null},
+      {"id":"points_phala", "phase":true, "vedha":true, "bav_table":"phaladeepika_23_sastri"},
+      {"id":"points_parashara", "phase":true, "vedha":true, "bav_table":"parashara_337"},
+      {"id":"points_varahamihira", "phase":true, "vedha":true, "bav_table":"varahamihira_337"},
+      {"id":"points_kapoor_spot", "phase":true, "vedha":true, "bav_table":"kapoor_spot_sensitivity"}
+    ],
+    "semantics": "Raw detailed source topic rows. Phase gates all directions. In phase_vedha and point modes, a favourable tag additionally requires a favourable basic house and unblocked Vedha. Point modes additionally require own raw BAV >4 and favourable current Kaksha, only for favourable tags. Adverse tags never inferred from absent or blocked positive conditions. These conjunctions are assistant-defined experimental compositions, not a unique source instruction. A nonclassical active AD has no admitted transit row in this bounded seven-planet grid; this is structural noncoverage, not a claim of no event."
+  },
+  "families": {
+    "major": "Chapter 19 single source list per arm, exact period interval",
+    "pair": "Chapter 21 ordered major/subperiod rows, exact period interval",
+    "house": "Chapter 20 house-lord rows, exact major interval",
+    "transit": "Union matching topics across seven classical planet rows per day-cell",
+    "pair_transit": "Chapter 21 exact matching subperiod topic intersected with its own active AD lord's matching sampled transit topic; never union unrelated lords or count partial-day as full day"
+  },
+  "topics": [
+    ["wealth/gain","favourable"],
+    ["wealth/loss","adverse"],
+    ["family/children","favourable"],
+    ["family/children","adverse"],
+    ["relationship/spouse","favourable"],
+    ["relationship/spouse","adverse"],
+    ["status/office","favourable"],
+    ["wellbeing/distress","adverse"],
+    ["conflict/enemies","adverse"]
+  ],
+  "endpoints": {
+    "conditions": ["definite_only","definite_plus_unresolved"],
+    "direction": "exact coded domain and source polarity; no exact human event claims",
+    "score": "equal weight per artificial window, fractional-day union exposure, standardized common circular shifts (all 1461 integer offsets), unrankable constant score, separate quiet-window exposure. No calibrated p-values.",
+    "selection": "Retain all named arms; rank maximum z per fixed chart/frame and family; compute full-search maximum across all registered arms for each circular shift, separately per condition endpoint. Identical score arms may share computation; identities retained."
+  },
+  "synthetic_labels": {
+    "negative_control": "Nine independent artificial windows, one per declared topic. RNG Python random.Random(20261209), starts in [60,1390], lengths [1,7], generated before any chart scoring, resample overlaps. No real events.",
+    "positive_control": "Reference chart offset 0 / Lahiri; exact pair_transit arm fixed here: Janma, angular_fraction, savana_360, first_adverse, kapoor_base, raw_topics. For each declared topic in order, use earliest unused maximal fully active contiguous 3-day window within days 60–1390; if unavailable use earliest unused 1-day fully active window; if still absent record unavailable topic and retain a zero/structural coverage record rather than replace the topic or planted arm. Deliberate construction from model output; expected high overlap is an integration check, not independent validation.",
+    "quiet_windows": [[0,30],[1431,1461]],
+    "positive_acceptance": "Each admitted planted event has 100% definite overlap in its generating arm; at least two admitted topics and at least one nonconstant planted score; max-shift z never below observed selected-arm z at any shift; all comparison chart/frame grids identical. No required unique rank or significance.",
+    "negative_acceptance": "All nine negative windows generated independently; all arms retained; no claim of chance calibration from one draw."
+  },
+  "excluded": [
+    "private scoring and second-person transfer; do not retry earlier blocked operations",
+    "measured time balances, solar-return clock, true nodes, additional ayanamsas; later extensions, not rejected methods",
+    "full Chapter 20 yoga/strength/transit conjunctions, star-grid/Anga/Latta and SBC outcome layers; independent additional candidates after this bounded integration",
+    "exact astronomical transit crossings, unresolved strength predicates, exact-event interpretations and independent predictive validation"
+  ]
+}
