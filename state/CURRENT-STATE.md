@@ -106,3 +106,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 - [Apsavya outcome binding](../docs/timing-tests/kalachakra-apsavya-binding-boundary-20261209.md): the English witness corroborates the source friendship exceptions. Reverse-row arithmetic alone does not resolve Amsa/occurrence clause binding or event-type changes under polarity reversal. No Apsavya event-specific scoring admitted.
 - Generic BPHS Chapter 3 natural, temporary and compound friendship plus conditional planetary nature are now executable and tested in `tools/timing_tests/bphs_planetary_friendship.py`. The relation direction/type, chart epoch and event-clause binding still require source-specific decisions.
 - Next: continue source expansion, find worked Apsavya outcome examples, bind Sudarshana entry astronomy and source-specific event semantics, and retain genuine unused-outcome validation. Private experimental progress stays in the authorized private store.
+
+## 9 December 2026 — separate Gati two-wheel outcome family
+
+- Added [BPHS 46.96–111 Gati transition binding](../docs/timing-tests/bphs-kalachakra-gati-20261209.md): all 16 fixed rows; named irregular transitions; orientation-specific results; ordered verse 109–111 clauses; separate Sanskrit/English witnesses and row-wrap/birth-entry policies. No personal records or scores.
+- This admits both wheels for this distinct major-period family, without claiming to resolve reverse-wheel Chapter 64/65 event mappings. Next: freeze private Gati scoring and compare both wheels; continue source-defined Sudarshana event/entry binding.

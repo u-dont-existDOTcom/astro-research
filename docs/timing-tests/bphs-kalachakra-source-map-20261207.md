@@ -71,7 +71,7 @@ BPHS 46.94–95: in Savya, the first Amsa is Deha and the last is Jeeva; in Apsa
 
 BPHS 46.96–100 names three movements: Mandooki (jump over one sign), Markati (backward to the previous sign) and Simhavlokan (movement to the fifth/ninth sign). The text gives named transition examples, including Virgo→Cancer, Leo→Gemini, Leo→Cancer, Pisces→Scorpio and Sagittarius→Aries. Do not classify every transition by a generic modular sign-distance rule; retain source/destination occurrence context and leave unlisted transitions unclassified.
 
-Verses 101–111 attach different outcome statements to Savya and Apsavya Gati. They are a separate Dasha-transition layer, not Antardasha outcomes from Chapter 64.
+Verses 101–111 attach different outcome statements to Savya and Apsavya Gati. They are a separate Dasha-transition layer, not Antardasha outcomes from Chapter 64. The [separate Gati calculator and witness registry](bphs-kalachakra-gati-20261209.md) now implements the named occurrence transitions and orientation-specific outcome clauses, with explicit birth/wrap sensitivities.
 
 ## 5. Chapter 64: Antardasha construction
 
