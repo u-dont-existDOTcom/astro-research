@@ -32,6 +32,7 @@
 - [BPHS Chapter 61 Ayurdaya taxonomy](timing-tests/bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md)
 - [Jaimini source map](timing-tests/jaimini-source-map-20261206.md)
 - [Jaimini and related sign-period calculations](timing-tests/jaimini-sign-periods-20261209.md)
+- [BPHS and Jaimini sign-period outcome predicates](timing-tests/bphs-jaimini-sign-outcomes-20261209.md)
 - [Varahamihira source map](timing-tests/varahamihira-source-map-20261207.md)
 - [Zi Wei source maps](timing-tests/ziwei-source-map-20261206.md) and (timing-tests/ziwei-source-map-20261207.md)
 - [Annual revolution source map](timing-tests/annual-revolution-source-map-20261206.md)

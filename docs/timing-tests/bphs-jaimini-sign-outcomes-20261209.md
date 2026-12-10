@@ -1,0 +1,58 @@
+# BPHS 50 and Jaimini 2.4 — bounded sign-period outcome binding
+
+## Scope and source witnesses
+
+Generic source-theme research only. This work extends the [sign-period calculations](jaimini-sign-periods-20261209.md), not the original 90-column experiment. No individual chart records, event histories, individual forecasts or scores. Code: [bphs_jaimini_sign_outcomes.py](../../tools/timing_tests/bphs_jaimini_sign_outcomes.py).
+
+- [BPHS 50 Sanskrit and ELS translation](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-50/) and [grouped English version](https://divyachadhava.com/en/sanatan-sahitya/bphs-chapter-50-effects-of-the-char-etc-dashas) (verses 1–97). Use both translations as source-located witnesses, not independent confirmations or necessarily different Sanskrit recensions. The ELS-literal arm is a selective translation sensitivity; it shares remaining interpreted predicates with the grouped English arm, not a complete independent translation.
+- [BPHS 29.2–7 Sanskrit/translation](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-29/) for the house-Pada reflection and exclusions. The explicit examples in 29.5 support the tenth/fourth replacement rule.
+- [Jaimini 2.4 Sanskrit transcription](https://vedicreader.com/s/shl?s=fb1209a96f6&sec=%E0%A5%A8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A5%A9) and [Rao/Raman 1949 printed pp.181–183](https://www.ebharatisampat.in/pdfs/ebharati-pdf-1619416068Jaimini-Sutras-Suryanarain-Rao-1949.pdf#page=193), especially sutras 2–6. Searchable text and transcription available; the PDF page-image requests failed, so uncertain printed glyphs/numbering were not independently resolved by images. [Science of Light comparative notes, section 2.4](https://www.scienceoflight.net/science-of-light-course/classical-vedic-astrology/parashara-and-jaimini-2/) distinguish the modern numbering/interpretation, including closing favourable/contrary sutras. Modern [Rath explanation of Dvara/Bahya vs Paka/Bhoga](https://storage.yandexcloud.net/j108/library/znt9qlo0/Maharishi_Jaimini_-_Jaimini_Maharishi%27s_Upadesa_Sutras.pdf#page=168) is a searchable passage lead (no independent page-image verification here), not treated as the same rule as Rao's alias convention.
+
+## Coordinates and conditional inputs
+
+Dvara is the active sign; Bahya reflects Lagna through it: (2*active-Lagna) mod 12. E.g. Sagittarius Lagna, Aries active -> Leo Bahya. Rao's 2.4.2–3 commentary also calls these Paka/Bhoga. A separate modern reading distinguishes Paka (actual selected sign lord's natal sign) and Bhoga (Pada of active sign); raw reflection and BPHS 29.4–5 adjusted reflection are separate engineering choices. Adjusted Pada replaces a raw own-sign result by the tenth and a raw seventh by the fourth, both relative to the original sign. Do not use that exception on Bahya. Co-lord selection must be consistent with the exact schedule realization; no new selection by fit.
+
+All house offsets are inclusive and zodiacal from their explicitly named coordinate, not the schedule traversal direction. Sign aspects versus full classical sign-approximated planetary aspects are declared separate arms. Nature, node ownership, strength and combustion facts are caller inputs; missing is unresolved, not false. The classical dignity table leaves node exaltation/debilitation unknown. BPHS 50.2–3 strength is a separate modifier: ELS-literal weak-lord reversal versus grouped-English attenuated/unspecified effects. No automatic numeric strength multiplier or complete inversion doctrine is claimed.
+
+## Source coverage ledger
+
+| Source range | Implemented scope and remaining ambiguity |
+|---|---|
+| 50.4–12 | Relative occupancy, favourable/adverse conditions and mixed phase patterns. V5 grouped English associates 3/6 malefics with overcoming conflict, ELS literal with distress; the lexical discrepancy may reflect translation error, not a second Sanskrit rule. V6 English either nature in 11 versus ELS both. V6–7 ownership/occupancy OR versus AND; beneficial/contrary phase patterns stay separate, including conflicts between 7–8 and 9–10. V11–12 recognition, spiritual and general wellbeing topics. Multiple houses with unspecified quantification use declared any/all sensitivity, not independent textual attestations of every combination. |
+| 50.13–16 | Paka/Bhoga-relative distress and selected spouse, residence/position, children, reputation, father and favourable angular/gain topics. Verse 15 father theme specifically uses ninth here; don't substitute Chapter 11's broader topic map. V15 residual Rudra and other unimplemented clauses not inferred. |
+| 50.17 | Natal/transit combination required by source; still open. Current major flags are a natal-position layer only. |
+| 50.18–23 | Previous-sign and trinal nature readings, movable 11th obstruction, timed-sign own/exalted/empty reading, Rahu in named adverse houses. V18 AND vs OR, 19 additional 8/12 in ELS, 22 empty vs no supportive dignity; the exact 22 antecedent (active vs obstruction sign) is unresolved. Nonmovable obstruction-house facts unknown; no imported table silently assumed. |
+| 50.24–28 | Selected subperiod conditions: four named malefics cooccupying, exaltation in 1/5/9, selected child lord in benefic-owned sign aspected by Jupiter. Verse 28 sign/lord assignment and 26–27 group scope are bounded interpretations. No mortality/fear-of-death or individual health-risk endpoint. |
+| 50.29–32 | Enemy-sign lists have problematic renderings; not transcribed as a verified complete table. Existing classical natural-friend relation used only as a declared comparator. |
+| 50.33–42 | Selected flanking/trine/dignity predicates and loss themes. Full yogakaraka, endpoint-chart and phase/strength doctrine not yet bound. V42 four-sign node sets are separate from the ordinary ownership table; early-period binding is an explicitly experimental commencement proxy. |
+| 50.43–55 | Boundary 51/52 Moon/Venus placement predicates, supplied entry/end snapshot only; no inferred period-wide duration. V55 benefic aspect supportive flag. General endpoint, Maraka and Argala doctrine omitted. |
+| 50.56–72 | Selected wealth/property/child/spouse/status/learning/spiritual and travel themes. V57 own-sign support is a narrow comparator, not fully resolved svārtha reading. V60 nodal involvement in 5/9 vs literal conjunction: the latter cannot occur in a physically valid opposed-node chart and is a diagnostic-only discrepancy. V64–65 learning tag only in ELS reading; V65–66 family/status condition differs at ninth versus sixth and OR versus conjunction of dignity/nature. V66b uses the grouped-English house-growth interpretation in both arms, existing Chapter 11 neutral topic vocabulary excluding health/body topics. Selected 67–71 fourth-house and occupancy topics, not all wealth/yoga rules or unique event labels. |
+| 50.73–89 | Related planetary-period dignity/phase doctrines not implemented here. Prior Phaladeepika helpers remain separate. |
+| 50.90–97 | Child sign relative to parent sign or parent lord's sign; grouped English supportive occupants versus ELS supportive lord placement, natural friend comparator, adverse placement tags. House topics from Chapter 11, explicit placement-direction versus raw BAV majority (>4/<4) interpretation of 93–94. Equality at four yields neither flag; missing counts unresolved. BAV numerical threshold and the chosen target row are experimental composition, not prescribed uniquely by v93. Dhatu, complete 29–32 friendship witness and deeper recursive outcome hierarchy remain open. |
+| JUS 2.4.2–6 | Dvara/Bahya both malefic; raw and cancellation flags diagnostic-only, residual unexempt malefic influence at both coordinates. Own-sign or Jupiter exemption (same-sign proximity proxy, or Rasi aspect); occupation versus occupation/aspect influence. Mixed influence diagnostic; no invented numerical mitigation. If the two coordinates coincide, do not count a second independent event. |
+| JUS 2.4 closing shubha/anyatha | Lord's own/exaltation or benefic occupancy versus selected-lord-nature/benefic/exalted occupancy sensitivity. Source-numbering differs (modern comparative notes 35–36); use stable opening-word IDs. Generic fortune theme only, no specific wealth event. Other methods in 2.4 remain open. |
+
+## Exact binding and source limitations
+
+Flags carry verse ID, active/inactive/unresolved state, declared coordinate, selective topic tags and phase. Source tags do not establish an exact realised event. Contradictory tags may coexist; no hidden composite polarity. Diagnostic-only flags not admitted to exposure. One finite twelve-sign cycle retains actual selected lord and occurrence, exact rational source-year boundaries and zero-duration semantics. Early/late statements remain phase-unbound, or use an explicit equal-halves sensitivity; neither is a claim of the uniquely intended historical fraction. Entry/end flags always remain unbound to intervals. Overlap across clauses is unioned within disjoint pieces, not added per clause. Definite and possible exposure are durations of the coded themes, not event probabilities. Missing predicates remain unresolved; no full individual risk, birth/death or illness prediction.
+
+## Executed verification
+
+12 focused regressions, including all 288 main sign/translation/quantifier/coordinate/aspect combinations in a synthetic chart, all 144 AD sign pairs, 144 exact reflection pairs, translated sign and polarity differences, own/Jupiter exemptions, unknown strengths/natures, exact binding and phase union. First test run had an incorrect fixture (an unclassified node dignity was present in the English target set); removing that unrelated node from the fixture made the intended case valid. The unresolved condition was not converted to false.
+
+Moira 7.0.0 artificial J2000 noon UTC, zero latitude/longitude, origin offsets 0/17/61/113 days, Lahiri/Raman, mean nodes. One declared Chara duration arm (odd-footed/exclusive, dual strongest, exaltation-first, no adjustment, classical node dignity, fixed own-sign twelve) yielded eight schedule realizations. Strength/combustion unknown; BPHS 3 natural nature with Mercury unknown; no personal inputs. For child partition smoke only, start at parent lord's sign, forward order, equal twelfths (engineering order, not claimed unique historical rule); raw BAV comparator uses selected child lord's classical Parashara 337 row at child sign, nodes unavailable.
+
+| Executed comparison | Count |
+|---|---:|
+| Major-period configurations | 384 |
+| Disjoint major-period segments | 6,912 |
+| Seven-topic exact exposure checks | 2,688 |
+| Dvara/Bahya configurations | 64 |
+| Closing-sutra configurations | 16 |
+| Individual subperiod configurations | 18,432 |
+| Matched translation comparisons with different seven-topic duration vectors | 192 / 192 |
+| Matched Rao-alias vs raw-lord-Pada comparisons with different vectors | 128 / 128 |
+
+All bound lower/upper exposures satisfy 0 <= definite <= possible <= cycle duration; exact child interval bindings verified. These counts describe an invented-input calculation/interpretation regression, not evidence that any candidate predicts real events. The translation comparisons include shared implementation choices and correlated clauses; do not treat them as independent source trials.
+
+Next: finish Jaimini Navamsa/Kendradi/Drig or move to the mapped Zi Wei annual-star/civil-age gap, without making complete classical coverage a prerequisite for testing already bounded candidates on authorized independent evidence. Earlier private scoring/transfer blockers unchanged; no retry/reroute. Live strength calculation and exact transit combination remain unfinished.

@@ -166,3 +166,9 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - Recovered interrupted implementation; [source audit and bounded calculator](../docs/timing-tests/jaimini-sign-periods-20261209.md) includes Chara count/sequence/dual-lord variants, exact subperiod partitions, supplied-seed Sthira/Yogardha/Trikona, separate modern Narayana progression/exception/second-cycle/AD rules. Corrected unsupported reversed modality attribution to Rao. Source and engineering choices separated.
 - Twelve focused tests; invented two-frame 576 schedules and 13,824 child partitions, 80 distinct schedules summed within settings. No personal scores; earlier blockers unchanged. Next: source-specific non-mortality sign-Dasha outcomes (BPHS 50, Jaimini 2.4), remaining Navamsa/Kendradi/Drig and Zi Wei source coverage.
+
+## 9 December 2026 — BPHS and Jaimini sign-period outcome binding
+
+- Added [bounded source outcome registry and exact interval adapter](../docs/timing-tests/bphs-jaimini-sign-outcomes-20261209.md): BPHS 50 selective major/child thematic predicates, Paka/Bhoga alternatives, JUS 2.4 Dvara/Bahya and cancellation, phase/point interpretations. Source-specific translation/coordinate differences retained; missing facts unresolved; no actual events or personal inputs.
+- 12 focused tests; invented 8-setting Moira smoke 384 major arms, 6,912 pieces, 2,688 exposure checks, 64 Dvara arms, 16 closing-sutra arms, 18,432 child configurations. All 192 matched witness and 128 coordinate comparisons changed at least one selected topic duration vector. No predictive validity established.
+- Next: complete remaining Navamsa/Kendradi/Drig and Zi Wei civil-age/annual-star methods; keep source and independent-event evaluation separate. Full strength/Argala, exact transit composition and earlier private blockers remain open.
