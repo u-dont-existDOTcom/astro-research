@@ -37,6 +37,7 @@
 - [Varahamihira source map](timing-tests/varahamihira-source-map-20261207.md)
 - [Zi Wei source maps](timing-tests/ziwei-source-map-20261206.md) and (timing-tests/ziwei-source-map-20261207.md)
 - [Zi Wei annual-star families, decade progression correction and civil-date bridge](timing-tests/ziwei-annual-families-calendar-20261210.md)
+- [Zi Wei natal core, Four Transformations and mobile-star timing](timing-tests/ziwei-transformations-transits-20261210.md)
 - [Annual revolution source map](timing-tests/annual-revolution-source-map-20261206.md)
 
 ## Western and Human Design source research

@@ -98,3 +98,6 @@ No personal birth record, personal chart, private interview, or individual event
 - Wikisource, *Zi Wei Dou Shu Quan Shu*, Volume III: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
 - Libo parallel full-text transcription/translation consulted for the childhood-limit and annual auxiliary-star passages; canonical URL not yet verified for archival citation.
 - Suanqiu Zi Wei Chart v0.1.0 (software comparator only): https://github.com/suanqiu-oss/ziwei-chart
+
+
+**10 December follow-up:** [Four Transformations and mobile-star source audit](ziwei-transformations-transits-20261210.md) resolves the explicit Ji-Chou current-year Lu/Yang/Tuo example, retains the earlier Jie Shen natal-coordinate reading alongside a modern annual-coordinate variant, and adds the separate calendar and transit bindings. Historical text uncertainties remain as stated there.
