@@ -101,3 +101,6 @@ No personal birth record, personal chart, private interview, or individual event
 
 
 **10 December follow-up:** [Four Transformations and mobile-star source audit](ziwei-transformations-transits-20261210.md) resolves the explicit Ji-Chou current-year Lu/Yang/Tuo example, retains the earlier Jie Shen natal-coordinate reading alongside a modern annual-coordinate variant, and adds the separate calendar and transit bindings. Historical text uncertainties remain as stated there.
+
+
+**10 December civil-calendar continuation:** [Dual-witness birth conversion and exact interval binding](ziwei-civil-calendar-intervals-20261210.md) now preserves 96 clock/late-Zi/year/leap/provider arms and exact decade-to-hour event-window segments. The full 1901–2100 daily comparison found one unresolved 30-day 2057 near-midnight lunar-date conflict; both provider variants remain separate. The 1914–1928 Beijing local-mean-time and true-solar-time arms remain open.

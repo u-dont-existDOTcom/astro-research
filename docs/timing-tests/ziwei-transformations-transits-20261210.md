@@ -60,4 +60,4 @@ Full core repository suite: 574 tests passed under Python 3.12 with pinned calen
 
 ## Next
 
-Implement source-backed civil birth lunar-date/hour conversion using the two pinned calendar libraries and explicit reference/local wall clock and late-Zi policies; rebuild coherent natal cores across these arms. Then bind annual, month, day and hour intervals without flattening uncertain dates, and map source qualitative outcome clauses to testable event domains. Preserve any unresolved source row, monthly stem convention and actual leap-month boundaries. Previous private-operation blockers unchanged; no personal score or private publication.
+[Dual-witness civil birth conversion and exact period intervals](ziwei-civil-calendar-intervals-20261210.md) now implements the next stage. Continue with historical Beijing meridian, true-solar-time sensitivity, the 2057 new-moon forecast, and source-defined event-domain outcomes. Preserve any unresolved source row, monthly stem convention and actual leap-month boundaries. Previous private-operation blockers unchanged; no personal score or private publication.

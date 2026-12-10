@@ -162,17 +162,37 @@ def annual_jie_shen(current_year_branch: int) -> int:
 def period_overlay(scope: Scope, stem: int, branch: int, *,
                    period_life_branch: int, natal_stars: Mapping[str, int],
                    palace_branches: tuple[int, ...], transformation_witness: str,
-                   kui_yue_witness: str, include_flow_qu: bool) -> PeriodOverlay:
+                   kui_yue_witness: str, include_flow_qu: bool,
+                   include_mobile: bool = True,
+                   mobile_star_names: tuple[str, ...] | None = None) -> PeriodOverlay:
     if scope not in ("decade", "annual", "month", "day", "hour"):
         raise ValueError("unknown period scope")
     inverse = _palaces(palace_branches)
     transformations = bind_transformations(
         stem, transformation_witness, natal_stars=natal_stars,
         palace_branches=palace_branches, period_life_branch=period_life_branch)
-    mobile = tuple(MobileStar(name, b, inverse[b], (period_life_branch - b) % 12)
-                   for name, b in mobile_branches(
-                       stem, branch, kui_yue_witness=kui_yue_witness,
-                       include_flow_qu=include_flow_qu))
+    if type(include_mobile) is not bool:
+        raise ValueError("explicit Boolean mobile-star selection required")
+    if mobile_star_names is not None:
+        allowed_mobile = {"lu_cun", "qing_yang", "tuo_luo", "tian_kui",
+                          "tian_yue", "wen_chang", "tian_ma", "wen_qu"}
+        if (not isinstance(mobile_star_names, tuple)
+            or len(set(mobile_star_names)) != len(mobile_star_names)
+            or any(name not in allowed_mobile for name in mobile_star_names)):
+            raise ValueError("invalid mobile-star selection")
+        if "wen_qu" in mobile_star_names and not include_flow_qu:
+            raise ValueError("Flow Qu requires the explicit Zhongzhou-school selection")
+    if include_mobile or mobile_star_names is not None:
+        candidates = dict(mobile_branches(
+            stem, branch, kui_yue_witness=kui_yue_witness,
+            include_flow_qu=include_flow_qu))
+        selected = (tuple(candidates) if mobile_star_names is None
+                    else mobile_star_names)
+        mobile = tuple(MobileStar(name, candidates[name], inverse[candidates[name]],
+                                  (period_life_branch - candidates[name]) % 12)
+                       for name in selected if name in candidates)
+    else:
+        mobile = ()
     return PeriodOverlay(scope, stem, branch, period_life_branch,
                          transformation_witness, kui_yue_witness, include_flow_qu,
                          transformations, mobile)
