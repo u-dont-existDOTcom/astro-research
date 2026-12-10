@@ -15,7 +15,7 @@ from ziwei_annual_stars import calculate_annual_star_branches
 from ziwei_classical_cycles import ZiWeiCycleInput, calculate_cycles
 from ziwei_calendar import (
     BEIJING, PINS, YearBoundary, calendar_coordinates, calendar_snapshot,
-    ganzhi, pinned_year_boundaries, year_label,
+    civil_day_year_labels, ganzhi, pinned_year_boundaries, year_label,
 )
 
 
@@ -99,16 +99,20 @@ class CalendarTests(unittest.TestCase):
         birth, target = at(2018, 2, 10), at(2020, 2, 1)
         all_coords = {}
         for age_mode in ("lunar_new_year", "li_chun"):
-            for gz_mode in ("lunar_new_year", "li_chun"):
-                c = calendar_coordinates(birth, target, BOUNDARIES,
-                                         age_mode=age_mode, ganzhi_mode=gz_mode,
-                                         civil_zone=BEIJING)
-                self.assertEqual(c.virtual_age, 4 if age_mode == "lunar_new_year" else 2)
-                self.assertEqual((c.birth_ganzhi_year, c.target_ganzhi_year),
-                                 (2017, 2020) if gz_mode == "lunar_new_year" else (2018, 2019))
-                self.assertEqual((c.current_stem, c.current_branch), ganzhi(c.target_ganzhi_year))
-                all_coords[age_mode, gz_mode] = c
-        self.assertEqual(len(set(all_coords.values())), 4)
+            for birth_mode in ("lunar_new_year", "li_chun"):
+                for annual_mode in ("lunar_new_year", "li_chun"):
+                    c = calendar_coordinates(
+                        birth, target, BOUNDARIES, age_mode=age_mode,
+                        birth_ganzhi_mode=birth_mode, annual_ganzhi_mode=annual_mode,
+                        civil_zone=BEIJING)
+                    self.assertEqual(c.virtual_age, 4 if age_mode == "lunar_new_year" else 2)
+                    self.assertEqual(c.birth_ganzhi_year,
+                                     2017 if birth_mode == "lunar_new_year" else 2018)
+                    self.assertEqual(c.target_ganzhi_year,
+                                     2020 if annual_mode == "lunar_new_year" else 2019)
+                    self.assertEqual((c.current_stem, c.current_branch), ganzhi(c.target_ganzhi_year))
+                    all_coords[age_mode, birth_mode, annual_mode] = c
+        self.assertEqual(len(set(all_coords.values())), 8)
 
     def test_same_instant_civil_zone_changes_only_lunar_boundary(self):
         t = at(2018, 2, 16)
@@ -116,6 +120,17 @@ class CalendarTests(unittest.TestCase):
                                ("li_chun", (2018, 2018))):
             self.assertEqual(tuple(year_label(t, BOUNDARIES, mode=mode, civil_zone=z)
                                    for z in (BEIJING, timezone.utc)), expected)
+
+    def test_date_only_retains_both_possible_li_chun_labels(self):
+        self.assertEqual(civil_day_year_labels(date(2018, 2, 4), BOUNDARIES,
+                         mode="li_chun", civil_zone=BEIJING), (2017, 2018))
+        self.assertEqual(civil_day_year_labels(date(2018, 2, 16), BOUNDARIES,
+                         mode="lunar_new_year", civil_zone=BEIJING), (2018,))
+        self.assertEqual(civil_day_year_labels(date(2018, 2, 3), BOUNDARIES,
+                         mode="li_chun", civil_zone=BEIJING), (2017,))
+        # UTC+8 Feb 4 at 05:28 is UTC Feb 3 at 21:28.
+        self.assertEqual(civil_day_year_labels(date(2018, 2, 3), BOUNDARIES,
+                         mode="li_chun", civil_zone=timezone.utc), (2017, 2018))
 
     def test_sexagenary_anchor_and_parity(self):
         self.assertEqual(ganzhi(1984), (0, 0))
@@ -126,7 +141,7 @@ class CalendarTests(unittest.TestCase):
 
     def test_snapshot_integration(self):
         c = calendar_coordinates(at(2018, 2, 10), at(2020, 2, 1), BOUNDARIES,
-                                 age_mode="lunar_new_year", ganzhi_mode="li_chun",
+                                 age_mode="lunar_new_year", birth_ganzhi_mode="li_chun", annual_ganzhi_mode="li_chun",
                                  civil_zone=BEIJING)
         p = tuple((7 - i) % 12 for i in range(12))
         cycles, stars, mapped, families, family_palaces = calendar_snapshot(
@@ -169,7 +184,7 @@ class CalendarTests(unittest.TestCase):
                                             decade_progression="unknown"))
 
     def test_bad_inputs_and_same_year(self):
-        args = dict(age_mode="lunar_new_year", ganzhi_mode="li_chun", civil_zone=BEIJING)
+        args = dict(age_mode="lunar_new_year", birth_ganzhi_mode="li_chun", annual_ganzhi_mode="li_chun", civil_zone=BEIJING)
         a = at(2018, 6, 1)
         self.assertEqual(calendar_coordinates(a, a, BOUNDARIES, **args).virtual_age, 1)
         for b, t in ((a, at(2018, 5, 1)), (a.replace(tzinfo=None), a),

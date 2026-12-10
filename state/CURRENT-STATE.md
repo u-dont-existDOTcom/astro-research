@@ -177,3 +177,9 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 
 - [Navamsa/Kendradi/Drig/Lagnadi source calculations](../docs/timing-tests/jaimini-additional-periods-20261210.md) implemented. Source/engineering readings remain separate. Classical Drig literal 9/10/11 retains 12 occurrences but 10 unique signs for dual Lagna; later Rath repair restores 12. Three direction alternatives, two durations; no silent deduplication. Navamsa nine-year/Abhimukha seed, unresolved progression sensitivities; Kendradi ordered house groups/strength tie permutations; Lagnadi measured/angle seed and exact partial period with supplied years.
 - Ten focused tests; invented Moira smoke 168 schedules (24 Navamsa, 96 Drig, 32 Kendradi, 16 Lagnadi), 288 nine-part partitions and 8 crossing pairs. No real-event scores or predictive validity. Prior frozen results untouched. Next: Zi Wei civil-date/virtual-age and remaining annual-star families; retain unresolved Jaimini strength, Mandooka/Karaka and outcome dependencies.
+
+## 10 December 2026 — Zi Wei annual families and calendar bridge
+
+- [Annual star families, decade progression and civil date](../docs/timing-tests/ziwei-annual-families-calendar-20261210.md): two distinct twelve-star annual sequences; corrected branch-order decade walk with legacy reproduction; bounded modern childhood, three separate age/natal/annual boundary selectors, date-only Li Chun ambiguity. No personal scoring.
+- 32 Zi Wei tests; 562 full tests passed; 200-year two-library sweep, 1,600 boundary assertions, zero Lunar New Year date disagreements, max term difference 53.991302 seconds. Audit zero errors and four existing warnings.
+- Next: source-separated annual transformations/mobile-star rules, upstream lunar-month/hour and leap-month chart coherence, generic period interval binding; extended childhood and lunar-birthday comparator remain open.

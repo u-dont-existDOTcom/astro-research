@@ -66,6 +66,31 @@ def year_label(instant: datetime, boundaries: Mapping[int, YearBoundary],
     return wall.year - int(before)
 
 
+def civil_day_year_labels(day: date, boundaries: Mapping[int, YearBoundary],
+                          *, mode: BoundaryMode, civil_zone: tzinfo) -> tuple[int, ...]:
+    """Possible year labels for a date with unknown time in the declared zone.
+
+    Reject nonexistent or ambiguous midnights rather than assuming a 24h day.
+    """
+    if type(day) is not date or not isinstance(civil_zone, tzinfo):
+        raise ValueError("a civil date and explicit zone are required")
+    endpoints = []
+    for d in (day, day + timedelta(days=1)):
+        wall = datetime.combine(d, datetime.min.time(), civil_zone)
+        other_fold = wall.replace(fold=1)
+        utc = _aware(wall)
+        if (utc.astimezone(civil_zone).replace(tzinfo=None) != wall.replace(tzinfo=None)
+            or _aware(other_fold) != utc):
+            raise ValueError("nonexistent or ambiguous civil midnight")
+        endpoints.append(utc)
+    if endpoints[1] <= endpoints[0]:
+        raise ValueError("invalid civil day")
+    labels = (year_label(endpoints[0], boundaries, mode=mode, civil_zone=civil_zone),
+              year_label(endpoints[1] - timedelta(microseconds=1), boundaries,
+                         mode=mode, civil_zone=civil_zone))
+    return tuple(sorted(set(labels)))
+
+
 def ganzhi(year_label: int) -> tuple[int, int]:
     """1984 Jia-Zi is cycle index zero; returns stem, branch in Rat=0 order."""
     if type(year_label) is not int:
@@ -85,14 +110,16 @@ class CalendarCoordinates:
     current_stem: int
     current_branch: int
     age_mode: BoundaryMode
-    ganzhi_mode: BoundaryMode
+    birth_ganzhi_mode: BoundaryMode
+    annual_ganzhi_mode: BoundaryMode
     witness: str
     civil_zone: str
 
 
 def calendar_coordinates(birth: datetime, target: datetime,
                          boundaries: Mapping[int, YearBoundary], *,
-                         age_mode: BoundaryMode, ganzhi_mode: BoundaryMode,
+                         age_mode: BoundaryMode, birth_ganzhi_mode: BoundaryMode,
+                         annual_ganzhi_mode: BoundaryMode,
                          civil_zone: tzinfo) -> CalendarCoordinates:
     if _aware(target) < _aware(birth):
         raise ValueError("target predates birth")
@@ -101,7 +128,8 @@ def calendar_coordinates(birth: datetime, target: datetime,
         raise ValueError("use one labeled witness per calculation")
     by, ty, bg, tg = (
         year_label(instant, boundaries, mode=mode, civil_zone=civil_zone)
-        for mode in (age_mode, ganzhi_mode) for instant in (birth, target)
+        for instant, mode in ((birth, age_mode), (target, age_mode),
+                              (birth, birth_ganzhi_mode), (target, annual_ganzhi_mode))
     )
     age = ty - by + 1
     if age < 1:
@@ -109,7 +137,8 @@ def calendar_coordinates(birth: datetime, target: datetime,
     bs, bb = ganzhi(bg)
     ts, tb = ganzhi(tg)
     return CalendarCoordinates(by, ty, bg, tg, age, bs, bb, ts, tb,
-                               age_mode, ganzhi_mode, next(iter(witnesses)),
+                               age_mode, birth_ganzhi_mode, annual_ganzhi_mode,
+                               next(iter(witnesses)),
                                str(civil_zone))
 
 
