@@ -19,6 +19,7 @@ from typing import Literal
 Gender = Literal["male", "female"]
 Polarity = Literal["yin", "yang"]
 DecadeStartVariant = Literal["classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0"]
+DecadeProgression = Literal["branch_order", "legacy_palace_index"]
 
 # Branch indexes: Rat=0, Ox=1, Tiger=2, Rabbit=3, Dragon=4, Snake=5,
 # Horse=6, Goat=7, Monkey=8, Rooster=9, Dog=10, Pig=11.
@@ -55,6 +56,7 @@ class ZiWeiCycleInput:
     current_nominal_age: int
     current_year_branch: int
     decade_start_variant: DecadeStartVariant = "classical_adjacent_palace"
+    decade_progression: DecadeProgression = "branch_order"
 
 
 @dataclass(frozen=True)
@@ -76,6 +78,7 @@ class ZiWeiCycleOutput:
     decade_tai_sui_same_palace: bool | None
     minor_tai_sui_same_palace: bool
     decade_start_variant: DecadeStartVariant
+    decade_progression: DecadeProgression
 
 
 def decade_start_and_direction(
@@ -83,7 +86,7 @@ def decade_start_and_direction(
     birth_year_polarity: Polarity,
     variant: DecadeStartVariant = "classical_adjacent_palace",
 ) -> tuple[int, int]:
-    """Return (first decade palace index, direction) relative to Life=0."""
+    """Return (first decade palace index, branch-count direction)."""
     if gender not in {"male", "female"} or birth_year_polarity not in {"yin", "yang"}:
         raise ValueError("invalid gender or year polarity")
     forward = (
@@ -154,6 +157,8 @@ def _validate(data: ZiWeiCycleInput) -> None:
         "classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0"
     }:
         raise ValueError("unknown decade_start_variant")
+    if data.decade_progression not in {"branch_order", "legacy_palace_index"}:
+        raise ValueError("unknown decade progression")
 
 
 def calculate_cycles(data: ZiWeiCycleInput) -> ZiWeiCycleOutput:
@@ -184,10 +189,16 @@ def calculate_cycles(data: ZiWeiCycleInput) -> ZiWeiCycleOutput:
     else:
         elapsed = data.current_nominal_age - data.five_element_bureau
         decade_index = elapsed // 10
-        decade_palace_index = (
-            decade_start + decade_direction * decade_index
-        ) % 12
-        decade_palace_branch = data.natal_palace_branches[decade_palace_index]
+        if data.decade_progression == "branch_order":
+            # Source forward/reverse are Earthly Branch counts. Normal
+            # Life/Siblings/... palace order runs in the opposite direction.
+            start_branch = data.natal_palace_branches[decade_start]
+            decade_palace_branch = (start_branch + decade_direction * decade_index) % 12
+            decade_palace_index = branch_to_palace[decade_palace_branch]
+        else:
+            # Preserve pre-2026-12-10 arithmetic only for reproduction.
+            decade_palace_index = (decade_start + decade_direction * decade_index) % 12
+            decade_palace_branch = data.natal_palace_branches[decade_palace_index]
         years_into_decade = elapsed % 10
         dipper_phase = (
             "first_five_years" if years_into_decade < 5 else "last_five_years"
@@ -228,4 +239,5 @@ def calculate_cycles(data: ZiWeiCycleInput) -> ZiWeiCycleOutput:
         ),
         minor_tai_sui_same_palace=minor_palace_index == tai_sui_palace_index,
         decade_start_variant=data.decade_start_variant,
+        decade_progression=data.decade_progression,
     )
