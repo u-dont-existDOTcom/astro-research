@@ -59,3 +59,9 @@
 ## Public/private boundary
 
 This repository publishes public-source research, generic methods, reusable code and synthetic tests. Personal birth records, private interviews, event histories, response codings, individual rankings, private cohort results and private forecast outputs are excluded.
+
+## New timing research (2026-12-12)
+
+- [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, DST, Xinjiang/Tibet exceptions, and unresolved archival gaps.
+- [Zi Wei classical event-outcome rules and timing variants](timing-tests/ziwei-classical-outcome-rules-20261212.md) — source-located Vol. II/III outcome clauses, twelve-branch table coverage, and competing modern timing constructions.
+- Machine-readable registries: `tools/timing_tests/china_historical_civil_time_standards.json` and `tools/timing_tests/ziwei_classical_outcome_rules.json`.

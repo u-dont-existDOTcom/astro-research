@@ -1,6 +1,14 @@
-- VedicPupil Chapter 65 is headed Kalachakra Navamsha Dasha; its 108 clauses across 12 Amsa groups align with Goud Chapter 65’s same nine-sign sequences. It is a distinct outcome-witness layer, not a separately specified period-arithmetic engine; all 26 clause-level wording differences remain separate and correlated.
-# Public astrology research checkpoint
+## 2026-12-12 — China historical civil time and Zi Wei outcome coverage
 
+- Verified canonical public repository and active task lock: u-dont-existDOTcom/astro-research, branch research/timing-method-coverage-20261206, draft PR #54. Former humandesign repository not used.
+- Added a source-indexed China historical civil-clock registry and query helper. It returns multiple candidates and does not silently choose one offset.
+- Added primary/near-primary timekeeping evidence: 1938 Guangxi government monograph, 1922 Shenbao newspaper, 2014 IANA tz mailing-list record quoting Guo Qingsheng, and fuller Manchukuo/Harbin scholarly metadata.
+- Important newly preserved differences: 1900 customs UTC+8 vs 1902 wider coast standard; 1918 five-zone proposal vs 1919 retrospective dating; Changbai 127.5°E/+8:30 vs a 1938 government-source 125°E/+8:30 printed offset (125°E arithmetic gives +8:20); Guangxi provincial 110°E/+7:20 standard; Manchukuo +8 through 1936 then +9 from 1937; Xinjiang 1969/1975/1977/1986 clock directives; Beijing Time's disputed 1949 +7:56 apparent-solar arm and gradual 1950–1953 transition.
+- Added a source-located Zi Wei Vol. II/III event/timing registry. The Vol. III annual branch table is transcribed as 36 clauses (12 branches × 3 headings) and cross-checked against the Nanyang Hall seven-volume witness; 12 material star/stem/outcome variants, including a 破财/发财 reversal, are retained. Chart-variable binding remains pending.
+- Corrected a source attribution: the cited Quanshu Vol. II lines do not establish a flow-day/flow-hour palace algorithm; the current geometry is now explicitly modern iztro v2.6.5. Added a separate Quanshu Vol. III ten-ke Zi-hour boundary candidate, not converted to modern minutes.
+- Focused new suites: 24 tests passed. Latest focused China/Zi Wei suites: 27 passed. Full suite, repository audit, link/privacy review and push remain to run.
+- Public artifacts contain no personal birth records, interviews, event histories, private theme mappings or individual scores.
+- Next: full suite and repository audit, repair any regressions, commit/push to PR #54, then continue primary archival recovery (Harbin numeric offsets, 1942 Guangxi order provenance, 1949–1950 city notices, Macau DST decree) and bind the 36 Zi Wei clauses to chart variables without scoring.
 ## Goal
 
 Broaden the source-defined astrology timing-method library across traditions, preserve materially different source readings, implement only reproducible rules, and distinguish discovery, selection adjustment and independent validation. Broad method discovery is permitted; a method is not invalid merely because it was discovered among many candidates.

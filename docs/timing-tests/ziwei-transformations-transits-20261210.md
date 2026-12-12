@@ -61,3 +61,7 @@ Full core repository suite: 574 tests passed under Python 3.12 with pinned calen
 ## Next
 
 [Dual-witness civil birth conversion and exact period intervals](ziwei-civil-calendar-intervals-20261210.md) now includes the independent clock/calendar-meridian axes and the period-state/interval adapter. The three issued solar-term date corrections were audited against the full ChineseZodiac v1.0.0 third witness: all are Zhongqi, all stay in the same lunar month across computed/issued dates, and none changes Zi Wei's lunar-month/LNY/Li Chun boundaries. The full third-witness audit matches sxtwl across 73,049 dates; lunar-python's only differences are the single 2057 new-moon month. Next: recover historical regional birthplace time standards, then continue source-defined event-domain outcomes. Preserve unresolved source rows and monthly-stem alternatives. Previous private-operation blockers unchanged; no personal score or private publication.
+
+## Source attribution correction — daily/hourly palace progression
+
+The modern iztro v2.6.5 manual §§45–47 is the source for the monthly/day/hour palace progression geometry described here. The earlier registry attribution of flow-day/flow-hour palace placement to Quanshu Vol. II lines 270–278 was incorrect: those Vol. II lines cover Dou Jun and annual star placements, not a flow-day/flow-hour palace algorithm. The candidate is now explicitly a modern implementation witness, not a classical rule. See [the 12 December source registry](ziwei-classical-outcome-rules-20261212.md).

@@ -104,3 +104,17 @@ No personal birth record, personal chart, private interview, or individual event
 
 
 **12 December historical clock/calendar integration and third-witness audit:** [Dual-witness conversion and exact intervals](ziwei-civil-calendar-intervals-20261210.md) now keeps birthplace/hour-clock basis independent from the lunar-calendar date meridian. The issued-date rule is UTC+8 before 1914, Beijing LMT (UT1+7:45:40) in 1914–1928, UT1+8 in 1929–1971, and UTC+8 from 1972. The Qing 1742 apparent-solar calculation is a distinct historical algorithm; the modern apparent-solar arm is not claimed to reproduce it. The three issued solar-term date corrections are all Zhongqi, remain in the same lunar month and do not alter Zi Wei month/year boundaries. The full ChineseZodiac v1.0.0 third-witness audit covers 73,049 dates and 4,800 terms: it matches sxtwl on every compared field, while lunar-python's only differences are in the one 2057 new-moon month. HKO/ChineseZodiac give 2057-09-28 as lunar 9/1, matching sxtwl; lunar-python and modern ephemerides favour Sep29. The final 2057 almanac remains pending.
+
+## 2026-12-12 outcome-rule expansion
+
+The source-located outcome and timing registry is now in [ziwei-classical-outcome-rules-20261212.md](ziwei-classical-outcome-rules-20261212.md) and `tools/timing_tests/ziwei_classical_outcome_rules.json`.
+
+Newly indexed Vol. III clauses include the decade-level major-limit rules, five-year subdivision, major/minor/Tai Sui interaction, annual Tai Sui triad/opposition, repeated Yang/Tuo and Qi Sha conditions, branch-conditioned taboos, and the twelve-branch annual outcome table. Vol. II coverage now explicitly includes Red Luan/Tian Xi age conditions, annual year-front stars, Dou Jun monthly placement, flow-day/hour positional rules, and annual Lu/Yang/Tuo placement.
+
+The twelve-branch table is source-located but not clause-normalized; it is not scored. Classical claims remain historical source claims, not empirical findings.
+
+## 2026-12-12 clause-level annual table normalization
+
+The Vol. III twelve-branch annual table is now transcribed as 36 individual source clauses in the machine-readable registry and documented in [Zi Wei classical event-outcome rules](ziwei-classical-outcome-rules-20261212.md). Each of the twelve branch rows retains its two coincident Tai Sui/small-limit palace headings plus its separate annual Tai Sui star-list heading. The original Chinese text, source line ranges, birth-stem conditions and positive/adverse annual star groups are retained. All 36 clauses have been cross-checked against the Nanyang Hall seven-volume witness; twelve material differences are preserved, including a 破财/发财 polarity reversal. Chart-variable binding remains pending; none of the 36 clauses is scored.
+
+Source correction: the Vol. II cited passage does not establish a classical flow-day/flow-hour palace placement algorithm. The day/hour palace progression currently used in the project is explicitly classified as a modern iztro v2.6.5 implementation witness. The Quanshu Vol. III ten-ke Zi-hour statement is separately registered as a historical birth-hour boundary candidate and has not been converted to modern minutes.

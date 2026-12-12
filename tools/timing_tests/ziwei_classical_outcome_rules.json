@@ -1,0 +1,2383 @@
+{
+  "schema_version": 1,
+  "title": "Zi Wei Dou Shu classical event-outcome and timing-rule registry",
+  "status": "Source-mapped candidates only. No empirical validation, parameter fitting, or scoring has been performed.",
+  "source_witnesses": {
+    "quanshu_volume_2": {
+      "title": "紫微斗數全書, 卷二",
+      "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷二",
+      "source_type": "Wikisource transcription of a classical text",
+      "relevant_sections": [
+        "紅鸞天喜",
+        "安流年斗君訣",
+        "安童限訣",
+        "安流禄流羊流陀訣",
+        "十二宮太歲殺祿訣"
+      ],
+      "edition_status": "Transcription witness; edition lineage and variant readings not yet critically established."
+    },
+    "quanshu_volume_3": {
+      "title": "紫微斗數全書, 卷三",
+      "url": "https://zh.wikisource.org/wiki/紫微斗數全書/卷三",
+      "source_type": "Wikisource transcription of a classical text",
+      "relevant_sections": [
+        "論大限十年禍福何如",
+        "論二限太歲吉凶",
+        "論流年太歲吉凶星殺",
+        "大小限星辰過十二宮遇十二支所忌訣",
+        "論陰騭延壽"
+      ],
+      "edition_status": "Transcription witness; edition lineage and variant readings not yet critically established."
+    },
+    "iztro_setup_v2_6_2": {
+      "title": "iztro v2.6.2 documentation: setup and calculation conventions",
+      "url": "https://docs.iztro.com/learn/setup",
+      "source_type": "modern open-source software documentation",
+      "relevant_sections": [
+        "flow-month Dou Jun calculation",
+        "flow-day and flow-hour palace progression",
+        "monthly transformation alternatives",
+        "Flow Qu school option"
+      ],
+      "edition_status": "Reproducible modern implementation witness, not a classical authority."
+    },
+    "iztro_horoscope_v2_6_2": {
+      "title": "iztro v2.6.2 horoscope API",
+      "url": "https://docs.iztro.com/en_US/posts/horoscope",
+      "source_type": "modern open-source software documentation",
+      "relevant_sections": [
+        "decadal, age, yearly, monthly, daily, and hourly cycles",
+        "flow transformations",
+        "year/month boundary configuration",
+        "nominal-age boundary configuration"
+      ],
+      "edition_status": "Reproducible modern implementation witness, not empirical validation."
+    },
+    "existing_project_calendar_protocol": {
+      "title": "Project source comparison: Zi Wei civil-calendar and interval variants",
+      "url": "docs/timing-tests/ziwei-civil-calendar-intervals-20261210.md",
+      "source_type": "project source-comparison document",
+      "relevant_sections": [
+        "lunar-new-year versus Li-Chun boundary",
+        "late Zi-hour rollover",
+        "leap-month handling",
+        "nominal age versus birthday age"
+      ],
+      "edition_status": "Existing project comparison; preserve its competing variants."
+    },
+    "iztro_setup_v2_6_5": {
+      "title": "iztro v2.6.5 placement manual, setup sections 45–47",
+      "url": "https://docs.iztro.com/zh_TW/learn/setup",
+      "source_type": "modern open-source software documentation",
+      "relevant_sections": [
+        "annual Dou Jun/month palace",
+        "flow-day palace",
+        "flow-hour palace"
+      ],
+      "edition_status": "Versioned modern implementation witness; not a classical source and not empirical validation."
+    },
+    "nanyang_seven_volume_vol5": {
+      "title": "《紫微斗数全书》卷之五・論太歲小限庙陷顺逆",
+      "url": "https://www.chenshupaipan.com/books/1/3289.html",
+      "source_type": "parallel historical-edition transcription; the site identifies the base as 南陽堂刊本（七卷）",
+      "relevant_sections": [
+        "十二地支 annual Tai Sui/small-limit outcome table",
+        "three source headings for each branch"
+      ],
+      "edition_status": "A distinct seven-volume edition witness with different chapter numbering from the Wikisource Vol III transcription. Platform punctuation and transcription may contain errors; preserve its literal readings."
+    },
+    "shidian_guji_new_carving_vol5": {
+      "title": "新锓希夷陈先生紫微斗数全书, 卷之五",
+      "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm",
+      "source_type": "parallel edition transcription on a public-domain classical-text platform",
+      "relevant_sections": [
+        "論人生時要審的確: ten-ke Zi-hour split"
+      ],
+      "edition_status": "The edition uses 上五刻 / 下五刻 where the Wikisource Vol III transcription reads 上午刻 / 下午刻; retain the wording variant."
+    },
+    "xingge_yangtuo_commentary": {
+      "title": "論羊陀迭並, 星格 source comparison and commentary",
+      "url": "https://xingge.tw/zh-hant/quanshu/yangtuo-diebing",
+      "source_type": "modern editorial transcription and commentary tied to the Quanshu Vol III passage",
+      "relevant_sections": [
+        "庚年 example of natal Yang plus annual Flow Yang/Flow Tuo"
+      ],
+      "edition_status": "Explanatory secondary witness, not an independent historical edition."
+    },
+    "zhou_deyuan_bibliographic_lead": {
+      "title": "命理天机——紫微斗数规则的运用与分析",
+      "author": "周德元",
+      "publisher": "圆结出版社 (as shown in a third-party scan cover)",
+      "source_type": "bibliographic discovery lead only; third-party full-text scan authorization is unverified",
+      "url": null,
+      "edition_status": "NOT_ADMITTED. Do not use the unverified third-party scan as an authority. Acquire an authorized copy or legitimate publisher/library preview before recovering any rules."
+    }
+  },
+  "rules": [
+    {
+      "rule_id": "quanshu-v3-major-limit-decade",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論大限十年禍福何如, lines 259-262",
+      "rule_type": "event_outcome",
+      "timing_scope": "major_limit_10_year",
+      "conditions": [
+        "Judge the major-limit palace and its star configuration as a decade-level period.",
+        "Assess auspicious and inauspicious stars together rather than treating one star as a sufficient trigger.",
+        "The source explicitly asks the reader to compare the major/minor limits with annual, monthly, daily, and hourly conditions."
+      ],
+      "outcome_domains": [
+        "wealth",
+        "career_or_office",
+        "household",
+        "children",
+        "marriage",
+        "health",
+        "legal_or_official_trouble",
+        "loss_or_death"
+      ],
+      "outcome_summary": "The text associates favorable combinations with wealth, advancement, household increase and family celebrations; adverse combinations with loss, official trouble, illness and death-related outcomes.",
+      "polarity": "conditional",
+      "temporal_resolution": "decade-level; not an exact event date",
+      "empirical_status": "not tested",
+      "limitations": [
+        "The source's outcome language is a historical astrological claim, not an established causal fact.",
+        "The exact star-condition transcription still requires a second-edition collation.",
+        "The passage says 大小歲月日時五者 while listing 大限、小限、太歲、月、日、時; preserve this wording/count discrepancy rather than deciding which variables are grouped."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-north-south-dipper-five-year-split",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論大限十年禍福何如, lines 269-273",
+      "rule_type": "timing_coordinate",
+      "timing_scope": "major_limit_subperiod",
+      "conditions": [
+        "Yang male and Yin female select the South Dipper as the favorable Dipper; Yin male and Yang female select the North Dipper.",
+        "North-Dipper star effects are assigned to the upper five years of the major limit and the first half-year of the minor limit.",
+        "South-Dipper star effects are assigned to the lower five years of the major limit and the second half-year of the minor limit."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "A timing subdivision within the decade; it does not independently specify a life event.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "five-year segment",
+      "empirical_status": "not tested",
+      "limitations": [
+        "The source explicitly binds the five-year and six-month subdivisions to the sex/polarity and North/South Dipper rule.",
+        "Preserve the source convention as a parameter; do not silently modernize it."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-major-minor-tai-sui-interaction",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論二限太歲吉凶, lines 263-268",
+      "rule_type": "event_outcome",
+      "timing_scope": "major_limit_plus_minor_limit_plus_annual_tai_sui",
+      "conditions": [
+        "Compare the major limit, minor limit, and annual Tai Sui as separate coordinates.",
+        "Give special attention when two or more occupy the same palace or reinforce the same auspicious/inauspicious configuration.",
+        "The source distinguishes single-layer indications from repeated or coincident indications."
+      ],
+      "outcome_domains": [
+        "wealth",
+        "career_or_office",
+        "health",
+        "legal_or_official_trouble",
+        "loss_or_death"
+      ],
+      "outcome_summary": "The source treats coincident limit and Tai Sui configurations as stronger than an isolated indication, with the direction depending on the stars involved.",
+      "polarity": "conditional",
+      "temporal_resolution": "decade plus year",
+      "empirical_status": "not tested",
+      "limitations": [
+        "Do not collapse major limit, minor limit and annual Tai Sui into one generic 'year lord' variable."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-annual-tai-sui-triad-opposition",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論流年太歲吉凶星殺, lines 275-280",
+      "rule_type": "event_outcome",
+      "timing_scope": "annual_tai_sui",
+      "conditions": [
+        "Inspect the annual Tai Sui palace together with its three directional palaces and its opposition (三方對照).",
+        "The text says the effect is especially strong when the annual Tai Sui occupies the natal Life palace.",
+        "Interpret the result with the natal chart and the major/minor limits rather than as an isolated annual-branch signal."
+      ],
+      "outcome_domains": [
+        "general_fortune",
+        "wealth",
+        "career_or_office",
+        "health",
+        "family"
+      ],
+      "outcome_summary": "The annual Tai Sui configuration modifies the year's overall fortune; occupation of the natal Life palace is described as intensifying the indication.",
+      "polarity": "conditional",
+      "temporal_resolution": "year",
+      "empirical_status": "not tested",
+      "limitations": [
+        "This is not a standalone annual-branch prediction; it depends on the natal palace/star configuration."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-yang-tuo-overlap",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 羊陀迭并, lines 286-291",
+      "rule_type": "event_outcome",
+      "timing_scope": "natal_plus_limit_plus_annual_recurrence",
+      "conditions": [
+        "The source example has natal Yang in the branch opposing the Life palace.",
+        "In the cited Geng-year example, annual Flow Yang and Flow Tuo occupy branches that reinforce the natal Yang configuration; Flow Lu is also specified.",
+        "The author names this combined natal-plus-annual configuration Yang/Tuo overlap; a single annual Yang or Tuo placement is not the complete condition."
+      ],
+      "outcome_domains": [
+        "health",
+        "injury_or_accident",
+        "loss"
+      ],
+      "outcome_summary": "The source names a specific natal-plus-annual Yang/Tuo overlap pattern as adverse; its example is conjunctive and should not be generalized to any one moving malefic.",
+      "polarity": "adverse_conditional",
+      "temporal_resolution": "multi-period recurrence; no exact day supplied",
+      "empirical_status": "not tested",
+      "limitations": [
+        "Do not simplify this to 'annual Yang or Tuo means injury.'"
+      ],
+      "source_alternatives": [
+        {
+          "source_id": "xingge_yangtuo_commentary",
+          "source_locator": "Sections 1–3, especially the Geng-year worked example",
+          "source_text": "庚年生的人，祿存在申，擎羊在酉，陀羅在未。命宮在卯，遷移宮在酉，本命就有擎羊在酉沖命。如果流年又是庚年，流年的祿也在申，流羊在酉、流陀在未，本命的擎羊和流年的流羊、流陀疊在一起，就叫羊陀迭並。",
+          "edition_note": "Modern commentary quoting and explaining the classical example; not an independent historical recension."
+        }
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-qi-sha-recurrence",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 七殺重逢, lines 292-296",
+      "rule_type": "event_outcome",
+      "timing_scope": "natal_plus_major_minor_annual_recurrence",
+      "conditions": [
+        "The natal three-harmony configuration already contains Qi Sha guarding or aspecting the chart.",
+        "The annual chart then brings Flow Yang and Flow Tuo into adverse contact/aspect.",
+        "The source qualifies the result by dignity, annual taboo conditions and benefic/star rescue; it explicitly says numerous auspicious stars can turn the result around."
+      ],
+      "outcome_domains": [
+        "health",
+        "loss",
+        "death"
+      ],
+      "outcome_summary": "Despite the heading 七殺重逢, the example is natal Qi Sha plus annual Flow Yang/Flow Tuo affliction, not a simple repeated Qi Sha transit. Severe adverse outcomes are qualified by dignity and rescue stars.",
+      "polarity": "adverse_conditional",
+      "temporal_resolution": "multi-period recurrence",
+      "empirical_status": "not tested",
+      "limitations": [
+        "Do not encode this as “Qi Sha repeats” or as a deterministic death prediction.",
+        "The natal three-harmony, annual Flow Yang/Flow Tuo, dignity and rescue-star conditions all remain part of the rule."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-natal-branch-annual-limit-taboo",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 大小限星辰過十二宮遇十二支所忌訣, lines 297-308",
+      "rule_type": "event_outcome",
+      "timing_scope": "natal_year_branch_against_moving_limit_or_year_branch",
+      "conditions": [
+        "The text gives branch-conditioned taboos involving the natal year branch and moving limit/year context.",
+        "The twelve branch clauses must remain distinct; they are not a generic clash rule."
+      ],
+      "outcome_domains": [
+        "health",
+        "family",
+        "loss",
+        "general_fortune"
+      ],
+      "outcome_summary": "Branch-specific conditions modify the interpretation of stars passing through palaces under particular branch relationships.",
+      "polarity": "conditional",
+      "temporal_resolution": "year/limit",
+      "empirical_status": "not tested",
+      "limitations": [
+        "The precise branch referent and each clause need collation before executable normalization."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-annual-branch-outcome-matrix",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 流年太歲吉凶星殺 and following 子至亥 table, lines 318-458",
+      "rule_type": "event_outcome_matrix",
+      "timing_scope": "annual_branch_plus_small_limit_plus_palace_and_star_conditions",
+      "conditions": [
+        "Twelve separate branch rows are supplied.",
+        "Rows condition outcomes on the annual branch, Tai Sui/small-limit palace relation, star combinations, and in some cases natal-year stem or branch.",
+        "The source includes favorable and adverse branches of the rule rather than one uniform list of annual stars."
+      ],
+      "outcome_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "children",
+        "family",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "loss_or_death"
+      ],
+      "outcome_summary": "The table contains branch-specific claims involving gain/loss, promotion or official trouble, marriage/children, illness, mourning and death-related outcomes.",
+      "polarity": "mixed_conditional",
+      "temporal_resolution": "annual; some clauses depend on limit/palace coincidence",
+      "empirical_status": "not tested",
+      "normalization_status": "36 source clauses transcribed from Wikisource Vol III and cross-checked against Nanyang Hall seven-volume Vol V. Twelve material wording/star/stem differences explicitly recorded; clause-to-chart binding remains pending.",
+      "limitations": [
+        "Keep all three source headings separate for each of the twelve branches.",
+        "The first two headings include natal birth-stem and star-placement conditions; the annual star list has separate positive and adverse groups.",
+        "Some OCR/transcription spellings are retained verbatim in source_text; normalization must not silently overwrite the witness.",
+        "No clause is scored or bound to personal outcomes.",
+        "Do not treat the two witnesses as identical: retain the twelve material differences in branch_table_witness_variants, including the 巳 favorable 破财/发财 reversal."
+      ],
+      "clause_count": 36,
+      "source_witness_ids": [
+        "quanshu_volume_3",
+        "nanyang_seven_volume_vol5"
+      ],
+      "witness_variant_count": 12
+    },
+    {
+      "rule_id": "quanshu-v3-ethical-mitigation",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論陰騭延壽, lines 281-285",
+      "rule_type": "historical_ethical_modifier",
+      "timing_scope": "non_temporal_modifier",
+      "conditions": [
+        "The source states that moral conduct/beneficence may mitigate an adverse fate indication."
+      ],
+      "outcome_domains": [
+        "general_fortune",
+        "health",
+        "longevity"
+      ],
+      "outcome_summary": "The text includes a moral/merit mitigation doctrine.",
+      "polarity": "mitigating_claim",
+      "temporal_resolution": "not specified",
+      "empirical_status": "not tested",
+      "scoring_status": "excluded",
+      "limitations": [
+        "Not operationalized as a measurable predictive feature; preserve as historical doctrine only."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v2-redluan-tianxi-age-conditional",
+      "source_id": "quanshu_volume_2",
+      "source_locator": "Vol. II, 紅鸞天喜, lines 258-260",
+      "rule_type": "event_outcome",
+      "timing_scope": "natal_star_pattern_plus_age_band",
+      "conditions": [
+        "The source associates Red Luan/Tian Xi placements with relationship or family events.",
+        "It explicitly distinguishes younger and older age bands."
+      ],
+      "outcome_domains": [
+        "marriage",
+        "spouse",
+        "family"
+      ],
+      "outcome_summary": "The text associates the configuration with marriage/joyful family events at younger ages and gives a separate adverse spouse-related interpretation at older ages.",
+      "polarity": "age_conditional",
+      "temporal_resolution": "broad age band; no exact year supplied",
+      "empirical_status": "not tested",
+      "limitations": [
+        "This is not a generic annual transit rule; preserve the natal placement and age condition."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v2-annual-yearfront-event-stars",
+      "source_id": "quanshu_volume_2",
+      "source_locator": "Vol. II, annual year-front star placements, lines 261-266",
+      "rule_type": "event_outcome",
+      "timing_scope": "annual_branch_star_family",
+      "conditions": [
+        "Annual positions of stars such as Sang Men, Diao Ke, Bai Hu and Guan Fu are derived from the year branch.",
+        "The outcome is interpreted through their palace placement and natal context."
+      ],
+      "outcome_domains": [
+        "mourning",
+        "family_loss",
+        "health",
+        "legal_or_official_trouble"
+      ],
+      "outcome_summary": "The annual star family is associated with mourning, loss, illness and official/legal trouble in the relevant palace context.",
+      "polarity": "adverse_conditional",
+      "temporal_resolution": "year",
+      "empirical_status": "not tested",
+      "limitations": [
+        "Keep this star family separate from the annual Tai Sui triad rule and from Four Transformations."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v2-doujun-monthly-palace",
+      "source_id": "quanshu_volume_2",
+      "source_locator": "Vol. II, 安流年斗君訣, lines 267-273",
+      "rule_type": "timing_coordinate",
+      "timing_scope": "lunar_month",
+      "conditions": [
+        "The annual Tai Sui, natal lunar month and birth hour are used to calculate the year's Dou Jun starting point.",
+        "The twelve monthly palaces proceed from that starting point."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "A method for locating the monthly palace; the placement rule itself is not an event-outcome clause.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "lunar month",
+      "empirical_status": "source_mapped_not_tested",
+      "limitations": [
+        "Do not substitute a solar-term month without recording it as a separate method variant."
+      ]
+    },
+    {
+      "rule_id": "iztro-v2-6-5-flow-day-hour-palaces",
+      "source_id": "iztro_setup_v2_6_5",
+      "source_locator": "iztro v2.6.5 placement manual, §§45–47",
+      "rule_type": "modern_timing_coordinate",
+      "timing_scope": "lunar_day_and_double_hour",
+      "conditions": [
+        "The modern manual derives monthly Life palace from annual Tai Sui, natal effective lunar month and birth hour.",
+        "Subsequent month palaces advance by one; day palaces advance from the monthly palace from day one; hour palaces advance from the day palace from Zi hour.",
+        "This is a modern software placement algorithm, not a verified Vol II/III classical flow-day/hour rule."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "Modern positional geometry for monthly, daily and double-hour palaces; placement alone does not define an event-outcome rule.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "lunar day and traditional double-hour",
+      "empirical_status": "source_mapped_not_tested",
+      "limitations": [
+        "Do not back-project this modern software geometry onto the classical Quanshu witness.",
+        "The source defines day/hour palace positions, not minute- or second-level event prediction.",
+        "Civil date, lunar date, Zi-hour rollover and calendar meridian must be supplied independently."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v2-annual-lu-yang-tuo",
+      "source_id": "quanshu_volume_2",
+      "source_locator": "Vol. II, 安流禄流羊流陀訣, lines 335-342",
+      "rule_type": "timing_coordinate_and_star_placement",
+      "timing_scope": "annual_stem",
+      "conditions": [
+        "The source section is explicitly about the current annual Tai Sui stem.",
+        "Its printed example uses a Ji-Chou current year: Flow Lu at Horse, Flow Yang at Goat, Flow Tuo at Snake.",
+        "The text then combines these moving stars with a Jia-Zi natal chart and a separately located minor limit."
+      ],
+      "outcome_domains": [
+        "wealth",
+        "health",
+        "loss"
+      ],
+      "outcome_summary": "A year-stem-based annual star-placement system; outcome interpretation depends on the star's palace and other chart conditions.",
+      "polarity": "conditional",
+      "temporal_resolution": "year",
+      "empirical_status": "source_mapped_not_tested",
+      "limitations": [
+        "This Vol II passage supplies a worked annual example, not by itself a fully verified ten-stem lookup table.",
+        "Keep the current-year stem as an explicit input and preserve any generalized table from another witness as a separate source arm."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-minor-limit-six-month-split",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論大限十年禍福何如, lines 269-273",
+      "rule_type": "timing_coordinate",
+      "timing_scope": "minor_limit_subperiod",
+      "conditions": [
+        "The same source passage assigns the North-Dipper half to the first half-year of the minor limit and the South-Dipper half to the second half-year.",
+        "The sex/year-polarity rule selects which Dipper is considered favorable."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "A half-year subdivision of the minor-limit year; it is a timing coordinate, not an independent event prediction.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "six-month segment",
+      "empirical_status": "not tested",
+      "limitations": [
+        "Keep the minor-limit half-year rule separate from the major-limit five-year split."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v2-childhood-limit",
+      "source_id": "quanshu_volume_2",
+      "source_locator": "Vol. II, 安童限訣, lines 302-304",
+      "rule_type": "timing_coordinate",
+      "timing_scope": "childhood_age_limit",
+      "conditions": [
+        "The text gives a separate childhood-limit placement sequence.",
+        "The childhood sequence is not interchangeable with adult major/minor limits."
+      ],
+      "outcome_domains": [
+        "general_fortune",
+        "childhood"
+      ],
+      "outcome_summary": "A childhood-specific age/limit coordinate; the placement rule alone does not specify an independent event outcome.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "childhood age sequence",
+      "empirical_status": "source_mapped_not_tested",
+      "limitations": [
+        "Exact age boundaries and the sequence should be checked against a second edition before implementation."
+      ]
+    },
+    {
+      "rule_id": "iztro-v2-6-5-flow-day-hour-palaces",
+      "source_id": "iztro_setup_v2_6_5",
+      "source_locator": "iztro v2.6.5 placement manual, §§45–47",
+      "rule_type": "modern_timing_coordinate",
+      "timing_scope": "lunar_day_and_double_hour",
+      "conditions": [
+        "The modern manual derives monthly Life palace from annual Tai Sui, natal effective lunar month and birth hour.",
+        "Subsequent month palaces advance by one; day palaces advance from the monthly palace from day one; hour palaces advance from the day palace from Zi hour.",
+        "This is a modern software placement algorithm, not a verified Vol II/III classical flow-day/hour rule."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "Modern positional geometry for monthly, daily and double-hour palaces; placement alone does not define an event-outcome rule.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "lunar day and traditional double-hour",
+      "empirical_status": "source_mapped_not_tested",
+      "limitations": [
+        "Do not back-project this modern software geometry onto the classical Quanshu witness.",
+        "The source defines day/hour palace positions, not minute- or second-level event prediction.",
+        "Civil date, lunar date, Zi-hour rollover and calendar meridian must be supplied independently."
+      ]
+    },
+    {
+      "rule_id": "quanshu-v3-zi-hour-ten-ke-split",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, 論人生時要審的確, lines 241-245",
+      "rule_type": "birth_clock_boundary",
+      "timing_scope": "zi_hour_half_boundary",
+      "conditions": [
+        "The text says the Zi hour has ten ke.",
+        "It assigns the earlier/upper portion to the previous night Hai-hour side and the later/lower portion to the current day Zi-hour side.",
+        "This is a distinct historical time-classification rule and must be compared with modern same-day/next-day Zi-hour implementations."
+      ],
+      "source_text": "如子時有十刻，上午刻屬昨夜亥時，下午刻屬今日子時。",
+      "outcome_domains": [
+        "birth_time_classification"
+      ],
+      "outcome_summary": "A ten-ke split inside Zi hour is described: one portion belongs to the previous night Hai side and the other to the current-day Zi side.",
+      "polarity": "not_applicable",
+      "temporal_resolution": "half of Zi hour, expressed as ten ke",
+      "empirical_status": "source_mapped_not_implemented",
+      "limitations": [
+        "The passage does not give a conversion of the ten-ke division to modern clock minutes.",
+        "Do not equate this automatically with the software same-day/next-day policy or with a modern 23:00/00:00 split.",
+        "A second edition and historical clock-unit interpretation are required before implementation."
+      ],
+      "source_alternatives": [
+        {
+          "source_id": "shidian_guji_new_carving_vol5",
+          "source_locator": "Vol. V, 論人生時要審的確, lines 40–42",
+          "source_text": "如子時有十刻，上五刻屬昨夜亥時，下五刻屬今日子時。",
+          "edition_note": "This witness explicitly says upper five ke / lower five ke; Wikisource Vol III says 上午刻 / 下午刻. Preserve both wordings."
+        }
+      ]
+    }
+  ],
+  "branch_table_coverage": [
+    {
+      "branch": "子",
+      "source_line_range": "320-330",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "丑",
+      "source_line_range": "332-341",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "寅",
+      "source_line_range": "343-353",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "卯",
+      "source_line_range": "355-365",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "辰",
+      "source_line_range": "367-376",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "巳",
+      "source_line_range": "378-388",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "午",
+      "source_line_range": "390-400",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "未",
+      "source_line_range": "401-411",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "申",
+      "source_line_range": "413-423",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "酉",
+      "source_line_range": "425-434",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "戌",
+      "source_line_range": "436-446",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    },
+    {
+      "branch": "亥",
+      "source_line_range": "448-458",
+      "status": "three clauses transcribed and cross-checked against Nanyang seven-volume witness; material variants retained; chart-variable binding pending; not scored"
+    }
+  ],
+  "timing_systems": [
+    {
+      "system_id": "classical-major-limit",
+      "source_id": "quanshu_volume_3",
+      "resolution": "10 years, with source-described five-year subperiods",
+      "role": "long-cycle exposure",
+      "status": "classical-source-mapped"
+    },
+    {
+      "system_id": "classical-minor-limit",
+      "source_id": "quanshu_volume_3",
+      "resolution": "annual/age-based, with source-described half-year division",
+      "role": "annual age/limit coordinate",
+      "status": "classical-source-mapped"
+    },
+    {
+      "system_id": "annual-tai-sui",
+      "source_id": "quanshu_volume_3",
+      "resolution": "year branch",
+      "role": "annual palace and three-harmony/opposition judgment",
+      "status": "classical-source-mapped"
+    },
+    {
+      "system_id": "annual-dou-jun",
+      "source_id": "quanshu_volume_2",
+      "resolution": "lunar month",
+      "role": "derive monthly palace from annual Tai Sui, natal lunar month and birth hour",
+      "status": "classical-source-mapped"
+    },
+    {
+      "system_id": "flow-day",
+      "source_id": "iztro_setup_v2_6_5",
+      "resolution": "lunar day",
+      "role": "day-level palace coordinate",
+      "status": "modern positional rule; not attributed to the cited classical Vol II/III passages"
+    },
+    {
+      "system_id": "flow-hour",
+      "source_id": "iztro_setup_v2_6_5",
+      "resolution": "traditional double-hour",
+      "role": "hour-level palace coordinate",
+      "status": "modern positional rule; not attributed to the cited classical Vol II/III passages"
+    },
+    {
+      "system_id": "modern-flow-transformations",
+      "source_id": "iztro_horoscope_v2_6_2",
+      "resolution": "year, month, day, hour",
+      "role": "apply Four Transformations at each moving cycle",
+      "status": "modern implementation; not assumed universal across schools"
+    },
+    {
+      "system_id": "classical-childhood-limit",
+      "source_id": "quanshu_volume_2",
+      "resolution": "childhood age sequence",
+      "role": "separate childhood timing coordinate",
+      "status": "classical-source-mapped; exact sequence needs second-witness collation"
+    },
+    {
+      "system_id": "classical-zi-hour-ten-ke-boundary",
+      "source_id": "quanshu_volume_3",
+      "resolution": "ten-ke split within Zi hour",
+      "role": "historical birth-hour classification boundary",
+      "status": "source-mapped; clock-unit conversion unresolved"
+    }
+  ],
+  "competing_variants": [
+    {
+      "axis": "annual timing coordinate",
+      "variants": [
+        "annual Tai Sui",
+        "minor limit/small limit"
+      ],
+      "distinction": "Both are yearly but are calculated from different chart coordinates; never treat them as synonyms.",
+      "source_ids": [
+        "quanshu_volume_2",
+        "quanshu_volume_3"
+      ]
+    },
+    {
+      "axis": "monthly palace",
+      "variants": [
+        "classical annual Dou Jun from annual Tai Sui + natal lunar month + birth hour"
+      ],
+      "distinction": "This is a specific source-backed monthly-palace construction. Do not substitute a solar-term month or another monthly-palace algorithm unless a separate source and calculation rule are recorded.",
+      "source_ids": [
+        "quanshu_volume_2"
+      ]
+    },
+    {
+      "axis": "monthly Four Transformations stem",
+      "variants": [
+        "use the monthly palace stem",
+        "derive the monthly stem by the Five Tigers method"
+      ],
+      "distinction": "Modern Zi Wei documentation explicitly records both methods; preserve them as separate candidates.",
+      "source_ids": [
+        "iztro_setup_v2_6_2"
+      ]
+    },
+    {
+      "axis": "daily/hourly transits",
+      "variants": [
+        "iztro v2.6.5 flow-month/day/hour palace progression geometry",
+        "modern moving-star and Four Transformations extension"
+      ],
+      "distinction": "These are distinct modern software layers. The cited Quanshu Vol II/III passages do not supply this flow-day/flow-hour placement algorithm. A separate modern book lead remains pending authorized source access and is not admitted.",
+      "source_ids": [
+        "iztro_setup_v2_6_5",
+        "iztro_horoscope_v2_6_2"
+      ]
+    },
+    {
+      "axis": "transit-star family",
+      "variants": [
+        "include Flow Qu in the Zhongzhou-school option",
+        "omit Flow Qu in implementations that do not use that school rule"
+      ],
+      "distinction": "A school-specific star-set difference; do not add Flow Qu to every chart by default.",
+      "source_ids": [
+        "iztro_setup_v2_6_2"
+      ]
+    },
+    {
+      "axis": "Four Transformations scope",
+      "variants": [
+        "natal-year transformations",
+        "annual transformations",
+        "monthly transformations",
+        "daily/hourly transformations"
+      ],
+      "distinction": "The classical natal table and modern moving-cycle extensions must remain separate, with each cycle's stem derivation recorded.",
+      "source_ids": [
+        "quanshu_volume_2",
+        "iztro_horoscope_v2_6_2"
+      ]
+    },
+    {
+      "axis": "year/month boundary",
+      "variants": [
+        "lunar New Year boundary",
+        "Li Chun/solar-term boundary"
+      ],
+      "distinction": "Existing calendar research preserves both; the chosen boundary changes the moving year/month and must be frozen per candidate.",
+      "source_ids": [
+        "existing_project_calendar_protocol",
+        "iztro_horoscope_v2_6_2"
+      ]
+    },
+    {
+      "axis": "day boundary at Zi hour",
+      "variants": [
+        "late Zi hour belongs to the same civil/lunar date",
+        "late Zi hour rolls into the next date"
+      ],
+      "distinction": "Keep this separate from the birth clock's UTC offset and from the calendar meridian.",
+      "source_ids": [
+        "existing_project_calendar_protocol"
+      ]
+    },
+    {
+      "axis": "leap lunar month",
+      "variants": [
+        "treat the leap month as a whole month",
+        "split the leap month at a specified day"
+      ],
+      "distinction": "A calendar construction choice; it is not an outcome rule.",
+      "source_ids": [
+        "existing_project_calendar_protocol"
+      ]
+    },
+    {
+      "axis": "age coordinate",
+      "variants": [
+        "nominal/virtual age",
+        "completed age from birthday"
+      ],
+      "distinction": "Age-limit placement changes with the convention; preserve both until independently resolved.",
+      "source_ids": [
+        "existing_project_calendar_protocol",
+        "iztro_horoscope_v2_6_2"
+      ]
+    },
+    {
+      "axis": "birth clock",
+      "variants": [
+        "historical birthplace civil time",
+        "local mean solar time",
+        "local apparent solar time"
+      ],
+      "distinction": "Resolve the historical clock used before applying solar corrections; a calendar meridian is not a civil clock.",
+      "source_ids": [
+        "existing_project_calendar_protocol"
+      ]
+    }
+  ],
+  "not_admitted": [
+    "Classical outcome clauses are historical astrological claims, not empirical facts.",
+    "No exact event date or minute-level timing is inferred from decade/year/month/day/hour labels alone.",
+    "The text's month/day/hour malefic cross-check is not a standalone event-prediction algorithm.",
+    "The twelve-branch annual table is not normalized enough for scoring; preserve its twelve rows and full conjunctions.",
+    "The moral/merit mitigation doctrine is retained as historical context but excluded from predictive scoring.",
+    "Modern software documentation is an implementation witness, not proof of a classical lineage or predictive validity.",
+    "No new Zi Wei candidate is scored until the source clauses, calculation parameters, and competing variants are frozen.",
+    "The Vol. II/III day/hour palace placement algorithm is not admitted as classical on the cited passages; the current day/hour geometry is explicitly a modern iztro implementation witness.",
+    "The Quanshu Vol. III ten-ke Zi-hour split is source-mapped but not converted to modern minutes or implemented.",
+    "Zhou Deyuan’s modern 130-rule monthly/daily outcome corpus and two-minute flow-minute chart are separate source candidates; neither is empirically validated or merged with classical Quanshu/iztro methods.",
+    "The Zhou Deyuan modern manual is only a bibliographic lead: its surfaced full-text scan has unverified authorization. No method details or outcome rules are admitted until an authorized copy or legitimate preview is obtained."
+  ],
+  "branch_table_clauses": [
+    {
+      "clause_id": "v3-子-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 320-322",
+      "source_amsa_or_branch": "子",
+      "annual_branch": "子",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "七杀破军在子宫守岁限癸庚己生人发福，巨门天机乙癸生人发福，天府天相天梁丁己庚人财旺遂心，又天同丙丁生人财官双美。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "七杀破军在子宫守岁限癸庚己生人发福，巨门天机乙癸生人发福，天府天相天梁丁己庚人财旺遂心，又天同丙丁生人财官双美。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "子年太歲併小限到子宫，入庙化吉，七殺破軍，在子宫守歲限。癸庚已人發福，巨門、天機，乙癸生人發福，天府、天相、天梁。丁已、庚生人財旺遂心，天同丙丁生人，財官雙美。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-子-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 324-326",
+      "source_amsa_or_branch": "子",
+      "annual_branch": "子",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微在子宫守命及岁限丙戊生人悔吝，破财灾殃。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微在子宫守命及岁限丙戊生人悔吝，破财灾殃。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "子年太歲併小限到子宫，不入廟，化凶。紫微在子宫守命，及歲限。丙戊、壬生人悔吝，破財災殃。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-子-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 328-330",
+      "source_amsa_or_branch": "子",
+      "annual_branch": "子",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "禄存天机天同太阴昌曲辅弼破军天相廉真武曲天府巨门七杀，可断其年人财两美事事遂心。若遇贪狼紫微天梁忌星太阳擎羊，便断人财耗散孝服，本身灾晦不宁，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财两美、事事遂心. Adverse star group: 人财耗散、孝服、本身灾晦不宁.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "禄存天机天同太阴昌曲辅弼破军天相廉真武曲天府巨门七杀"
+      ],
+      "negative_star_terms": [
+        "贪狼紫微天梁忌星太阳擎羊"
+      ],
+      "positive_outcome_summary": "人财两美、事事遂心",
+      "negative_outcome_summary": "人财耗散、孝服、本身灾晦不宁",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "子年太歲所值顺逆星：禄存、天機、天同、太陰、昌曲、輔弼、破軍、天相、廉貞、武曲、天府、巨門、七殺，可斷。其年人財兩美，事事遂心。若遇貪狼、紫微、天梁、忌星、太陽擎羊，便斷人財耗散，官災，孝服，口舌，本身災悔，不寧，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-丑-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 332-334",
+      "source_amsa_or_branch": "丑",
+      "annual_branch": "丑",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "天机在丑守命丙辛生人发旺，天相戊生人发旺，太阴武曲丙戊生人发旺，天府廉贞戊生人发旺，天梁丙戊辛生人发旺。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "天机在丑守命丙辛生人发旺，天相戊生人发旺，太阴武曲丙戊生人发旺，天府廉贞戊生人发旺，天梁丙戊辛生人发旺。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "丑年太歲併小限到丑宫，入庙化吉，天機在丑守命，丙辛生人發旺，天相、戊生人發旺，太陰、武曲，丙戊生人發旺，天府、廉貞、戊生人發旺，天梁，丙戊辛生人發旺。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-丑-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 336-338",
+      "source_amsa_or_branch": "丑",
+      "annual_branch": "丑",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "太阴在丑宫守命戊生人悔吝，太阳星甲乙生人悔吝，天机丙辛癸生人悔吝，天同廉贞丁庚生人招官非。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "太阴在丑宫守命戊生人悔吝，太阳星甲乙生人悔吝，天机丙辛癸生人悔吝，天同廉贞丁庚生人招官非。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "丑年太歲併小限到丑宫，不入庙化凶。天機在丑守命。戊人悔吝。太陽星甲乙生人悔吝；武曲星壬癸生人悔吝，天同、廉貞、丁庚生人招官非。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-丑-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 340-341",
+      "source_amsa_or_branch": "丑",
+      "annual_branch": "丑",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微天相天梁太阴天府禄存廉贞破军昌曲天机辅弼，可断其年事事遂心。若遇天同巨门武曲贪狼忌宿太阳擎羊，便断其年人财耗散，官灾口舌孝服，本身遭晦，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 事事遂心. Adverse star group: 人财耗散、官灾口舌、孝服、本身遭晦.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微天相天梁太阴天府禄存廉贞破军昌曲天机辅弼"
+      ],
+      "negative_star_terms": [
+        "天同巨门武曲贪狼忌宿太阳擎羊"
+      ],
+      "positive_outcome_summary": "事事遂心",
+      "negative_outcome_summary": "人财耗散、官灾口舌、孝服、本身遭晦",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "丑年太歲所值顺逆星：紫微、天相、破軍、天機、天梁、天府、七殺、廉貞即斷。其年人財心。若遇天同、巨門、武曲、貪狼、忌宿、太陽火星，便財耗散，官災、口舌、孝服，本身遭悔，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-寅-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 343-345",
+      "source_amsa_or_branch": "寅",
+      "annual_branch": "寅",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微太阳武曲天梁七杀，甲庚丁己生人财官双美。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微太阳武曲天梁七杀，甲庚丁己生人财官双美。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "寅年太歲併小限到寅，官入庙化吉，紫微、太陽、武曲、天鿄、七殺。甲庚、丁已生人，財官雙美。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-寅-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 347-349",
+      "source_amsa_or_branch": "寅",
+      "annual_branch": "寅",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "廉贞贪狼破军在寅，丙戊生人招官非，甲子生人不喜寅申岁限。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "廉贞贪狼破军在寅，丙戊生人招官非，甲子生人不喜寅申岁限。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "寅年太歲併小限到寅宫，不入庙，化凶，廉狼、破軍在寅。丙戊生人招官非，子生人不喜寅申歲限。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-寅-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 351-353",
+      "source_amsa_or_branch": "寅",
+      "annual_branch": "寅",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微天府天机太阴武曲七杀天同天相太阳巨门天梁，便断其年人财进益作事遂心。若遇贪狼陀忌，便断其年人财破散，官非孝服，本身见灾，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财进益、作事遂心. Adverse star group: 人财破散、官非、孝服、本身见灾.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微天府天机太阴武曲七杀天同天相太阳巨门天梁"
+      ],
+      "negative_star_terms": [
+        "贪狼陀忌"
+      ],
+      "positive_outcome_summary": "人财进益、作事遂心",
+      "negative_outcome_summary": "人财破散、官非、孝服、本身见灾",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "寅年太歲所值顺逆星：紫微、天府、天機、太陰、武曲、七殺、天同、天相、太陽、巨門、天梁。便斷其年人財進益，作事遂心。若遇貪狼、陀、忌，便斷其年人財破散，官非孝服。本身見灾，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-卯-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 355-357",
+      "source_amsa_or_branch": "卯",
+      "annual_branch": "卯",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微天机太阳天相天府天同武曲在命乙辛生人发旺。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微天机太阳天相天府天同武曲在命乙辛生人发旺。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "卯年太歲併小限到卯宫，入庙化吉。紫微、天機、太陽、天相、天府、天同、武曲在命，乙、辛生人發旺。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-卯-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 359-361",
+      "source_amsa_or_branch": "卯",
+      "annual_branch": "卯",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "廉贞甲丙生人横破财，太阴甲乙生人财破灾害，庚生人亦不宜主灾害。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "廉贞甲丙生人横破财，太阴甲乙生人财破灾害，庚生人亦不宜主灾害。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "卯年太歲併小限到卯宫，不入庙，化凶。廉貞甲丙生人横破。太陰甲乙生人，財破災害，庚生人亦不宜，主災害。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-卯-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 363-365",
+      "source_amsa_or_branch": "卯",
+      "annual_branch": "卯",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "太阴天梁紫微天机天同天府贪狼巨门七杀，即断其年人财兴旺，婚姻喜事重重，诸事称心。若遇廉贞破军太阴天相擎羊忌宿，其年破财，官灾口舌，本身见晦，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财兴旺、婚姻喜事、诸事称心. Adverse star group: 破财、官灾口舌、本身见晦.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "太阴天梁紫微天机天同天府贪狼巨门七杀"
+      ],
+      "negative_star_terms": [
+        "廉贞破军太阴天相擎羊忌宿"
+      ],
+      "positive_outcome_summary": "人财兴旺、婚姻喜事、诸事称心",
+      "negative_outcome_summary": "破财、官灾口舌、本身见晦",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "卯年太歲所值顺逆星：太陽、天梁、紫微、天機、天同、天府、貪狼、巨門、七殺，即斷。其年人財興旺，婚姻喜事重重，諸事稱心。若遇廉貞、破軍、太陰、天相、擎羊忌宿，其年破財，官災口舌，本身見悔，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-辰-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 367-369",
+      "source_amsa_or_branch": "辰",
+      "annual_branch": "辰",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微贪狼七杀在辰宫守命限癸甲生人财官禄旺，天机太阳丁庚癸生人财禄发旺，天同戊庚癸生人顺遂，巨门丙辛生人遂意。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微贪狼七杀在辰宫守命限癸甲生人财官禄旺，天机太阳丁庚癸生人财禄发旺，天同戊庚癸生人顺遂，巨门丙辛生人遂意。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "辰年太歲併小限到辰宫，入庙化吉。紫微、貪狼七殺在辰宮，守命限。癸甲生人，財官禄旺。天機、太陽、丁庚癸人，財祿發旺，天同戊庚癸人順遂。巨門丙辛生人遂意。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-辰-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 371-372",
+      "source_amsa_or_branch": "辰",
+      "annual_branch": "辰",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "贪狼武曲在辰壬癸生人灾晦，天同巨门丁庚生人灾晦，廉贞壬癸生人主灾晦至重，太阴太阳天机甲乙戊己生人灾晦。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "贪狼武曲在辰壬癸生人灾晦，天同巨门丁庚生人灾晦，廉贞壬癸生人主灾晦至重，太阴太阳天机甲乙戊己生人灾晦。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "辰年太歲併小限到辰宮，不入庙，化凶。貪狼、武曲在辰，壬癸生人災悔，天同、巨門、丁庚生人悔吝。廉貞壬癸生人，主災悔至重。太陰太陽、天機、甲乙、戊巳生人災悔。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-辰-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 374-376",
+      "source_amsa_or_branch": "辰",
+      "annual_branch": "辰",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "太阳天机天梁七杀贪狼文昌左辅右弼，便断其年财禄大进益，家道更兴隆，添丁进口，婚姻喜庆重重。若遇紫微天同廉贞天府太阴巨门天相破军忌宿，便断其年破财孝服，官灾口舌。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 财禄大进益、家道兴隆、添丁进口、婚姻喜庆. Adverse star group: 破财、孝服、官灾口舌.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "太阳天机天梁七杀贪狼文昌左辅右弼"
+      ],
+      "negative_star_terms": [
+        "紫微天同廉贞天府太阴巨门天相破军忌宿"
+      ],
+      "positive_outcome_summary": "财禄大进益、家道兴隆、添丁进口、婚姻喜庆",
+      "negative_outcome_summary": "破财、孝服、官灾口舌",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "辰年太歲所值顺逆星：太陽、天機、天梁、七殺、貪狼、文昌、左輔、右弼便斷。其年財禄大進益，家道興隆，添丁進口，婚姻喜慶重重。若遇紫微、天同、廉貞、天府、太陰、巨門、天相、破軍忌宿，便斷。其年破敗孝服，官災、口舌。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-巳-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 378-380",
+      "source_amsa_or_branch": "巳",
+      "annual_branch": "巳",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微天府天同巨门天相天梁破军丙戊辛人发福，太阴天机丁壬辛丙生人破财，贪狼甲戊生人平平。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微天府天同巨门天相天梁破军丙戊辛人发福，太阴天机丁壬辛丙生人破财，贪狼甲戊生人平平。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "巳年太歲併小限到巳宫，入庙化吉。紫微天府、天同、巨門、天相、天梁、破軍。丙戊辛生人發福；太陰天機，丁壬、辛丙生人發財，貪狼甲戊生人平平。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-巳-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 382-384",
+      "source_amsa_or_branch": "巳",
+      "annual_branch": "巳",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "巨门贪狼癸丙生人口舌灾晦，太阴破军灾晦多端。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "巨门贪狼癸丙生人口舌灾晦，太阴破军灾晦多端。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "巳年太歲併小限到巳宫，不入庙，化凶。廉貞、貪狼癸丙生人口舌災悔；太陰乙生人災悔多端。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-巳-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 386-388",
+      "source_amsa_or_branch": "巳",
+      "annual_branch": "巳",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微太阳天同天府天梁禄存，便断其年人财称意，喜事重重。若遇武曲廉贞太阴贪狼巨门天相破军忌星，便断其年人财损失，官灾口舌，本身病患，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财称意、喜事重重. Adverse star group: 人财损失、官灾口舌、本身病患.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微太阳天同天府天梁禄存"
+      ],
+      "negative_star_terms": [
+        "武曲廉贞太阴贪狼巨门天相破军忌星"
+      ],
+      "positive_outcome_summary": "人财称意、喜事重重",
+      "negative_outcome_summary": "人财损失、官灾口舌、本身病患",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "巳年太歲所值顺逆星：紫微、太陽、天同、天府、天梁、禄存，便斷其年人財稱意，喜事重重。若遇武曲、廉貞、太陰、貪狼、巨門、天相、破軍忌星，便斷其年人財損失，官災口舌，本身病患，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-午-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 390-392",
+      "source_amsa_or_branch": "午",
+      "annual_branch": "午",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微太阳武曲天同天梁廉贞七杀破军丁己甲癸生人进财遂心。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微太阳武曲天同天梁廉贞七杀破军丁己甲癸生人进财遂心。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "午年太歲併小限到午宫，入庙化吉。紫微曲、天同、天梁、廉貞、七殺、破軍。丁已、甲癸生人進財遂心。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-午-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 394-396",
+      "source_amsa_or_branch": "午",
+      "annual_branch": "午",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "贪狼在丙午壬癸生人破财官灾口舌。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "贪狼在丙午壬癸生人破财官灾口舌。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "午年太歲併小限到午宫，不入庙化凶。貪狼在午，丙壬癸生人破財，官災口舌。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-午-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 398-400",
+      "source_amsa_or_branch": "午",
+      "annual_branch": "午",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微天府天机太阳武曲廉贞天相巨门天梁破军禄存，便断其年人财兴旺，婚姻喜事重重。若值太阴贪狼天同羊陀忌星，便断其年人财破败，官灾口舌孝服，本身灾厄可免。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财兴旺、婚姻喜事. Adverse star group: 人财破败、官灾口舌、孝服.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微天府天机太阳武曲廉贞天相巨门天梁破军禄存"
+      ],
+      "negative_star_terms": [
+        "太阴贪狼天同羊陀忌星"
+      ],
+      "positive_outcome_summary": "人财兴旺、婚姻喜事",
+      "negative_outcome_summary": "人财破败、官灾口舌、孝服",
+      "qualifier": "本身灾厄可免",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "午年太歲所值顺逆星：紫微、天府、天機、太陽、武曲、廉貞、天相、巨門、天鿄、破軍、祿存，使斷其年人財興旺，婚姻喜事重見。若值太陰、貪狼、天同、羊陀忌星，便斷其年人財破敗，官災、口舌，孝服本身灾見可免。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-未-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 401-403",
+      "source_amsa_or_branch": "未",
+      "annual_branch": "未",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微天机天府天相天梁壬乙生人发福，太阴庚壬生人发福生财。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微天机天府天相天梁壬乙生人发福，太阴庚壬生人发福生财。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "未年太歲併小限到未宫，入庙化吉。紫微、天機、天府、天相、天梁、壬乙生人發福，太陰庚壬人發福生財。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-未-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 405-407",
+      "source_amsa_or_branch": "未",
+      "annual_branch": "未",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "太阳甲乙生人多灾晦，天同丁庚生人多灾，武曲壬癸生人生灾招官非横祸。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "太阳甲乙生人多灾晦，天同丁庚生人多灾，武曲壬癸生人生灾招官非横祸。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "未年太歲併小限到未宫，不入庙化凶。太陽甲乙生人多灾悔，天同、丁庚生人多灾。武曲壬癸生人生災，招官非横禍。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-未-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 409-411",
+      "source_amsa_or_branch": "未",
+      "annual_branch": "未",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微天府廉贞天机破军天相，便断其年人财增益，作事如意，婚姻产育之喜。若遇太阴太阳武曲天同贪狼巨门羊陀忌宿，便断其年人财耗散，孝服官灾，阴人小口不宁，本人灾厄难免。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财增益、作事如意、婚姻产育. Adverse star group: 人财耗散、孝服官灾、阴人小口不宁、本人灾厄.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微天府廉贞天机破军天相"
+      ],
+      "negative_star_terms": [
+        "太阴太阳武曲天同贪狼巨门羊陀忌宿"
+      ],
+      "positive_outcome_summary": "人财增益、作事如意、婚姻产育",
+      "negative_outcome_summary": "人财耗散、孝服官灾、阴人小口不宁、本人灾厄",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "未年太歲所值顺逆星：紫微、天府、廉貞、天機、破軍、天相，便斷其年人財增益，作事如意，婚如産育之喜。若遇太陰、太陽、武曲、天同、貪狼、巨門、擎陀忌宿，便斷其年人財耗散，孝服官災，陰人小口不寧，本身灾厄。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-申-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 413-415",
+      "source_amsa_or_branch": "申",
+      "annual_branch": "申",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "廉侦破军紫微甲庚癸生人发福，巨门甲庚癸生人发福，天机丁甲癸生人发福，庚生人亦发财发福。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "廉侦破军紫微甲庚癸生人发福，巨门甲庚癸生人发福，天机丁甲癸生人发福，庚生人亦发财发福。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "申年太歲併小限到申宫，入庙化吉。廉貞、破軍。紫微甲庚、癸生人發福，天機丁、甲癸生人發福，庚生人亦發財福。巨門、甲癸庚辛人發福。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-申-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 417-419",
+      "source_amsa_or_branch": "申",
+      "annual_branch": "申",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "天机乙戊生人灾晦，巨门丁生人不宜，廉贞丙壬生人有灾，天同甲庚生人灾祸，贪狼癸丙生人有灾祸。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "天机乙戊生人灾晦，巨门丁生人不宜，廉贞丙壬生人有灾，天同甲庚生人灾祸，贪狼癸丙生人有灾祸。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "申年太歲併小限到申宫，不入庙化凶。天機乙戊生人災悔，巨門、丁生人不宜。廉貞丙壬生人有災。天同甲庚生人灾禍，貪狼癸丙生人有灾禍。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-申-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 421-423",
+      "source_amsa_or_branch": "申",
+      "annual_branch": "申",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "紫微太阳廉贞天府巨门七杀文昌武曲禄存，便断其年人财利益，喜事重重。若遇天机天同天梁天相太阴破军忌星，便断其年人财散失，官非孝服，本身灾病。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财利益、喜事重重. Adverse star group: 人财散失、官非孝服、本身灾病.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "紫微太阳廉贞天府巨门七杀文昌武曲禄存"
+      ],
+      "negative_star_terms": [
+        "天机天同天梁天相太阴破军忌星"
+      ],
+      "positive_outcome_summary": "人财利益、喜事重重",
+      "negative_outcome_summary": "人财散失、官非孝服、本身灾病",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "申年太歲所值顺逆星：紫微太陽廉貞、天府、巨門、七殺、文昌、武曲禄存便斷，其年人財利益，喜事重重。若遇天機、天同、天梁、天相、太陰、破軍忌宿便斷，其年人財散失，官非、孝服災病。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-酉-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 425-427",
+      "source_amsa_or_branch": "酉",
+      "annual_branch": "酉",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微天机太阴酉宫守命丙戊乙辛生人进财吉利。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微天机太阴酉宫守命丙戊乙辛生人进财吉利。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "酉年太歲併小限到酉，入庙化吉。紫微天機太陰在酉守命，丙戊、乙、辛生人，進財吉利。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-酉-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 429-431",
+      "source_amsa_or_branch": "酉",
+      "annual_branch": "酉",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "太阳天同甲乙生人不宜，武曲庚壬生人不宜，天相甲庚生人不宜，廉贞甲庚丙辛生人不宜，天府甲庚壬生人不宜。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "太阳天同甲乙生人不宜，武曲庚壬生人不宜，天相甲庚生人不宜，廉贞甲庚丙辛生人不宜，天府甲庚壬生人不宜。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "酉年太歲併小限到酉宫，不入庙化凶。太陽、天同，甲乙生人，不宜武曲，庚壬生人，不宜廉貞，甲庚、丙生人，不宜天府，甲庚壬生人，不宜天相，甲庚生人，不宜。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-酉-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 432-434",
+      "source_amsa_or_branch": "酉",
+      "annual_branch": "酉",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "禄存太阴紫微天府昌曲左右，便断其年人财兴旺，作事遂心。若值天机巨门武曲廉贞擎羊陀忌，便断其年人离财散，口舌官非。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财兴旺、作事遂心. Adverse star group: 人离财散、口舌官非.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "禄存太阴紫微天府昌曲左右"
+      ],
+      "negative_star_terms": [
+        "天机巨门武曲廉贞擎羊陀忌"
+      ],
+      "positive_outcome_summary": "人财兴旺、作事遂心",
+      "negative_outcome_summary": "人离财散、口舌官非",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "酉年太歲所值顺逆星：祿存、太陰、紫微、天府、昌曲、左右，便斷其年人財興旺，作事遂心。若值天机、巨門、武曲、廉貞、擎羊、陀、忌，便斷其年人離財散、口舌官災。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-戌-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 436-438",
+      "source_amsa_or_branch": "戌",
+      "annual_branch": "戌",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微壬甲丁己生人进财，太阴丁己生人吉庆，武曲丁己甲庚生人吉庆，天机甲乙丁己生人发福，巨门己辛癸生人发福，天同廉贞破军七杀丁己甲生人发财。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微壬甲丁己生人进财，太阴丁己生人吉庆，武曲丁己甲庚生人吉庆，天机甲乙丁己生人发福，巨门己辛癸生人发福，天同廉贞破军七杀丁己甲生人发财。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "戍年太歲併小限到戍宫，入庙化吉。紫微壬甲、丁巳生人進財，乙丁巳生人發福。武曲丁已甲庚生人吉慶。天同、廉貞、破軍、七殺，丁、己、甲生人發財。太陰丁、己生人吉慶。巨門丁、己、辛、癸生人發福。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-戌-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 440-442",
+      "source_amsa_or_branch": "戌",
+      "annual_branch": "戌",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "贪狼癸生人不宜，天同庚生人不宜，天机戊生人不宜，巨门丁生人不宜，太阳甲生人不宜，廉贞丙生人不宜，武曲壬生人不宜。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "贪狼癸生人不宜，天同庚生人不宜，天机戊生人不宜，巨门丁生人不宜，太阳甲生人不宜，廉贞丙生人不宜，武曲壬生人不宜。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "戍年太歲併小限，不入庙化凶。貪狼，癸生人不宜；天同，庚生人不宜；天機，戍生人不宜；巨門，丁生人不宜；太陽，甲生人不宜；廉貞，丙生人不宜；武曲，壬生人不宜。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-戌-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 444-446",
+      "source_amsa_or_branch": "戌",
+      "annual_branch": "戌",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "天机太阴天梁天府武曲七杀贪狼左右天同，便断其年人财利益，作事遂心，家道兴隆。如遇巨门太阳破军紫微天相忌宿，便断其年人财退失，孝服官灾，本身见病，减半论之。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财利益、作事遂心、家道兴隆. Adverse star group: 人财退失、孝服官灾、本身见病.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "天机太阴天梁天府武曲七杀贪狼左右天同"
+      ],
+      "negative_star_terms": [
+        "巨门太阳破军紫微天相忌宿"
+      ],
+      "positive_outcome_summary": "人财利益、作事遂心、家道兴隆",
+      "negative_outcome_summary": "人财退失、孝服官灾、本身见病",
+      "qualifier": "减半论之",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "戍年太𡻕所值顺逆星：天機、太陰、天梁、天府、武曲、七殺、貪犯左右、天同便斷，其年人財利益，作事遂心，家道興隆。如遇巨門、太陽、破軍、紫微、天相忌宿便斷，其年人財退失，孝服官災，本身見病，减半論之。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-亥-coincident_tai_sui_small_limit_favorable_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 448-450",
+      "source_amsa_or_branch": "亥",
+      "annual_branch": "亥",
+      "clause_type": "coincident_tai_sui_small_limit_favorable_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "紫微天同巨门天梁壬癸戊生人吉庆，天机壬生人吉美，天相丁己生人及丙戊生人发福，太阴戊己生人财官双美。",
+      "direction": "source_heading_favorable_or_mixed",
+      "outcome_summary": "Source section headed 入庙化吉; the internal list may include adverse or neutral birth-stem subconditions.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "紫微天同巨门天梁壬癸戊生人吉庆，天机壬生人吉美，天相丁己生人及丙戊生人发福，太阴戊己生人财官双美。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "亥年太歲併小限到亥宫，入庙化吉。紫微天同、巨門、天梁，壬癸戊生人，天機、壬生人吉美。太陰戊巳生人，財官雙美；天相丁巳生人，及丙戌生人發福。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-亥-coincident_tai_sui_small_limit_adverse_heading",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 452-454",
+      "source_amsa_or_branch": "亥",
+      "annual_branch": "亥",
+      "clause_type": "coincident_tai_sui_small_limit_adverse_heading",
+      "trigger": "The annual Tai Sui and small limit both occupy the named branch palace; apply the star and natal-year conditions in the source text.",
+      "source_text": "廉贞丙壬癸生人不宜，武曲壬丙生人不宜，太阳甲生人不宜。",
+      "direction": "source_heading_adverse",
+      "outcome_summary": "Source section headed 不入庙化凶; preserve its listed stars, birth-stem filters and stated adverse outcomes.",
+      "event_domains": [
+        "wealth/loss",
+        "legal_or_official_trouble",
+        "health",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [
+        "廉贞丙壬癸生人不宜，武曲壬丙生人不宜，太阳甲生人不宜。"
+      ],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [],
+      "negative_star_terms": [],
+      "positive_outcome_summary": "",
+      "negative_outcome_summary": "",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "亥年太歲併小限到亥宫，不入庙化凶。太陽，甲生人不宜；武曲，壬丙生人不宜；廉貞，丙壬癸生人不宜。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    },
+    {
+      "clause_id": "v3-亥-annual_tai_sui_star_list",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III, lines 456-458",
+      "source_amsa_or_branch": "亥",
+      "annual_branch": "亥",
+      "clause_type": "annual_tai_sui_star_list",
+      "trigger": "The named branch is the annual Tai Sui branch; judge the listed favorable and adverse star groups as separate conditions.",
+      "source_text": "天同太阴天梁紫微天府昌曲禄存，便断其年人财进益，喜气重重，谋事俱称心怀。若遇廉贞破军七杀，便断其年人财耗散，小口死亡，本身灾晦。",
+      "direction": "mixed_conditional",
+      "outcome_summary": "Positive star group: 人财进益、喜气重重、谋事称心. Adverse star group: 人财耗散、小口死亡、本身灾晦.",
+      "event_domains": [
+        "wealth",
+        "career_or_office",
+        "marriage",
+        "family/children",
+        "mourning",
+        "health",
+        "legal_or_official_trouble",
+        "general_fortune"
+      ],
+      "star_terms_verbatim": [],
+      "birth_year_stems": [],
+      "birth_year_branches": [],
+      "positive_star_terms": [
+        "天同太阴天梁紫微天府昌曲禄存"
+      ],
+      "negative_star_terms": [
+        "廉贞破军七杀"
+      ],
+      "positive_outcome_summary": "人财进益、喜气重重、谋事称心",
+      "negative_outcome_summary": "人财耗散、小口死亡、本身灾晦",
+      "qualifier": "",
+      "normalization_status": "source text transcribed; chart-variable binding and second-witness collation pending",
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "source_alternatives": [
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論太歲小限庙陷顺逆, line 6 (continuous paragraph; branch headings delimit the clauses)",
+          "source_text": "亥年太歲所值顺逆星，天同太陰、天梁、紫微、天府、昌曲禄存，使斷其年，人財進益，喜氣重重，謀事俱稱心懷。若遇貪狼、廉貞、破軍七殺，便斷其年，人財耗散，小口死亡，本身灾悔。",
+          "edition_note": "Literal transcription from the Nanyang Hall seven-volume witness; keep its variant glyphs and wording rather than harmonizing with Wikisource."
+        }
+      ]
+    }
+  ],
+  "branch_table_witness_variants": [
+    {
+      "clause_id": "v3-子-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "Wikisource Vol III lists birth stems 丙戊; Nanyang Vol V adds 壬 (丙戊、壬). Preserve both birth-stem scopes."
+    },
+    {
+      "clause_id": "v3-丑-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "Wikisource lists 太阴/戊, 太阳/甲乙, 天机/丙辛癸, 天同廉贞/丁庚. Nanyang instead has 天机守命/戊, 太阳/甲乙, 武曲/壬癸, 天同廉贞/丁庚. This is a material star-and-stem assignment variant."
+    },
+    {
+      "clause_id": "v3-丑-annual_tai_sui_star_list",
+      "difference": "Positive star set differs; the adverse set has 擎羊 in Wikisource but 火星 in Nanyang. Preserve the full separate lists."
+    },
+    {
+      "clause_id": "v3-寅-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "Wikisource specifies 甲子生人; Nanyang says 子生人. Preserve the sexagenary-pair versus branch-only reading."
+    },
+    {
+      "clause_id": "v3-辰-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "The 天同/巨门 outcome wording is 灾晦 in Wikisource and 悔吝 in Nanyang."
+    },
+    {
+      "clause_id": "v3-巳-coincident_tai_sui_small_limit_favorable_heading",
+      "difference": "The 太阴/天机 birth-stem group is assigned 破财 in Wikisource but 发财 in Nanyang: an explicit outcome-polarity reversal. Do not choose by event fit."
+    },
+    {
+      "clause_id": "v3-巳-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "Wikisource gives 巨门贪狼/癸丙 and 太阴破军; Nanyang gives 廉贞贪狼/癸丙 and 太阴/乙. Material star and stem variants."
+    },
+    {
+      "clause_id": "v3-午-coincident_tai_sui_small_limit_favorable_heading",
+      "difference": "Wikisource lists 紫微太阳武曲天同天梁廉贞七杀破军; Nanyang transcription reads 紫微曲天同天梁廉贞七杀破军. Preserve the literal ambiguity."
+    },
+    {
+      "clause_id": "v3-申-coincident_tai_sui_small_limit_favorable_heading",
+      "difference": "The 巨门 birth-stem set is 甲庚癸 in Wikisource and 甲癸庚辛 in Nanyang; Nanyang adds 辛."
+    },
+    {
+      "clause_id": "v3-酉-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "The 廉贞 birth-stem set is 甲庚丙辛 in Wikisource and 甲庚丙 in Nanyang."
+    },
+    {
+      "clause_id": "v3-戌-coincident_tai_sui_small_limit_adverse_heading",
+      "difference": "The 天机 condition reads 戊生人 in Wikisource but 戌生人 in Nanyang (stem versus branch). Preserve both."
+    },
+    {
+      "clause_id": "v3-亥-coincident_tai_sui_small_limit_favorable_heading",
+      "difference": "The 天相 final condition reads 丙戊生人 in Wikisource but 丙戌生人 in Nanyang (stem versus branch). Preserve both."
+    }
+  ],
+  "pending_candidates": [
+    {
+      "candidate_id": "zhou-deyuan-manual-lead",
+      "title": "命理天机——紫微斗数规则的运用与分析",
+      "author": "周德元",
+      "discovery_status": "PENDING_AUTHORIZED_SOURCE",
+      "source_access": "A third-party hosted full-text scan surfaced in research; authorization and bibliographic provenance have not been verified.",
+      "admission_status": "NOT_ADMITTED",
+      "next_step": "Obtain an authorized copy or legitimate publisher/library preview, verify edition metadata, then review the method and rule corpus from that source. No rule text, algorithm, outcome clause or parameter has been admitted from the unverified scan."
+    }
+  ]
+}

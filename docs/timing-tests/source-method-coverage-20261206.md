@@ -105,3 +105,15 @@
 - The Aries Amsa summary at printed p.799 misprints Scorpio as 17; Chapter 46's sign-year rule and the stated total100 support Scorpio7.
 - The focused suite checks all 144 parent-MD/AD rotations with invented data. Chapter 64 outcome clauses remain separate from period arithmetic: fear of parental death (v.7) is not actual death; Capricorn/Saturn vv.41 and 44 remain distinct; v.56 applies the same result framework to Apsavya signs, v.57 is explanatory, and v.58 supplies two friendship/nature overrides.
 - The 58-clause outcome-to-AD-occurrence mapping is now recorded. Remaining source ambiguities include the v.6 Sun Amsa assignment, Capricorn-Amsa Sun outcome not stated, repeated Capricorn/Aquarius Saturn occurrences, v.25/v.38 textual variants, and the 26 VedicPupil/Goud Chapter 65 clause-level wording differences. No participant data or event scores were added.
+
+## Zi Wei outcome rules (2026-12-12)
+
+Source-backed Vol. II/III outcome clauses and their timing scopes are now indexed in [ziwei-classical-outcome-rules-20261212.md](ziwei-classical-outcome-rules-20261212.md). Coverage includes major/minor limits, annual Tai Sui, recurrence rules, branch-conditioned taboos, the twelve-branch annual table, age-conditioned Red Luan/Tian Xi, Dou Jun, and day/hour coordinates. The twelve-branch table is not yet normalized and no new Zi Wei candidate has been scored.
+
+### Zi Wei annual outcome clause update (2026-12-12)
+
+The Vol. III twelve-branch annual table is transcribed as 36 source clauses (twelve branches × three source headings) and cross-checked against a distinct Nanyang Hall seven-volume witness. Twelve material star/stem/outcome differences are retained, including a 破财/发财 polarity reversal in the 巳 favorable clause. Chart-variable binding remains pending; no new candidate is scored. See [Zi Wei classical event-outcome rules](ziwei-classical-outcome-rules-20261212.md).
+
+### Modern Zi Wei outcome/timing family (2026-12-12)
+
+Identified a bibliographic lead for Zhou Deyuan's modern manual, but its surfaced full-text scan has unverified authorization. No method details or rules are admitted until an authorized copy or legitimate preview is obtained. See [Zi Wei source registry](ziwei-classical-outcome-rules-20261212.md).

@@ -125,3 +125,11 @@ The novel work here is the composition layer: keeping the birth hour clock indep
 2. Extend the third-witness audit to the remaining source-defined calendar systems and preserve differences between issued calendar dates, astronomical instants and modern time-zone histories.
 3. Continue source-specific annual/month/day/hour outcome clauses, then bind them to the frozen private evaluation protocol. Personal evidence and individual scores remain outside this public repository.
 4. Recheck the 2057 calendar after HKO publishes the final year-specific almanac.
+
+## Historical birthplace civil-time standards
+
+Birthplace civil-time recovery is now tracked separately from calendar-meridian and solar-correction variants. See [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md). The new registry preserves multiple jurisdiction/institution candidates and must be consulted before treating an IANA pre-1970 zone as a historical birth-clock fact.
+
+## Quanshu ten-ke Zi-hour source alternative
+
+The Vol. III passage “論人生時要審的確” (lines 241–245) says the Zi hour has ten ke and assigns one portion to the previous-night Hai side and the other to the current-day Zi side. This is separately registered in [the classical outcome/timing registry](ziwei-classical-outcome-rules-20261212.md). The text's ten-ke unit has not been converted to modern minutes and is not assumed equivalent to the project's same-day/next-day late-Zi software options.

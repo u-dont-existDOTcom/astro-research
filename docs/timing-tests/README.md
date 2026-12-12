@@ -109,3 +109,8 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [BPHS Kalachakra candidate specification and scoring boundary](bphs-kalachakra-candidate-spec-20261208.md)
 - [Moira 7.0.0 Kalachakra ayanamsa compatibility](moira-7.0.0-kalachakra-ayanamsa-compatibility-20261208.md)
+
+## 2026-12-12 additions
+
+- [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md): evidence-indexed regional civil-clock rules. The query helper returns all candidates and never selects one offset automatically.
+- [Zi Wei classical event-outcome rules and timing variants](ziwei-classical-outcome-rules-20261212.md): source-backed outcome clauses and separate timing-coordinate variants; no new candidate has been scored.

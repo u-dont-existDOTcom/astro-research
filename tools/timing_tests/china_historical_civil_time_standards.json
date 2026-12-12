@@ -1,0 +1,2120 @@
+{
+  "schema_version": 1,
+  "title": "China historical birthplace civil-time standards",
+  "status": "Evidence registry, not an automatic offset selector. Multiple rules may apply to one place and year.",
+  "governing_distinction": {
+    "civil_clock": "The clock actually used for the recorded birth time: civil, railway, port, occupation, or customary local time.",
+    "calendar_meridian": "The meridian used to label or calculate calendar/ephemeris dates. It is not automatically the birthplace civil-clock offset.",
+    "solar_correction": "Local mean/apparent solar time is a separate candidate conversion after the recorded clock standard is identified.",
+    "prohibition": "Never infer a birthplace civil offset from a Zi Wei calendar meridian or from a modern IANA zone alone for pre-1970 dates."
+  },
+  "sources": {
+    "NTSC_2021": {
+      "title": "National Time Service Center: history of Beijing Time and China's time-zone system",
+      "source_type": "official time-service historical account",
+      "url": "https://english.ntsc.cas.cn/newsroom/sr/202108/t20210811_277972.html",
+      "supports": [
+        "1902 coast time",
+        "1939 five-zone policy",
+        "1949 Beijing Time adoption chronology"
+      ]
+    },
+    "NTSC_2026": {
+      "title": "Dou Zhong: research on the evolution of modern Chinese standard time and time-zone divisions",
+      "source_type": "National Time Service Center journal article; abstract inspected",
+      "url": null,
+      "supports": [
+        "wartime coexistence of Chongqing, Tokyo, and Yan'an time systems"
+      ],
+      "limitation": "Abstract inspected; full article and underlying archival citations still need review.",
+      "title_status": "Descriptive English title; full bibliographic record and article URL still need confirmation."
+    },
+    "Xinhua_2015": {
+      "title": "中国曾经有五个时区",
+      "source_type": "state-media historical synthesis",
+      "url": "https://www.xinhuanet.com/politics/2015-06/01/c_127863492.htm",
+      "supports": [
+        "1918 five-zone plan",
+        "1939 Longshu wartime standard",
+        "1945 restoration",
+        "1949-1950 Beijing Time transition"
+      ],
+      "limitation": "Secondary synthesis; its simplified claim that Manchukuo used UTC+9 from 1932 conflicts with the decree-based 2018 study below."
+    },
+    "FengLei_2025": {
+      "title": "封磊：从子午炮到标准钟：近代中国城市公共标准时计的引入与设置",
+      "source_type": "peer-reviewed historical research article, 人文杂志 2025年第4期",
+      "url": "https://www.aisixiang.com/data/163684.html",
+      "supports": [
+        "1883 Xujiahui time service",
+        "1902 coast time",
+        "1918 zones",
+        "1934-1935 railway/telegraph standardization",
+        "1939 policy",
+        "1945 restoration",
+        "1948 boundary changes"
+      ],
+      "limitation": "The article contains a meridian/offset arithmetic inconsistency for Kunlun: 82.5°E corresponds to UTC+05:30, not UTC+06:30. Use the meridian arithmetic and IANA's +05:30, and retain the discrepancy."
+    },
+    "IANA_TZDB_ASIA": {
+      "title": "IANA Time Zone Database, asia source file",
+      "source_type": "maintainer-authored technical database and historical notes",
+      "url": "https://data.iana.org/time-zones/tzdb/asia",
+      "supports": [
+        "1918 five-zone plan and practical limitations",
+        "Xinjiang dual clocks",
+        "Tibet UTC+6 until 1959",
+        "Hong Kong history",
+        "Shanghai historical offsets and DST"
+      ],
+      "limitation": "The file explicitly warns that many pre-1970 records are incomplete or uncertain; Xinjiang's pre-1986 UTC+6 start is described as a guess."
+    },
+    "HarbinWu_2026": {
+      "title": "An Initial Exploration of Harbin Time, the Standard Time of the Chinese Eastern Railway (1903–1932)",
+      "source_type": "scholarly article; abstract inspected",
+      "url": "https://kiss.kstudy.com/Detail/Ar?key=4236703",
+      "supports": [
+        "Harbin Time as the Chinese Eastern Railway standard from 1903 until its rapid abolition after Manchukuo’s 1932 establishment",
+        "coexistence with other railway standards and several time-difference adjustments",
+        "analysis based on travel guides, railway timetables, maps and newspapers"
+      ],
+      "limitation": "The abstract does not provide enough evidence to assign a single numeric offset or exact transition dates.",
+      "author": "Wu Pengyu (武鵬宇)",
+      "venue": "中國學報 / Journal of Chinese Studies",
+      "volume": "115",
+      "pages": "565–583",
+      "publication_date": "2026-02"
+    },
+    "Manchukuo_2018": {
+      "title": "“传统”的异化：伪满洲国时宪书时间秩序的构造",
+      "source_type": "scholarly historical study using original government notices and almanacs",
+      "url": "https://www.krzzjn.com/uploadfile/2020/1127/20201127105233932.pdf",
+      "supports": [
+        "1932-04-01 State Council decree: New Jing/Changchun 120°E standard time",
+        "1935 almanac: 120°E standard meridian",
+        "1936-08 regulation: 135°E standard effective 1937-01-01"
+      ],
+      "limitation": "The study's primary-document citations should be checked against the original gazettes in a later archival pass.",
+      "title_status": "Descriptive English label; exact published title, authors and journal metadata still need confirmation.",
+      "author": "朱文哲",
+      "venue": "抗日战争研究",
+      "issue": "2018年第4期",
+      "limitations": [
+        "The article quotes/cites official gazettes and almanacs; the underlying original issue images should still be inspected for an archival-grade record."
+      ]
+    },
+    "Yanan_2022": {
+      "title": "延安曾经有自己的时间标准",
+      "source_type": "regional historical report citing a 1945 Liberation Daily notice",
+      "url": null,
+      "supports": [
+        "1945-02-06 adoption of Huaxi Standard Time, equivalent to Longshu UTC+07"
+      ],
+      "limitation": "Secondary report; original 1945 notice should be retrieved for a primary-source audit.",
+      "title_status": "Exact Chinese title as reported; original newspaper notice still needs retrieval."
+    },
+    "HongKong_HKO": {
+      "title": "Hong Kong Observatory: time service and summer-time history",
+      "source_type": "official observatory historical record",
+      "url": "https://www.hko.gov.hk/en/gts/time/Summertime.htm",
+      "supports": [
+        "1883 astronomical time service",
+        "1941-1979 summer-time history",
+        "1942-1945 year-round summer time"
+      ]
+    },
+    "Macau_DSMG": {
+      "title": "Macao Meteorological and Geophysical Bureau: time system",
+      "source_type": "official time-service page",
+      "url": "https://www.smg.gov.mo/en/subpage/48/page/22",
+      "supports": [
+        "official Macao time service and published summer-time table"
+      ],
+      "limitation": "The public table is incomplete for some historical periods; use the archival compilation below only with its stated discrepancies."
+    },
+    "ProjectArmillary_China": {
+      "title": "Project Armillary: historical time zones of China, Hong Kong, Macau and Taiwan",
+      "source_type": "independent archival compilation cross-checking gazettes and IANA",
+      "url": "https://projectarmillary.com/",
+      "supports": [
+        "Hong Kong wartime offsets",
+        "Macau 1904 and wartime changes",
+        "Taiwan standard-time and DST changes",
+        "mainland DST periods"
+      ],
+      "limitation": "Secondary compilation, not a substitute for each original gazette. It identifies an unresolved discrepancy in one 1942 Macau DST date."
+    },
+    "Taiwan_NMTH": {
+      "title": "National Museum of Taiwan History: historical time-zone changes in Taiwan",
+      "source_type": "official museum historical account",
+      "url": null,
+      "supports": [
+        "1896 UTC+08",
+        "1937 UTC+09",
+        "1945 return to UTC+08"
+      ]
+    },
+    "PRC_DST_1986": {
+      "title": "国务院关于在全国范围内实行夏时制的通知",
+      "source_type": "official State Council notice",
+      "url": null,
+      "supports": [
+        "1986 nationwide daylight-saving policy",
+        "first 1986 clock-change dates"
+      ]
+    },
+    "PRC_DST_1987": {
+      "title": "国务院办公厅关于一九八七年实行夏时制的通知",
+      "source_type": "official State Council General Office notice",
+      "url": null,
+      "supports": [
+        "1987 dates",
+        "southwest/northwest instruction to preserve the time system and adjust work schedules"
+      ]
+    },
+    "PRC_DST_1992": {
+      "title": "国务院办公厅关于暂停实行夏时制的通知",
+      "source_type": "official State Council General Office notice",
+      "url": null,
+      "supports": [
+        "suspension of mainland DST from 1992"
+      ]
+    },
+    "Guangxi_StandardTime_1938": {
+      "title": "廣西標準時",
+      "author": "毅之",
+      "publisher": "廣西省政府總務處統計室",
+      "series": "廣西統計叢書第十五種",
+      "publication_date": "1938-05",
+      "foreword_date": "1938-06-01",
+      "source_type": "official provincial-government monograph based on government-gazette articles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
+      "supports": [
+        "1900 Customs use of UTC+08 coast time",
+        "retrospective account of five Chinese zones and meridians",
+        "1933 Guangxi province-wide 110°E standard time (UTC+07:20)",
+        "a prefatory note stating a 1942-11-01 switch to 120°E"
+      ],
+      "limitations": [
+        "The 1938 book dates the Central Observatory five-zone framework to 1919, while other witnesses date the proposal to 1918.",
+        "It gives Changbai as 125°E but separately prints UTC+08:30. The meridian arithmetic yields UTC+08:20. Preserve the source-printed and arithmetic-derived offsets as separate arms.",
+        "The scanned copy contains a prefatory note reporting a 1942-11-01 change to 120°E even though the title/foreword date the book to 1938; the note is explicitly a later-dated amendment or insert, but its provenance is not established."
+      ]
+    },
+    "Shenbao_1922": {
+      "title": "申報, 1922-05-01, article on China’s five standard-time zones",
+      "source_type": "contemporary newspaper source",
+      "url": "https://zh.wikisource.org/zh-hant/%E7%94%B3%E5%A0%B1/1922/05/01",
+      "supports": [
+        "five-zone scheme in contemporary use/discussion",
+        "Changbai meridian 127.5°E (UTC+08:30)",
+        "Kunlun meridian 82.5°E (UTC+05:30)",
+        "coastal use of the UTC+08 standard before the Republic’s tenth year"
+      ],
+      "limitations": [
+        "A newspaper article is not itself the Central Observatory decree; exact adoption boundaries and actual local use still require official records."
+      ]
+    },
+    "Xinhua_2015_fivezone": {
+      "title": "“北京时间”是怎么来的",
+      "source_type": "state-media historical synthesis",
+      "publication_date": "2015-10-28",
+      "url": "https://www.xinhuanet.com/politics/2015-10/28/c_1116958394.htm",
+      "supports": [
+        "1918 five-zone proposal",
+        "Changbai 127.5°E and Kunlun 82.5°E meridians",
+        "wartime Longshu standard and regional history"
+      ],
+      "limitations": [
+        "Secondary synthesis; use alongside contemporary and official documents."
+      ]
+    },
+    "IANA_MailingList_2014": {
+      "title": "tz mailing-list discussion: China time zones 1949–1980 and Guo Qingsheng source extracts",
+      "source_type": "IANA tz mailing-list primary correspondence containing cited historical-source summaries and quoted notice dates",
+      "publication_date": "2014-03-26",
+      "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/2014/3/?page=2",
+      "supports": [
+        "1949 Beijing Time broadcast and early city-by-city adoption",
+        "1954 almanac statement on UTC+08 outside Xinjiang and Tibet",
+        "Xi’an 1949-11-02 notice effective 1949-11-03",
+        "Chengdu 1950-01-06 time-change instruction",
+        "Xinjiang 1969, 1975, 1977 and 1986 time instructions",
+        "Tibet UTC+06 withdrawal in 1959 (second-half date remains an inference)"
+      ],
+      "limitations": [
+        "This is correspondence quoting/paraphrasing Guo Qingsheng and notices, not the original decrees. Retrieve the cited papers/notices before elevating every date to primary-source status."
+      ]
+    },
+    "Guo_2003_BeijingTime_PRCEarly": {
+      "title": "Beijing Time at the Beginning of the PRC",
+      "author": "Guo Qingsheng",
+      "venue": "China Historical Materials of Science and Technology",
+      "volume": "24(1)",
+      "pages": "5–9",
+      "publication_date": "2003",
+      "source_type": "scholarly historical article cited and summarized in IANA correspondence",
+      "url": "http://oversea.cnki.net/kcms/detail/detail.aspx?filename=ZGKS200301000&dbname=CJFD2003",
+      "supports": [
+        "1949 Beijing Time naming/broadcast history",
+        "reported apparent-solar-time implementation at GMT+07:56",
+        "1954 Chinese Astronomical Almanac statement for UTC+08 outside Xinjiang and Tibet",
+        "Xinjiang official clock/work-schedule notices"
+      ],
+      "limitations": [
+        "The article’s author reportedly questions whether the apparent-solar-time instruction was implemented in practice. The precise transition back to UTC+08 remains unresolved."
+      ]
+    },
+    "Guo_2001_ChinaStandardTime": {
+      "title": "A Study on the Standard Time Changes for the Past 100 Years in China",
+      "author": "Guo Qingsheng",
+      "venue": "China Historical Materials of Science and Technology",
+      "volume": "22(3)",
+      "publication_date": "2001",
+      "source_type": "scholarly historical article cited in IANA correspondence",
+      "url": null,
+      "supports": [
+        "Qing and Republican local-time history",
+        "coastal/customs time and five-zone development before 1949"
+      ],
+      "limitations": [
+        "Full text and complete bibliographic metadata not yet retrieved; details currently accessed through IANA correspondence and later citations."
+      ]
+    },
+    "Bradshaw_1926_RailwayTime": {
+      "title": "Bradshaw railway guide, April 1926: Japanese, South Manchuria and Chinese Railways",
+      "publication_date": "1926-04",
+      "source_type": "contemporary published railway timetable/guide",
+      "url": "https://sjk.se/wp-content/uploads/bibl/at/BradCont_192604/01_Direct.pdf#page=30",
+      "supports": [
+        "Japanese Time south of Antung is stated to be one hour ahead of Manchurian and Chinese Time",
+        "Chinese Eastern Railway Time is stated to be 1 hour 23 minutes ahead of South Manchuria Railway Time"
+      ],
+      "limitations": [
+        "The 1h23 relation is relative only; the guide does not provide an absolute UTC offset in the same passage.",
+        "It is not yet established whether “South Manchuria Railway Time” is identical to the guide’s “Manchurian and Chinese Time” label. Do not derive an absolute Harbin offset from these statements without another source."
+      ]
+    },
+    "Legacy_tzdb_Harbin_1996": {
+      "title": "Legacy tz database asia file (1996-era source snapshot)",
+      "source_type": "historical technical database snapshot, not a primary historical record",
+      "url": "https://chromium.googlesource.com/chromiumos/third_party/glibc/%2B/cvs/libc-961007/time/asia",
+      "supports": [
+        "Asia/Harbin local mean time +08:26:44 until 1928",
+        "an +08:30 HART candidate from 1928 until March 1932"
+      ],
+      "limitations": [
+        "Later IANA maintainers say the older Harbin/China zone data were apparently based on incorrect or unreliable sources; retain only as a low-confidence candidate."
+      ]
+    },
+    "Legacy_tzdb_Harbin_FreeBSD_2017": {
+      "title": "FreeBSD tzdata asia source snapshot (2017)",
+      "source_type": "historical technical database snapshot, not a primary historical record",
+      "url": "https://cgit.freebsd.org/src/tree/asia?h=vendor%2Facpica%2F20170728&id=0eb8f33202a1ec7383eb31206278351ed2b4692d",
+      "supports": [
+        "Asia/Harbin +08:26:44 local mean time until 1928",
+        "+08:30 Changbai/Harbin Time until March 1932"
+      ],
+      "limitations": [
+        "A legacy tzdb record; not independently corroborated by the 2026 paper abstract or an inspected railway decree."
+      ]
+    }
+  },
+  "rules": [
+    {
+      "rule_id": "qing-local-time-no-national-standard",
+      "region_scope": [
+        "mainland_general"
+      ],
+      "start_year_min": null,
+      "end_year_max": 1901,
+      "offset_seconds": null,
+      "time_basis": "local apparent/mean solar or institution-specific local clock",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "local",
+        "observatory",
+        "traditional"
+      ],
+      "adoption_status": "no single nationwide civil standard",
+      "evidence_grade": "official_secondary_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "NTSC_2021",
+        "FengLei_2025",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Do not assign one offset to all of Qing China. A traditional shichen record is not necessarily a modern equal-hour civil clock."
+    },
+    {
+      "rule_id": "shanghai-xujiahui-120e-time-signal",
+      "region_scope": [
+        "shanghai"
+      ],
+      "start_year_min": 1883,
+      "end_year_max": 1901,
+      "offset_seconds": 28800,
+      "time_basis": "120°E standard-meridian time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "observatory",
+        "public-time-signal"
+      ],
+      "adoption_status": "documented local observatory/time-signal standard",
+      "evidence_grade": "scholarly_secondary",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "This is an observatory/time-signal fact, not proof that every Shanghai household or birth register used +08:00. IANA's city-clock data separately records Shanghai local mean time before 1901."
+    },
+    {
+      "rule_id": "china-coast-time-1902",
+      "region_scope": [
+        "mainland_coast",
+        "coastal_ports",
+        "yangtze_corridor"
+      ],
+      "start_year_min": 1902,
+      "end_year_max": 1917,
+      "offset_seconds": 28800,
+      "time_basis": "mean solar standard time at 120°E",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "customs",
+        "port",
+        "telegraph",
+        "some-railways"
+      ],
+      "adoption_status": "regional standard, not nationwide",
+      "evidence_grade": "official_secondary_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "NTSC_2021",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "Use only when the birthplace record is known to follow coast/port/railway/telegraph time."
+    },
+    {
+      "rule_id": "five-zone-1918-kunlun",
+      "region_scope": [
+        "zone_kunlun",
+        "western_xinjiang",
+        "western_tibet"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1949,
+      "offset_seconds": 19800,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 82.5,
+      "zone_name": "Kunlun",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "proposed/partial; practical use mainly coastal",
+      "evidence_grade": "technical_database_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015"
+      ],
+      "notes": "82.5°E is UTC+05:30. A 2025 secondary article prints +06:30 for this meridian; that is an arithmetic error, not a supported offset."
+    },
+    {
+      "rule_id": "five-zone-1918-huizang",
+      "region_scope": [
+        "zone_huizang",
+        "eastern_xinjiang",
+        "eastern_tibet"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1949,
+      "offset_seconds": 21600,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 90,
+      "zone_name": "Huizang",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "proposed/partial; practical use mainly coastal",
+      "evidence_grade": "technical_database_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015"
+      ],
+      "notes": "The 1939 scheme uses the later name Xinzang for the six-hour zone."
+    },
+    {
+      "rule_id": "five-zone-1918-longshu",
+      "region_scope": [
+        "zone_longshu",
+        "mainland_west",
+        "mainland_southwest",
+        "guangxi"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1949,
+      "offset_seconds": 25200,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 105,
+      "zone_name": "Longshu",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "proposed/partial; practical use mainly coastal",
+      "evidence_grade": "technical_database_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015",
+        "FengLei_2025"
+      ],
+      "notes": "The later 1939 wartime national standard temporarily used Longshu time across much of government-controlled territory."
+    },
+    {
+      "rule_id": "five-zone-1918-zhongyuan",
+      "region_scope": [
+        "zone_zhongyuan",
+        "mainland_east",
+        "mainland_coast"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1949,
+      "offset_seconds": 28800,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 120,
+      "zone_name": "Zhongyuan",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "proposed/partial; practical use mainly coastal",
+      "evidence_grade": "technical_database_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015",
+        "FengLei_2025"
+      ],
+      "notes": "The eastern coastal region was the area where +08:00 had the strongest practical continuity."
+    },
+    {
+      "rule_id": "five-zone-1918-changbai",
+      "region_scope": [
+        "zone_changbai",
+        "mainland_northeast"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1949,
+      "offset_seconds": 30600,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 127.5,
+      "zone_name": "Changbai",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "proposed/partial; practical use mainly coastal",
+      "evidence_grade": "technical_database_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015",
+        "Xinhua_2015_fivezone",
+        "FengLei_2025",
+        "Shenbao_1922"
+      ],
+      "notes": "Do not confuse the Changbai +08:30 zone plan with Manchukuo's later +09:00 standard. The 1938 Guangxi government monograph instead gives Changbai 125°E / UTC+08:20; see the separate 1919 retrospective rule. This 127.5°E arm is supported by the 1922 newspaper, Xinhua, Feng Lei and IANA.",
+      "conflicting_source_ids": [
+        "Guangxi_StandardTime_1938"
+      ]
+    },
+    {
+      "rule_id": "main-railway-standard-1934-1938",
+      "region_scope": [
+        "main_railway_corridors"
+      ],
+      "start_year_min": 1934,
+      "end_year_max": 1938,
+      "offset_seconds": 28800,
+      "time_basis": "railway timetable standard",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "railway"
+      ],
+      "adoption_status": "documented network standard; not all-purpose civil time",
+      "evidence_grade": "scholarly_secondary",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025"
+      ],
+      "notes": "A railway timetable standard does not establish the clock used in a nearby household or hospital."
+    },
+    {
+      "rule_id": "1939-national-longshu-temporary",
+      "region_scope": [
+        "mainland_general",
+        "kmt_controlled_mainland"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "start_date": "1939-06-01",
+      "offset_seconds": 25200,
+      "time_basis": "temporary national wartime standard",
+      "meridian_deg_east": 105,
+      "clock_context": [
+        "civil",
+        "government",
+        "radio",
+        "transport"
+      ],
+      "adoption_status": "official temporary standard; wartime territorial exceptions",
+      "evidence_grade": "official_secondary_and_scholarly",
+      "default_eligible": false,
+      "source_ids": [
+        "NTSC_2021",
+        "NTSC_2026",
+        "Xinhua_2015",
+        "FengLei_2025"
+      ],
+      "notes": "Do not apply to all places uniformly: occupied territories, concessions, and liberated areas could follow different authorities or clocks."
+    },
+    {
+      "rule_id": "1939-five-zone-xinzang",
+      "region_scope": [
+        "zone_xinzang",
+        "xinjiang",
+        "tibet"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 21600,
+      "time_basis": "five-zone plan, standard meridian",
+      "meridian_deg_east": 90,
+      "zone_name": "Xinzang",
+      "clock_context": [
+        "regional-standard"
+      ],
+      "adoption_status": "formal five-zone policy, overlaid by wartime emergency standard and local practice",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "This zone's paper offset is not evidence that every local clock in Xinjiang or Tibet used +06:00."
+    },
+    {
+      "rule_id": "yanan-huaxi-standard-1945",
+      "region_scope": [
+        "yanan",
+        "shaan_gan_ning_border_region"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "start_date": "1945-02-06",
+      "offset_seconds": 25200,
+      "time_basis": "Huaxi Standard Time / Longshu equivalent",
+      "meridian_deg_east": 105,
+      "clock_context": [
+        "regional-civil",
+        "liberated-area"
+      ],
+      "adoption_status": "regional standard; end date not yet established",
+      "evidence_grade": "regional_press_secondary_with_primary_notice_cited",
+      "default_eligible": false,
+      "source_ids": [
+        "Yanan_2022",
+        "NTSC_2026"
+      ],
+      "notes": "The cited 1945 notice defines Huaxi time as 18 minutes behind Yan'an sundial time, equivalent to UTC+07:00; retrieve the original notice before treating this as a final civil-time rule."
+    },
+    {
+      "rule_id": "manchukuo-120e-1932-1936",
+      "region_scope": [
+        "manchukuo",
+        "harbin",
+        "changchun"
+      ],
+      "start_year_min": 1932,
+      "end_year_max": 1936,
+      "offset_seconds": 28800,
+      "time_basis": "official standard meridian",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "almanac"
+      ],
+      "adoption_status": "official Manchukuo standard",
+      "evidence_grade": "scholarly_primary-source-based",
+      "default_eligible": false,
+      "source_ids": [
+        "Manchukuo_2018"
+      ],
+      "notes": "This contradicts a simplified Xinhua statement that Manchukuo used +09:00 from 1932. The decree-based study supports +08:00 before the 1937 change. The 2018 study reports a 1932-04-01 State Council decree requiring unified administrative office hours at 120°E; the 1935 almanac also specifies 120°E mean time.",
+      "conflicting_source_ids": [
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "start_date": "1932-04-01",
+      "end_date": "1936-12-31"
+    },
+    {
+      "rule_id": "manchukuo-135e-1937-1945",
+      "region_scope": [
+        "manchukuo",
+        "harbin",
+        "changchun"
+      ],
+      "start_year_min": 1937,
+      "end_year_max": 1945,
+      "offset_seconds": 32400,
+      "time_basis": "official standard meridian",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "civil",
+        "government",
+        "almanac"
+      ],
+      "adoption_status": "official Manchukuo standard from 1937",
+      "evidence_grade": "scholarly_primary-source-based",
+      "default_eligible": false,
+      "source_ids": [
+        "Manchukuo_2018"
+      ],
+      "notes": "Use +09:00 for the 1937–1945 Manchukuo regime, not for all of northeast China before 1937. The 2018 study reports a regulation issued in August 1936, effective 1937-01-01, moving the standard meridian to 135°E.",
+      "conflicting_source_ids": [
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "start_date": "1937-01-01"
+    },
+    {
+      "rule_id": "japanese-occupied-shanghai-districts",
+      "region_scope": [
+        "japanese_occupied_shanghai_districts"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 32400,
+      "time_basis": "Tokyo/Japanese standard time",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "occupation",
+        "district-specific"
+      ],
+      "adoption_status": "district-specific occupation clock; not all Shanghai",
+      "evidence_grade": "IANA_maintainer_note",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "NTSC_2026"
+      ],
+      "notes": "The IANA note distinguishes occupied districts from the rest of Shanghai. The precise district boundaries and effective dates need local archival confirmation."
+    },
+    {
+      "rule_id": "harbin-chinese-eastern-railway-time",
+      "region_scope": [
+        "harbin_cer",
+        "harbin"
+      ],
+      "start_year_min": 1903,
+      "end_year_max": 1932,
+      "offset_seconds": null,
+      "time_basis": "Harbin Time; railway-specific standard with multiple adjustments",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "railway",
+        "station",
+        "railway-adjacent"
+      ],
+      "adoption_status": "distinct railway time standard; numeric offsets unresolved",
+      "evidence_grade": "scholarly_abstract_only",
+      "default_eligible": false,
+      "source_ids": [
+        "HarbinWu_2026"
+      ],
+      "notes": "The 2026 article confirms the 1903–1932 period and multiple adjustments but its accessible abstract does not provide exact offsets. Do not silently substitute a modern Harbin or Shanghai offset. A 1926 Bradshaw railway guide states that Chinese Eastern Railway Time was 1 hour 23 minutes ahead of South Manchuria Railway Time. This is a relative relation only; no absolute UTC offset is inferred."
+    },
+    {
+      "rule_id": "harbin-legacy-database-0830-candidate",
+      "region_scope": [
+        "harbin_cer",
+        "harbin"
+      ],
+      "start_year_min": 1928,
+      "end_year_max": 1932,
+      "offset_seconds": 30600,
+      "time_basis": "legacy time-zone database candidate",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "railway",
+        "unverified"
+      ],
+      "adoption_status": "provisional candidate only",
+      "evidence_grade": "legacy_database_low_confidence",
+      "default_eligible": false,
+      "source_ids": [
+        "Legacy_tzdb_Harbin_1996",
+        "Legacy_tzdb_Harbin_FreeBSD_2017",
+        "HarbinWu_2026"
+      ],
+      "notes": "Older database snapshots suggest +08:30 for part of this period, but current IANA historical notes warn against trusting several older pre-1970 entries. Keep this as a test candidate, not an adopted fact. The +08:30 figure appears in older tzdb snapshots as HART/Changbai Time from 1928 to March 1932. Current IANA maintainers warn that the older China zone data were apparently unreliable; retain this as a low-confidence candidate only."
+    },
+    {
+      "rule_id": "postwar-five-zone-restoration",
+      "region_scope": [
+        "mainland_general",
+        "zone_kunlun",
+        "zone_huizang",
+        "zone_longshu",
+        "zone_zhongyuan",
+        "zone_changbai"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": null,
+      "time_basis": "restored five-zone framework with region-specific offsets",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "This is a framework record, not a single offset. Postwar Chongqing, Chengdu and Kunming reportedly continued Longshu time while eastern cities used Zhongyuan time."
+    },
+    {
+      "rule_id": "beijing-time-first-broadcast-label-1949",
+      "region_scope": [
+        "mainland_general",
+        "beijing"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1949,
+      "start_date": "1949-09-28",
+      "offset_seconds": null,
+      "time_basis": "Beijing Time label; initial offset/basis disputed",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "radio",
+        "civil-transition"
+      ],
+      "adoption_status": "first radio use reported; regional adoption gradual",
+      "evidence_grade": "official_secondary",
+      "default_eligible": false,
+      "source_ids": [
+        "NTSC_2021",
+        "Xinhua_2015"
+      ],
+      "notes": "NTSC reports a 1949-09-28 radio broadcast. Xinhua reports an earlier inferred 09-27 naming event and a 10-07 surviving local radio reference. These are different evidentiary claims."
+    },
+    {
+      "rule_id": "beijing-apparent-solar-time-disputed-1949-1950",
+      "region_scope": [
+        "beijing",
+        "mainland_general"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1950,
+      "offset_seconds": 28560,
+      "time_basis": "Beijing apparent/true solar time, reported as GMT+07:56",
+      "meridian_deg_east": 116.4,
+      "clock_context": [
+        "radio",
+        "civil-transition"
+      ],
+      "adoption_status": "disputed; not a default conversion rule",
+      "evidence_grade": "disputed_secondary_claim",
+      "default_eligible": false,
+      "source_ids": [
+        "Guo_2003_BeijingTime_PRCEarly",
+        "IANA_MailingList_2014",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "A secondary account attributes the earliest Beijing Time calls to Beijing apparent solar time; IANA's maintainer note says the evidence is dubious and may not show that it was actually implemented. Preserve as a sensitivity branch only. Guo 2003 is reported to identify two independent sources for GMT+07:56, but the author doubts whether the instruction was implemented; preserve as a disputed numeric arm, not a default."
+    },
+    {
+      "rule_id": "beijing-time-utc8-general",
+      "region_scope": [
+        "mainland_general",
+        "beijing",
+        "mainland_east",
+        "mainland_central",
+        "mainland_northeast",
+        "mainland_south"
+      ],
+      "start_year_min": 1954,
+      "end_year_max": null,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing standard time, UTC+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "radio",
+        "government",
+        "transport"
+      ],
+      "adoption_status": "general nationwide standard, with Xinjiang/Tibet and local-practice exceptions",
+      "evidence_grade": "official_secondary_and_technical_database",
+      "default_eligible": true,
+      "source_ids": [
+        "NTSC_2021",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "By early 1950 most regions used Beijing Time; the historical account identifies Xinjiang and Tibet as exceptions. Do not apply this record to those regions without checking their local clock practice. The 1954 Chinese Astronomical Almanac is reported to state that all of China except Xinjiang and Tibet used the 120°E standard. Adoption in 1950–1953 was gradual and city-specific; see the separate transitional record.",
+      "start_date": "1954-01-01"
+    },
+    {
+      "rule_id": "tibet-utc6-until-1959",
+      "region_scope": [
+        "tibet"
+      ],
+      "start_year_min": 1950,
+      "end_year_max": 1959,
+      "offset_seconds": 21600,
+      "time_basis": "Tibetan local standard time",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "regional-civil",
+        "customary"
+      ],
+      "adoption_status": "regional time reported until 1959",
+      "evidence_grade": "IANA_maintainer_note_citing_memoir",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "Xinhua_2015"
+      ],
+      "notes": "The exact 1959 transition date is not established here. The 1918/1939 six-hour zone plan is not itself proof of the post-1950 clock."
+    },
+    {
+      "rule_id": "tibet-beijing-time-after-1959",
+      "region_scope": [
+        "tibet"
+      ],
+      "start_year_min": 1960,
+      "end_year_max": null,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing standard time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "transport"
+      ],
+      "adoption_status": "post-1959 general standard",
+      "evidence_grade": "technical_database_and_secondary",
+      "default_eligible": true,
+      "source_ids": [
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Year-level boundary only; exact switch within 1959 remains unresolved."
+    },
+    {
+      "rule_id": "xinjiang-beijing-time",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1969,
+      "end_year_max": null,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing standard time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "government",
+        "transport",
+        "rail",
+        "telecom",
+        "some-civil"
+      ],
+      "adoption_status": "official/administrative clock used alongside local time",
+      "evidence_grade": "IANA_maintainer_note_and_official_calendar",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "IANA_MailingList_2014",
+        "Guo_2003_BeijingTime_PRCEarly"
+      ],
+      "notes": "The clock label used in the birth record matters; do not infer Beijing Time merely from the province. A Xinjiang Revolutionary Committee/military notice dated 1969-06-09 put Beijing Time into effect province-wide from 1969-07-01. Earlier local usage is documented only as a broad lower bound.",
+      "start_date": "1969-07-01"
+    },
+    {
+      "rule_id": "xinjiang-local-time-utc6",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1960,
+      "end_year_max": null,
+      "offset_seconds": 21600,
+      "time_basis": "Xinjiang/Urumqi local time",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "local-civil",
+        "customary",
+        "some-workplaces"
+      ],
+      "adoption_status": "used since at least the 1960s; regionally recognized in 1986; coexists with Beijing Time",
+      "evidence_grade": "IANA_maintainer_note_and_official_calendar",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "1960 is an earliest-evidence lower bound, not a proven adoption date. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly."
+    },
+    {
+      "rule_id": "hong-kong-local-mean-time-before-1904",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1883,
+      "end_year_max": 1904,
+      "offset_seconds": 27402,
+      "time_basis": "local mean time at Hong Kong Observatory longitude",
+      "meridian_deg_east": 114.175,
+      "clock_context": [
+        "observatory",
+        "public-time-signal"
+      ],
+      "adoption_status": "local astronomical time service before standard time",
+      "evidence_grade": "official_observatory_plus_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "HongKong_HKO",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The +07:36:42 figure is the Observatory's local-mean-time approximation, not a national China offset. The standard-time change began 1904-10-30.",
+      "end_date": "1904-10-29"
+    },
+    {
+      "rule_id": "hong-kong-utc8-from-1972",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1972,
+      "end_year_max": null,
+      "start_date": "1972-01-01",
+      "offset_seconds": 28800,
+      "time_basis": "Hong Kong standard time, UTC+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "observatory"
+      ],
+      "adoption_status": "official",
+      "evidence_grade": "official_observatory",
+      "default_eligible": true,
+      "source_ids": [
+        "HongKong_HKO"
+      ],
+      "notes": "No Hong Kong DST after 1979."
+    },
+    {
+      "rule_id": "macau-gmt8-from-1904",
+      "region_scope": [
+        "macau"
+      ],
+      "start_year_min": 1904,
+      "end_year_max": 1941,
+      "start_date": "1904-10-30",
+      "offset_seconds": 28800,
+      "time_basis": "Macao standard time, GMT/UTC+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "observatory"
+      ],
+      "adoption_status": "official standard with wartime overlays",
+      "evidence_grade": "archival_compilation_with_gazette_references",
+      "default_eligible": true,
+      "source_ids": [
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The pre-1904 local-time offset and the precise 1942 DST start remain separate archival questions.",
+      "end_date": "1941-12-21"
+    },
+    {
+      "rule_id": "taiwan-western-standard-time-1896-1937",
+      "region_scope": [
+        "taiwan"
+      ],
+      "start_year_min": 1896,
+      "end_year_max": 1937,
+      "start_date": "1896-01-01",
+      "offset_seconds": 28800,
+      "time_basis": "Japanese Western Standard Time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "rail"
+      ],
+      "adoption_status": "official colonial standard",
+      "evidence_grade": "official_museum_and_primary_law_compilation",
+      "default_eligible": true,
+      "source_ids": [
+        "Taiwan_NMTH",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The +09:00 change began 1937-10-01.",
+      "end_date": "1937-09-30"
+    },
+    {
+      "rule_id": "taiwan-central-standard-time-1937-1945",
+      "region_scope": [
+        "taiwan"
+      ],
+      "start_year_min": 1937,
+      "end_year_max": 1945,
+      "start_date": "1937-10-01",
+      "end_date": "1945-09-20",
+      "offset_seconds": 32400,
+      "time_basis": "Japanese Central Standard Time",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "civil",
+        "government",
+        "rail"
+      ],
+      "adoption_status": "official colonial standard",
+      "evidence_grade": "official_museum_and_primary_law_compilation",
+      "default_eligible": true,
+      "source_ids": [
+        "Taiwan_NMTH",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Taiwan's +09:00 period is distinct from the Manchukuo 1932-1936 +08:00 period."
+    },
+    {
+      "rule_id": "taiwan-utc8-after-1945",
+      "region_scope": [
+        "taiwan"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": null,
+      "start_date": "1945-09-21",
+      "offset_seconds": 28800,
+      "time_basis": "Republic of China standard time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government"
+      ],
+      "adoption_status": "official",
+      "evidence_grade": "official_museum_and_primary_law_compilation",
+      "default_eligible": true,
+      "source_ids": [
+        "Taiwan_NMTH",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Taiwan's daylight-saving history is separate from mainland PRC DST."
+    },
+    {
+      "rule_id": "1939-five-zone-kunlun",
+      "region_scope": [
+        "zone_kunlun"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 19800,
+      "time_basis": "1939 five-zone policy, standard meridian",
+      "meridian_deg_east": 82.5,
+      "zone_name": "Kunlun",
+      "clock_context": [
+        "regional-standard"
+      ],
+      "adoption_status": "formal five-zone framework; temporary national Longshu standard and wartime authorities could override local clocks",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "A zone-plan offset is not proof that a particular birth record used it; preserve alongside the 1939 temporary Longshu rule."
+    },
+    {
+      "rule_id": "1939-five-zone-longshu",
+      "region_scope": [
+        "zone_longshu"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 25200,
+      "time_basis": "1939 five-zone policy, standard meridian",
+      "meridian_deg_east": 105,
+      "zone_name": "Longshu",
+      "clock_context": [
+        "regional-standard"
+      ],
+      "adoption_status": "formal five-zone framework; temporary national Longshu standard and wartime authorities could override local clocks",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "A zone-plan offset is not proof that a particular birth record used it; preserve alongside the 1939 temporary Longshu rule."
+    },
+    {
+      "rule_id": "1939-five-zone-zhongyuan",
+      "region_scope": [
+        "zone_zhongyuan"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 28800,
+      "time_basis": "1939 five-zone policy, standard meridian",
+      "meridian_deg_east": 120,
+      "zone_name": "Zhongyuan",
+      "clock_context": [
+        "regional-standard"
+      ],
+      "adoption_status": "formal five-zone framework; temporary national Longshu standard and wartime authorities could override local clocks",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "A zone-plan offset is not proof that a particular birth record used it; preserve alongside the 1939 temporary Longshu rule."
+    },
+    {
+      "rule_id": "1939-five-zone-changbai",
+      "region_scope": [
+        "zone_changbai"
+      ],
+      "start_year_min": 1939,
+      "end_year_max": 1945,
+      "offset_seconds": 30600,
+      "time_basis": "1939 five-zone policy, standard meridian",
+      "meridian_deg_east": 127.5,
+      "zone_name": "Changbai",
+      "clock_context": [
+        "regional-standard"
+      ],
+      "adoption_status": "formal five-zone framework; temporary national Longshu standard and wartime authorities could override local clocks",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "FengLei_2025",
+        "Xinhua_2015"
+      ],
+      "notes": "A zone-plan offset is not proof that a particular birth record used it; preserve alongside the 1939 temporary Longshu rule."
+    },
+    {
+      "rule_id": "postwar-five-zone-kunlun",
+      "region_scope": [
+        "zone_kunlun"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": 19800,
+      "time_basis": "restored postwar five-zone framework",
+      "meridian_deg_east": 82.5,
+      "zone_name": "Kunlun",
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+    },
+    {
+      "rule_id": "postwar-five-zone-huizang",
+      "region_scope": [
+        "zone_huizang"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": 21600,
+      "time_basis": "restored postwar five-zone framework",
+      "meridian_deg_east": 90,
+      "zone_name": "Huizang/Xinzang",
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+    },
+    {
+      "rule_id": "postwar-five-zone-longshu",
+      "region_scope": [
+        "zone_longshu"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": 25200,
+      "time_basis": "restored postwar five-zone framework",
+      "meridian_deg_east": 105,
+      "zone_name": "Longshu",
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+    },
+    {
+      "rule_id": "postwar-five-zone-zhongyuan",
+      "region_scope": [
+        "zone_zhongyuan"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": 28800,
+      "time_basis": "restored postwar five-zone framework",
+      "meridian_deg_east": 120,
+      "zone_name": "Zhongyuan",
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+    },
+    {
+      "rule_id": "postwar-five-zone-changbai",
+      "region_scope": [
+        "zone_changbai"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1949,
+      "offset_seconds": 30600,
+      "time_basis": "restored postwar five-zone framework",
+      "meridian_deg_east": 127.5,
+      "zone_name": "Changbai",
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "radio"
+      ],
+      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
+      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2025",
+        "Xinhua_2015",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+    },
+    {
+      "rule_id": "hong-kong-gmt8-1904-1941",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1904,
+      "end_year_max": 1941,
+      "start_date": "1904-10-30",
+      "end_date": "1941-06-14",
+      "offset_seconds": 28800,
+      "time_basis": "Hong Kong standard time, GMT+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "observatory"
+      ],
+      "adoption_status": "official standard before 1941 wartime clock changes",
+      "evidence_grade": "official_observatory_and_archival_compilation",
+      "default_eligible": true,
+      "source_ids": [
+        "HongKong_HKO",
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The 1941 seasonal and occupation changes are represented by separate dated rows."
+    },
+    {
+      "rule_id": "hong-kong-1941-summer-utc9",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1941,
+      "end_year_max": 1941,
+      "start_date": "1941-06-15",
+      "end_date": "1941-09-30",
+      "offset_seconds": 32400,
+      "time_basis": "Hong Kong Summer Time",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "civil",
+        "government"
+      ],
+      "adoption_status": "official summer-time interval",
+      "evidence_grade": "official_observatory_and_iana",
+      "default_eligible": false,
+      "source_ids": [
+        "HongKong_HKO",
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "One-hour advance over the pre-1941 +08:00 standard."
+    },
+    {
+      "rule_id": "hong-kong-1941-winter-utc830",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1941,
+      "end_year_max": 1941,
+      "start_date": "1941-10-01",
+      "end_date": "1941-12-24",
+      "offset_seconds": 30600,
+      "time_basis": "Hong Kong Winter Time",
+      "meridian_deg_east": 127.5,
+      "clock_context": [
+        "civil",
+        "government"
+      ],
+      "adoption_status": "documented half-hour fallback interval",
+      "evidence_grade": "IANA_maintainer_note_and_archival_compilation",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "A distinct +08:30 interval; do not model 1941 as a simple +1 DST season."
+    },
+    {
+      "rule_id": "hong-kong-japanese-time-1941-1945",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1941,
+      "end_year_max": 1945,
+      "start_date": "1941-12-25",
+      "end_date": "1945-11-17",
+      "offset_seconds": 32400,
+      "time_basis": "Japanese/Tokyo standard time",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "occupation",
+        "civil"
+      ],
+      "adoption_status": "wartime occupation clock",
+      "evidence_grade": "IANA_maintainer_note_and_official_observatory",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "HongKong_HKO",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The HKO summer-time table lists 1942-1945 as year-round summer time; the actual civil offset was +09:00."
+    },
+    {
+      "rule_id": "hong-kong-gmt8-1945-1971",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": 1971,
+      "start_date": "1945-11-18",
+      "offset_seconds": 28800,
+      "time_basis": "Hong Kong standard time, GMT+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "observatory"
+      ],
+      "adoption_status": "official postwar standard",
+      "evidence_grade": "official_observatory_and_iana",
+      "default_eligible": true,
+      "source_ids": [
+        "HongKong_HKO",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Seasonal DST overlays apply in selected years through 1979."
+    },
+    {
+      "rule_id": "macau-japanese-time-1941-1945",
+      "region_scope": [
+        "macau"
+      ],
+      "start_year_min": 1941,
+      "end_year_max": 1945,
+      "start_date": "1941-12-22",
+      "end_date": "1945-09-30",
+      "offset_seconds": 32400,
+      "time_basis": "Japanese/Tokyo standard time",
+      "meridian_deg_east": 135,
+      "clock_context": [
+        "civil",
+        "occupation"
+      ],
+      "adoption_status": "wartime standard; +10 summer-time overlay in selected years",
+      "evidence_grade": "archival_compilation_with_gazette_references",
+      "default_eligible": false,
+      "source_ids": [
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Returned to +08:00 on 1945-10-01."
+    },
+    {
+      "rule_id": "macau-gmt8-after-1945",
+      "region_scope": [
+        "macau"
+      ],
+      "start_year_min": 1945,
+      "end_year_max": null,
+      "start_date": "1945-10-01",
+      "offset_seconds": 28800,
+      "time_basis": "Macao standard time, GMT/UTC+08:00",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "observatory"
+      ],
+      "adoption_status": "official postwar standard with selected DST years",
+      "evidence_grade": "archival_compilation_with_gazette_references",
+      "default_eligible": true,
+      "source_ids": [
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The exact 1942 summer-time start remains disputed (17 October vs 17 November)."
+    },
+    {
+      "rule_id": "shanghai-local-mean-time-pre-1901",
+      "region_scope": [
+        "shanghai"
+      ],
+      "start_year_min": null,
+      "end_year_max": 1900,
+      "offset_seconds": 29143,
+      "time_basis": "Shanghai local mean time (IANA historical value)",
+      "meridian_deg_east": 121.4291667,
+      "clock_context": [
+        "local-civil",
+        "technical-database-candidate"
+      ],
+      "adoption_status": "historical database candidate; conflicts with the observatory 120°E time-signal record",
+      "evidence_grade": "technical_database_low_confidence",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Keep separate from the Xujiahui 120°E observatory signal; do not collapse the two into one citywide clock."
+    },
+    {
+      "rule_id": "china-customs-utc8-from-1900",
+      "region_scope": [
+        "coastal_ports",
+        "customs_ports",
+        "mainland_coast"
+      ],
+      "start_year_min": 1900,
+      "end_year_max": null,
+      "offset_seconds": 28800,
+      "time_basis": "UTC+08 world standard time used as customs common time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "customs",
+        "port",
+        "early-standard-time"
+      ],
+      "adoption_status": "1938 official Guangxi government monograph retrospectively dates customs use to 1900; 1902 sources describe broader Hart-led coastal standardization.",
+      "evidence_grade": "official_historical_monograph",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "Treat 1900 as an initial customs-use milestone, not necessarily the same event as the 1902 wider coastal-port standardization."
+    },
+    {
+      "rule_id": "five-zone-1919-framework-guangxi-witness",
+      "region_scope": [
+        "mainland_general",
+        "zone_kunlun",
+        "zone_huizang",
+        "zone_longshu",
+        "zone_zhongyuan",
+        "zone_changbai"
+      ],
+      "start_year_min": 1919,
+      "end_year_max": 1949,
+      "offset_seconds": null,
+      "time_basis": "five-zone framework as retrospectively dated by the 1938 Guangxi government monograph",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "national-zone-plan",
+        "retrospective-official-source"
+      ],
+      "adoption_status": "The 1938 source says the Central Observatory established five zones in Minguo 8 (1919); other sources date the proposal to 1918.",
+      "evidence_grade": "official_historical_monograph",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "A framework/date witness only; it does not supply evidence of uniform regional civil-clock adoption."
+    },
+    {
+      "rule_id": "five-zone-1919-changbai-125e",
+      "region_scope": [
+        "zone_changbai",
+        "mainland_northeast"
+      ],
+      "start_year_min": 1919,
+      "end_year_max": 1949,
+      "offset_seconds": 30600,
+      "time_basis": "Changbai standard as printed in the 1938 Guangxi government monograph: 125°E with a stated UTC+08:30 half-zone offset",
+      "meridian_deg_east": 125,
+      "zone_name": "Changbai (1938 witness)",
+      "clock_context": [
+        "planned-zone",
+        "regional-standard"
+      ],
+      "adoption_status": "Source-specific alternative to the 127.5°E / UTC+08:30 Changbai arm.",
+      "evidence_grade": "official_historical_monograph",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "The source prints a 125°E meridian and separately states UTC+08:30. Arithmetic from 125°E yields UTC+08:20. Preserve the printed +08:30 and a separate arithmetic-derived +08:20 arm; do not silently reconcile the discrepancy.",
+      "source_printed_offset_seconds": 30600,
+      "meridian_derived_offset_seconds": 30000
+    },
+    {
+      "rule_id": "guangxi-local-standard-110e-1933-1942",
+      "region_scope": [
+        "guangxi"
+      ],
+      "start_year_min": 1933,
+      "end_year_max": 1942,
+      "start_date": "1933-08-01",
+      "end_date": "1942-10-31",
+      "offset_seconds": 26400,
+      "time_basis": "Guangxi provincial standard time at 110°E",
+      "meridian_deg_east": 110,
+      "clock_context": [
+        "provincial-civil",
+        "government",
+        "road",
+        "river",
+        "telegraph",
+        "public-time-signal"
+      ],
+      "adoption_status": "Provincial standard adopted in 1933; official instructions required vehicles and vessels operating in the province to follow it and supplied clock/time-signal procedures.",
+      "evidence_grade": "official_provincial_monograph",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "110°E equals UTC+07:20. This is not the same as the national Longshu UTC+07:00 zone. The exact day in August 1933 is not given in the consulted source."
+    },
+    {
+      "rule_id": "guangxi-local-standard-120e-from-1942-11-01",
+      "region_scope": [
+        "guangxi"
+      ],
+      "start_year_min": 1942,
+      "end_year_max": 1945,
+      "start_date": "1942-11-01",
+      "offset_seconds": 28800,
+      "time_basis": "Guangxi standard changed to 120°E time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "provincial-civil",
+        "wartime",
+        "government"
+      ],
+      "adoption_status": "A prefatory note in the scanned Guangxi monograph states the province changed to 120°E time from 1942-11-01 for wartime communications convenience.",
+      "evidence_grade": "official_source_note_provenance_unresolved",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "The scanned volume is otherwise dated 1938; the insertion or later-edition provenance of this 1942 note is unresolved. Keep the date as a source-reported alternative pending the 1942 order."
+    },
+    {
+      "rule_id": "beijing-time-utc8-city-by-city-1950-1953",
+      "region_scope": [
+        "mainland_general",
+        "mainland_east",
+        "mainland_central",
+        "mainland_southwest",
+        "mainland_northwest"
+      ],
+      "start_year_min": 1950,
+      "end_year_max": 1953,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing/120°E standard time during gradual post-civil-war adoption",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "radio",
+        "government",
+        "transport"
+      ],
+      "adoption_status": "Gradual city-by-city convergence around 1950–1953; not one nationwide effective date.",
+      "evidence_grade": "scholarly_article_summary_and_IANA_correspondence",
+      "default_eligible": false,
+      "source_ids": [
+        "Guo_2003_BeijingTime_PRCEarly",
+        "IANA_MailingList_2014",
+        "NTSC_2021"
+      ],
+      "notes": "Xi’an is reported to have announced a change from Longshu to Beijing Time effective 1949-11-03; Chengdu issued a time-change instruction on 1950-01-06. These city records should not be generalized to all regions."
+    },
+    {
+      "rule_id": "xian-beijing-time-from-1949-11-03",
+      "region_scope": [
+        "xian"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1949,
+      "start_date": "1949-11-03",
+      "offset_seconds": 28800,
+      "time_basis": "Beijing/120°E time replacing Longshu time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "radio",
+        "government"
+      ],
+      "adoption_status": "Reported Xi’an People’s Government notice dated 1949-11-02, effective 1949-11-03.",
+      "evidence_grade": "secondary_citation_to_local_notice",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_MailingList_2014",
+        "Guo_2003_BeijingTime_PRCEarly"
+      ],
+      "notes": "Original Xi’an notice not yet retrieved."
+    },
+    {
+      "rule_id": "chengdu-beijing-time-from-1950-01-06",
+      "region_scope": [
+        "chengdu"
+      ],
+      "start_year_min": 1950,
+      "end_year_max": 1950,
+      "start_date": "1950-01-06",
+      "offset_seconds": 28800,
+      "time_basis": "Beijing/120°E time replacing Longshu time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "civil",
+        "government",
+        "public-time-signal"
+      ],
+      "adoption_status": "Reported Chengdu Garrison Command instruction dated 1950-01-06 to adjust watches using daily noon sirens.",
+      "evidence_grade": "secondary_citation_to_local_notice",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_MailingList_2014",
+        "Guo_2003_BeijingTime_PRCEarly"
+      ],
+      "notes": "The instruction date is recorded; exact local clock transition moment and original notice still need retrieval."
+    },
+    {
+      "rule_id": "xinjiang-urumqi-work-schedule-1975",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1975,
+      "end_year_max": 1976,
+      "start_date": "1975-05-01",
+      "offset_seconds": 21600,
+      "time_basis": "Urumqi/Xinjiang time for designated work schedules",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "government-work-schedule",
+        "factories",
+        "mines",
+        "businesses",
+        "schools"
+      ],
+      "adoption_status": "Notice dated 1975-04-07, effective 1975-05-01; excluded military, railway, civil aviation, postal and telecommunication services; implementation was poor.",
+      "evidence_grade": "IANA_mailing_list_summary_of_regional_notice",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_MailingList_2014",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "A work-schedule rule, not proof that all clocks or birth registers in Xinjiang switched."
+    },
+    {
+      "rule_id": "xinjiang-urumqi-work-schedule-1977",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1977,
+      "end_year_max": 1985,
+      "start_date": "1977-06-10",
+      "offset_seconds": 21600,
+      "time_basis": "Urumqi/Xinjiang time for work and meeting schedules",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "government-work-schedule",
+        "meetings",
+        "local-civil"
+      ],
+      "adoption_status": "A 1977-06-10 notice reiterated Urumqi Time for work/meeting schedules after poor implementation of the 1975 instruction.",
+      "evidence_grade": "IANA_mailing_list_summary_of_regional_notice",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_MailingList_2014",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Notice date is known; exact effective date and institution-level compliance are not."
+    },
+    {
+      "rule_id": "xinjiang-urumqi-provincewide-from-1986-02-01",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1986,
+      "end_year_max": null,
+      "start_date": "1986-02-01",
+      "offset_seconds": 21600,
+      "time_basis": "Urumqi/Xinjiang local time as provincial default",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "civil",
+        "government",
+        "local-public-time"
+      ],
+      "adoption_status": "Xinjiang People’s Government decision effective 1986-02-01: the entire province was to use Urumqi Time; Beijing Time must be stated explicitly when used.",
+      "evidence_grade": "IANA_mailing_list_summary_of_regional_notice",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_MailingList_2014",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "Beijing Time remained in use in transport, military and other institutional contexts. Do not assume one clock for every record."
+    },
+    {
+      "rule_id": "five-zone-1919-changbai-125e-arithmetic",
+      "region_scope": [
+        "zone_changbai",
+        "mainland_northeast"
+      ],
+      "start_year_min": 1919,
+      "end_year_max": 1949,
+      "offset_seconds": 30000,
+      "time_basis": "arithmetic-derived local standard from the 1938 witness 125°E meridian",
+      "meridian_deg_east": 125,
+      "zone_name": "Changbai (125°E arithmetic arm)",
+      "clock_context": [
+        "planned-zone",
+        "derived-sensitivity"
+      ],
+      "adoption_status": "Derived arithmetic sensitivity only; the monograph itself prints UTC+08:30 for 125°E.",
+      "evidence_grade": "derived_from_official_historical_monograph",
+      "default_eligible": false,
+      "source_ids": [
+        "Guangxi_StandardTime_1938"
+      ],
+      "notes": "125°E × 4 minutes per degree = UTC+08:20. This is not the offset printed by the source; keep it separate from the +08:30 printed arm."
+    }
+  ],
+  "dst_overlays": [
+    {
+      "overlay_id": "mainland-prc-dst-1986-1991",
+      "region_scope": [
+        "mainland_general",
+        "mainland_east",
+        "mainland_central",
+        "mainland_northeast",
+        "mainland_south"
+      ],
+      "start_year_min": 1986,
+      "end_year_max": 1991,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {
+        "1986": {
+          "start": "1986-05-04",
+          "end": "1986-09-14"
+        },
+        "1987": {
+          "start": "1987-04-12",
+          "end": "1987-09-13"
+        },
+        "1988": {
+          "start": "1988-04-17",
+          "end": "1988-09-11"
+        },
+        "1989": {
+          "start": "1989-04-16",
+          "end": "1989-09-10"
+        },
+        "1990": {
+          "start": "1990-04-15",
+          "end": "1990-09-16"
+        },
+        "1991": {
+          "start": "1991-04-14",
+          "end": "1991-09-15"
+        }
+      },
+      "clock_change_local_time": "02:00",
+      "adoption_status": "official mainland policy; exact local practice requires regional check",
+      "evidence_grade": "official_notices_and_iana",
+      "source_ids": [
+        "PRC_DST_1986",
+        "PRC_DST_1987",
+        "PRC_DST_1992",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "No mainland DST from 1992. The 1987 notice instructs southwest/northwest areas to preserve their time system and adjust work schedules; do not automatically add one hour there."
+    },
+    {
+      "overlay_id": "xinjiang-dst-conditional-1986-1991",
+      "region_scope": [
+        "xinjiang"
+      ],
+      "start_year_min": 1986,
+      "end_year_max": 1991,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {
+        "1986": {
+          "start": "1986-05-04",
+          "end": "1986-09-14"
+        },
+        "1987": {
+          "start": "1987-04-12",
+          "end": "1987-09-13"
+        },
+        "1988": {
+          "start": "1988-04-17",
+          "end": "1988-09-11"
+        },
+        "1989": {
+          "start": "1989-04-16",
+          "end": "1989-09-10"
+        },
+        "1990": {
+          "start": "1990-04-15",
+          "end": "1990-09-16"
+        },
+        "1991": {
+          "start": "1991-04-14",
+          "end": "1991-09-15"
+        }
+      },
+      "clock_change_local_time": "02:00",
+      "adoption_status": "conditional; some clocks advanced, others retained standard time",
+      "evidence_grade": "IANA_maintainer_note_and_official_notice",
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "PRC_DST_1987"
+      ],
+      "notes": "IANA describes four simultaneous clock bases in Xinjiang during the DST era: Beijing +08/+09 and Xinjiang +06/+07. Do not apply the +1 overlay unless the actual clock used it."
+    },
+    {
+      "overlay_id": "shanghai-tianjin-dst-trial-1919",
+      "region_scope": [
+        "shanghai",
+        "tianjin"
+      ],
+      "start_year_min": 1919,
+      "end_year_max": 1919,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {
+        "1919": {
+          "start": "1919-04-13",
+          "end": "1919-10-01"
+        }
+      },
+      "adoption_status": "local trial; not national",
+      "evidence_grade": "IANA_historical_note",
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "IANA records a 1919 Shanghai/Tianjin summer-time trial; actual institution-level clock use should be checked."
+    },
+    {
+      "overlay_id": "shanghai-wartime-dst-1940-1949",
+      "region_scope": [
+        "shanghai"
+      ],
+      "start_year_min": 1940,
+      "end_year_max": 1949,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {},
+      "adoption_status": "authority- and district-dependent wartime clock changes",
+      "evidence_grade": "IANA_historical_note",
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Do not treat this as one uniform Shanghai-wide rule: multiple authorities and districts used different clocks, and some institutions did not shift."
+    },
+    {
+      "overlay_id": "hong-kong-summer-time-1946-1979",
+      "region_scope": [
+        "hong_kong"
+      ],
+      "start_year_min": 1946,
+      "end_year_max": 1979,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {},
+      "adoption_status": "official seasonal summer-time system; 1942-1945 applied year-round",
+      "evidence_grade": "official_observatory",
+      "source_ids": [
+        "HongKong_HKO",
+        "IANA_TZDB_ASIA",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Seasonal summer time from 1946 through 1979. Wartime 1941-1945 offsets are represented as separate base-clock rows."
+    },
+    {
+      "overlay_id": "macau-summer-time-1942-1943",
+      "region_scope": [
+        "macau"
+      ],
+      "start_year_min": 1942,
+      "end_year_max": 1943,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {},
+      "adoption_status": "wartime summer-time overlay on +09:00",
+      "evidence_grade": "archival_compilation_with_gazette_references",
+      "source_ids": [
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "notes": "A 1942 decree date is disputed: the archival compilation reads 17 October while IANA's data uses 17 November. Keep both as unresolved until the original gazette image is rechecked."
+    },
+    {
+      "overlay_id": "macau-summer-time-1946-1976-and-1979",
+      "region_scope": [
+        "macau"
+      ],
+      "start_year_min": 1946,
+      "end_year_max": 1979,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {},
+      "adoption_status": "seasonal in selected years; not continuous in 1977-1978",
+      "evidence_grade": "archival_compilation_with_gazette_references",
+      "source_ids": [
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "notes": "The archival compilation records 1946-1976 and 1979; do not assume every year in the interval had DST."
+    },
+    {
+      "overlay_id": "taiwan-dst-1946-1961-1974-1979",
+      "region_scope": [
+        "taiwan"
+      ],
+      "start_year_min": 1946,
+      "end_year_max": 1979,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {},
+      "adoption_status": "seasonal in 1946-1961, 1974-1975, and 1979 only",
+      "evidence_grade": "official_museum_and_archival_compilation",
+      "source_ids": [
+        "Taiwan_NMTH",
+        "ProjectArmillary_China"
+      ],
+      "notes": "Taiwan's DST schedule is distinct from mainland PRC's 1986-1991 system."
+    },
+    {
+      "overlay_id": "southwest-northwest-work-schedule-exception-1987-1991",
+      "region_scope": [
+        "mainland_southwest",
+        "mainland_northwest"
+      ],
+      "start_year_min": 1987,
+      "end_year_max": 1991,
+      "offset_delta_seconds": 0,
+      "dates_by_year": {},
+      "adoption_status": "official instruction to keep the time system unchanged and adjust work schedules instead",
+      "evidence_grade": "official_state_council_notice",
+      "source_ids": [
+        "PRC_DST_1987"
+      ],
+      "notes": "This is not a +1 clock overlay. It prevents blindly applying mainland DST to western/southwestern clocks."
+    }
+  ],
+  "unresolved_items": [
+    "Exact civil-clock adoption and boundary maps for each 1918/1939/1945 five-zone region.",
+    "Harbin Time numeric offsets and exact transition dates from the 1903-1932 railway records; the 2026 paper's abstract is insufficient.",
+    "Exact Xinjiang local-time adoption date before the 1986 regional recognition; IANA says pre-1986 records are poor.",
+    "Which Xinjiang institutions used Beijing vs Xinjiang time and which advanced clocks in each 1986-1991 DST season.",
+    "Exact Tibet transition date from UTC+06 to Beijing UTC+08 during 1959.",
+    "The 1949-1950 switch from the reported Beijing apparent-solar-time calls to the fixed UTC+08 standard.",
+    "Original 1945 Yan'an Huaxi-time notice and exact end date.",
+    "Original Macau 1942 DST decree image to resolve the 17 October vs 17 November discrepancy.",
+    "Shanghai 1940-1949 district- and institution-specific clock histories."
+  ],
+  "relative_time_relations": [
+    {
+      "relation_id": "harbin-cer-vs-south-manchuria-railway-1926",
+      "date": "1926-04",
+      "source_id": "Bradshaw_1926_RailwayTime",
+      "clock_a": "Chinese Eastern Railway Time / Harbin Time",
+      "clock_b": "South Manchuria Railway Time",
+      "relative_offset_seconds": 4980,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "Bradshaw railway guide, printed p. lxxvii, PDF page 30",
+      "source_statement": "The Chinese Eastern Railway Time is 1 hour 23 minutes in advance of the South Manchuria Railway Time.",
+      "status": "source-backed relative relation; absolute offsets unresolved",
+      "limitations": [
+        "Do not assume the South Manchuria Railway Time label is identical to the guide’s separate “Manchurian and Chinese Time” label.",
+        "Do not derive either clock’s UTC offset from the relative difference alone."
+      ]
+    }
+  ]
+}
