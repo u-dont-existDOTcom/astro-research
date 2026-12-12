@@ -23,10 +23,35 @@ Swiss Ephemeris distinguishes TT, UT1 and UTC. Before 1972, UTC did not exist as
 
 - `YearBoundary.time_scale` is UT1 before 1972 and UTC from 1972.
 - Exact Li Chun comparisons reject a UTC input against a UT1 boundary, or vice versa. The caller must convert first.
-- `YearBoundary.time_scale` is UT1 before 1972 and UTC from 1972.
 - `calendar_date_assignments` requires UT1 for pre-1972 almanac instants and UTC from 1972; it refuses to treat IANA's modern zone history as a historical Chinese birth clock.
 - `issued_historical` uses UTC+8 to reproduce pre-1914 printed date labels, Beijing LMT in 1914–1928, and 120°E thereafter. The separate `beijing_apparent_solar_1901_1913` arm is explicitly a modern reconstruction, not the Qing 1742 algorithm.
 - The 1914 and 1929 meridian-transition windows retain both possible date assignments rather than selecting one silently. The 1971/1972 UT1-to-UTC crossover also fails closed pending explicit conversion.
+
+## Third calendar witness and issued-term boundary scope
+
+The [ChineseZodiac Open Chinese Calendar Data, 1901–2100](https://chinesezodiac.com/data/chinese-calendar) v1.0.0 is a third, separately maintained calendar witness under CC BY 4.0. Its 21 decade CSVs plus lunar-month, new-year and solar-term summaries were downloaded outside the repository and all 24 consumed files were verified against the published manifest (SHA-256 of `index.json`: `b37c8c1555058b143ffddb4b97669ae72e48acb5cd7136a5b319a30c5c96002a`). The data files themselves are not copied into this repository.
+
+Full comparison across all 73,049 daily rows:
+
+| Comparison with the third witness | Result |
+|---|---:|
+| sxtwl 2.0.7: lunar year, signed month, lunar day, lunar-year Ganzhi, Li Chun-year Ganzhi and day Ganzhi | 0 disagreements |
+| lunar-python 1.4.8: same fields | 30 lunar-day disagreements and 1 signed-month disagreement |
+| Solar-term date/name labels | 4,800 / 4,800 matched |
+
+The lunar-python disagreements are all one event: the 2057-09-28 new moon and the following lunar month. On September 28 it assigns lunar 8/30 where the third witness and sxtwl assign 9/1; the day field remains one day behind through the rest of that 30-day month. This is not 30 independent failures. The 200 Li Chun calendar dates were also checked; both providers' Li Chun-year labels match the third witness on those dates.
+
+The three issued solar-term date exceptions are **all Zhongqi**, not Jie: Minor Snow 1912 (index 21), Autumn Equinox 1913 (index 17), and Major Cold 1979 (index 1). The dataset's rule says solar-month Ganzhi changes on Jie; leap-month assignment uses the first month without a Zhongqi. In all three exceptions, the computed and issued dates fall in the same lunar month, with unchanged lunar-year label, Li Chun-year label, solar-month pillar and Chinese-New-Year flag:
+
+| Term | Computed date | Issued date | Lunar month on both dates |
+|---|---|---|---|
+| Minor Snow 1912 | Nov 22 | Nov 23 | 1912 month 10 |
+| Autumn Equinox 1913 | Sep 23 | Sep 24 | 1913 month 8 |
+| Major Cold 1979 | Jan 20 | Jan 21 | 1978 month 12 |
+
+Therefore these three corrections change the printed solar-term date label, but **do not change a Zi Wei lunar-month or year boundary**, and do not open a BaZi solar month. They remain explicit source-date alternatives; the astronomical instant is never rewritten. The implementation classifies Jie/Zhongqi from the published 24-term index and tests that these exceptions are not incorrectly injected into Zi Wei boundary rules.
+
+The audit is reproducible with `tools/timing_tests/ziwei_third_calendar_witness_audit.py --data-dir PATH_TO_DOWNLOADED_DATASET`. It checks the manifest hashes before reading the dataset. The compact result is saved at [ziwei_third_calendar_witness_audit_20261212.json](../../tools/timing_tests/ziwei_third_calendar_witness_audit_20261212.json). The solar-year pillar comparison includes all 200 Li Chun dates. Attribution: Chinese calendar data by chinesezodiac.com, CC BY 4.0, https://chinesezodiac.com/data/chinese-calendar.
 
 The chart generator now has independent `clock_bases` and `calendar_meridians` axes. Its default remains 96 candidates for compatibility; adding date-meridian arms expands the product without changing the hour clock. The new `ziwei_period_axes.py` adapter applies the same independent axes to point-in-time period states and half-open event intervals. It detects state changes on a configurable grid (15 minutes by default), bisects detected boundaries to microsecond resolution, and verifies duration conservation. It fails closed when a sample falls in a historical multi-date transition window. The 15-minute grid is a detection strategy, not a proof that arbitrary unmodelled discontinuities cannot occur; reduce it for especially dense boundary regions or add source-specific boundaries.
 
@@ -72,11 +97,11 @@ The 1901–2100 daily audit still finds 30 consecutive provider disagreements, a
 
 ## Verification
 
-- Historical meridian tests cover the 1901–1913 issued-date UTC+8 rule versus apparent-solar reconstruction, the 1912/1913/1979 issued solar-term date overrides, the 1914, 1916 and 1920 near-midnight lunar-month starts, 1917/1927/1928 solar-term dates, the 1914/1929 transition windows, and explicit UT1/UTC rejection.
+- Historical meridian tests cover the 1901–1913 issued-date UTC+8 rule versus apparent-solar reconstruction, the 1912/1913/1979 issued Zhongqi date labels and their unchanged Zi Wei boundaries, the 1914, 1916 and 1920 near-midnight lunar-month starts, 1917/1927/1928 solar-term dates, the 1914/1929 transition windows, and explicit UT1/UTC rejection.
 - Clock tests cover civil versus standard time during DST, longitude-only mean solar time, equation-of-time apparent solar time, late-Zi day rollover, Beijing LMT and UT1/UTC conversion.
 - The 1901–2100 daily audit remains: 73,057 dates, zero day-pillar disagreements, 30 lunar-date disagreements in the single 2057 event, zero hour-bin disagreements, 240 direct second-witness hour-formula checks and 2,448 solar-term boundaries.
 - The NOAA/Swiss EOT comparison is reproducible with `tools/timing_tests/ziwei_equation_of_time_comparison.py`: 2,400 samples, 52.13 s maximum and 18.86 s mean absolute difference.
-- The complete repository suite passed: **635 tests** under the Python 3.12.3 project virtual environment. Repository audit: **0 errors, 4 existing warnings** (three hosted GitHub controls unverified and missing repository licence); active-repository preflight, Python compilation, changed-document relative links and `git diff --check` passed.
+- The complete repository suite passed: **636 tests** under the Python 3.12.3 project virtual environment. Repository audit: **0 errors, 4 existing warnings** (three hosted GitHub controls unverified and missing repository licence); active-repository preflight, Python compilation, changed-document relative links and `git diff --check` passed.
 - The new axis interval adapter tests separate local-mean late-Zi and calendar midnight, DST transitions, Li Chun boundaries, historical transition ambiguity and duration conservation. Its 15-minute grid is only a detection grid; detected transitions are bisected to microsecond resolution.
 - All source and clock variants are kept separate; no personal chart, event scoring or predictive claim is included.
 
@@ -88,16 +113,15 @@ The 1901–2100 daily audit still finds 30 consecutive provider disagreements, a
 | lunar-python==1.4.8 | Independent lunar date, solar-term and hour-pillar calculations | Keep as a second witness; retain its 2057 disagreement |
 | Swiss Ephemeris / pyswisseph==2.10.3.2 | UTC→UT1 conversion, equation of time and apparent solar time | Reuse its time_equ; do not write a new ephemeris |
 | IANA zoneinfo | Modern birthplace civil time and DST | Use only where historical zone data is meaningful; do not infer pre-1972 Chinese local clocks from it |
-| ChineseZodiac open calendar v1.0.0 | 1901–2100 daily issued-date data, lunar-month/new-moon and solar-term files; CC BY 4.0 | Treat as a third public calendar witness, with attribution; its manifest defines UTC+8 except 1914–1928 Beijing LMT |
+| ChineseZodiac open calendar v1.0.0 | 1901–2100 daily issued-date data, lunar-month/new-moon and solar-term files; CC BY 4.0 | Full 73,049-day audit: matches sxtwl on all compared fields, including solar-year pillars; lunar-python differs only in the 2057 new-moon month; do not copy the dataset |
 | HKO conversion tables | Independent 1901–2100 Gregorian/lunar date table | Retain as external test evidence; do not redistribute its table |
 | Truhkc Zi Wei engine | Longitude-only mean-solar chart path, plus a separate EOT helper | Use as an implementation comparator, not a source authority |
 
-The novel work here is the composition layer: keeping the birth hour clock independent from the lunar-calendar date meridian, preserving the source-issued calendar corrections, and carrying those axes into interval states without double-applying offsets.
+The novel work here is the composition layer: keeping the birth hour clock independent from the lunar-calendar date meridian, preserving source-issued date labels separately from astronomical instants, and carrying the clock/date axes into interval states without double-applying offsets.
 
 ## Remaining work
 
-1. Bind the three source-issued solar-term date corrections (Minor Snow 1912, Autumn Equinox 1913, Major Cold 1979) into the relevant Zi Wei month/year boundary families; they are currently a date-only registry, not a universal instant correction.
-2. Compare the pinned providers against the ChineseZodiac v1.0.0 third witness on the historical years and the 2057 new-moon month, and preserve every disagreement.
-3. Recover source-specific birthplace civil-time histories by region. Beijing almanac LMT is not a universal historical China time zone; IANA Asia/Shanghai does not substitute for the 1914–1928 calendar meridian.
+1. Recover source-backed historical birthplace civil-time standards by region. Beijing almanac LMT is not a universal historical China time zone; IANA Asia/Shanghai does not substitute for the 1914–1928 calendar meridian.
+2. Extend the third-witness audit to the remaining source-defined calendar systems and preserve differences between issued calendar dates, astronomical instants and modern time-zone histories.
+3. Continue source-specific annual/month/day/hour outcome clauses, then bind them to the frozen private evaluation protocol. Personal evidence and individual scores remain outside this public repository.
 4. Recheck the 2057 calendar after HKO publishes the final year-specific almanac.
-5. Continue source-specific annual/month/day/hour outcome clauses, then bind them to the frozen private evaluation protocol. Personal evidence and individual scores remain outside this public repository.

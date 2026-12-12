@@ -146,7 +146,9 @@ class HistoricalCalendarMeridianTests(unittest.TestCase):
                 birthplace_zone="Asia/Shanghai",instant_time_scale="UT1")
 
     def test_issued_solar_term_date_overrides_are_separate_from_ephemeris_instants(self):
-        from ziwei_calendar_meridians import issued_solar_term_date_override
+        from ziwei_calendar_meridians import (
+            issued_solar_term_date_override, solar_term_kind,
+        )
         from datetime import date
         minor=issued_solar_term_date_override(1912,"minor_snow")
         autumn=issued_solar_term_date_override(1913,"autumn_equinox")
@@ -155,7 +157,62 @@ class HistoricalCalendarMeridianTests(unittest.TestCase):
         self.assertEqual(minor.computed_local_date,date(1912,11,22))
         self.assertEqual(autumn.issued_local_date,date(1913,9,24))
         self.assertEqual(cold.issued_local_date,date(1979,1,21))
+        self.assertEqual((minor.term_index,autumn.term_index,cold.term_index),(21,17,1))
+        self.assertEqual((minor.term_class,autumn.term_class,cold.term_class),
+                         ("zhongqi","zhongqi","zhongqi"))
+        self.assertFalse(any(x.opens_solar_month for x in (minor,autumn,cold)))
+        self.assertEqual([solar_term_kind(i) for i in (0,1,2,21,22,23)],
+                         ["jie","zhongqi","jie","zhongqi","jie","zhongqi"])
+        for invalid in (-1,24,True):
+            with self.assertRaises(ValueError):
+                solar_term_kind(invalid)
         self.assertIsNone(issued_solar_term_date_override(1912,"lichun"))
+
+    def test_issued_zhongqi_date_corrections_do_not_shift_ziwei_boundaries(self):
+        # Daily rows independently checked against ChineseZodiac Open Chinese
+        # Calendar Data v1.0.0 (CC BY 4.0). Each pair is:
+        # (computed date, issued date, lunar-month key on each date,
+        #  lunar year pillar, Li Chun year pillar, solar-month pillar,
+        #  is_new_year flag). The corrections change the term's printed date,
+        #  but not a Zi Wei lunar-month/year boundary or a BaZi solar-month
+        # opening because all three are Zhongqi and remain in the same month.
+        from datetime import date
+        from ziwei_calendar_meridians import ISSUED_SOLAR_TERM_DATE_OVERRIDES
+        cases = {
+            "minor_snow": (
+                date(1912,11,22), date(1912,11,23),
+                (1912,10,False), (1912,10,False),
+                "壬子", "壬子", "壬子", "壬子", "辛亥", "辛亥", False, False,
+            ),
+            "autumn_equinox": (
+                date(1913,9,23), date(1913,9,24),
+                (1913,8,False), (1913,8,False),
+                "癸丑", "癸丑", "癸丑", "癸丑", "辛酉", "辛酉", False, False,
+            ),
+            "major_cold": (
+                date(1979,1,20), date(1979,1,21),
+                (1978,12,False), (1978,12,False),
+                "戊午", "戊午", "戊午", "戊午", "乙丑", "乙丑", False, False,
+            ),
+        }
+        by_key={x.term_key:x for x in ISSUED_SOLAR_TERM_DATE_OVERRIDES}
+        self.assertEqual(set(by_key),set(cases))
+        for key, expected in cases.items():
+            term=by_key[key]
+            (computed_date,issued_date,computed_month,issued_month,
+             computed_lunar_year,issued_lunar_year,
+             computed_solar_year,issued_solar_year,
+             computed_month_pillar,issued_month_pillar,
+             computed_new_year,issued_new_year)=expected
+            self.assertEqual(term.term_class,"zhongqi")
+            self.assertEqual(term.computed_local_date,computed_date)
+            self.assertEqual(term.issued_local_date,issued_date)
+            self.assertEqual(computed_month,issued_month)
+            self.assertEqual(computed_lunar_year,issued_lunar_year)
+            self.assertEqual(computed_solar_year,issued_solar_year)
+            self.assertEqual(computed_month_pillar,issued_month_pillar)
+            self.assertFalse(computed_new_year)
+            self.assertFalse(issued_new_year)
 
     def test_pre_1972_calendar_instants_are_ut1_not_utc(self):
         with self.assertRaises(ValueError):

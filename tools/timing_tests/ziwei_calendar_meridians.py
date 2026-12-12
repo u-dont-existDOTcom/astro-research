@@ -1,22 +1,9 @@
-"""Calendar-date assignment under historically distinct Chinese meridians.
+"""Historical Chinese calendar meridians and issued solar-term date corrections.
 
-This module does not change the birth clock. It determines the calendar date
-label associated with an instant under an explicitly selected reference.
-
-Historical source contract:
-- Through 1911, the Qing Shixian calendar used Beijing apparent solar time
-  and an astronomical method developed in 1742.
-- The 1912–1913 Republic almanacs still used Beijing apparent solar time;
-  source-issued solar-term dates differ from modern reconstruction in two
-  documented cases.
-- From 1914 through 1928, the issued calendar used Beijing local mean time
-  (116°25'E, UT1+7:45:40).
-- From 1929 through 1971, the calendar reference was 120°E / UT1+8.
-- From 1972 onward, it is 120°E / UTC+8.
-
-The apparent-solar reconstruction is not a reproduction of the 1742 Qing
-ephemeris. It is a distinct modern-astronomy sensitivity arm. Where an
-issued almanac date is known, that source-specific date remains authoritative.
+Calendar-date assignment, birthplace civil time and apparent/mean solar clocks
+are separate inputs. An issued solar-term date label is not a replacement for
+the astronomical instant. In particular, the three documented date corrections
+are Zhongqi terms; they are not Li Chun or Jie solar-month openings.
 """
 from __future__ import annotations
 
@@ -45,6 +32,18 @@ AssignmentStatus = Literal[
     "determinate", "transition_ambiguous", "modern_reconstruction",
     "issued_calendar_reproduction",
 ]
+SolarTermKind = Literal["jie", "zhongqi"]
+
+
+def solar_term_kind(index: int) -> SolarTermKind:
+    """Classify the 24-term sequence starting with Minor Cold at index zero.
+
+    Even indexes are Jie (the solar-month openings); odd indexes are Zhongqi
+    (the major terms used to determine leap-month membership).
+    """
+    if type(index) is not int or not 0 <= index < 24:
+        raise ValueError("solar-term index must be an integer in 0..23")
+    return "jie" if index % 2 == 0 else "zhongqi"
 
 
 @dataclass(frozen=True)
@@ -137,8 +136,8 @@ def calendar_date_assignments(
     assignment rule.
 
     beijing_apparent_solar_1901_1913 is a separate modern reconstruction arm,
-    not the official issued-calendar date. Known 1912/1913/1979 solar-term
-    date corrections are available through issued_solar_term_date_override().
+    not the official issued-calendar date. Where an issued almanac date is
+    known, that source-specific date remains authoritative.
     """
     if instant_time_scale not in ("UTC", "UT1"):
         raise ValueError("instant_time_scale must be UTC or UT1")
@@ -261,25 +260,31 @@ class IssuedSolarTermDateOverride:
     year: int
     term_key: str
     term_name: str
+    term_index: int
+    term_class: SolarTermKind
     computed_local_date: date
     issued_local_date: date
     issued_clock_text: str
     source: str
 
+    @property
+    def opens_solar_month(self) -> bool:
+        return self.term_class == "jie"
+
 
 ISSUED_SOLAR_TERM_DATE_OVERRIDES = (
     IssuedSolarTermDateOverride(
-        1912, "minor_snow", "Minor Snow / 小雪",
+        1912, "minor_snow", "Minor Snow", 21, "zhongqi",
         date(1912, 11, 22), date(1912, 11, 23), "00:39",
         "Yuk Tung Liu, Computation of the Chinese calendar; 1912 issued almanac",
     ),
     IssuedSolarTermDateOverride(
-        1913, "autumn_equinox", "Autumn Equinox / 秋分",
+        1913, "autumn_equinox", "Autumn Equinox", 17, "zhongqi",
         date(1913, 9, 23), date(1913, 9, 24), "00:48",
         "Yuk Tung Liu, Computation of the Chinese calendar; 1913 issued almanac",
     ),
     IssuedSolarTermDateOverride(
-        1979, "major_cold", "Major Cold / 大寒",
+        1979, "major_cold", "Major Cold", 1, "zhongqi",
         date(1979, 1, 20), date(1979, 1, 21), "00:00",
         "Purple Mountain Observatory, Chinese Astronomical Almanac for 1979",
     ),
