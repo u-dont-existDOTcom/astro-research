@@ -32,6 +32,7 @@ class YearBoundary:
     lunar_new_year: date
     li_chun: datetime
     witness: str
+    time_scale: Literal["UTC", "UT1"] = "UTC"
 
     def __post_init__(self):
         if (type(self.year) is not int or not 1901 <= self.year <= 2100
@@ -40,29 +41,60 @@ class YearBoundary:
             or self.lunar_new_year.month not in (1, 2)
             or _aware(self.li_chun).astimezone(BEIJING).year != self.year
             or self.li_chun.astimezone(BEIJING).month != 2
-            or not isinstance(self.witness, str) or not self.witness.strip()):
+            or not isinstance(self.witness, str) or not self.witness.strip()
+            or self.time_scale not in ("UTC", "UT1")):
             raise ValueError("invalid boundary record for 1901..2100")
 
 
 def year_label(instant: datetime, boundaries: Mapping[int, YearBoundary],
-               *, mode: BoundaryMode, civil_zone: tzinfo) -> int:
-    """Year label of one instant; lunar dates compare at chosen civil midnight.
+               *, mode: BoundaryMode, civil_zone: tzinfo,
+               instant_time_scale: Literal["UTC", "UT1"] = "UTC") -> int:
+    """Year label of one instant with explicit astronomical time scale.
 
-    Li Chun is an absolute instant, not the midnight of the solar-term date.
-    A local civil zone shifts the reference lunar *date* to local midnight;
-    this is a convention sensitivity, not a local astronomical lunar calendar.
+    Lunar New Year compares the selected calendar date at the declared
+    reference meridian. Li Chun compares exact instants. Before 1972, the
+    source calendars express astronomical times in UT1, not UTC; mixed-scale
+    exact comparisons are rejected instead of pretending UTC existed.
     """
     utc = _aware(instant)
     if not isinstance(civil_zone, tzinfo):
         raise ValueError("civil_zone must be explicit")
     if mode not in ("lunar_new_year", "li_chun"):
         raise ValueError("unknown boundary mode")
-    wall = utc.astimezone(civil_zone if mode == "lunar_new_year" else BEIJING)
+    if instant_time_scale not in ("UTC", "UT1"):
+        raise ValueError("unknown instant time scale")
+    if mode == "lunar_new_year":
+        if instant_time_scale == "UT1":
+            if not isinstance(civil_zone, timezone):
+                raise ValueError("UT1 calendar dates require an explicit fixed-offset meridian")
+            offset = civil_zone.utcoffset(None)
+            if offset is None:
+                raise ValueError("fixed-offset calendar meridian required")
+            wall = (utc.replace(tzinfo=None) + offset).replace(tzinfo=civil_zone)
+        else:
+            wall = utc.astimezone(civil_zone)
+        record = boundaries.get(wall.year)
+        if record is None or record.year != wall.year:
+            raise ValueError("missing boundary for civil year")
+        return wall.year - int(wall.date() < record.lunar_new_year)
+
+    wall = utc.astimezone(BEIJING) if instant_time_scale == "UTC" else (
+        utc.replace(tzinfo=None) + BEIJING.utcoffset(None)
+    ).replace(tzinfo=BEIJING)
     record = boundaries.get(wall.year)
     if record is None or record.year != wall.year:
         raise ValueError("missing boundary for civil year")
-    before = (wall.date() < record.lunar_new_year if mode == "lunar_new_year"
-              else utc < _aware(record.li_chun))
+    if instant_time_scale != record.time_scale:
+        raise ValueError(
+            f"Li Chun boundary uses {record.time_scale}, input instant uses {instant_time_scale}; "
+            "convert the input to the matching time scale before comparison"
+        )
+    if record.time_scale == "UT1":
+        instant_value = utc.replace(tzinfo=None)
+        term_value = record.li_chun.replace(tzinfo=None) - BEIJING.utcoffset(None)
+        before = instant_value < term_value
+    else:
+        before = utc < _aware(record.li_chun)
     return wall.year - int(before)
 
 
@@ -114,22 +146,29 @@ class CalendarCoordinates:
     annual_ganzhi_mode: BoundaryMode
     witness: str
     civil_zone: str
+    birth_time_scale: Literal["UTC", "UT1"] = "UTC"
+    target_time_scale: Literal["UTC", "UT1"] = "UTC"
 
 
 def calendar_coordinates(birth: datetime, target: datetime,
                          boundaries: Mapping[int, YearBoundary], *,
                          age_mode: BoundaryMode, birth_ganzhi_mode: BoundaryMode,
                          annual_ganzhi_mode: BoundaryMode,
-                         civil_zone: tzinfo) -> CalendarCoordinates:
+                         civil_zone: tzinfo,
+                         birth_time_scale: Literal["UTC", "UT1"] = "UTC",
+                         target_time_scale: Literal["UTC", "UT1"] = "UTC") -> CalendarCoordinates:
     if _aware(target) < _aware(birth):
         raise ValueError("target predates birth")
     witnesses = {r.witness for r in boundaries.values()}
     if len(witnesses) != 1:
         raise ValueError("use one labeled witness per calculation")
     by, ty, bg, tg = (
-        year_label(instant, boundaries, mode=mode, civil_zone=civil_zone)
-        for instant, mode in ((birth, age_mode), (target, age_mode),
-                              (birth, birth_ganzhi_mode), (target, annual_ganzhi_mode))
+        year_label(instant, boundaries, mode=mode, civil_zone=civil_zone,
+                   instant_time_scale=time_scale)
+        for instant, mode, time_scale in (
+            (birth, age_mode, birth_time_scale), (target, age_mode, target_time_scale),
+            (birth, birth_ganzhi_mode, birth_time_scale),
+            (target, annual_ganzhi_mode, target_time_scale))
     )
     age = ty - by + 1
     if age < 1:
@@ -139,7 +178,7 @@ def calendar_coordinates(birth: datetime, target: datetime,
     return CalendarCoordinates(by, ty, bg, tg, age, bs, bb, ts, tb,
                                age_mode, birth_ganzhi_mode, annual_ganzhi_mode,
                                next(iter(witnesses)),
-                               str(civil_zone))
+                               str(civil_zone), birth_time_scale, target_time_scale)
 
 
 def calendar_snapshot(coords: CalendarCoordinates, *, natal_palace_branches,
@@ -176,8 +215,10 @@ def calendar_snapshot(coords: CalendarCoordinates, *, natal_palace_branches,
 def pinned_year_boundaries(year: int) -> tuple[YearBoundary, YearBoundary]:
     """Two independent software witnesses, retained separately (not averaged).
 
-    Both libraries use a UTC+8 reference. The near-boundary result must be
-    inspected across both records; disagreement is not silently reconciled.
+    The libraries preserve their own historical calendar tables. For 1912–1928,
+    the issued calendar used Beijing mean solar time; before 1912 the Qing
+    method used Beijing apparent solar time. The solar-term timestamps before
+    1972 are UT1+8, not UTC+8. The provider records remain separate.
     """
     if type(year) is not int or not 1901 <= year <= 2100:
         raise ValueError("supported year range is 1901..2100")
@@ -205,5 +246,6 @@ def pinned_year_boundaries(year: int) -> tuple[YearBoundary, YearBoundary]:
     q = Solar.fromYmd(year, 1, 1).getLunar().getJieQiTable()["立春"]
     b_term = datetime(q.getYear(), q.getMonth(), q.getDay(),
                       q.getHour(), q.getMinute(), q.getSecond(), tzinfo=BEIJING)
-    return (YearBoundary(year, a_new, terms[0], "sxtwl==2.0.7"),
-            YearBoundary(year, b_new, b_term, "lunar-python==1.4.8"))
+    scale = "UT1" if year < 1972 else "UTC"
+    return (YearBoundary(year, a_new, terms[0], "sxtwl==2.0.7", scale),
+            YearBoundary(year, b_new, b_term, "lunar-python==1.4.8", scale))

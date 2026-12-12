@@ -184,6 +184,89 @@ class DualCalendarWitnessTests(unittest.TestCase):
         self.assertTrue(all(x.natal.year_stem==x.year_stem for x in r.candidates))
         self.assertTrue(all(x.natal.year_branch==x.year_branch for x in r.candidates))
 
+    def test_hour_clock_and_lunar_calendar_date_are_independent_axes(self):
+        # The same instant is Jan 15 at UTC+8, but Jan 14 in Dakar and
+        # Jan 14 at 80E local mean solar time (21:50). Keep these axes apart.
+        instant=utc(2020,1,14,16,30)
+        r=civil_birth_candidates(
+            instant,birthplace_zone="Africa/Dakar",
+            clock_bases=("beijing_utc8","local_mean_solar"),
+            calendar_meridians=("fixed_120e","birthplace_civil_date"),
+            late_zi_policies=("same_day",),year_modes=("lunar_new_year",),
+            leap_policies=("same",),calendar_providers=("lunar-python",),
+            boundary_providers=("lunar-python",),birthplace_longitude=80,
+        )
+        by={(x.clock_basis,x.calendar_meridian):x for x in r.candidates}
+        beijing_clock=by["beijing_utc8","fixed_120e"]
+        mean_clock=by["local_mean_solar","fixed_120e"]
+        dakar_date=by["local_mean_solar","birthplace_civil_date"]
+        self.assertEqual(beijing_clock.calendar_date,datetime(2020,1,15).date())
+        self.assertEqual(mean_clock.calendar_date,datetime(2020,1,15).date())
+        self.assertEqual(dakar_date.calendar_date,datetime(2020,1,14).date())
+        self.assertEqual(beijing_clock.hour_branch,0)
+        self.assertEqual(mean_clock.hour_branch,11)
+        self.assertEqual(mean_clock.clock_wall.date(),datetime(2020,1,14).date())
+
+    def test_historical_birth_candidates_keep_apparent_clock_and_calendar_reconstruction(self):
+        instant=utc(1910,6,1,12)
+        r=civil_birth_candidates(
+            instant,birthplace_zone="Asia/Shanghai",
+            clock_bases=("local_apparent_solar",),
+            calendar_meridians=("issued_historical",),
+            late_zi_policies=("same_day",),year_modes=("lunar_new_year",),
+            leap_policies=("same",),calendar_providers=("sxtwl",),
+            boundary_providers=("sxtwl",),birthplace_longitude=116+25/60,
+            instant_time_scale="UT1",
+        )
+        self.assertEqual(len(r.candidates),1)
+        candidate=r.candidates[0]
+        self.assertEqual(candidate.calendar_status,"issued_calendar_reproduction")
+        self.assertEqual(candidate.clock_time_scale,"UT1")
+        self.assertEqual(candidate.calendar_time_scale,"UT1")
+        self.assertNotEqual(candidate.equation_of_time_minutes,0.0)
+        self.assertEqual(candidate.calendar_equation_of_time_minutes,0.0)
+        self.assertEqual(candidate.calendar_meridian,"issued_historical")
+
+    def test_pre1914_issued_calendar_and_apparent_solar_reconstruction_are_separate(self):
+        from datetime import date
+        instant=utc(1910,6,1,16,5)
+        r=civil_birth_candidates(
+            instant,birthplace_zone="Asia/Shanghai",
+            clock_bases=("beijing_utc8",),
+            calendar_meridians=("issued_historical","beijing_apparent_solar_1901_1913"),
+            late_zi_policies=("same_day",),year_modes=("lunar_new_year",),
+            leap_policies=("same",),calendar_providers=("sxtwl",),
+            boundary_providers=("sxtwl",),instant_time_scale="UT1",
+        )
+        by={x.calendar_meridian:x for x in r.candidates}
+        self.assertEqual(by["issued_historical"].calendar_date,date(1910,6,2))
+        self.assertEqual(by["beijing_apparent_solar_1901_1913"].calendar_date,date(1910,6,1))
+        self.assertEqual(by["issued_historical"].calendar_status,"issued_calendar_reproduction")
+        self.assertEqual(by["beijing_apparent_solar_1901_1913"].calendar_status,"modern_reconstruction")
+
+    def test_historical_lmt_and_fixed_120e_are_distinct_calendar_arms(self):
+        instant=utc(1916,2,3,16,5)
+        r=civil_birth_candidates(
+            instant,birthplace_zone="Asia/Shanghai",
+            clock_bases=("beijing_utc8",),
+            calendar_meridians=("issued_historical","fixed_120e"),
+            late_zi_policies=("same_day",),year_modes=("lunar_new_year",),
+            leap_policies=("same",),calendar_providers=("sxtwl",),
+            boundary_providers=("sxtwl",),instant_time_scale="UT1",
+        )
+        by={x.calendar_meridian:x for x in r.candidates}
+        self.assertEqual(by["issued_historical"].calendar_date,datetime(1916,2,3).date())
+        self.assertEqual(by["fixed_120e"].calendar_date,datetime(1916,2,4).date())
+        self.assertEqual(by["issued_historical"].hour_branch,by["fixed_120e"].hour_branch)
+
+    def test_utc_candidate_builder_refuses_historical_ut1_li_chun_boundary(self):
+        with self.assertRaises(ValueError):
+            civil_birth_candidates(
+                utc(1917,12,7,16,1),birthplace_zone="Asia/Shanghai",
+                clock_bases=("beijing_reference",),late_zi_policies=("same_day",),
+                year_modes=("li_chun",),leap_policies=("same",),
+                calendar_providers=("sxtwl",),boundary_providers=("sxtwl",))
+
     def test_invalid_inputs(self):
         with self.assertRaises(ValueError):
             civil_birth_candidates(datetime(2020,1,1),birthplace_zone="Asia/Shanghai")

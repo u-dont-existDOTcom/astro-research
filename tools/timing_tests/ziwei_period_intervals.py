@@ -58,6 +58,12 @@ class PeriodState:
     hour_life_branch: int
     month_ganzhi_five_tigers: tuple[int, int]
     month_ganzhi_palace: tuple[int, int]
+    calendar_meridian: str = "legacy"
+    calendar_status: str = "determinate"
+    instant_time_scale: str = "UTC"
+    calendar_date: date | None = None
+    equation_of_time_minutes: float = 0.0
+    clock_equation_of_time_minutes: float = 0.0
 
 
 @dataclass(frozen=True)

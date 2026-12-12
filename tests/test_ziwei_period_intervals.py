@@ -13,6 +13,10 @@ from ziwei_period_intervals import (
     civil_date_range_intervals, exposure_seconds, period_overlays_for_state,
     period_state, split_event_interval,
 )
+from ziwei_period_axes import (
+    period_state_with_axes, period_states_with_axes,
+    split_event_interval_with_axes,
+)
 
 
 def utc(y,m,d,h=0,minute=0):
@@ -198,6 +202,120 @@ class PeriodIntervalTests(unittest.TestCase):
             self.assertEqual(tuple(x.star for x in layer.mobile),("wen_chang",))
         self.assertNotEqual(overlays.month_five_tigers.stem,
                             overlays.month_palace_stem.stem)
+
+    def test_utc_interval_adapter_refuses_historical_ut1_li_chun_boundary(self):
+        with self.assertRaises(ValueError):
+            period_state(utc(1917,12,7,16,1),self.natal,
+                birthplace_zone="Asia/Shanghai",clock_basis="beijing_reference",
+                late_zi="same_day",year_mode="li_chun",leap_policy="same",
+                calendar_provider="sxtwl",boundary_provider="sxtwl")
+
+    def test_period_state_keeps_clock_and_calendar_meridian_independent(self):
+        instant=utc(2020,1,14,16,30)
+        fixed=period_state_with_axes(
+            instant,self.natal,birthplace_zone="Africa/Dakar",
+            clock_basis="local_mean_solar",calendar_meridian="fixed_120e",
+            late_zi="same_day",year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+            birthplace_longitude=80,
+        )
+        local_date=period_state_with_axes(
+            instant,self.natal,birthplace_zone="Africa/Dakar",
+            clock_basis="local_mean_solar",calendar_meridian="birthplace_civil_date",
+            late_zi="same_day",year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+            birthplace_longitude=80,
+        )
+        self.assertEqual(fixed.calendar_date,date(2020,1,15))
+        self.assertEqual(local_date.calendar_date,date(2020,1,14))
+        self.assertEqual(fixed.hour_branch,11)
+        self.assertEqual(local_date.hour_branch,11)
+        self.assertEqual(fixed.calendar_meridian,"fixed_120e")
+
+    def test_period_state_preserves_pre1914_reconstruction_status(self):
+        state=period_state_with_axes(
+            utc(1910,6,1,12),self.natal,birthplace_zone="Asia/Shanghai",
+            clock_basis="local_apparent_solar",
+            calendar_meridian="issued_historical",late_zi="same_day",
+            year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+            instant_time_scale="UT1",birthplace_longitude=116+25/60,
+        )
+        self.assertEqual(state.calendar_status,"issued_calendar_reproduction")
+        self.assertEqual(state.instant_time_scale,"UT1")
+        self.assertEqual(state.equation_of_time_minutes,0.0)
+        self.assertNotEqual(state.clock_equation_of_time_minutes,0.0)
+
+    def test_issued_historical_transition_returns_both_period_states(self):
+        states=period_states_with_axes(
+            utc(1913,12,31,16,5),self.natal,birthplace_zone="Asia/Shanghai",
+            clock_basis="beijing_utc8",calendar_meridian="issued_historical",
+            late_zi="same_day",year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+            instant_time_scale="UT1",
+        )
+        self.assertEqual(len(states),2)
+        self.assertEqual({x.calendar_status for x in states},{"transition_ambiguous"})
+        self.assertEqual({x.calendar_date for x in states},{date(1913,12,31),date(1914,1,1)})
+
+    def test_exact_interval_axes_detect_late_zi_and_calendar_midnight_separately(self):
+        start,end=utc(2020,1,14,16,0),utc(2020,1,15,2,0)
+        segments=split_event_interval_with_axes(
+            start,end,self.natal,sample_minutes=15,
+            birthplace_zone="Africa/Dakar",clock_basis="local_mean_solar",
+            calendar_meridian="fixed_120e",late_zi="next_day",
+            year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+            birthplace_longitude=80,
+        )
+        self.assertEqual(sum((x.end_utc-x.start_utc for x in segments),timedelta()),end-start)
+        starts={x.start_utc for x in segments}
+        late_boundary=next(x for x in segments if
+            abs((x.start_utc-utc(2020,1,14,17,40)).total_seconds())<0.3)
+        midnight_boundary=next(x for x in segments if
+            abs((x.start_utc-utc(2020,1,14,18,40)).total_seconds())<0.3)
+        at_late=late_boundary
+        at_midnight=midnight_boundary
+        self.assertEqual(at_late.state.calendar_date,date(2020,1,16))
+        self.assertEqual(at_midnight.state.calendar_date,date(2020,1,15))
+
+    def test_exact_interval_axes_splits_at_li_chun_instant(self):
+        segments=split_event_interval_with_axes(
+            utc(2020,2,4,8,30),utc(2020,2,4,10),self.natal,
+            sample_minutes=15,birthplace_zone="Asia/Shanghai",
+            clock_basis="beijing_utc8",calendar_meridian="issued_historical",
+            late_zi="same_day",year_mode="li_chun",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+        )
+        self.assertEqual(segments[0].state.year_label,2019)
+        self.assertEqual(segments[-1].state.year_label,2020)
+        self.assertGreater(segments[1].start_utc,segments[0].start_utc)
+        self.assertLess(segments[1].start_utc,utc(2020,2,4,10))
+
+    def test_exact_interval_axes_preserve_birthplace_dst_transition(self):
+        start,end=utc(2020,3,8,6,30),utc(2020,3,8,8,30)
+        segments=split_event_interval_with_axes(
+            start,end,self.natal,sample_minutes=15,
+            birthplace_zone="America/New_York",clock_basis="birthplace_civil",
+            calendar_meridian="birthplace_civil_date",late_zi="same_day",
+            year_mode="lunar_new_year",leap_policy="same",
+            calendar_provider="sxtwl",boundary_provider="sxtwl",
+        )
+        transition=next(x for x in segments if x.start_utc==utc(2020,3,8,7,0))
+        before=next(x for x in segments if x.end_utc==utc(2020,3,8,7,0))
+        self.assertNotEqual(before.state.hour_branch,transition.state.hour_branch)
+        self.assertEqual(sum((x.end_utc-x.start_utc for x in segments),timedelta()),end-start)
+
+    def test_ambiguous_historical_period_state_fails_closed(self):
+        with self.assertRaises(ValueError):
+            period_state_with_axes(
+                utc(1913,12,31,16,5),self.natal,
+                birthplace_zone="Asia/Shanghai",clock_basis="beijing_utc8",
+                calendar_meridian="issued_historical",late_zi="same_day",
+                year_mode="lunar_new_year",leap_policy="same",
+                calendar_provider="sxtwl",boundary_provider="sxtwl",
+                instant_time_scale="UT1",
+            )
 
     def test_invalid_intervals_and_zones(self):
         with self.assertRaises(ValueError):

@@ -9,7 +9,7 @@ longitude/equation-of-time correction is silently applied.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime, timedelta, timezone, tzinfo
 from functools import lru_cache
 from importlib.metadata import version
@@ -26,7 +26,11 @@ from ziwei_natal_core import NatalCore, natal_core
 
 UTC = timezone.utc
 CalendarProvider = Literal["sxtwl", "lunar-python"]
-ClockBasis = Literal["beijing_reference", "birthplace_wall"]
+ClockBasis = Literal[
+    "beijing_reference", "birthplace_wall", "beijing_utc8",
+    "birthplace_civil", "birthplace_standard", "local_mean_solar",
+    "local_apparent_solar", "explicit_fixed_offset",
+]
 LateZi = Literal["same_day", "next_day"]
 YearMode = Literal["lunar_new_year", "li_chun"]
 LeapPolicy = Literal["same", "next", "split15"]
@@ -205,6 +209,13 @@ class CivilBirthCandidate:
     calendar_agreement: CalendarAgreement
     lunar_year_matches_selected_year: bool
     natal: NatalCore
+    calendar_meridian: str = "issued_historical"
+    calendar_date: date | None = None
+    calendar_status: str = "determinate"
+    clock_time_scale: str = "UTC"
+    calendar_time_scale: str = "UTC"
+    equation_of_time_minutes: float = 0.0
+    calendar_equation_of_time_minutes: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -213,6 +224,7 @@ class CivilBirthResult:
     birthplace_zone: str
     candidates: tuple[CivilBirthCandidate, ...]
     calendar_witnesses: tuple[CalendarDateWitness, ...]
+    instant_time_scale: str = "UTC"
 
 
 def _clock_zone(clock_basis: ClockBasis, birthplace_zone: str | None) -> tuple[tzinfo, str]:
@@ -233,22 +245,47 @@ def civil_birth_candidates(
     *,
     birthplace_zone: str,
     clock_bases: Sequence[ClockBasis] = ("beijing_reference", "birthplace_wall"),
+    calendar_meridians: Sequence[str] = ("issued_historical",),
     late_zi_policies: Sequence[LateZi] = ("same_day", "next_day"),
     year_modes: Sequence[YearMode] = ("lunar_new_year", "li_chun"),
     leap_policies: Sequence[LeapPolicy] = ("same", "next", "split15"),
     calendar_providers: Sequence[CalendarProvider] = ("sxtwl", "lunar-python"),
     boundary_providers: Sequence[CalendarProvider] = ("sxtwl", "lunar-python"),
+    birthplace_longitude: float | None = None,
+    fixed_offset_minutes: float | None = None,
+    instant_time_scale: Literal["UTC", "UT1"] = "UTC",
 ) -> CivilBirthResult:
-    """Build every explicitly requested chart arm; never select by event fit.
+    """Build every declared clock × calendar-date × chart-rule candidate.
 
-    The default Cartesian set is 2 clocks × 2 late-Zi × 2 year boundaries ×
-    3 leap policies × 2 date witnesses × 2 year-boundary witnesses = 96 charts.
+    The clock used to assign the hour branch and late-Zi rule is independent
+    from the meridian used to assign the Gregorian date fed to the lunar
+    calendar. The default remains 96 candidates for compatibility; callers
+    can expand calendar_meridians and clock_bases to compare the full product.
+    No arm is selected by event fit.
     """
     instant_utc = _utc(instant)
     if not 1901 <= instant_utc.year <= 2100:
         raise ValueError("supported birth instant range is 1901..2100")
+    if instant_time_scale not in ("UTC", "UT1"):
+        raise ValueError("instant_time_scale must be UTC or UT1")
+
+    clock_aliases = {
+        "beijing_reference": "beijing_utc8",
+        "birthplace_wall": "birthplace_civil",
+    }
+    clock_allowed = (
+        "beijing_reference", "birthplace_wall", "beijing_utc8",
+        "birthplace_civil", "birthplace_standard", "local_mean_solar",
+        "local_apparent_solar", "explicit_fixed_offset",
+    )
+    meridian_allowed = (
+        "fixed_120e", "beijing_lmt_1914_1928",
+        "beijing_apparent_solar_1901_1913", "birthplace_civil_date",
+        "issued_historical",
+    )
     for values, allowed, label in (
-        (clock_bases, ("beijing_reference", "birthplace_wall"), "clock_bases"),
+        (clock_bases, clock_allowed, "clock_bases"),
+        (calendar_meridians, meridian_allowed, "calendar_meridians"),
         (late_zi_policies, ("same_day", "next_day"), "late_zi_policies"),
         (year_modes, ("lunar_new_year", "li_chun"), "year_modes"),
         (leap_policies, ("same", "next", "split15"), "leap_policies"),
@@ -258,73 +295,126 @@ def civil_birth_candidates(
         if not values or len(set(values)) != len(values) or any(x not in allowed for x in values):
             raise ValueError("invalid or duplicate " + label)
 
+    # Local imports avoid a module cycle: ziwei_clock_bases reuses hour_branch
+    # from this module, while the calendar-meridian adapter reuses clock math.
+    from ziwei_clock_bases import clock_candidate, chart_clock_date
+    from ziwei_calendar_meridians import calendar_date_assignments, calendar_year_label
+
     witnesses_by_date = {}
     candidates = []
-    for basis in clock_bases:
-        zone, zone_name = _clock_zone(basis, birthplace_zone)
-        wall = instant_utc.astimezone(zone)
+    assignment_count = 0
+    for requested_basis in clock_bases:
+        basis = clock_aliases.get(requested_basis, requested_basis)
+        clock = clock_candidate(
+            instant_utc, basis=basis,
+            birthplace_zone=birthplace_zone,
+            longitude=birthplace_longitude,
+            fixed_offset_minutes=fixed_offset_minutes,
+            instant_time_scale=instant_time_scale,
+        )
+        zone_name = (
+            birthplace_zone if basis in ("birthplace_civil", "birthplace_standard")
+            else (f"longitude:{birthplace_longitude}" if basis in (
+                "local_mean_solar", "local_apparent_solar") else
+                (f"fixed-offset:{fixed_offset_minutes}" if basis == "explicit_fixed_offset"
+                 else "fixed UTC+08:00"))
+        )
         for late_zi in late_zi_policies:
-            chart_wall = wall + timedelta(days=1) if late_zi == "next_day" and wall.hour == 23 else wall
-            chart_date = chart_wall.date()
-            if not 1901 <= chart_date.year <= 2100:
-                raise ValueError("late-Zi chart date outside supported calendar years")
-            key = chart_date
-            if key not in witnesses_by_date:
-                witnesses_by_date[key] = tuple(
-                    calendar_date_witness(chart_date, provider)
-                    for provider in ("sxtwl", "lunar-python")
-                )
-            sxtwl_witness, lunar_witness = witnesses_by_date[key]
-            agreement = compare_calendar_witnesses(sxtwl_witness, lunar_witness)
-            for calendar_provider in calendar_providers:
-                cw = sxtwl_witness if calendar_provider == "sxtwl" else lunar_witness
-                day_stem = cw.day_ganzhi[0]
-                hb = hour_branch(wall.hour)
-                hg = hour_ganzhi(day_stem, hb)
-                if calendar_provider == "sxtwl":
-                    actual_day = sxtwl.fromSolar(wall.year, wall.month, wall.day)
-                    raw = actual_day.getHourGZ(wall.hour, late_zi == "next_day")
-                    expected = (int(raw.tg), int(raw.dz))
-                    # At 23:00, this checks the selected same-day/next-day
-                    # day-stem convention; at all other hours both agree.
-                    if expected != hg:
-                        raise ValueError("sxtwl hour pillar disagrees with selected chart day")
-                else:
-                    actual = Solar.fromYmdHms(
-                        wall.year, wall.month, wall.day,
-                        wall.hour, wall.minute, wall.second,
-                    ).getLunar()
-                    default = _gz_pair(actual.getTimeInGanZhi())
-                    if wall.hour != 23 or late_zi == "next_day":
-                        if default != hg:
-                            raise ValueError("lunar-python hour pillar disagrees with selected chart day")
-                    # Same-day late Zi deliberately differs from lunar-python's
-                    # default next-day time pillar; the same-day stem is explicit.
-                years_needed = {
-                    chart_wall.year,
-                    chart_wall.astimezone(BEIJING).year,
-                    instant_utc.astimezone(BEIJING).year,
-                }
-                for boundary_provider in boundary_providers:
-                    boundaries = boundary_map(tuple(years_needed), boundary_provider)
-                    for year_mode in year_modes:
-                        chart_instant = chart_wall.astimezone(UTC)
-                        y = year_label(chart_instant, boundaries, mode=year_mode, civil_zone=zone)
-                        ys, yb = ganzhi(y)
-                        for leap_policy in leap_policies:
-                            core = natal_core(
-                                ys, yb, cw.signed_lunar_month, cw.lunar_day, hb,
-                                leap_policy=leap_policy,
-                            )
-                            candidates.append(CivilBirthCandidate(
-                                basis, zone_name, wall, chart_wall, chart_date, late_zi,
-                                year_mode, calendar_provider, boundary_provider,
-                                leap_policy, cw.lunar_year, cw.signed_lunar_month,
-                                cw.lunar_day, y, ys, yb, hb, hg, agreement,
-                                cw.lunar_year == y, core,
-                            ))
+            clock_date = chart_clock_date(clock, late_zi_policy=late_zi)
+            for meridian in calendar_meridians:
+                try:
+                    assignments = calendar_date_assignments(
+                        instant_utc, meridian_mode=meridian,
+                        instant_time_scale=instant_time_scale,
+                        birthplace_zone=birthplace_zone,
+                    )
+                except ValueError:
+                    # A convention may be historically inapplicable. Preserve
+                    # other declared arms; never coerce an invalid one.
+                    continue
+                for assignment in assignments:
+                    assignment_count += 1
+                    chart_date = assignment.calendar_date + timedelta(days=clock_date.day_offset)
+                    if not 1901 <= chart_date.year <= 2100:
+                        raise ValueError("calendar date outside supported years")
+                    if chart_date not in witnesses_by_date:
+                        witnesses_by_date[chart_date] = tuple(
+                            calendar_date_witness(chart_date, provider)
+                            for provider in ("sxtwl", "lunar-python")
+                        )
+                    sxtwl_witness, lunar_witness = witnesses_by_date[chart_date]
+                    agreement = compare_calendar_witnesses(sxtwl_witness, lunar_witness)
+                    for calendar_provider in calendar_providers:
+                        cw = sxtwl_witness if calendar_provider == "sxtwl" else lunar_witness
+                        day_stem = cw.day_ganzhi[0]
+                        hb = clock.hour_branch
+                        hg = hour_ganzhi(day_stem, hb)
+
+                        # Validate a provider's implicit hour convention only
+                        # when its civil date is the selected calendar date.
+                        if clock.wall_datetime.date() == chart_date:
+                            if calendar_provider == "sxtwl":
+                                actual_day = sxtwl.fromSolar(
+                                    chart_date.year, chart_date.month, chart_date.day)
+                                raw = actual_day.getHourGZ(
+                                    clock.wall_datetime.hour, late_zi == "next_day")
+                                expected = (int(raw.tg), int(raw.dz))
+                                if expected != hg:
+                                    raise ValueError(
+                                        "sxtwl hour pillar disagrees with selected chart day")
+                            else:
+                                actual = Solar.fromYmdHms(
+                                    chart_date.year, chart_date.month, chart_date.day,
+                                    clock.wall_datetime.hour, clock.wall_datetime.minute,
+                                    clock.wall_datetime.second,
+                                ).getLunar()
+                                default = _gz_pair(actual.getTimeInGanZhi())
+                                if (clock.wall_datetime.hour != 23 or late_zi == "next_day") and default != hg:
+                                    raise ValueError(
+                                        "lunar-python hour pillar disagrees with selected chart day")
+
+                        chart_instant = instant_utc + timedelta(days=clock_date.day_offset)
+                        adjusted_assignment = replace(
+                            assignment,
+                            calendar_date=chart_date,
+                            calendar_wall=assignment.calendar_wall
+                            + timedelta(days=clock_date.day_offset),
+                        )
+                        years_needed = {
+                            chart_date.year,
+                            chart_instant.astimezone(BEIJING).year,
+                        }
+                        for boundary_provider in boundary_providers:
+                            boundaries = boundary_map(tuple(years_needed), boundary_provider)
+                            for year_mode in year_modes:
+                                y = calendar_year_label(
+                                    adjusted_assignment, chart_instant, boundaries,
+                                    mode=year_mode,
+                                    instant_time_scale=instant_time_scale,
+                                )[0]
+                                ys, yb = ganzhi(y)
+                                for leap_policy in leap_policies:
+                                    core = natal_core(
+                                        ys, yb, cw.signed_lunar_month, cw.lunar_day, hb,
+                                        leap_policy=leap_policy,
+                                    )
+                                    candidates.append(CivilBirthCandidate(
+                                        requested_basis, zone_name, clock.wall_datetime,
+                                        clock_date.chart_datetime, chart_date, late_zi,
+                                        year_mode, calendar_provider, boundary_provider,
+                                        leap_policy, cw.lunar_year, cw.signed_lunar_month,
+                                        cw.lunar_day, y, ys, yb, hb, hg, agreement,
+                                        cw.lunar_year == y, core,
+                                        meridian, chart_date, assignment.status,
+                                        instant_time_scale, assignment.time_scale,
+                                        clock.equation_of_time_minutes,
+                                        assignment.equation_of_time_minutes,
+                                    ))
+    if assignment_count == 0 or not candidates:
+        raise ValueError("no valid clock/calendar candidates for the declared date and scales")
     return CivilBirthResult(
         instant_utc, birthplace_zone, tuple(candidates),
         tuple(w for day in sorted(witnesses_by_date)
               for w in witnesses_by_date[day]),
+        instant_time_scale,
     )
