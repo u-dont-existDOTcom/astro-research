@@ -1,82 +1,74 @@
-## 2026-12-12 — China historical civil time and Zi Wei outcome coverage
+# Public astrology research checkpoint
 
-- Verified canonical public repository and active task lock: u-dont-existDOTcom/astro-research, branch research/timing-method-coverage-20261206, draft PR #54. Former humandesign repository not used.
-- Added a source-indexed China historical civil-clock registry and query helper. It returns multiple candidates and does not silently choose one offset.
-- Added primary/near-primary timekeeping evidence: 1917/1918/1919/1932 JACAR records, 1924 NDL travel guide, 1925 national railway timetable transcription, 1926 Bradshaw railway guide, 1938 Guangxi government monograph, 1922 Shenbao newspaper and the 2014 IANA tz mailing-list record quoting Guo Qingsheng.
-- Important newly preserved differences: 1900 customs UTC+8 vs 1902 wider coast standard; 1918 five-zone proposal vs 1919 retrospective dating; Changbai 127.5°E/+8:30 vs a 1938 government-source 125°E/+8:30 printed offset (125°E arithmetic gives +8:20); Guangxi provincial 110°E/+7:20 standard; Manchukuo government/almanac +8 through 1936 then +9 from the 1937 almanac; Xinjiang 1969/1975/1977/1986 clock directives; Beijing Time's disputed 1949 +7:56 apparent-solar arm and gradual 1950–1953 transition.
-- Added a source-located Zi Wei Vol. II/III event/timing registry. The Vol. III annual branch table has 36 source-located clause records with chart-variable binding contracts. Wikisource, Nanyang Hall and Shidian Guji digital transcriptions were compared; Nanyang/Shidian appear aligned but their edition independence is unknown. Eighteen material/moderate or low-confidence differences and six OCR/transcription anomalies are retained, including the 巳 破財/發財 reversal. Long copied source transcripts were removed from the public registry; authored paraphrases, structured star/birth-year tokens and source locators remain.
-- Corrected a source attribution: the cited Quanshu Vol. II lines do not establish a flow-day/flow-hour palace algorithm; the current geometry is now explicitly modern iztro v2.6.5. Added a separate Quanshu Vol. III ten-ke Zi-hour boundary candidate, not converted to modern minutes.
-- Focused China/Zi Wei source and binding suite: 90 passed; the two updated privacy-guard modules: 21 passed. Full repository suite: 726 passed under .venv; repository audit: 0 errors/4 existing warnings; changed-document relative links, public-payload privacy scan and git diff check passed. Commit/push remains pending.
-- Public artifacts contain no personal birth records, interviews, event histories, private theme mappings or individual scores.
-- Next: keep draft PR #54 unmerged; inspect/reconcile its reported conflict with main and obtain a fresh hosted check on the new head, then continue China regional archival recovery (Guangxi 1942, Xi’an/Chengdu notices, Tibet 1959, Macau 1942) and finish glyph-level collation of the Xudaozang birth-hour segment clauses. No personal outcome scoring.
 ## Goal
 
-Broaden the source-defined astrology timing-method library across traditions, preserve materially different source readings, implement only reproducible rules, and distinguish discovery, selection adjustment and independent validation. Broad method discovery is permitted; a method is not invalid merely because it was discovered among many candidates.
+Maintain a broad, source-qualified, reproducible library of astrology and Human Design methods. Preserve materially different historical readings; implement only explicit rules; use synthetic tests for public code; and distinguish discovery, selection adjustment and independent validation.
 
 ## Authority / baseline
 
 - Active public repository: `u-dont-existDOTcom/astro-research`.
-- The former `humandesign` repository is archived.
-- Active timing-method branch: `research/timing-method-coverage-20261206`.
-- Draft PR: #54.
-- Separate interview/model-selection design branch: PR #52; it contains blank instruments and methodology, not participant answers.
-- Personal birth records, interviews, event histories, response codings, individual rankings and private forecast outputs remain in the private research environment.
+- The former `humandesign` repository is archived and is not an active destination.
+- Personal birth records, private interviews, event histories, response codings, individual rankings and private forecast outputs remain outside public Git.
+- Public artifacts are limited to source-derived research, generic methods/code and synthetic tests.
 
 ## Current checkpoint
 
-- VedicPupil Chapter 65 is headed Kalachakra Navamsha Dasha; its 108 clauses across 12 Amsa groups align with Goud Chapter 65’s same nine-sign sequences. It is a distinct outcome-witness layer, not a separately specified period-arithmetic engine; all 26 clause-level wording differences remain separate.
+- The public main branch contains generic timing controls, source/method documentation and synthetic tests.
+- PR #52 is a draft containing blank interview instruments and a person-specific model-selection protocol; it contains no participant answers.
+- PR #54 is a draft for expanded timing-method source coverage; its detailed source-collation work remains on that branch until reviewed and merged.
+- No personal event scoring or personal lifespan calculation is part of the public main branch.
 
-- BPHS Chapter 61 has a seven-family 32-method Ayurdaya taxonomy. Verse 15's local thirty-kind Ashtakavarga count remains unresolved; the earlier 7×4+2 candidate fails to account for the Karana repeat, and per-table versus combined counting is unknown.
-- BPHS Chapter 46 eligibility and sequence engines cover Ashtottari, seven conditional Nakshatra Dasha families, Shasthihayani, Kaala, Chakra and Yogini, with source/translation variants preserved.
-- *Bṛhat Jātaka* IX has a source map and synthetic implementations for distinct Ashtakavarga transit, age-year and SAV rules.
-- Zi Wei separates branch coordinates from natal palace indexes and has synthetic tests for classical decade/minor-limit and selected annual-star placements.
-- Jaimini sign-Dasha duration, Antardasha and sequence variants are mapped; dual-lord hierarchy and direction rules remain incomplete.
-- Generic timing controls use invented fixtures only.
-- BPHS Kalachakra Dasha has a synthetic source calculator and 144 parent-MD/AD rotation checks. Chapter 64 now has 58 individual outcome-clause records across 54 numbered verses; the separate Goud and VedicPupil Chapter 65 witnesses each have 108 sign clauses with explicit verse/clause coordinates and all twelve Amsa boundaries mapped. Five VedicPupil Amsa markers occur mid-verse.
+- China historical civil-time recovery: Harbin Time is confirmed as a distinct Chinese Eastern Railway standard from 1903–1932, but no single absolute offset is established for the full period. JACAR records B12081037400/B12081039400 establish a one-hour relative advance/restoration in 1917/1918, not UTC+08:23; B12081048900 gives Harbin +90 minutes relative to Irkutsk in 1919, not proof of DST. The 1924 guide and 1925 timetable support UTC+08:26 for those editions only. The 1926 Bradshaw +1h23 relation is direct; +09:23 is conditional on an unproven equivalence of clock labels. The legacy 1928–1932 +08:30 candidate remains low confidence. JACAR B04011418700 confirms the 1932 government/Harbin-area/CER sequence; the 2019 almanac study confirms 135°E from the 1937 almanac.
+- Zi Wei source additions: Quanshu Vol. III's 36 annual clauses have source-bound natal-star bindings; dignity lookup remains diagnostic-only because same-volume examples conflict with a simple binary application. Jielan/Jingxiang Ji is a separate competing method; the current Shixingji witness is a 2025 modern edited composite, and its annual-table attribution to the claimed 1581 base remains editor-attributed pending facsimile collation.
+- The 1607 Xudaozang text remains a separate 18-Flying-Stars system, not merged with modern 14-star Zi Wei. NLC shelf volumes 167/168/169 covers were checked as 卷之一/之二/之三. The Volume I birth-hour passage on PDF pages 11–24 has 36 distinct branch/position slots and 37 transcription occurrences because 亥时上四刻 appears twice under 天贯分宫 and 又天贯分宫. Both readings remain separate. Glyph-level collation is incomplete; no minute conversion or outcome scoring is admitted.
+- Current public research branch: research/timing-method-coverage-20261206; pushed commit ec9f36c records the publication receipt. Draft PR #54 remains open and unmerged. Main current-state information and the research-branch history have now been reconciled additively; hosted checks are pending on the resulting merge commit.
+- Final local verification before the main-branch reconciliation: 726 tests passed under the project Python 3.12.3 virtual environment; 90 focused China/Zi Wei tests passed; repository audit returned 0 errors and 4 existing warnings; changed-document links and the staged public-payload privacy scan passed.
+- The project AGENTS.md references a privacy/portability manifest, but no such file was found in the active checkout. The root README and docs/astrohd/README.md privacy rules were read and followed; no private evidence store was opened.
 
 ## Completed
-- The Kalachakra candidate specification now freezes the source-rule contract and keeps every known alternative separate; external astronomical parameters (birth-time uncertainty, coordinates/time-zone, ephemeris/time scale and calendar conversion) remain to be declared in the private validation manifest before scoring; the Moira 7.0.0 ayanamsa set is separately frozen at 17 names for its derived/tropical input paths, while an already-sidereal supplied Moon bypasses ayanamsa calculation. The private parameter/event-coding prerequisites are handled only in the authorized private evidence store; no person-level inputs, narratives, codes, receipts or scores are present in this public repository.
-- The Moira 7.0.0 Kalachakra option set is now source-verified: 17 named ayanamsa values (12 base systems plus five apparent star-anchor variants), all retained with no default. Moira Santhanam profile covers the 46.93 longitude-balance arm only; its two other source balance formulas remain separate candidates. The 17 ayanamsa options apply to derived-Moon and supplied-tropical input; supplied-sidereal input bypasses ayanamsa. Remaining external parameters are birth-time source/uncertainty, location/time-zone, actual ephemeris/time-scale receipt, and projection-clock choice. Moira’s Kalachakra result does not expose the UTC-to-UT1 source_mode, so the private runtime run must capture utc_to_ut1_with_truth and delta_t_from_jd_with_truth separately.
-- Latest Moira/candidate-spec validation: 171 focused BPHS tests passed; 364 full repository tests passed; 526 AstroHD unit tests passed (6 optional skips) under the existing Python 3.12.3 project environment; audit 0 errors/4 existing warnings; canonical preflight, local links, privacy-marker scan and git diff checks passed. System Python lacked optional analysis dependencies, so full validation used the existing project virtual environment.
 
+- Interval-aware timing controls, common circular-shift nulls, chart-decoy aggregation and alert-episode definitions were merged in PR #53.
+- Public AstroHD source and method documentation is separated from participant-derived behavioral results.
+- Mastro public-source method notes distinguish published descriptions from private software demonstrations and person-specific results.
+- Public completion-scope checks distinguish finite source calculations from complete historical algorithms and independent human validation.
 
-- Apsavya outcome instructions are correctly attributed to Chapter 64 vv.56–58 (Pramana Chapter 65 vv.56–58), separate from Chapter 46 row orientation. The same result framework applies to Apsavya; an already-Apsavya row is not reversed twice. The friend/malefic and enemy/benefic overrides have synthetic tests; the friendship taxonomy and natural benefic/malefic classification remain unresolved.
-
-- Iyer's Chapter VII cross-references are to *Bṛhat Jātaka* Chapter VII, not BPHS Chapter 7. The Yavanacharya planetary values match *Bṛhat Jātaka* VII.1; Jeevasarma is cross-referenced to VII.9. Badarayana remains commentarial-only pending a primary witness.
-- BPHS Chapter 66 v.69 defines Karana/Bindu and Sthana/Rekha; vv.70–72 describe construction and mark placement. The complement applies only to raw marks before purification.
-- Interval-aware timing controls, common circular-shift nulls, chart-decoy aggregation and alert-burden calculations are implemented and tested with invented inputs.
-
-- Latest exact-branch validation: 162 focused BPHS tests passed; the full repository suite passed 355 tests under the Python 3.12 project virtual environment; repository audit returned zero errors and four existing warnings; local documentation links, privacy scan, Python compilation and whitespace checks passed.
+- Added source-separated Harbin/CER chronology with primary JACAR records, the 1924 NDL guide, 1925 timetable transcription, 1926 Bradshaw relation and Manchukuo almanac chronology. The registry keeps relative and absolute evidence separate and selects no universal Harbin offset.
+- Added a source-located 36-slot/37-occurrence Xudaozang birth-hour outcome registry with NLC Volume I page ranges, short source anchors and editorial paraphrases; long source text is not copied into the registry.
+- Added separate Quanshu and Jielan source-bound outcome/timing documentation and synthetic regression tests. No personal outcome evidence was used.
 
 ## Blockers / unresolved
 
-1. Resolve BPHS Chapter 61 v.15's thirty-kind enumeration, including whether the count applies per mark table or across both.
-2. Map v.12 half/double/add/subtract clauses without guessing.
-3. Interpret v.5's 100/120-year scale wording.
-4. Locate a matching Jyotisha *Prakriyamala* witness.
-5. Obtain an authorized D. P. Saxena copy or a second primary Rashmi witness.
-6. Locate an independent primary Badarayana witness.
-7. Continue Chapter 70.37–42 input-layer, *guru-sthana* and inherited-remainder questions; complete Jaimini dual-lord/direction rules and remaining Zi Wei annual/childhood limits.
+- A source transcription or finite astronomical scan is not a complete historical algorithm.
+- Synthetic tests do not establish that an astrological method predicts human outcomes.
+- No independent blinded human predictive validation is certified by this public repository checkpoint.
+
+8. Harbin's original absolute CER offset before the 1924 guide remains unknown; the 1926 South Manchuria clock-label equivalence and the low-confidence 1928–1932 +08:30 candidate remain unresolved.
+9. The original Manchukuo 1936 regulation image underlying the 1937 135°E change remains to be inspected.
+10. Complete glyph-by-glyph collation of the 1607 Xudaozang birth-hour clauses remains pending; the two 亥 upper readings must remain separate until resolved by a further witness.
+11. An independently inspectable facsimile is still needed to verify the claimed 1581 Jielan base and annual-table placement.
+12. Continue regional civil-time recovery for Guangxi 1942, Xi'an/Chengdu, Tibet 1959 and Macau 1942.
 
 ## Remaining
 
-The source-specific blockers above remain open. Continue primary-witness collation and synthetic implementation checks; do not substitute private event scoring for unresolved source work.
+- Review and merge the expanded timing-method source work only after the rewritten PR #54 head passes hosted checks.
+- Continue the separate PR #52 interview-instrument review; do not use the draft instrument for confirmatory recruitment before independent review and cognitive pretesting.
 
 ## Evidence / artifacts
 
-- [Source-method coverage matrix](../docs/timing-tests/source-method-coverage-20261206.md)
-- [BPHS Kalachakra source map](../docs/timing-tests/bphs-kalachakra-source-map-20261207.md)
-- [BPHS Chapter 64 Antardasha outcome map](../docs/timing-tests/bphs-ch64-antardasha-outcome-map-20261208.md)
-- [Goud BPHS Chapter 65 Rasi-Dasha outcome comparison](../docs/timing-tests/bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
-- [Machine-readable Kalachakra outcome registry](../tools/timing_tests/bphs_kalachakra_outcomes.json)
-- [BPHS Chapter 61 Ayurdaya taxonomy](../docs/timing-tests/bphs-ch61-ayurdaya-taxonomy-source-map-20261207.md)
-- [BPHS Chapter 61 Ashtakavarga source map](../docs/timing-tests/bphs-ch61-ashtakavarga-source-map-20261207.md)
-- [Generic interval-aware controls](../docs/timing-tests/range-controls.md)
-- [Completion-claim scope audit](COMPLETION-CLAIM-AUDIT-20261122.md)
+- [Timing controls](../docs/timing-tests/range-controls.md)
+- [Timing-method overview](../docs/timing-tests/README.md)
+- [AstroHD source research](../docs/astrohd/README.md)
+- [Mastro public-source methods](../docs/mastro/README.md)
+- [Completion-claim audit](COMPLETION-CLAIM-AUDIT-20261122.md)
 
-## Next safe action
+- [China historical birthplace civil-time standards](../docs/timing-tests/china-historical-civil-time-standards-20261212.md)
+- [Harbin / Chinese Eastern Railway historical clock timeline](../docs/timing-tests/china-harbin-time-timeline-20261212.md)
+- [Zi Wei classical event/outcome rules](../docs/timing-tests/ziwei-classical-outcome-rules-20261212.md)
+- [Quanshu natal-star binding and Miao-status comparison](../docs/timing-tests/ziwei-quanshu-miao-and-group-binding-20261212.md)
+- [Jielan competing annual method](../docs/timing-tests/ziwei-jielan-competing-method-20261212.md)
+- [1607 Xudaozang 18-Flying-Stars method](../docs/timing-tests/ziwei-xudaozang-18-flying-stars-20261212.md)
 
-Freeze the private scoring protocol before any event-period scoring. Separate timing-only coverage from strict and broad domain-specific endpoints; timing-only coverage is expected to be structurally uninformative where every date belongs to a period with an outcome clause. Preserve the core event windows, exact-day sensitivity and supplementary sensitivity. Score the 58 Chapter 64 Antardasha clauses and the two distinct 108-slot Chapter 65 outcome witnesses separately. Retain every declared birth-balance, ayanamsa, software-profile, projection-clock and source-interpretation variant; do not select by event fit. Apply the same resampling transformation to every variant in each joint maximum-statistic row. Common circular shifts remain sensitivity diagnostics, not calibrated p-values, unless stationarity/shift-invariance is independently justified. A single-step maximum statistic under a valid joint null addresses the complete/global no-signal null only; strong family-wise control needs subset pivotality or valid stepdown/intersection tests. Use direct interval exposure and quiet-period episode counts for binary Dasha periods, not percentile thresholds. Then run exploratory scoring only in the authorized private evidence store; independent validation on new people or genuinely unused outcomes remains a separate stage. Do not publish personal event evidence.
+## Detailed research log
 
 ## 7–8 December 2026 — Kalachakra Dasha source candidate
 
@@ -247,4 +239,8 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 - Changed-document relative-link check passed for 13 Markdown files. The exact public-payload privacy scan checked 32 changed/new files and found no private birth/name/event markers, no email addresses, and no unexpected data/binary artifacts.
 - IANA mailing-list URL with encoded @ was verified HTTP 200. Git whitespace check passed.
 - The AGENTS.md reference to a privacy/portability manifest remains unresolved: no such manifest file was found in the active checkout. The public/private boundaries in README.md and docs/astrohd/README.md were read and followed; no private evidence store was opened.
-- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed to research/timing-method-coverage-20261206; GitHub remote head was verified to match. PR #54 remains OPEN and DRAFT. GitHub reports mergeable=CONFLICTING with main and no new hosted checks on this head; the earlier hosted run is from an older commit and does not validate this head. No merge was performed.
+- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed to research/timing-method-coverage-20261206; GitHub remote head was verified to match. PR #54 remains OPEN and DRAFT. GitHub reports mergeable=CONFLICTING with main and no new hosted checks on this head; the earlier hosted run is from an older commit and does not validate this head. No PR merge was performed; main was merged into the research branch to reconcile the three shared documentation files.
+
+## Next safe action
+
+Keep PR #54 a draft and unmerged. The additive main-branch merge candidate passed the 726-test local suite, repository audit and public-payload checks. Verify hosted checks on the merge commit before treating PR #54 as merge-ready; keep it draft and unmerged. Continue primary-source civil-time research for Guangxi, Xi'an/Chengdu, Tibet and Macau, and complete glyph-level collation of the Xudaozang birth-hour clauses. Preserve competing source readings. Do not score personal outcomes in this public source-discovery task; any later validation must use a separately frozen protocol and the authorized private evidence store.

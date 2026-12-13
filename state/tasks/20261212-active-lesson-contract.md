@@ -57,7 +57,7 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Repository audit: 0 errors, 4 warnings (hosted controls and missing licence).
 - Changed-document relative links: 13 Markdown files passed; privacy scan: 32 changed/new files, no private markers/emails/unexpected data artifacts; IANA encoded link HTTP 200; git diff --check passed.
 - Privacy/portability manifest referenced by AGENTS.md was not found in the checkout; README privacy rules were read and followed.
-- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed and the remote branch head verified. PR #54 remains OPEN and DRAFT. GitHub reports mergeable=CONFLICTING with main and no new hosted checks on this head; do not treat the older hosted run as validation of this commit. No merge was performed.
+- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed and the remote branch head verified. PR #54 remains OPEN and DRAFT. The research branch has now been additively reconciled with main (docs index, timing README and current-state checkpoint). The merge candidate passed the 726-test local suite and repository audit; hosted checks are pending on the resulting merge commit. PR #54 remains OPEN/DRAFT and unmerged.
 
 ## Next actions
 

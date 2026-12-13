@@ -42,7 +42,7 @@
 - Repository audit: 0 errors, 4 warnings (three hosted GitHub controls unverified and repository licence missing).
 - Changed-document relative-link check: 13 Markdown files passed. Exact public-payload privacy scan: 32 changed/new files, zero private-marker hits, zero email hits and no unexpected data/binary artifacts. IANA encoded mailing-list URL returned HTTP 200. Git whitespace check passed.
 - The AGENTS.md reference to a privacy/portability manifest remains unresolved because no such file was found in the active checkout; README and docs/astrohd/README privacy rules were followed.
-- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed to the existing task branch; remote head was verified to match. Draft PR #54 is OPEN and remains a DRAFT. GitHub reports mergeable=CONFLICTING with main and no new hosted checks on this head; the older December 7 workflow run does not validate this commit. No merge was performed.
+- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed to the existing task branch; remote head was verified to match. Draft PR #54 is OPEN and remains a DRAFT. The research branch has now been additively reconciled with main (docs index, timing README and current-state checkpoint). The merge candidate passed the 726-test local suite and repository audit; hosted checks are pending on the resulting merge commit. PR #54 remains OPEN/DRAFT and unmerged.
 
 ## Next actions
 
