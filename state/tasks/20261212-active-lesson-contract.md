@@ -57,11 +57,11 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Repository audit: 0 errors, 4 warnings (hosted controls and missing licence).
 - Changed-document relative links: 13 Markdown files passed; privacy scan: 32 changed/new files, no private markers/emails/unexpected data artifacts; IANA encoded link HTTP 200; git diff --check passed.
 - Privacy/portability manifest referenced by AGENTS.md was not found in the checkout; README privacy rules were read and followed.
-- No new commit/push receipt yet. Verify exact GitHub head after pushing; keep PR #54 draft and unmerged.
+- Public research commit a8b6a0d (a8b6a0dd9cae12ed64c8609fc630d35247f9caa8) was pushed and the remote branch head verified. PR #54 remains OPEN and DRAFT. GitHub reports mergeable=CONFLICTING with main and no new hosted checks on this head; do not treat the older hosted run as validation of this commit. No merge was performed.
 
 ## Next actions
 
 1. Complete the final staged-diff and exact-payload privacy/source-text review.
-2. Commit/push the public research changes to this branch and verify hosted checks.
+2. Inspect/reconcile the PR conflict with main and obtain a fresh hosted check on the current head without merging.
 3. Continue Guangxi 1942, Xi’an/Chengdu, Tibet 1959 and Macau 1942 historical clock research.
 4. Complete glyph-level collation of the Xudaozang birth-hour clauses and seek an independently inspectable Jielan facsimile.
