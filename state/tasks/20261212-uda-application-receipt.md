@@ -18,6 +18,15 @@
 
 ## Substantive research added or corrected
 
+### China regional civil-time follow-up (2026-12-13)
+
+- Guangxi 1933 NLC report inspected: provincial approval instruction dated 1933-09-01, 110°E / UTC+07:20 standard; first-use day not stated.
+- Feng Lei 2020 reports Guangxi 1938 Zhongyuan +8 and 1939 Longshu +7 wartime changes; exact local orders/dates remain unverified. An undated handwritten annotation on the 1938 monograph reports 120°E from 1942-11-01; it is not the original order.
+- Macau original DIL 764 scan confirms the 1942-04-30 23:00 one-hour advance. DIL 781's original scan orders a rollback on “o próximo dia 17” but omits the month; preserve October 17 and November 17 interpretations.
+- Xi'an 1949-11-02/11-03 notice is reproduced by Xinhua; original notice not retrieved. Chengdu: the 2010 IANA translation says 1949-12-27 but identifies it as liberation and places the announcement about ten days later; 2014 correspondence quotes the 1950-01-06 Garrison Command notice and noon-siren procedure. Original notices not retrieved.
+- Tibet: preserve a 1959 Beijing-Time candidate and a latter-half-1960 Beijing-Time candidate against UTC+06; the 2014 correspondent’s second-half-1959 date is conjectural. The 1954 almanac exception is reported but its original page has not been inspected.
+
+
 ### China historical timekeeping
 
 - JACAR B12081037400 and B12081039400 establish a one-hour relative advance from 1917-07-16 and restoration from 1918-01-11; neither supplies an absolute UTC offset. The previous +08:23 claim is withdrawn.
@@ -51,3 +60,12 @@
 3. Commit and push only the verified public research changes to the existing task branch.
 4. Verify the exact GitHub head and hosted checks; keep PR #54 unmerged.
 5. Continue primary-source regional timekeeping recovery and Xudaozang glyph-level collation.
+
+
+## 2026-12-13 final pre-publication verification
+
+- Full repository suite: **729 tests passed** under .venv; focused China historical civil-time suite: **26 passed**.
+- Canonical repository preflight and active exclusive task-lock checks passed.
+- Repository audit: **0 errors, 4 warnings**.
+- Changed-payload scan: 9 files, zero private markers, zero email addresses, zero binaries, zero broken relative links; registry source references and critical alternatives passed; git diff check passed.
+- PR #54 remains open, draft and unmerged. New changes are ready for publication to its existing branch.

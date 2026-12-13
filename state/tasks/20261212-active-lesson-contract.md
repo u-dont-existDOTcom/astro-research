@@ -23,6 +23,15 @@ Recover historically correct birthplace civil-time standards by region, beginnin
 
 ## Current research state
 
+### New China regional-clock findings (2026-12-13)
+
+- Guangxi 1933 primary report confirms approval of 110°E on 1933-09-01; first-use day not stated. May 1938 monograph still prints 110°E.
+- Feng Lei 2020 reports 1938 Zhongyuan +8 and 1939 Longshu +7 for Guangxi; exact local change orders/dates not retrieved. An undated handwritten annotation in the 1938 monograph reports 120°E from 1942-11-01; original order missing.
+- Macau DIL 764 original scan confirms 1942-04-30 23:00 advance. DIL 781 original scan says “o próximo dia 17” without month; preserve 17 October and 17 November candidates.
+- Xi'an 1949-11-02 notice effective Nov 3 is reproduced by Xinhua; original notice missing. Chengdu: 2010 IANA correspondence reports 1949-12-27 but identifies it as liberation and says the change was announced about ten days later; 2014 correspondence quotes the 1950-01-06 Garrison Command notice and noon-siren procedure. Original notices missing.
+- Tibet: preserve a 1959 Beijing-Time candidate and a latter-half-1960 Beijing-Time candidate against UTC+06; the 2014 correspondent’s second-half-1959 date is conjectural. The 1954 almanac exception is reported but the original page is not inspected.
+
+
 ### China / Harbin
 
 - Harbin Time existed as a distinct CER standard from 1903 to 1932, with multiple adjustments; no single absolute offset is established for the whole period.
@@ -63,5 +72,15 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 
 1. Complete the final staged-diff and exact-payload privacy/source-text review.
 2. Inspect/reconcile the PR conflict with main and obtain a fresh hosted check on the current head without merging.
-3. Continue Guangxi 1942, Xi’an/Chengdu, Tibet 1959 and Macau 1942 historical clock research.
+3. Retrieve the original Guangxi 1942 order and 1938/1939 local transition notices; resolve Macau DIL 781 month; retrieve Xi’an/Chengdu notices and the 1954 almanac/Tibet directive.
 4. Complete glyph-level collation of the Xudaozang birth-hour clauses and seek an independently inspectable Jielan facsimile.
+
+
+## 2026-12-13 final pre-publication verification
+
+- Full repository suite: **729 tests passed** under the project Python 3.12.3 environment; focused China historical civil-time suite: **26 passed**.
+- Canonical repository preflight and exclusive task-lock checks passed on the expected research branch.
+- Repository audit: **0 errors, 4 warnings** (existing hosted GitHub-control verification gaps and missing public licence).
+- Changed-payload scan: 9 files; zero private markers, email addresses, binaries or broken relative links. Registry source references and critical Macau/Tibet alternatives passed; git diff check passed.
+- No personal birth records, interviews, private outcome evidence or individual scores were used or added.
+- PR #54 remains OPEN/DRAFT/unmerged; the verified additions are ready to push to its existing head branch.

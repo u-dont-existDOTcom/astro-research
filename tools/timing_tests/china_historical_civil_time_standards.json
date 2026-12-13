@@ -65,9 +65,13 @@
         "Xinjiang dual clocks",
         "Tibet UTC+6 until 1959",
         "Hong Kong history",
-        "Shanghai historical offsets and DST"
+        "Shanghai historical offsets and DST",
+        "The Tibet note cites Tubten Khétsun, Memories of Life in Lhasa under Chinese Rule (2008), translator’s introduction by Matthew Akester, p. x, for a 1959 withdrawal."
       ],
-      "limitation": "The file explicitly warns that many pre-1970 records are incomplete or uncertain; Xinjiang's pre-1986 UTC+6 start is described as a guess."
+      "limitation": "The file explicitly warns that many pre-1970 records are incomplete or uncertain; Xinjiang's pre-1986 UTC+6 start is described as a guess.",
+      "limitations": [
+        "The cited memoir page has not been directly inspected; the IANA note is a maintainer’s source attribution, not a primary government time decree."
+      ]
     },
     "HarbinWu_2026": {
       "title": "An Initial Exploration of Harbin Time, the Standard Time of the Chinese Eastern Railway (1903–1932)",
@@ -135,7 +139,8 @@
       "source_type": "official time-service page",
       "url": "https://www.smg.gov.mo/en/subpage/48/page/22",
       "supports": [
-        "official Macao time service and published summer-time table"
+        "official Macao time service and published summer-time table",
+        "Official Macau time-service context used to cross-check the archival DIL sequence."
       ],
       "limitation": "The public table is incomplete for some historical periods; use the archival compilation below only with its stated discrepancies."
     },
@@ -147,9 +152,13 @@
         "Hong Kong wartime offsets",
         "Macau 1904 and wartime changes",
         "Taiwan standard-time and DST changes",
-        "mainland DST periods"
+        "mainland DST periods",
+        "Reads the DIL 781 rollback as 1942-10-17; the original DIL 781 scan has now been inspected and its month is not explicit."
       ],
-      "limitation": "Secondary compilation, not a substitute for each original gazette. It identifies an unresolved discrepancy in one 1942 Macau DST date."
+      "limitation": "Secondary compilation, not a substitute for each original gazette. It identifies an unresolved discrepancy in one 1942 Macau DST date.",
+      "limitations": [
+        "Secondary compilation, not a substitute for each original gazette. Its 1942 Macau 17 October interpretation conflicts with the 2018 IANA chronology (17 November); the primary DIL 781 wording omits the month."
+      ]
     },
     "Taiwan_NMTH": {
       "title": "National Museum of Taiwan History: historical time-zone changes in Taiwan",
@@ -194,19 +203,18 @@
       "series": "廣西統計叢書第十五種",
       "publication_date": "1938-05",
       "foreword_date": "1938-06-01",
-      "source_type": "official provincial-government monograph based on government-gazette articles",
+      "source_type": "1938 provincial-government monograph with a later handwritten annotation",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
       "supports": [
-        "1900 Customs use of UTC+08 coast time",
-        "retrospective account of five Chinese zones and meridians",
-        "1933 Guangxi province-wide 110°E standard time (UTC+07:20)",
-        "a prefatory note stating a 1942-11-01 switch to 120°E"
+        "The printed 1938 monograph documents the provincial 110°E / UTC+07:20 standard.",
+        "An undated handwritten annotation on PDF page 3 reports approval to change to 120°E from 1942-11-01 for wartime communications."
       ],
       "limitations": [
-        "The 1938 book dates the Central Observatory five-zone framework to 1919, while other witnesses date the proposal to 1918.",
-        "It gives Changbai as 125°E but separately prints UTC+08:30. The meridian arithmetic yields UTC+08:20. Preserve the source-printed and arithmetic-derived offsets as separate arms.",
-        "The scanned copy contains a prefatory note reporting a 1942-11-01 change to 120°E even though the title/foreword date the book to 1938; the note is explicitly a later-dated amendment or insert, but its provenance is not established."
-      ]
+        "The handwritten annotation is not part of the printed 1938 text and is undated/unsigned; author and provenance are unresolved.",
+        "The original 1942 provincial order has not been located.",
+        "The final handwritten phrase after the 120°E reference is not securely legible."
+      ],
+      "source_locator": "NLC scan PDF page 3 contains an undated handwritten note; the printed text on PDF pages 5–7 documents the 110°E standard and time-signal procedures."
     },
     "Shenbao_1922": {
       "title": "申報, 1922-05-01, article on China’s five standard-time zones",
@@ -230,10 +238,15 @@
       "supports": [
         "1918 five-zone proposal",
         "Changbai 127.5°E and Kunlun 82.5°E meridians",
-        "wartime Longshu standard and regional history"
+        "wartime Longshu standard and regional history",
+        "Reproduces the Xi’an municipal notice dated 1949-11-02 and effective 1949-11-03.",
+        "Reports that Chengdu adopted Beijing Time within about ten days after liberation on 1949-12-27; it does not reproduce the 1950-01-06 garrison notice.",
+        "Reports the 1954 almanac exception for Xinjiang and Tibet and a post-1959 Tibet transition."
       ],
       "limitations": [
-        "Secondary synthesis; use alongside contemporary and official documents."
+        "Secondary synthesis; use alongside contemporary and official documents.",
+        "For Chengdu, the article gives a relative chronology after liberation, not the exact 1950-01-06 notice; that date and the noon-siren detail come from the 2014 IANA correspondence.",
+        "For Tibet, “after 1959” is not an exact transition date and conflicts with a 1960 report."
       ]
     },
     "IANA_MailingList_2014": {
@@ -242,15 +255,16 @@
       "publication_date": "2014-03-26",
       "url": "https://lists.iana.org/hyperkitty/list/tz%40iana.org/2014/3/?page=2",
       "supports": [
-        "1949 Beijing Time broadcast and early city-by-city adoption",
-        "1954 almanac statement on UTC+08 outside Xinjiang and Tibet",
-        "Xi’an 1949-11-02 notice effective 1949-11-03",
-        "Chengdu 1950-01-06 time-change instruction",
-        "Xinjiang 1969, 1975, 1977 and 1986 time instructions",
-        "Tibet UTC+06 withdrawal in 1959 (second-half date remains an inference)"
+        "1949 Beijing Time broadcast and early city-by-city adoption.",
+        "1954 almanac statement on UTC+08 outside Xinjiang and Tibet.",
+        "Xi’an 1949-11-02 notice effective 1949-11-03.",
+        "Chengdu Garrison Command instruction dated 1950-01-06; the correspondence quotes the use of daily noon sirens to synchronize watches.",
+        "Xinjiang 1969, 1975, 1977 and 1986 time instructions.",
+        "Tibet UTC+06 before March 1959; the correspondent’s proposed second-half-1959 transition is explicitly a conjecture, not a located first-hand account."
       ],
       "limitations": [
-        "This is correspondence quoting/paraphrasing Guo Qingsheng and notices, not the original decrees. Retrieve the cited papers/notices before elevating every date to primary-source status."
+        "This is correspondence quoting/paraphrasing Guo Qingsheng and local notices, not the original decrees.",
+        "The second-half-1959 Tibetan transition date is the correspondent’s inference; a 2010 IANA discussion quoting Guo 2003 reports 1960 instead."
       ]
     },
     "Guo_2003_BeijingTime_PRCEarly": {
@@ -266,10 +280,15 @@
         "1949 Beijing Time naming/broadcast history",
         "reported apparent-solar-time implementation at GMT+07:56",
         "1954 Chinese Astronomical Almanac statement for UTC+08 outside Xinjiang and Tibet",
-        "Xinjiang official clock/work-schedule notices"
+        "Xinjiang official clock/work-schedule notices",
+        "Xi’an 1949-11-02 notice effective 1949-11-03, as quoted in IANA correspondence.",
+        "Chengdu Garrison Command instruction dated 1950-01-06, as quoted in IANA correspondence.",
+        "Tibet’s transition year, reported as 1960 in later IANA correspondence."
       ],
       "limitations": [
-        "The article’s author reportedly questions whether the apparent-solar-time instruction was implemented in practice. The precise transition back to UTC+08 remains unresolved."
+        "The article’s author reportedly questions whether the apparent-solar-time instruction was implemented in practice. The precise transition back to UTC+08 remains unresolved.",
+        "The original Xi’an and Chengdu notices have not been retrieved; the reported text is mediated through IANA correspondence and a 2015 Xinhua synthesis.",
+        "The Tibet 1960 boundary is a secondary report and conflicts with 1959 interpretations."
       ]
     },
     "Guo_2001_ChinaStandardTime": {
@@ -458,6 +477,147 @@
       "limitations": [
         "This directly establishes the almanac reference meridian; it should not be treated as proof that every railway, household or local clock used the same time without the separate legal/administrative evidence.",
         "The paper confirms the 1937 almanac change but does not reproduce the full original 1936 regulation."
+      ]
+    },
+    "Guangxi_StandardTime_1933_Report": {
+      "title": "廣西省採定標準時刻之經過",
+      "author": "廣西統計局",
+      "publication_date": "1933-09",
+      "source_type": "primary provincial-government report containing the approval order",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC511-027032013010985-20171_%E5%BB%A3%E8%A5%BF%E7%9C%81%E9%87%87%E5%AE%9A%E6%A8%99%E6%BA%96%E6%99%82%E5%88%BB%E4%B9%8B%E7%B6%93%E9%81%8E.pdf",
+      "source_locator": "NLC scan; PDF page 3 contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01; PDF pages 5–7 describe the 110°E standard and implementation procedures.",
+      "supports": [
+        "Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approves the proposed provincial standard-time plan.",
+        "The report selects 110°E as the provincial standard meridian, equivalent to UTC+07:20 mean solar time.",
+        "The report describes clock coordination for government offices, transport, radio/telegraph and noon time signals."
+      ],
+      "limitations": [
+        "The 1933-09-01 date is the approval-order date; the report does not separately state the first day of implementation.",
+        "This report does not establish the later 1938/1939 wartime changes."
+      ]
+    },
+    "Guangxi_1942_HandwrittenAnnotation": {
+      "title": "Undated handwritten annotation in 廣西標準時 (1938 monograph), PDF page 3",
+      "author": "Unknown annotator",
+      "publication_date": null,
+      "source_type": "undated handwritten annotation on a scanned government monograph; not the original order",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
+      "source_locator": "NLC scan PDF page 3, preliminary page above the printed foreword; the printed monograph is dated 1938-05 and the foreword 1938-06-01.",
+      "supports": [
+        "The annotation reports that, for the South China war situation and military communications, the province had approval to change to the 120°E standard from 1942-11-01.",
+        "The date 1942-11-01 and the 120°E meridian are legible in the handwritten note."
+      ],
+      "limitations": [
+        "The annotation is undated and unsigned; its author and authority are unknown.",
+        "It is a later handwritten addition to a 1938 book, not the 1942 provincial order itself.",
+        "The final phrase after 東經一百二十度 is not securely legible; it is not normalized to 平太陽時 or another technical term.",
+        "The original 1942 Guangxi provincial order has not yet been retrieved."
+      ]
+    },
+    "FengLei_2020_TimeZonePolitics": {
+      "title": "從海關時到北京時：近代中國的「時區政治」及其嬗替",
+      "author": "封磊",
+      "publication_date": "2020",
+      "source_type": "scholarly historical article",
+      "url": "https://www.aisixiang.com/data/123263.html",
+      "supports": [
+        "Reports that Guangxi used its 110°E provincial standard in 1933.",
+        "Reports that during 1938 Guangxi changed to Zhongyuan time, advancing 40 minutes from 110°E to 120°E / UTC+08:00 to align with Hunan and Guangdong.",
+        "Reports that after the 1939 national decision to use Longshu time, Guangxi changed to Longshu / 105°E / UTC+07:00.",
+        "Footnote 50 cites 廣西標準時 in Guangxi Provincial Government Gazette 1938 issue 54; footnote 51 cites Gazette 1934 issue 45 and 1937 issue 195 for the 110°E standard and local instructions.",
+        "States that Tibet Autonomous Region adopted Beijing Time after 1959, without specifying an exact date."
+      ],
+      "limitations": [
+        "The article gives years, not exact local effective days, for the 1938 and 1939 Guangxi changes.",
+        "The cited Gazette references in footnotes 50–51 document the 110°E standard and instructions, not the specific 1938/1939 change orders; those primary transition notices remain to be located."
+      ],
+      "site_updated": "2020-10-24",
+      "venue": "史林, 2020年第4期",
+      "source_locator": "Section 三 (地方军政势力自定的地方时), Guangxi paragraph; footnotes 50–51. The paragraph states Guangxi adopted 110°E in 1933, changed to Zhongyuan (+40 minutes) in 1938, and changed to Longshu in 1939."
+    },
+    "Macau_DIL764_1942_Gazette": {
+      "title": "Diploma Legislativo n.º 764, Boletim Oficial de Macau, n.º 9, 1942-04-30",
+      "publication_date": "1942-04-30",
+      "signature_date": "1942-04-18",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1942_04/MO_AH_PUB_BO_1942_04_00021_Grey.JPG",
+      "source_locator": "Official Gazette issue n.º 9, Thursday 1942-04-30; DIL 764 appears in Parte Oficial. Article 1.",
+      "supports": [
+        "Article 1 orders the colony clocks advanced by one hour at 23:00 on 1942-04-30.",
+        "The diploma is signed at the Government Residence in Macau on 1942-04-18."
+      ],
+      "limitations": [
+        "This establishes the start of the 1942 +01:00 wartime overlay, not its end date."
+      ]
+    },
+    "Macau_DIL781_1942_Gazette": {
+      "title": "Diploma Legislativo n.º 781, Boletim Oficial de Macau, n.º 21, 1942-10-10",
+      "publication_date": "1942-10-10",
+      "signature_date": "1942-10-10",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1942_10/MO_AH_PUB_BO_1942_10_00002_Grey.JPG",
+      "source_locator": "Official Gazette issue n.º 21, 1942-10-10, printed p.388; DIL 781, transitional Article 2 sole paragraph and Article 3.",
+      "supports": [
+        "Article 3 revokes DIL 764.",
+        "The transitional paragraph orders the colony clocks set back one hour at 23:00 on “o próximo dia 17”."
+      ],
+      "limitations": [
+        "The decree does not name the month for “o próximo dia 17”. The original text alone does not settle 1942-10-17 versus 1942-11-17.",
+        "The two published interpretations are preserved separately: Project Armillary reads 17 October; the 2018 IANA mailing-list chronology reads 17 November."
+      ]
+    },
+    "Macau_IANA_2018_TimeInMacau": {
+      "title": "tz mailing-list discussion: Time in Macau",
+      "author": "Paul Chan",
+      "publication_date": "2018-05-10",
+      "source_type": "IANA tz mailing-list correspondence interpreting Macau legal decrees",
+      "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/thread/MI2QTKP2SSJM2UA3WPB2MY53LOBQ6WML/",
+      "supports": [
+        "Lists the Macau 1942 decree sequence and interprets DIL 781 as a one-hour rollback on 1942-11-17.",
+        "Lists DIL 764 as the 1942-04-30 one-hour advance and records subsequent 1943 summer-time decrees."
+      ],
+      "limitations": [
+        "The 1942-11-17 date is the correspondent’s interpretation of DIL 781; the scanned primary text says only “o próximo dia 17” and omits the month."
+      ]
+    },
+    "IANA_MailingList_2010_ChinaTime": {
+      "title": "tz mailing-list discussion: China time zones 1949–1980",
+      "publication_date": "2010",
+      "source_type": "IANA tz mailing-list correspondence summarizing Guo Qingsheng’s 2003 historical article",
+      "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/thread/ZS6Z4Z3RRHVMXZGBFQE37BHDAQRHVTKF/",
+      "supports": [
+        "Reports Guo Qingsheng’s account of early PRC city-by-city adoption, including Chengdu and Tibet.",
+        "Jonathan Hassid’s 2010 translation of Guo 2003 says Tibet began using Beijing Time in the latter half of 1960.",
+        "The same translation initially describes a Chengdu government switch announcement on 1949-12-27; the 2014 correspondence clarifies that date as liberation and quotes a separate 1950-01-06 Garrison Command instruction."
+      ],
+      "limitations": [
+        "Correspondence quoting a secondary article and a translator’s summary, not the original city notices or Tibetan time directive.",
+        "The Chengdu 1949-12-27 date is clarified by the 2014 IANA correspondence as the liberation date, not the later Garrison Command notice."
+      ]
+    },
+    "ChinaAstronomicalAlmanac_1954": {
+      "title": "1954 Chinese Astronomical Almanac (天文年历), cited in Guo Qingsheng 2003",
+      "publication_date": "1954",
+      "source_type": "official astronomical almanac identified through a secondary citation; original scan not inspected",
+      "url": null,
+      "supports": [
+        "Reported statement that in 1954 all China except Xinjiang and Tibet used the 120°E standard time."
+      ],
+      "limitations": [
+        "The original almanac page and scan have not yet been retrieved; the statement is currently mediated through Guo Qingsheng 2003 and IANA correspondence."
+      ]
+    },
+    "TubtenKhetsun_2008_AkesterIntro": {
+      "title": "Memories of Life in Lhasa under Chinese Rule",
+      "author": "Tubten Khétsun; translator’s introduction by Matthew Akester",
+      "publication_date": "2008",
+      "source_type": "published memoir cited by an IANA tzdb maintainer note",
+      "url": "https://books.google.com/books?id=8FNBoWSUh2EC",
+      "supports": [
+        "The IANA tzdb maintainer note cites the translator’s introduction, p. x, for the withdrawal of Tibet’s separate UTC+06 time in 1959."
+      ],
+      "limitations": [
+        "The cited page has not been directly inspected in this session; the specific time-zone statement is currently mediated through the IANA source note."
       ]
     }
   },
@@ -1044,14 +1204,21 @@
         "regional-civil",
         "customary"
       ],
-      "adoption_status": "regional time reported until 1959",
-      "evidence_grade": "IANA_maintainer_note_citing_memoir",
+      "adoption_status": "UTC+06 Lhasa/Tibetan local time reported before and during the unresolved 1959 transition; exact cessation date not established.",
+      "evidence_grade": "secondary_historical_reports_and_iana_source_note",
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
-        "Xinhua_2015"
+        "Xinhua_2015",
+        "IANA_MailingList_2010_ChinaTime",
+        "IANA_MailingList_2014",
+        "Guo_2003_BeijingTime_PRCEarly",
+        "FengLei_2020_TimeZonePolitics",
+        "ChinaAstronomicalAlmanac_1954",
+        "TubtenKhetsun_2008_AkesterIntro"
       ],
-      "notes": "The exact 1959 transition date is not established here. The 1918/1939 six-hour zone plan is not itself proof of the post-1950 clock."
+      "notes": "The 1954 almanac is reported to exempt Tibet from the national 120°E standard. IANA tzdb cites the translator’s introduction to Tubten Khétsun’s 2008 memoir for withdrawal of the separate UTC+06 time in 1959. A 2014 IANA correspondent reports UTC+06 before March 1959 and conjectures a second-half-1959 switch, but says no first-hand account had been found. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 reports that Tibet began using Beijing Time in the latter half of 1960. No original Tibetan civil-time decree has been found.",
+      "end_boundary_status": "year-level upper bound only; sources place the transition in 1959 or the latter half of 1960"
     },
     {
       "rule_id": "tibet-beijing-time-after-1959",
@@ -1068,13 +1235,20 @@
         "government",
         "transport"
       ],
-      "adoption_status": "post-1959 general standard",
-      "evidence_grade": "technical_database_and_secondary",
-      "default_eligible": true,
+      "adoption_status": "Beijing Time reported by the latter half of 1960 in the 2010 IANA correspondence quoting Guo 2003; IANA tzdb separately reports a 1959 withdrawal interpretation.",
+      "evidence_grade": "secondary_report_and_iana_maintainer_note",
+      "default_eligible": false,
       "source_ids": [
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "IANA_MailingList_2010_ChinaTime",
+        "IANA_MailingList_2014",
+        "Guo_2003_BeijingTime_PRCEarly",
+        "FengLei_2020_TimeZonePolitics",
+        "TubtenKhetsun_2008_AkesterIntro"
       ],
-      "notes": "Year-level boundary only; exact switch within 1959 remains unresolved."
+      "notes": "A 2010 IANA discussion quotes Jonathan Hassid’s translation of Guo 2003 as saying Tibet started using Beijing Time in the latter half of 1960. IANA tzdb’s maintainer note cites a memoir introduction for withdrawal in 1959; Feng Lei 2020 says “after 1959”; a 2014 correspondent’s second-half-1959 date is conjectural. The exact transition date is not established; this candidate is not default-eligible.",
+      "start_boundary_status": "earliest possible date is in the latter half of 1960; exact transition day unknown",
+      "start_not_before": "1960-07-01"
     },
     {
       "rule_id": "xinjiang-beijing-time",
@@ -1788,9 +1962,9 @@
         "guangxi"
       ],
       "start_year_min": 1933,
-      "end_year_max": 1942,
-      "start_date": "1933-08-01",
-      "end_date": "1942-10-31",
+      "end_year_max": 1938,
+      "start_date": "1933-09-01",
+      "end_date": null,
       "offset_seconds": 26400,
       "time_basis": "Guangxi provincial standard time at 110°E",
       "meridian_deg_east": 110,
@@ -1802,13 +1976,16 @@
         "telegraph",
         "public-time-signal"
       ],
-      "adoption_status": "Provincial standard adopted in 1933; official instructions required vehicles and vessels operating in the province to follow it and supplied clock/time-signal procedures.",
+      "adoption_status": "110°E provincial standard documented in the 1933 report and still printed in the May 1938 monograph; a later 1938 wartime change is reported but exact day is unknown.",
       "evidence_grade": "official_provincial_monograph",
       "default_eligible": false,
       "source_ids": [
-        "Guangxi_StandardTime_1938"
+        "Guangxi_StandardTime_1938",
+        "Guangxi_StandardTime_1933_Report",
+        "FengLei_2020_TimeZonePolitics"
       ],
-      "notes": "110°E equals UTC+07:20. This is not the same as the national Longshu UTC+07:00 zone. The exact day in August 1933 is not given in the consulted source."
+      "notes": "The 1933 report contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approving the proposed 110°E standard; no separate first-use day is stated. The May 1938 monograph still prints 110°E. Feng Lei 2020 reports a later 1938 switch to Zhongyuan time, but the specific local change order/date has not been retrieved. Keep the 1938 110°E and UTC+08 candidates separate.",
+      "start_boundary_status": "approval-order-date; first-use date not separately stated"
     },
     {
       "rule_id": "guangxi-local-standard-120e-from-1942-11-01",
@@ -1826,13 +2003,15 @@
         "wartime",
         "government"
       ],
-      "adoption_status": "A prefatory note in the scanned Guangxi monograph states the province changed to 120°E time from 1942-11-01 for wartime communications convenience.",
-      "evidence_grade": "official_source_note_provenance_unresolved",
+      "adoption_status": "Undated handwritten annotation on the 1938 government monograph reports an approved change to 120°E from 1942-11-01; original provincial order not retrieved.",
+      "evidence_grade": "undated_handwritten_government_book_annotation_original_order_missing",
       "default_eligible": false,
       "source_ids": [
-        "Guangxi_StandardTime_1938"
+        "Guangxi_StandardTime_1938",
+        "Guangxi_1942_HandwrittenAnnotation"
       ],
-      "notes": "The scanned volume is otherwise dated 1938; the insertion or later-edition provenance of this 1942 note is unresolved. Keep the date as a source-reported alternative pending the 1942 order."
+      "notes": "The date and 120°E meridian are legible in an unsigned, undated handwritten note on PDF page 3 of the 1938 monograph. It is not the original 1942 order; author/provenance are unknown. The final handwritten phrase is not confidently transcribed. The 1945 end-year is only a provisional wartime research window, not a confirmed local cessation date.",
+      "end_boundary_status": "provisional research window through 1945; local cessation date/order not verified"
     },
     {
       "rule_id": "beijing-time-utc8-city-by-city-1950-1953",
@@ -1885,9 +2064,10 @@
       "default_eligible": false,
       "source_ids": [
         "IANA_MailingList_2014",
-        "Guo_2003_BeijingTime_PRCEarly"
+        "Guo_2003_BeijingTime_PRCEarly",
+        "Xinhua_2015_fivezone"
       ],
-      "notes": "Original Xi’an notice not yet retrieved."
+      "notes": "The 1949-11-02 notice is quoted in Guo 2003/IANA correspondence and reproduced by Xinhua 2015; it states that Xi’an would stop Longshu time and use Beijing Time from 1949-11-03. The original signed notice or gazette scan has not yet been retrieved. This is a city-level civil/government transition, not proof of all household clocks changing at one instant."
     },
     {
       "rule_id": "chengdu-beijing-time-from-1950-01-06",
@@ -1910,9 +2090,14 @@
       "default_eligible": false,
       "source_ids": [
         "IANA_MailingList_2014",
-        "Guo_2003_BeijingTime_PRCEarly"
+        "Guo_2003_BeijingTime_PRCEarly",
+        "Xinhua_2015_fivezone",
+        "IANA_MailingList_2010_ChinaTime"
       ],
-      "notes": "The instruction date is recorded; exact local clock transition moment and original notice still need retrieval."
+      "notes": "Two reported notices must not be collapsed. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 says the Chengdu government announced the change on 1949-12-27, but the same discussion notes the article identified that date as Chengdu’s liberation and says the switch was announced about ten days later. A 2014 IANA correspondence quoting the 2003 article identifies the Chengdu Garrison Command notice dated 1950-01-06 and says citizens were asked to adjust watches through daily noon sirens at Beijing Time. The original notices have not been retrieved; retain 1949-12-27 as a conflicting secondary report and 1950-01-06 as the better-specified Garrison Command notice.",
+      "conflicting_source_ids": [
+        "IANA_MailingList_2010_ChinaTime"
+      ]
     },
     {
       "rule_id": "xinjiang-urumqi-work-schedule-1975",
@@ -2098,6 +2283,85 @@
         "ManchuriaAlmanacs_2019"
       ],
       "notes": "JACAR B04011418700 states that the Harbin-centered area began implementing Xinjing time from November 15, but the Chinese Eastern Railway delayed its change while preparing coordination with the Ussuri and Zabaikal lines; the CER clock changed at midnight on November 17. The 120°E / UTC+08:00 meridian is anchored by the 2018 government-gazette study and the 1933–1936 almanacs."
+    },
+    {
+      "rule_id": "guangxi-wartime-zhongyuan-1938",
+      "region_scope": [
+        "guangxi"
+      ],
+      "start_year_min": 1938,
+      "end_year_max": 1938,
+      "offset_seconds": 28800,
+      "time_basis": "Zhongyuan / 120°E standard time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "provincial-government",
+        "wartime-civil",
+        "military-communications"
+      ],
+      "adoption_status": "Feng Lei 2020 reports a Guangxi wartime switch to Zhongyuan time during 1938; exact local effective date not recovered.",
+      "evidence_grade": "secondary_historical_report_primary_order_not_retrieved",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2020_TimeZonePolitics"
+      ],
+      "notes": "The scholarly article says Guangxi changed to Zhongyuan time in 1938 to coordinate with Hunan/Guangdong and wartime communications. Its cited Guangxi Gazette references document the 110°E standard, not the specific 1938 change order. This is a year-level candidate only. The 1938 monograph printed in May still documents 110°E, so a within-year transition is possible.",
+      "start_boundary_status": "year-level candidate; exact local effective day not found",
+      "end_boundary_status": "year-level only; exact end day not found"
+    },
+    {
+      "rule_id": "guangxi-longshu-wartime-1939",
+      "region_scope": [
+        "guangxi"
+      ],
+      "start_year_min": 1939,
+      "end_date": "1942-10-31",
+      "end_year_max": 1942,
+      "offset_seconds": 25200,
+      "time_basis": "Longshu / 105°E standard time",
+      "meridian_deg_east": 105,
+      "clock_context": [
+        "provincial-government",
+        "wartime-civil",
+        "military-communications"
+      ],
+      "adoption_status": "Feng Lei 2020 reports Guangxi changed to Longshu time after the 1939 national wartime standard; local start day is not documented.",
+      "evidence_grade": "secondary_local_adoption_report_with_primary_national_policy_context",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2020_TimeZonePolitics",
+        "Xinhua_2015_fivezone",
+        "Guangxi_1942_HandwrittenAnnotation"
+      ],
+      "notes": "The national 1939 policy set 1939-06-01 as the start of the revised five-zone framework and temporarily used Longshu time nationally. Feng Lei reports that Guangxi then adopted Longshu time, but no local implementation order/date was found. The 1942 handwritten note reports a new 120°E standard from 1942-11-01; the 1942-10-31 end boundary is inferred from that stated effective date, not from a retrieved Longshu repeal order.",
+      "start_boundary_status": "year-level candidate; exact local effective day not found",
+      "end_boundary_status": "1942-10-31 inferred from the undated 1942-11-01 handwritten note; no original repeal order"
+    },
+    {
+      "rule_id": "tibet-beijing-time-1959-candidate",
+      "region_scope": [
+        "tibet"
+      ],
+      "start_year_min": 1959,
+      "end_year_max": 1959,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing standard time",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "transport"
+      ],
+      "adoption_status": "Competing 1959 transition-year candidate: IANA tzdb’s maintainer note cites a memoir translator’s introduction for withdrawal of UTC+06 in 1959; the exact date is unknown.",
+      "evidence_grade": "iana_maintainer_note_citing_memoir_and_secondary_correspondence",
+      "default_eligible": false,
+      "source_ids": [
+        "IANA_TZDB_ASIA",
+        "TubtenKhetsun_2008_AkesterIntro",
+        "IANA_MailingList_2014"
+      ],
+      "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural.",
+      "start_boundary_status": "year-level candidate; the source reports a 1959 withdrawal but no exact day"
     }
   ],
   "dst_overlays": [
@@ -2260,13 +2524,41 @@
       "end_year_max": 1943,
       "offset_delta_seconds": 3600,
       "dates_by_year": {},
-      "adoption_status": "wartime summer-time overlay on +09:00",
-      "evidence_grade": "archival_compilation_with_gazette_references",
+      "adoption_status": "1942 start confirmed by DIL 764; DIL 781 orders a rollback on the next 17th but omits the month, so the overlay end is not automatically resolved.",
+      "evidence_grade": "primary_gazette_start_primary_ambiguous_end_with_conflicting_interpretations",
       "source_ids": [
         "Macau_DSMG",
-        "ProjectArmillary_China"
+        "ProjectArmillary_China",
+        "Macau_DIL764_1942_Gazette",
+        "Macau_DIL781_1942_Gazette",
+        "Macau_IANA_2018_TimeInMacau"
       ],
-      "notes": "A 1942 decree date is disputed: the archival compilation reads 17 October while IANA's data uses 17 November. Keep both as unresolved until the original gazette image is rechecked."
+      "notes": "DIL 764, Boletim Oficial n.º 9 (1942-04-30), Article 1, confirms clocks advanced one hour at 23:00 on 30 April. DIL 781, Boletim Oficial n.º 21 (1942-10-10), revokes DIL 764 and says clocks are to be set back at 23:00 on “o próximo dia 17”, without naming a month. Project Armillary interprets 17 October; Paul Chan’s 2018 IANA chronology interprets 17 November. The original gazette scans are now inspected; preserve both end-date candidates until an independent Portuguese/Chinese notice or contemporary report resolves the month. The 1943 dates are quoted in the 2018 IANA correspondence; original 1943 decree scans remain to be checked.",
+      "candidate_dates_by_year": {
+        "1942": {
+          "start": "1942-04-30T23:00",
+          "start_status": "primary_gazette_confirmed",
+          "end_candidates": [
+            {
+              "date": "1942-10-17T23:00",
+              "source_id": "ProjectArmillary_China",
+              "interpretation": "immediate-next-17 reading of the 1942-10-10 decree"
+            },
+            {
+              "date": "1942-11-17T23:00",
+              "source_id": "Macau_IANA_2018_TimeInMacau",
+              "interpretation": "IANA mailing-list interpretation of the same decree"
+            }
+          ],
+          "primary_end_wording": "Os relógios da colónia serão atrasados de uma hora às 23 do próximo dia 17.",
+          "end_status": "month_not_stated_in_primary_text"
+        },
+        "1943": {
+          "start": "1943-04-30T23:00",
+          "end": "1943-09-30T23:00",
+          "status": "quoted_decree_dates_in_2018_IANA_correspondence; original 1943 scans not yet inspected"
+        }
+      }
     },
     {
       "overlay_id": "macau-summer-time-1946-1976-and-1979",

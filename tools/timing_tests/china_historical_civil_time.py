@@ -48,8 +48,11 @@ def rules_for_region(region: str, year: int) -> list[dict[str, Any]]:
 def rules_for_date(region: str, birth_date: date | str) -> list[dict[str, Any]]:
     """Return every region rule that can apply on an exact calendar date.
 
-    Date bounds override year-only bounds. This resolves documented boundary
-    dates such as Hong Kong's 1904-10-30 change, but does not resolve time-of-
+    Exact date bounds override year-only bounds. A start_not_before bound
+    excludes dates before the earliest source-supported portion of a year
+    (for example, a source saying “latter half of 1960”) without pretending
+    that the lower-bound date is the exact transition day. Returned rows carry
+    start/end date-resolution metadata. This still does not resolve time-of-
     day transitions or institution-specific clock use.
     """
     if not isinstance(region, str) or not region.strip():
@@ -64,15 +67,34 @@ def rules_for_date(region: str, birth_date: date | str) -> list[dict[str, Any]]:
         if region not in rule["region_scope"]:
             continue
         start_text = rule.get("start_date")
+        start_not_before = rule.get("start_not_before")
         end_text = rule.get("end_date")
-        start = date.fromisoformat(start_text) if start_text else (
-            date(rule["start_year_min"], 1, 1) if rule.get("start_year_min") is not None else date.min
-        )
-        end = date.fromisoformat(end_text) if end_text else (
-            date(rule["end_year_max"], 12, 31) if rule.get("end_year_max") is not None else date.max
-        )
+        if start_text:
+            start = date.fromisoformat(start_text)
+            start_resolution = "exact_day"
+        elif start_not_before:
+            start = date.fromisoformat(start_not_before)
+            start_resolution = "not_before_day"
+        elif rule.get("start_year_min") is not None:
+            start = date(rule["start_year_min"], 1, 1)
+            start_resolution = "year_only"
+        else:
+            start = date.min
+            start_resolution = "unbounded"
+        if end_text:
+            end = date.fromisoformat(end_text)
+            end_resolution = "exact_day"
+        elif rule.get("end_year_max") is not None:
+            end = date(rule["end_year_max"], 12, 31)
+            end_resolution = "year_only"
+        else:
+            end = date.max
+            end_resolution = "unbounded"
         if start <= birth_date <= end:
-            matches.append(dict(rule))
+            row = dict(rule)
+            row["start_date_resolution"] = start_resolution
+            row["end_date_resolution"] = end_resolution
+            matches.append(row)
     return matches
 
 

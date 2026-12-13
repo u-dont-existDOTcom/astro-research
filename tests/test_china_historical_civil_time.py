@@ -73,10 +73,32 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
     def test_guangxi_local_standard_is_distinct_from_longshu(self) -> None:
         rows_1938 = rules_for_region("guangxi", 1938)
         offsets_1938 = {r["offset_seconds"] for r in rows_1938}
-        self.assertIn(25_200, offsets_1938)  # national Longshu plan
-        self.assertIn(26_400, offsets_1938)  # Guangxi 110E standard
-        self.assertIn(26_400, {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-10-31")})
+        self.assertIn(26_400, offsets_1938)  # 110E source documented in May 1938
+        self.assertIn(28_800, offsets_1938)  # year-level Zhongyuan candidate
+        local_110 = self.rules["guangxi-local-standard-110e-1933-1942"]
+        self.assertEqual(local_110["start_date"], "1933-09-01")
+        self.assertEqual(local_110["end_year_max"], 1938)
+        self.assertFalse(local_110["default_eligible"])
+
+        rows_1939 = rules_for_region("guangxi", 1939)
+        self.assertIn(25_200, {r["offset_seconds"] for r in rows_1939})  # Longshu candidate
+        longshu = self.rules["guangxi-longshu-wartime-1939"]
+        self.assertIn("guangxi-longshu-wartime-1939", {r["rule_id"] for r in rows_1939})
+        self.assertIn("year-level candidate", longshu["start_boundary_status"])
+        self.assertIn("inferred", longshu["end_boundary_status"])
+        self.assertIn(25_200, {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-10-31")})
         self.assertIn(28_800, {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-11-01")})
+
+    def test_guangxi_1933_and_1942_source_provenance_is_not_overstated(self) -> None:
+        original = self.registry["sources"]["Guangxi_StandardTime_1933_Report"]
+        self.assertIn("1933-09-01", original["supports"][0])
+        self.assertIn("does not separately state", original["limitations"][0])
+        annotation = self.registry["sources"]["Guangxi_1942_HandwrittenAnnotation"]
+        self.assertIn("undated", annotation["source_type"])
+        self.assertIn("not the 1942 provincial order", annotation["limitations"][1])
+        rule = self.rules["guangxi-local-standard-120e-from-1942-11-01"]
+        self.assertIn("Guangxi_1942_HandwrittenAnnotation", rule["source_ids"])
+        self.assertFalse(rule["default_eligible"])
 
     def test_xinjiang_policy_milestones_are_distinct(self) -> None:
         beijing = self.rules["xinjiang-beijing-time"]
@@ -110,15 +132,64 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertEqual(len(overlay), 1)
         self.assertIn("conditional", overlay[0]["adoption_status"])
 
-    def test_tibet_transition_is_year_level_not_false_precision(self) -> None:
+    def test_tibet_transition_preserves_1959_and_late_1960_beijing_time_candidates(self) -> None:
         before = rules_for_region("tibet", 1955)
-        after = rules_for_region("tibet", 1960)
+        transition_1959 = rules_for_region("tibet", 1959)
+        transition_1960 = rules_for_region("tibet", 1960)
         self.assertIn(21_600, {r["offset_seconds"] for r in before})
-        self.assertIn(28_800, {r["offset_seconds"] for r in after})
+        self.assertIn(21_600, {r["offset_seconds"] for r in transition_1959})
+        self.assertIn(28_800, {r["offset_seconds"] for r in transition_1959})
+        self.assertEqual({r["offset_seconds"] for r in transition_1960}, {28_800})
         self.assertIn(
-            "exact 1959 transition date is not established here",
+            "conjectures a second-half-1959 switch",
             self.rules["tibet-utc6-until-1959"]["notes"],
         )
+        self.assertIn(
+            "latter half of 1960",
+            self.rules["tibet-beijing-time-after-1959"]["notes"],
+        )
+        self.assertFalse(self.rules["tibet-beijing-time-1959-candidate"]["default_eligible"])
+        self.assertFalse(self.rules["tibet-beijing-time-after-1959"]["default_eligible"])
+        self.assertNotIn(
+            "tibet-beijing-time-after-1959",
+            {r["rule_id"] for r in rules_for_date("tibet", "1960-06-30")},
+        )
+        late_1960 = next(
+            r for r in rules_for_date("tibet", "1960-07-01")
+            if r["rule_id"] == "tibet-beijing-time-after-1959"
+        )
+        self.assertEqual(late_1960["start_date_resolution"], "not_before_day")
+        early_1959 = next(
+            r for r in rules_for_date("tibet", "1959-01-01")
+            if r["rule_id"] == "tibet-beijing-time-1959-candidate"
+        )
+        self.assertEqual(early_1959["start_date_resolution"], "year_only")
+        self.assertIn("TubtenKhetsun_2008_AkesterIntro", self.rules["tibet-utc6-until-1959"]["source_ids"])
+
+    def test_macau_1942_gazette_start_is_confirmed_but_end_month_is_ambiguous(self) -> None:
+        overlay = self.overlays["macau-summer-time-1942-1943"]
+        self.assertEqual(overlay["dates_by_year"], {})
+        dates = overlay["candidate_dates_by_year"]["1942"]
+        self.assertEqual(dates["start"], "1942-04-30T23:00")
+        self.assertEqual(dates["end_status"], "month_not_stated_in_primary_text")
+        end_dates = {row["date"] for row in dates["end_candidates"]}
+        self.assertEqual(end_dates, {"1942-10-17T23:00", "1942-11-17T23:00"})
+        start_source = self.registry["sources"]["Macau_DIL764_1942_Gazette"]
+        self.assertIn("23:00 on 1942-04-30", start_source["supports"][0])
+        end_source = self.registry["sources"]["Macau_DIL781_1942_Gazette"]
+        self.assertIn("does not name the month", end_source["limitations"][0])
+        result = dst_overlays_for_date("macau", "1942-05-01")
+        self.assertEqual(result[0]["date_status"], "possible_overlay_but_exact_dates_not_in_registry")
+
+    def test_xian_and_chengdu_local_notice_provenance_remains_visible(self) -> None:
+        xian = self.rules["xian-beijing-time-from-1949-11-03"]
+        chengdu = self.rules["chengdu-beijing-time-from-1950-01-06"]
+        self.assertIn("Xinhua_2015_fivezone", xian["source_ids"])
+        self.assertIn("original signed notice", xian["notes"])
+        self.assertIn("IANA_MailingList_2014", chengdu["source_ids"])
+        self.assertIn("1950-01-06", chengdu["notes"])
+        self.assertIn("IANA_MailingList_2010_ChinaTime", chengdu["conflicting_source_ids"])
+        self.assertIn("identified that date as Chengdu’s liberation", chengdu["notes"])
 
     def test_1949_beijing_time_transition_keeps_dispute_visible(self) -> None:
         rows = rules_for_region("beijing", 1949)
