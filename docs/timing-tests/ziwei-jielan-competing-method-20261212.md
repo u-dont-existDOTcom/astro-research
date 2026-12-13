@@ -1,0 +1,94 @@
+# Jielan / Jingxiang Ji: annual-rule provenance and competing method
+
+**Status:** source-mapped candidate; annual-table identity unresolved; 2025 modern edited witness; facsimile collation pending; not empirically tested or scored.
+
+**Registry:** `tools/timing_tests/ziwei_jielan_competing_systems.json`
+
+## Provenance correction
+
+The Shixingji edited text identifies its base as a Ming Wanli 9 (1581) Jinling Wang-family/Luochuan printing of 《新刻纂集紫微斗数捷览》. Its title page attributes the work to Chen Xiyi and Bai Yuchan.
+
+That attribution is disputed. An undated 庚午腊月 colophon says the four-volume text was transmitted by Ming Chen Dao, calls the Chen Xiyi authorship attribution a pseudonym, and questions the authenticity of the second Luo Hongxian preface. A preface dated 1550 appears in the edited text, but the colophon questions it; it is not proof that the extant text existed in 1550.
+
+The editor also describes an earlier draft that combined Jielan, Quanshu and Quanji material, a later reworking against the claimed Ming base, comparisons with Qing editions, and supplementation of missing end matter from a Qing Quanji edition.
+The Shixingji page identifies the current edited text as a **2025 revision** of an earlier modern editorial base. Its own editorial history describes combining Jielan, Quanshu and Quanji material, comparing Qing editions, and supplementing missing end matter from a Qing Quanji witness. The online text is therefore a modern composite with an attributed 1581 base, not a page-for-page facsimile of the 1581 printing.
+
+**Annual-table attribution:** Shixingji explicitly places the twelve-branch annual table in its Jielan Vol. II subsection (五) and says the current edition was reworked against the claimed 1581 base. The TianjiHQ compilation labels the parallel passage 《紫微斗数精详集卷之二》. This is a different digital heading, not an independent witness. The editor's attribution to Jielan is retained, but this specific table has not yet been visually collated against the 1581 facsimile. The appropriate status is therefore *editor-attributed, facsimile confirmation pending*, not a claim that the table is absent from Jielan.
+
+## Annual Tai Sui / minor-limit / natal-Life rules
+
+The twelve-branch table gives three groups of clauses per branch:
+
+- favorable-heading examples;
+- adverse-heading examples;
+- annual Tai Sui star-list examples.
+
+The prose examples repeatedly specify stars in the target branch palace 守命. The text's concluding note says to apply the same branch judgment when annual Tai Sui arrives at the natal Life palace and also when the minor limit arrives there. The branch headings themselves describe Tai Sui and minor limit together at the named branch.
+
+The registry preserves these as three distinct trigger arms:
+1. annual Tai Sui enters natal Life;
+2. minor limit enters natal Life;
+3. Tai Sui and minor limit coincide at the target branch.
+
+It does not impose a conjunction requirement on all three uses.
+
+### Verse/prose differences
+
+The verse and prose are retained separately. Important differences include:
+
+- 卯: the verse gives a favorable phrase for 廉贞/甲庚丙, while the prose gives an adverse judgment for a related stem group.
+- 午: the verse gives 贪狼/癸壬丙 a favorable phrase; the prose says 贪狼/丙壬 brings financial loss, with an editorial note adding 癸.
+- 辰: the verse/prose birth-stem groups differ, and the prose adds a favorable 巨门 clause and an adverse 天同 clause.
+- 申: the verse assigns separate 天机 and 巨门 stem sequences; the prose combines them under one stem group.
+- 戌 and 亥: the verse and prose differ in several stem assignments.
+- 巳: the prose prints 巨宫 in a location phrase under the 巳 heading, and one stem glyph is unclear.
+
+These variants remain separate; no reading is selected because it appears more plausible or fits an outcome.
+
+## Brightness and strength layers
+
+The edited Vol. II contains four distinct source layers:
+
+1. A grouped twelve-palace star-status verse (lines 748–819), retained as raw branch rows.
+2. A per-star Miao/Wang/DeDi/Li/Ping/Fallen table (lines 821–950), with 22 star/group records.
+3. A Four Transformations palace-strength table (lines 952–1023), retained separately from natal star brightness and annual Four Transformations placement.
+4. A Five-Element star/palace moderation passage (lines 1026–1029), which gives a branch-element table, five explicit star elements and examples of controlling/grounding relations.
+
+The per-star table contains internal conflicts: 紫微 at 午 is listed as both 庙 and 平; 巨门 at 丑 appears in both 得地 and 陷. The grouped verse and per-star list are not harmonized. The Five-Element passage does not provide a complete element map for every star, so it is not expanded into a universal scoring algorithm.
+
+## Additional timing and outcome rules
+
+The same edited text also supplies:
+
+- annual operations/travel rules (lines 1911–1916);
+- natal/annual Yang-Tuo overlap and Qi Sha recurrence (lines 1918–1924);
+- annual Qi Sha branch groups (lines 1926–1930);
+- annual Three Killers branch groups for 奏书、将军、官符 (lines 1932–1937);
+- branch-specific limit taboos and 天罗/地网 relationships (lines 1939–1948);
+- a multi-condition limit-overturning rule combining Qi Sha, Three Killers, Yang/Tuo, annual Tai Sui and major/minor limits (lines 1949–1963);
+- a separate 24-star annual family (lines 1965–1968);
+- a female annual childbirth-difficulty verse and one worked example (lines 1979–1983): a 甲-born person in a 酉 Tai Sui year with the major/minor limits also meeting there, or the natal Life/Body trine illuminating it. The full stem-to-branch verse mapping remains unresolved; the earlier star-combination description was too broad and has been withdrawn.
+
+The Three Killers passage gives a three-branch group, not an unambiguous assignment of each named star to one of the three branches. The helper returns the group only.
+
+The severe limit-overturning and mortality-related statements are historical source claims. They are not used for personal prediction or scoring.
+
+## Comparison with Quanshu Vol. III
+
+| Dimension | Quanshu Vol. III | Jielan/Jingxiang Ji candidate |
+|---|---|---|
+| Source status | Two text witnesses with recorded differences | Annual-table identity relative to the 1581 base unresolved |
+| Natal Life palace | Wording varies by clause | Prose examples explicitly say stars in the target palace 守命 |
+| Trigger | Coincidence headings plus separate annual Tai Sui list | Tai Sui, minor limit and natal Life trigger arms kept distinct |
+| Brightness | 入庙/不入庙 headings in the annual table | Grouped and per-star status tables, Four Transformations strength and Five-Element moderation |
+| Recurrence | Shorter worked examples | More detailed Yang/Tuo, Qi Sha, Three Killers and limit-overturning rules |
+
+Neither system is used to resolve the other. Both remain unscored candidates.
+
+## Sources
+
+- [Shixingji edited text: 《新刻纂集紫微斗数捷览》](https://shixingji.club/public/ziweidoushujielan) — modern edited text with provenance and colophon notes.
+- [TianjiHQ: 紫微斗数精详集卷之二·十二宫太岁流年吉凶星论](https://tianjihq.com/en/learn/books/ziwei-jielan/102) — parallel digital rendering; source/edition independence unresolved.
+- [Quanshu Vol. III](https://zh.wikisource.org/wiki/紫微斗數全書/卷三) — separate historical source family.
+
+**Privacy:** public-source research and generic method definitions only. No personal birth records, interviews or private outcome evidence are included.

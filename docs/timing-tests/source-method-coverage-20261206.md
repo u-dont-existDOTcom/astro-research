@@ -1,8 +1,11 @@
 # Timing-method source coverage — 6–7 December 2026
 
 **Status:** INCOMPLETE
+
 **Working branch:** `research/timing-method-coverage-20261206`
+
 **Draft PR:** [#54 — Source-audit timing methods and correct BPHS eligibility rules](https://github.com/u-dont-existDOTcom/astro-research/pull/54)
+
 **Validation:** the pre-rewrite branch head `bb2c04c` passed the hosted `Universal repository compliance` workflow (run 237). The rewritten head must receive a fresh hosted run before merge readiness. Tests use invented inputs only; no personal data or forecast outputs are sent to CI.
 
 ## Research rules
@@ -39,7 +42,7 @@
 | Jaimini / related sign Dashas | 1.1.28 count/dual ownership/dignity variants; 1.1.34 equal/proportional partition alternatives; 2.3.28 directions; BPHS 46/51 and Rao Narayana | Bounded Chara and Narayana, supplied-seed Sthira/Yogardha/Trikona; 576 invented schedules, 13,824 child partitions | Complete strength/seed selection and additional families; no real-event scoring |
 | Jaimini 2.3.1–2 / BPHS 46.175–190 | Navamsa Abhimukha and nine-year length; Kendradi angular groups/strength ties; Drig source direction, repeated signs and later repair; Lagnadi measured/angle seed | Bounded exact sequence/period implementations, 168 invented schedules and 288 nine-part partitions | Complete Navamsa direction, strength/AK selection, Lagnadi year weights, Mandooka/Karaka/Graha and independent outcomes |
 | BPHS 50 / Jaimini 2.4 outcome binding | Selected natal-position, Paka/Bhoga, Dvara/Bahya, phase and child-sign clauses; local translation/coordinate variants | Bounded thematic flags with exact union exposure, 384 major and 18,432 child configurations on invented data | Natal/transit composition, full strength/Argala/enemy-sign doctrine and independent event validation |
-| Zi Wei Dou Shu | Decade/minor-limit cycles; annual Tai Sui, four flying stars and current-year-stem Lu/Yang/Tuo | Synthetic cycle and annual-star module | [Annual families and civil-date bridge implemented](ziwei-annual-families-calendar-20261210.md); [dual-witness civil birth conversion and exact decade/annual/month/day/hour interval binding](ziwei-civil-calendar-intervals-20261210.md); remaining regional historical birthplace clocks and source-defined outcome clauses; issued Zhongqi date corrections are preserved separately and do not shift Zi Wei boundaries |
+| Zi Wei Dou Shu | Decade/minor-limit cycles; annual Tai Sui, four flying stars and current-year-stem Lu/Yang/Tuo; Quanshu, Jielan and 1607 Xudaozang competing outcome systems | Synthetic cycle and annual-star module; source-bound Quanshu/Jielan clauses; separate 18-Flying-Stars Xudaozang registry with 36 birth-hour slots and 37 source occurrences | [Annual families and civil-date bridge implemented](ziwei-annual-families-calendar-20261210.md); [dual-witness civil birth conversion and exact decade/annual/month/day/hour interval binding](ziwei-civil-calendar-intervals-20261210.md); [Quanshu natal-star binding](ziwei-quanshu-miao-and-group-binding-20261212.md); [Jielan competing annual method](ziwei-jielan-competing-method-20261212.md); [1607 Xudaozang 18-Flying-Stars method](ziwei-xudaozang-18-flying-stars-20261212.md); remaining historical clock coverage and glyph-level Xudaozang collation; no personal outcome scoring |
 | MastroExpert forecast curves | 2018–19 paper and v7.8 manual collated; paper/manual chance arithmetic differs; 7.8.5 UI observations kept separate | Public method note; no personal output | Obtain exact 7.8.5 settings and freeze rank/tie/plateau and event-theme mapping rules |
 | Abu Ma'shar, Persian Nativities IV | Candidate source identified | Not implemented | Obtain authorized text and complete passage-level source audit |
 
@@ -108,12 +111,24 @@
 
 ## Zi Wei outcome rules (2026-12-12)
 
-Source-backed Vol. II/III outcome clauses and their timing scopes are now indexed in [ziwei-classical-outcome-rules-20261212.md](ziwei-classical-outcome-rules-20261212.md). Coverage includes major/minor limits, annual Tai Sui, recurrence rules, branch-conditioned taboos, the twelve-branch annual table, age-conditioned Red Luan/Tian Xi, Dou Jun, and day/hour coordinates. The twelve-branch table is not yet normalized and no new Zi Wei candidate has been scored.
+Source-backed Vol. II/III outcome clauses and their timing scopes are now indexed in [ziwei-classical-outcome-rules-20261212.md](ziwei-classical-outcome-rules-20261212.md). Coverage includes major/minor limits, annual Tai Sui, recurrence rules, branch-conditioned taboos, the twelve-branch annual table, age-conditioned Red Luan/Tian Xi, Dou Jun, and day/hour coordinates. The twelve-branch table has clause-level source records and coordinate bindings but is not outcome-evaluable; no new Zi Wei candidate has been scored.
 
 ### Zi Wei annual outcome clause update (2026-12-12)
 
-The Vol. III twelve-branch annual table is transcribed as 36 source clauses (twelve branches × three source headings) and cross-checked against a distinct Nanyang Hall seven-volume witness. Twelve material star/stem/outcome differences are retained, including a 破财/发财 polarity reversal in the 巳 favorable clause. Chart-variable binding remains pending; no new candidate is scored. See [Zi Wei classical event-outcome rules](ziwei-classical-outcome-rules-20261212.md).
+The Vol. III twelve-branch annual table has 36 source-located clause records and chart-variable binding contracts. Wikisource, Nanyang Hall and Shidian Guji digital transcriptions were compared; the latter two appear aligned, but their edition independence is unknown. Eighteen material/moderate or low-confidence variants and six transcription anomalies are preserved, including the 巳 破財/發財 reversal. The binding adapter reports coordinate matches only; star-layer, per-star Miao/Xian and birth-year group association remain unresolved. No candidate is scored. See [Zi Wei classical event-outcome rules](ziwei-classical-outcome-rules-20261212.md).
 
 ### Modern Zi Wei outcome/timing family (2026-12-12)
 
 Identified a bibliographic lead for Zhou Deyuan's modern manual, but its surfaced full-text scan has unverified authorization. No method details or rules are admitted until an authorized copy or legitimate preview is obtained. See [Zi Wei source registry](ziwei-classical-outcome-rules-20261212.md).
+
+### Jielan competing Zi Wei annual method (2026-12-12)
+
+Added 《紫微斗数捷览》 Vol. II as a separate source family. Its annual branch rules explicitly require Tai Sui and minor limit to coincide at the target branch while the natal Life palace is also at that branch. The same source provides two Miao/Xian lookup witnesses, a Four Transformations palace-strength table, Five-Element moderation examples, and separate annual travel/Yang-Tuo/Qi-Sha/Three-Killers rules. Its editorial provenance is caveated; no rule is scored or used to overwrite Quanshu variants. See [Jielan competing method](ziwei-jielan-competing-method-20261212.md).
+
+### 1607 Xudaozang 18-Flying-Stars method (2026-12-12)
+
+Located all three National Library of China scans of the Ming Wanli 35 (1607) 《续道藏》 text 《紫微斗数》. Added a separate source registry and coordinate-only helper. Its birth-year-branch star sequence, month stars, Tian Zhang Body-palace rule, fixed-申 reverse major-limit arm, separate 小运, annual star list, and 36 four-ke birth-hour outcome clauses are distinct from the modern 14-major-star engine. The source's year-stem polarity, star taxonomies, annual anchor and Life-palace wording remain unresolved; no scoring. See [1607 Xudaozang 18-Flying-Stars method](ziwei-xudaozang-18-flying-stars-20261212.md).
+
+### China regional civil-time research — Harbin (2026-12-12)
+
+Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B12081039400 establish a one-hour relative advance from 1917-07-16 and restoration from 1918-01-11, not an absolute +08:23 offset. JACAR B12081048900 places Harbin 90 minutes ahead of Irkutsk in August 1919; this is not evidence of DST. The 1924 guide and 1925 timetable support +08:26 for those editions only. Bradshaw 1926 directly prints a +1h23 CER/SMR relation; +09:23 is conditional on an unproven equivalence of clock labels. The legacy +08:30 value for 1928–1932 remains low confidence. JACAR confirms the 1932 government/Harbin-area/CER transition sequence; the 1937 almanac's 135°E meridian is confirmed by the 2019 study. No universal Harbin offset is selected. See [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md).

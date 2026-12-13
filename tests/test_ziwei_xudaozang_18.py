@@ -1,0 +1,118 @@
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
+from ziwei_xudaozang_18 import (
+    ANNUAL_SEQUENCE_A, ANNUAL_SEQUENCE_B, BRANCH_INDEX,
+    annual_star_sequence, body_palace_branch, major_limit_branch,
+    month_based_star_positions, small_fortune_contract, stem_polarity_variants,
+    tian_ku_branch, year_based_star_positions,
+)
+
+
+class Xudaozang18FlyingStarsTests(unittest.TestCase):
+    def test_year_based_sequence_uses_birth_year_branch_not_lunar_day(self):
+        for year in range(12):
+            verse = year_based_star_positions(year, sequence_variant="verse")
+            prose = year_based_star_positions(year, sequence_variant="prose")
+            self.assertEqual(len(verse), 12)
+            self.assertEqual(len(prose), 12)
+            self.assertEqual(len({branch for _, branch in verse}), 12)
+            self.assertEqual(len({branch for _, branch in prose}), 12)
+            self.assertEqual(verse[0][1], (BRANCH_INDEX["未"] + year) % 12)
+            self.assertEqual(prose[0][1], verse[0][1])
+            self.assertEqual(verse[2][0], "天贵")
+            self.assertEqual(prose[2][0], "实")
+        # Source example: Tiger-year birth -> Zi Wei at Rooster.
+        self.assertEqual(dict(year_based_star_positions(2))["紫微"], BRANCH_INDEX["酉"])
+
+    def test_month_based_stars_match_source_first_month_example(self):
+        first = dict(month_based_star_positions(1))
+        self.assertEqual(first, {
+            "天杖": BRANCH_INDEX["子"],
+            "天异": BRANCH_INDEX["亥"],
+            "毛头": BRANCH_INDEX["戌"],
+            "天刃": BRANCH_INDEX["酉"],
+            "天刑": BRANCH_INDEX["酉"],
+            "天姚": BRANCH_INDEX["丑"],
+        })
+        for month in range(1, 13):
+            result = dict(month_based_star_positions(month))
+            self.assertEqual(result["天杖"], (BRANCH_INDEX["子"] - (month - 1)) % 12)
+            self.assertEqual(result["天刑"], (BRANCH_INDEX["酉"] + month - 1) % 12)
+            self.assertEqual(result["天姚"], (BRANCH_INDEX["丑"] + month - 1) % 12)
+
+    def test_tian_ku_uses_conventional_liuhe_partner(self):
+        self.assertEqual(tian_ku_branch(BRANCH_INDEX["子"]), BRANCH_INDEX["丑"])
+        for branch in range(12):
+            self.assertEqual(tian_ku_branch(tian_ku_branch(branch)), branch)
+
+    def test_body_palace_two_and_half_day_rule_and_six_boundaries(self):
+        start = BRANCH_INDEX["子"]
+        for day in (3, 8, 13, 18, 23, 28):
+            before = body_palace_branch(start, day, BRANCH_INDEX["午"])
+            after = body_palace_branch(start, day, BRANCH_INDEX["未"])
+            self.assertEqual(before, (start - (2 * (day - 1) // 5)) % 12)
+            self.assertEqual(after, (before - 1) % 12)
+        # Non-boundary days do not change palace at the 午/未 boundary.
+        for day in (1, 2, 4, 5, 6, 7, 9, 10):
+            self.assertEqual(
+                body_palace_branch(start, day, BRANCH_INDEX["午"]),
+                body_palace_branch(start, day, BRANCH_INDEX["未"]),
+            )
+
+    def test_major_limit_uses_life_or_fixed_shen_start(self):
+        life = BRANCH_INDEX["卯"]
+        self.assertEqual(major_limit_branch(life, "male", "yang", 0), life)
+        self.assertEqual(major_limit_branch(life, "male", "yang", 1), (life + 1) % 12)
+        self.assertEqual(major_limit_branch(life, "female", "yin", 2), (life + 2) % 12)
+        self.assertEqual(major_limit_branch(life, "male", "yin", 0), BRANCH_INDEX["申"])
+        self.assertEqual(major_limit_branch(life, "male", "yin", 1), BRANCH_INDEX["未"])
+        self.assertEqual(major_limit_branch(life, "female", "yang", 1), BRANCH_INDEX["未"])
+
+    def test_small_fortune_keeps_ambiguous_arm_unresolved(self):
+        resolved = small_fortune_contract("male", "yang", 2, 5)
+        self.assertEqual(resolved["start_branch"], BRANCH_INDEX["申"])
+        self.assertEqual(resolved["direction"], -1)
+        unresolved = small_fortune_contract("male", "yin", 2, 5)
+        self.assertEqual(unresolved["status"], "UNRESOLVED_SOURCE_WORDING")
+        self.assertIsNone(unresolved["direction"])
+        self.assertEqual(unresolved["start_branch_candidates"], {"Life":2,"Body":5})
+
+    def test_annual_star_sequence_preserves_taiyin_dayin_variant(self):
+        self.assertEqual(annual_star_sequence("太阴"), ANNUAL_SEQUENCE_A)
+        self.assertEqual(annual_star_sequence("大阴"), ANNUAL_SEQUENCE_B)
+        self.assertEqual(len(ANNUAL_SEQUENCE_A), 12)
+        self.assertEqual(len(ANNUAL_SEQUENCE_B), 12)
+
+    def test_stem_polarity_source_variant_is_kept_separate_from_standard(self):
+        jia = stem_polarity_variants(0)
+        yi = stem_polarity_variants(1)
+        ren = stem_polarity_variants(8)
+        self.assertEqual(jia["source_literal_raw"], "yin")
+        self.assertEqual(jia["conventional_standard"], "yang")
+        self.assertEqual(yi["source_literal_raw"], "yang")
+        self.assertEqual(yi["conventional_standard"], "yin")
+        self.assertIsNone(ren["source_literal_raw"])
+        self.assertEqual(ren["source_literal_if_王_is_壬"], "yin")
+        self.assertEqual(ren["conventional_standard"], "yang")
+
+    def test_invalid_inputs_fail_closed(self):
+        with self.assertRaises(ValueError):
+            year_based_star_positions(12)
+        with self.assertRaises(ValueError):
+            month_based_star_positions(0)
+        with self.assertRaises(ValueError):
+            body_palace_branch(0, 31, 0)
+        with self.assertRaises(ValueError):
+            major_limit_branch(0, "other", "yin", 0)
+        with self.assertRaises(ValueError):
+            annual_star_sequence("大太阴")
+
+
+if __name__ == "__main__":
+    unittest.main()

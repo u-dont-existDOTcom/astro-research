@@ -2,13 +2,13 @@
 
 - Verified canonical public repository and active task lock: u-dont-existDOTcom/astro-research, branch research/timing-method-coverage-20261206, draft PR #54. Former humandesign repository not used.
 - Added a source-indexed China historical civil-clock registry and query helper. It returns multiple candidates and does not silently choose one offset.
-- Added primary/near-primary timekeeping evidence: 1938 Guangxi government monograph, 1922 Shenbao newspaper, 2014 IANA tz mailing-list record quoting Guo Qingsheng, and fuller Manchukuo/Harbin scholarly metadata.
-- Important newly preserved differences: 1900 customs UTC+8 vs 1902 wider coast standard; 1918 five-zone proposal vs 1919 retrospective dating; Changbai 127.5°E/+8:30 vs a 1938 government-source 125°E/+8:30 printed offset (125°E arithmetic gives +8:20); Guangxi provincial 110°E/+7:20 standard; Manchukuo +8 through 1936 then +9 from 1937; Xinjiang 1969/1975/1977/1986 clock directives; Beijing Time's disputed 1949 +7:56 apparent-solar arm and gradual 1950–1953 transition.
-- Added a source-located Zi Wei Vol. II/III event/timing registry. The Vol. III annual branch table is transcribed as 36 clauses (12 branches × 3 headings) and cross-checked against the Nanyang Hall seven-volume witness; 12 material star/stem/outcome variants, including a 破财/发财 reversal, are retained. Chart-variable binding remains pending.
+- Added primary/near-primary timekeeping evidence: 1917/1918/1919/1932 JACAR records, 1924 NDL travel guide, 1925 national railway timetable transcription, 1926 Bradshaw railway guide, 1938 Guangxi government monograph, 1922 Shenbao newspaper and the 2014 IANA tz mailing-list record quoting Guo Qingsheng.
+- Important newly preserved differences: 1900 customs UTC+8 vs 1902 wider coast standard; 1918 five-zone proposal vs 1919 retrospective dating; Changbai 127.5°E/+8:30 vs a 1938 government-source 125°E/+8:30 printed offset (125°E arithmetic gives +8:20); Guangxi provincial 110°E/+7:20 standard; Manchukuo government/almanac +8 through 1936 then +9 from the 1937 almanac; Xinjiang 1969/1975/1977/1986 clock directives; Beijing Time's disputed 1949 +7:56 apparent-solar arm and gradual 1950–1953 transition.
+- Added a source-located Zi Wei Vol. II/III event/timing registry. The Vol. III annual branch table has 36 source-located clause records with chart-variable binding contracts. Wikisource, Nanyang Hall and Shidian Guji digital transcriptions were compared; Nanyang/Shidian appear aligned but their edition independence is unknown. Eighteen material/moderate or low-confidence differences and six OCR/transcription anomalies are retained, including the 巳 破財/發財 reversal. Long copied source transcripts were removed from the public registry; authored paraphrases, structured star/birth-year tokens and source locators remain.
 - Corrected a source attribution: the cited Quanshu Vol. II lines do not establish a flow-day/flow-hour palace algorithm; the current geometry is now explicitly modern iztro v2.6.5. Added a separate Quanshu Vol. III ten-ke Zi-hour boundary candidate, not converted to modern minutes.
-- Focused new suites: 24 tests passed. Latest focused China/Zi Wei suites: 27 passed. Full suite, repository audit, link/privacy review and push remain to run.
+- Focused China/Zi Wei source and binding suite: 90 passed; the two updated privacy-guard modules: 21 passed. Full repository suite: 726 passed under .venv; repository audit: 0 errors/4 existing warnings; changed-document relative links, public-payload privacy scan and git diff check passed. Commit/push remains pending.
 - Public artifacts contain no personal birth records, interviews, event histories, private theme mappings or individual scores.
-- Next: full suite and repository audit, repair any regressions, commit/push to PR #54, then continue primary archival recovery (Harbin numeric offsets, 1942 Guangxi order provenance, 1949–1950 city notices, Macau DST decree) and bind the 36 Zi Wei clauses to chart variables without scoring.
+- Next: complete the staged public-diff review, commit/push to draft PR #54, then continue China regional archival recovery (Guangxi 1942, Xi’an/Chengdu notices, Tibet 1959, Macau 1942) and finish glyph-level collation of the Xudaozang birth-hour segment clauses. No personal outcome scoring.
 ## Goal
 
 Broaden the source-defined astrology timing-method library across traditions, preserve materially different source readings, implement only reproducible rules, and distinguish discovery, selection adjustment and independent validation. Broad method discovery is permitted; a method is not invalid merely because it was discovered among many candidates.
@@ -214,3 +214,37 @@ Freeze the private scoring protocol before any event-period scoring. Separate ti
 - HKO's current 2057 table and ChineseZodiac v1.0.0 assign lunar month 9 day 1 to September 28, matching sxtwl. lunar-python and modern DE440/Moshier/DE442 timings favour September 29. HKO's table is provisional; preserve both the issued-date and ephemeris forecasts.
 - Verification: 636 full-repository tests passed under Python 3.12.3; repository audit 0 errors/4 existing warnings; active-repository preflight, Python compilation, changed-document relative links and git diff check passed. The independent third-witness audit hash-verified 24 dataset files, compared 73,049 daily rows and matched all 4,800 solar-term labels. No personal inputs, private birth records, event scoring or individual results are included.
 - Remaining: recover source-backed regional historical birthplace clock standards; continue source-defined annual/month/day/hour outcome clauses; then freeze private evaluation and use only the authorized private evidence store.
+
+
+## 2026-12-12/13 — Harbin historical clock intervals (corrected 2026-12-13)
+
+- Harbin Time is confirmed as a distinct Chinese Eastern Railway standard from 1903 to 1932, with multiple adjustments; no single absolute offset is established for the whole interval.
+- JACAR B12081037400 and B12081039400 establish a one-hour relative advance from 1917-07-16 and restoration from 1918-01-11. Neither record gives the base UTC offset; the earlier +08:23 claim is withdrawn.
+- JACAR B12081048900 places Harbin time 90 minutes ahead of Irkutsk time in August 1919. This is a relative timetable comparison, not evidence of a Harbin DST interval.
+- The 1924 NDL guide and the 1925 national timetable transcription support UTC+08:26 for those editions only.
+- The 1926 Bradshaw +1h23 CER/SMR relation is direct; UTC+09:23 is only a conditional candidate if the two differently named South Manchuria clocks are equivalent.
+- The 1928–1932 +08:30 legacy database candidate remains low confidence.
+- JACAR B04011418700 documents the 1932 sequence: Xinjing-time announcement from April 1, implementation in the Harbin-centered area from November 15, and CER transition at midnight November 17.
+- The 2019 Manchukuo almanac study confirms the change from the 120°E to 135°E reference meridian beginning with the 1937 almanac. The original 1936 regulation image remains uninspected.
+- No default Harbin offset is selected. Full chronology: docs/timing-tests/china-harbin-time-timeline-20261212.md.
+
+## 2026-12-12/13 — Quanshu, Jielan and Xudaozang source binding
+
+- Quanshu Vol III: all 36 annual clauses bind their named stars to natal star occupancy at the target palace; Tai Sui/minor limit remain separate moving coordinates. Natal Life is required only when the source says 守命.
+- All 24 favorable/adverse clauses have source-group-specific birth-year filters. Repeated groups and ambiguous continuation tokens remain separate. The 12 annual Tai Sui star lists have no birth-year filters.
+- Recovered the same-volume per-star dignity table for 21 stars (Vol III lines 463–742). The helper remains diagnostic-only because same-volume examples conflict with a simple binary join to annual 入庙/不入庙 headings.
+- Jielan/Jingxiang Ji remains a competing method. The current Shixingji text is a 2025 modern edited composite with an attributed 1581 base; annual-table placement in Jielan Vol. II remains editor-attributed pending direct facsimile collation.
+- The 1607 Xudaozang text remains a separate 18-Flying-Stars system, not merged with modern 14-star Zi Wei. NLC shelf volumes 167/168/169 covers were checked as 卷之一/之二/之三. The birth-hour section on Volume I PDF pages 11–24 has 36 distinct branch/position slots and 37 transcription occurrences because 亥时上四刻 appears twice under 天贯分宫 and 又天贯分宫. The two wordings are preserved. The public registry uses short source anchors and editorial paraphrases, not long copied clauses. Upper/middle/lower is ordinal only; no minute conversion or equal-duration assumption is admitted. Scan presence is verified, but glyph-level collation is incomplete.
+- No personal birth records, interviews, private event histories or individual outcomes were used or added.
+
+
+## 2026-12-13 — Harbin / Zi Wei continuation verification
+
+- Full repository suite: **726 tests passed** under the project Python 3.12.3 virtual environment.
+- Focused China/Zi Wei source and binding suite: **90 tests passed**. After replacing literal personal-name strings in privacy guard tests with generic markers, the two affected test modules also passed all **21 tests**.
+- Repository audit: **0 errors, 4 warnings**. The warnings are the existing unverified hosted branch-protection/secret-scanning/push-protection controls and missing repository licence.
+- Canonical repository preflight passed; active exclusive task lock still matches the timing-method-coverage branch and draft PR #54.
+- Changed-document relative-link check passed for 13 Markdown files. The exact public-payload privacy scan checked 32 changed/new files and found no private birth/name/event markers, no email addresses, and no unexpected data/binary artifacts.
+- IANA mailing-list URL with encoded @ was verified HTTP 200. Git whitespace check passed.
+- The AGENTS.md reference to a privacy/portability manifest remains unresolved: no such manifest file was found in the active checkout. The public/private boundaries in README.md and docs/astrohd/README.md were read and followed; no private evidence store was opened.
+- No commit or push has yet been made. The complete public diff still requires final staged-payload review before committing to the existing branch. PR #54 remains a draft and must not be merged.

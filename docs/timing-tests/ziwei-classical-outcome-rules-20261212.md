@@ -1,6 +1,7 @@
 # Zi Wei: classical event-outcome rules and competing timing systems
 
 **Status:** source-backed method discovery; not empirically validated or scored
+
 **Primary text witnesses:** 紫微斗數全書, Volumes II and III, Wikisource transcriptions.
 
 ## Purpose
@@ -71,28 +72,30 @@ The annual Tai Sui section is followed by twelve branch rows, 子 through 亥 (l
 2. the same coincidence, with a “does not enter temple / adverse” heading;
 3. the annual Tai Sui's separate favorable and adverse star groups.
 
-The registry now records **36 clauses**: twelve branches multiplied by these three source groups. Each record retains the Wikisource text, line locator, birth-stem restrictions where present, and the separate favorable/adverse annual-star groups. All 36 have also been cross-checked against a distinct Nanyang Hall seven-volume witness (Vol. V, “論太歲小限庙陷顺逆”). Twelve material differences are explicitly recorded rather than harmonized.
+The registry records **36 clause records**: twelve branches multiplied by these three source groups. Each record contains a source line locator, an authored paraphrase, structured star-name tokens, literal birth-year stem/branch/Ganzhi tokens, and a chart-variable binding contract. Long source transcripts are not copied into the public registry. The 24 favorable/adverse clauses now bind individual star groups to their adjacent birth-year stem filters; repeated groups and uncertain continuations remain explicit.
 
-This is more than an annual star list. The first two groups contain branch-specific stars and natal birth-year stem conditions; the third group gives a different positive and adverse star combination for the annual Tai Sui. Some headings contain mixed, neutral or qualified subconditions despite their broad “auspicious/adverse” label.
+All 36 clauses were compared across the Wikisource Vol. III transcription and the Nanyang Hall seven-volume Vol. V transcription. A third digital transcription on Shidian Guji was inspected at lines 113–174. Its annual-table readings align with Nanyang at the clause level, but the edition lineage and independence of these two web transcriptions are unknown; they are not counted as two independent historical recensions.
 
-**The 36 clauses are transcribed, not yet fully bound to software chart variables.** The exact meaning of some OCR/transcription spellings and several birth-stem predicates needs a second witness. They are not admitted to scoring.
+The registry now records **18 material, moderate or low-confidence witness differences**, plus six transcription/OCR anomalies. Particularly consequential differences include the 巳 favorable clause's 破財/發財 polarity reversal; the 丑 adverse clause's different star/stem assignments; 太陰 versus 太陽 in the 卯 annual favorable list; and the addition of 貪狼 to the 亥 annual adverse list in Nanyang. Stem-versus-branch differences also occur in the 寅, 戌 and 亥 rows. None is silently harmonized.
 
-### Second-witness differences: preserve both readings
+### Chart-variable binding: coordinates only, not prediction
 
-The Nanyang Hall seven-volume witness is numbered Vol. V rather than Vol. III and presents the same twelve-branch table as one continuous passage. Its wording is not identical to the Wikisource transcription. The registry stores the full Nanyang text alongside each of the 36 primary clauses and separately records twelve material differences, including:
+The 36 clauses now bind to the existing generic chart/cycle inputs:
 
-- 子 adverse clause: Nanyang adds 壬 to the Wikisource 丙戊 birth-stem set.
-- 丑 adverse clause: the two witnesses assign different stars and birth stems to the adverse conditions; Nanyang adds a 武曲/壬癸 condition.
-- 丑 annual star list: the favorable and adverse star sets differ, including 擎羊 versus 火星 in the adverse group.
-- 寅 adverse clause: Wikisource says 甲子生人, while Nanyang says 子生人.
-- 巳 favorable clause: Wikisource assigns the 太陰/天機 birth-stem group 破财, while Nanyang says 发财. This is an outcome-polarity reversal.
-- 巳 adverse clause: the two witnesses differ on the star pair and birth-stem restrictions.
-- 申 favorable clause: Nanyang adds 辛 to the 巨门 birth-stem set.
-- 酉 adverse clause: the Wikisource 廉贞 set includes 辛; Nanyang omits it.
-- 戌 adverse clause: the 天机 restriction is 戊生人 in Wikisource but 戌生人 in Nanyang.
-- 亥 favorable clause: the final 天相 condition is 丙戊生人 in Wikisource but 丙戌生人 in Nanyang.
+- `ZiWeiCycleOutput.tai_sui_branch` — current annual Tai Sui branch;
+- `ZiWeiCycleOutput.minor_branch` — current minor-limit branch, required only for the first two clause groups;
+- `NatalCore.year_stem` and `.year_branch` — natal birth-year inputs;
+- `NatalCore.life_branch` and `.palace_branches` — natal Life and palace-to-branch coordinates;
+- `NatalCore.star_branches` — natal star placements at the target natal palace;
+- `AnnualStarBranches` — annual moving-star placements, retained separately and not substituted for the source's natal-star layer.
 
-These are candidate textual variants, not errors resolved by choosing the apparently more plausible reading. Both are retained for future chart-variable binding and independent source collation.
+The star layer is now source-resolved: the named stars are natal occupants of the target natal palace; Tai Sui and minor limit are separate moving time coordinates. The palace relation remains clause-specific: 守命/在命, 守岁限, combined Life/limit wording, explicit branch-palace wording, or branch context inherited from the heading. A natal-Life coordinate is required only where the source actually says 守命.
+
+The 24 favorable/adverse clauses now have individual star-group bindings and birth-year stem subgroups. The twelve annual Tai Sui star lists have no birth-year filter in the source. Repeated 甲庚癸 groups, the separate 甲子 branch-level taboo, the trailing 庚 continuations and the Wikisource 丙午 / Nanyang 丙-stem variant are preserved without forced association.
+
+A separate per-star dignity table is now recovered from the same Vol. III text (lines 463–742), covering 21 stars and the literal 庙、旺、地、利、平、陷 categories. However, same-volume examples contradict a simple binary join to the annual 入庙/不入庙 headings: for example, 太阴 at 丑 and 廉贞 at 寅 are listed 庙 but occur in adverse-heading groups, while 天同 at 子 is 旺 in a favorable-heading group. The adapter therefore returns exact dignity categories and a diagnostic comparison only. It does not decide whether 庙旺 is intended, whether a group-level threshold applies, or how to aggregate multiple stars.
+
+The binding adapter reports coordinate matches, natal-star occupancy, source-group filters and dignity diagnostics. It does not emit a complete rule match, outcome or score. See [Quanshu natal-star and Miao-status binding](ziwei-quanshu-miao-and-group-binding-20261212.md).
 
 ### 8. Age-conditional Red Luan/Tian Xi clause
 
@@ -169,7 +172,7 @@ The candidate remains pending until an authorized copy or legitimate publisher/l
 The JSON registry assigns stable IDs to each rule and each of the 36 annual-branch clauses. It stores:
 - source witness and line locator;
 - timing scope and required conditions;
-- exact Chinese source text for the 36 annual-branch clauses;
+- authored clause paraphrases, source line locators, structured star tokens and birth-year tokens;
 - outcome domains and polarity;
 - temporal resolution;
 - empirical status;
@@ -179,7 +182,7 @@ All rules remain **not tested**. The second witness expands the textual-variant 
 
 ## What is not yet admitted
 
-1. The twelve-branch annual table is not scored until its 36 clauses are fully bound to the relevant chart variables and checked against a second text witness.
+1. The twelve-branch annual table remains unscored. The natal-star layer and individual birth-year groups are source-bound, but the binary annual-heading relationship to the per-star dignity table remains unresolved and witness variants are not frozen into one selected method.
 2. The source's month/day/hour cross-check is not a standalone event-prediction algorithm.
 3. Modern flow-day/hour palace progression and moving-star/transformations are retained as modern implementation candidates, not treated as universally classical.
 4. The ten-ke Zi-hour split is not converted to modern clock minutes.
@@ -191,7 +194,7 @@ All rules remain **not tested**. The second witness expands the textual-variant 
 - [紫微斗數全書, 卷二](https://zh.wikisource.org/wiki/紫微斗數全書/卷二) — Red Luan/Tian Xi, annual stars, Dou Jun and the worked annual Lu/Yang/Tuo example.
 - [紫微斗數全書, 卷三](https://zh.wikisource.org/wiki/紫微斗數全書/卷三) — major/minor limits, annual Tai Sui, five-year/six-month Dipper subdivisions, recurrence rules, twelve-branch annual table, ten-ke Zi-hour statement and moral mitigation.
 - [Nanyang Hall seven-volume edition, Vol. V, 論太歲小限庙陷顺逆](https://www.chenshupaipan.com/books/1/3289.html) — parallel witness for all 36 annual-branch clauses; twelve material textual differences are preserved.
-- [Shidian Guji, 新锓希夷陈先生紫微斗数全书, Vol. V](https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm) — parallel ten-ke Zi-hour wording (上五刻 / 下五刻).
+- [Shidian Guji, 新锓希夷陈先生紫微斗数全书, Vol. V](https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm) — third digital annual-table transcription (lines 113–174) and parallel ten-ke Zi-hour wording (上五刻 / 下五刻); edition independence from Nanyang is unknown.
 - [Xingge, 論羊陀迭並](https://xingge.tw/zh-hant/quanshu/yangtuo-diebing) — modern explanatory transcription of the natal-plus-annual worked example; not an independent critical edition.
 - [iztro v2.6.5 documentation](https://docs.iztro.com/zh_TW/learn/setup) — modern placement and school-option comparison; not a classical authority.
 - [iztro horoscope documentation](https://docs.iztro.com/en_US/posts/horoscope) — modern year/month/day/hour and Four Transformations implementation.

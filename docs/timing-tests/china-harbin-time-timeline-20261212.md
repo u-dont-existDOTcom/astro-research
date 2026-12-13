@@ -1,0 +1,48 @@
+# Harbin / Chinese Eastern Railway historical clock timeline
+
+**Updated:** 2026-12-13
+
+**Status:** source-separated chronology; no universal Harbin UTC offset selected.
+
+**Full source registry and method notes:** [China historical civil-time standards](china-historical-civil-time-standards-20261212.md).
+
+Harbin Time was a distinct Chinese Eastern Railway (CER) standard from 1903 to 1932, but the available sources do not justify one continuous UTC offset. Railway, government, almanac, and household clocks must be kept separate.
+
+| Date / period | Source-backed clock statement | Absolute-offset status |
+|---|---|---|
+| 1903–1932 | The CER used a distinct Harbin Time system with multiple adjustments. | The full-period UTC offset is unresolved. |
+| 1917-07-16 | JACAR B12081037400 reports a one-hour advance of CER and Ussuri Railway clocks under a Russian Provisional Government order. | Relative change only; the pre-change UTC offset is not given. |
+| 1918-01-11 | JACAR B12081039400 reports that the CER restored its original Harbin local standard, one hour slower than the preceding clock. | Relative restoration only; no absolute UTC offset is given. |
+| August 1919 | JACAR B12081048900 timetable examples place Harbin Time 90 minutes ahead of Irkutsk Time. | Relative comparison only; not evidence of a Harbin DST interval. |
+| 1924 guide edition | The National Diet Library travel guide says Harbin-time places were 26 minutes ahead of China Time, which it places one hour behind Japan/Korea Time. | Supports UTC+08:26 for this edition, using the stated Japan/Korea UTC+09:00 anchor. Exact adoption day is unknown. |
+| 1925 timetable | Ouchi & Yamamoto's human-reviewed transcription of the April 1925 national railway timetable places Harbin 34 minutes behind Japan/Korea time and 26 minutes ahead of South Manchuria / China-coast time. | Independently supports UTC+08:26 for the 1925 timetable. |
+| April 1926 Bradshaw guide | CER Time is printed as 1 hour 23 minutes ahead of South Manchuria Railway Time. The same page says Japan time south of Antung is one hour ahead of “Manchurian and Chinese Time”. | +01:23 is a direct relative relation. UTC+09:23 is only conditional if the two differently named South Manchuria clocks are identical; the guide does not state that equivalence. |
+| 1928–1932 | Legacy time-zone database snapshots contain a +08:30 candidate. | Low-confidence database candidate only; no inspected local decree confirms it. |
+| 1932-04-01 | Manchukuo announced Xinjing-based time as the general government/administrative standard; the historical study identifies the 120°E meridian. | UTC+08:00 for the government/almanac standard. |
+| 1932-11-15 | Xinjing time implementation began in the Harbin-centered area. | Primary JACAR diplomatic report. |
+| 1932-11-17, 00:00 | The CER changed to Xinjing time after coordinating with the Ussuri and Zabaikal lines. | Primary JACAR diplomatic report; UTC+08:00 when anchored to the 120°E standard. |
+| From the 1937 almanac | Manchukuo almanacs use the 135°E reference meridian. | UTC+09:00 government/almanac standard; the 2019 almanac study confirms the meridian change. The original 1936 regulation image remains uninspected. |
+
+## Source and interpretation rules
+
+1. The 1917 and 1918 JACAR records prove a one-hour advance and restoration, not an absolute UTC+08:23 offset. The earlier +08:23 claim is withdrawn.
+2. The 1919 Harbin/Irkutsk +90-minute relation is not a DST claim.
+3. Use UTC+08:26 only for the 1924 guide and 1925 timetable evidence. Do not extrapolate it through 1932.
+4. Preserve the 1926 +01:23 Bradshaw relation. Do not call it a typo or an outlier. The UTC+09:23 derivation remains conditional on an unproven equivalence of clock labels.
+5. Keep the 1928–1932 +08:30 value low confidence.
+6. Separate the 1932 government standard, Harbin-area implementation and CER transition dates.
+7. Do not infer a household or birth-register clock from a railway or almanac standard without evidence about the relevant institution.
+
+## Primary and scholarly sources
+
+- [JACAR B12081037400](https://www.jacar.archives.go.jp/das/meta-en/B12081037400) — 1917 one-hour railway-clock advance.
+- [JACAR B12081039400](https://www.jacar.archives.go.jp/das/meta-en/B12081039400) — 1918 restoration of Harbin local standard.
+- [JACAR B12081048900](https://www.jacar.archives.go.jp/das/meta-en/B12081048900) — 1919 Harbin/Irkutsk timetable comparison.
+- [National Diet Library, 满洲旅行案内 (1924), viewer page 32](https://dl.ndl.go.jp/pid/952900/32) — 1924 Harbin/China/Japan-Korea clock relations.
+- [Ouchi & Yamamoto, Japan1925-GTFS](https://arxiv.org/abs/2612.05050), [dataset](https://zenodo.org/records/23200420), and [time-system transcription](https://github.com/NAIST-geo-and-lang/japan1925-gtfs/blob/4b72ec8fda76f976db60c3edf89adf68d16ed522/data/tables/time_system_rules.csv) — 1925 timetable clock relations.
+- [Bradshaw railway guide, April 1926, printed page lxxvii](https://sjk.se/wp-content/uploads/bibl/at/BradCont_192604/01_Direct.pdf#page=30) — relative +01:23 relation.
+- [JACAR B04011418700](https://www.jacar.archives.go.jp/das/meta-en/B04011418700) — 1932 Manchukuo time-unification chronology.
+- [朱文哲, 传统的异化：伪满洲国时宪书时间秩序的构造 (2018)](https://www.krzzjn.com/uploadfile/2020/1127/20201127105233932.pdf) — historical study citing the 1932 government gazette and almanacs.
+- [Choi et al., Analysis of Manchuria astronomical almanacs of 1933–1945 (2019)](https://doi.org/10.1007/s12036-019-9612-3) — independent confirmation of the 120°E to 135°E almanac-meridian change.
+
+**Privacy:** this file contains public historical timekeeping research only. No personal birth records, interviews, event histories or private forecasts are included.

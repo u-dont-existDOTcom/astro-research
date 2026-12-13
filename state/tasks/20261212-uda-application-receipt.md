@@ -1,90 +1,53 @@
-# UDA application receipt — China civil time and Zi Wei outcome expansion
+# UDA application receipt — astrology timing-method coverage
 
-**Status:** VALIDATION_PASSED; PUSH_PENDING
+**Updated:** 2026-12-13 UTC
+
 **Task:** astro-research-timing-method-coverage-20261206
+
 **Canonical repository:** u-dont-existDOTcom/astro-research
+
 **Branch / draft:** research/timing-method-coverage-20261206 / PR #54
 
-## Activation provenance
+## Bootstrap and authority
 
-Re-fetched the live universal-dev-architecture root AGENTS.md and LESSON-INDEX.md from the main branch for this turn. The root instruction file agents.md does not exist; the current root AGENTS.md is the canonical entrypoint. Read the current relevant patterns:
+- Re-ran the canonical repository preflight before writing; the active repository is astro-research, not the archived humandesign repository.
+- Read the current UDA AGENTS.md and LESSON-INDEX.md, plus the relevant current patterns: codex-github-operating-system, context-compaction-resilience, research-before-reinvention, existing-work-scan-and-scholarly-discovery, source-interpretation-provenance, test-efficiency-and-verification-budget, coverage-before-depth-in-selection and exclusive-active-task-locks. Also read the human-readable-operational-references pattern referenced by UDA AGENTS.md.
+- Read the active repository README, docs/INDEX.md, docs/astrohd/README.md, state/CURRENT-STATE.md and active task lock.
+- The repository AGENTS.md refers to a privacy/portability manifest, but no such file was present in the checkout or found by filename search. The root README and docs/astrohd/README.md privacy boundaries were read and followed. No private evidence store was opened. This missing manifest reference remains a repository setup gap; its contents were not inferred.
+- No personal birth records, interview responses, private event histories, person-level scores or forecasts were read or published.
 
-- task-time-lesson-activation
-- research-before-reinvention
-- existing-work-scan-and-scholarly-discovery
-- source-interpretation-provenance
-- coverage-before-depth-in-selection
-- test-efficiency-and-verification-budget
-- development-assurance-lanes
-- exclusive-active-task-locks
-- owner-outcome-invariant-and-contract-laundering-prevention
-- outcome-advancement-and-strategy-efficacy
-- context-compaction-resilience
-- codex-github-operating-system
+## Substantive research added or corrected
 
-The active task is the existing owner-authorized source-discovery task, not a newly substituted task. The parent outcome remains broad discovery of source-defined astrology timing systems followed by frozen, independent evaluation. No personal-event scoring was authorized or performed.
+### China historical timekeeping
 
-## Active lesson contract and application
+- JACAR B12081037400 and B12081039400 establish a one-hour relative advance from 1917-07-16 and restoration from 1918-01-11; neither supplies an absolute UTC offset. The previous +08:23 claim is withdrawn.
+- JACAR B12081048900 places Harbin time 90 minutes ahead of Irkutsk in August 1919; this is a relative timetable comparison, not evidence of a Harbin DST interval.
+- The 1924 National Diet Library guide and 1925 national timetable transcription support UTC+08:26 for those editions only.
+- The 1926 Bradshaw guide's +1h23 CER/SMR relation is retained. UTC+09:23 is conditional on an unproven equivalence of two clock labels.
+- The 1928–1932 +08:30 legacy database candidate remains low confidence.
+- JACAR B04011418700 documents the 1932 Xinjing-time announcement, Harbin-area implementation on November 15 and CER change at midnight November 17.
+- The 2019 Manchukuo almanac study confirms the 120°E to 135°E meridian change beginning with the 1937 almanac.
 
-### 1. Canonical repository and exclusive task
+### Zi Wei
 
-- Verified the checkout origin is u-dont-existDOTcom/astro-research.
-- Verified the active lock names task astro-research-timing-method-coverage-20261206 and branch research/timing-method-coverage-20261206.
-- Verified the branch is the head branch of draft PR #54.
-- The former humandesign repository was not used.
-- Canonical repository preflight passed before writing.
+- Quanshu Vol. III: 36 annual clauses have source-bound natal-star bindings; dignity lookup remains diagnostic-only.
+- Jielan/Jingxiang Ji: retained as a competing method. The current Shixingji text is a 2025 modern edited composite; the annual-table attribution to Jielan Vol. II remains editor-attributed pending direct facsimile collation.
+- 1607 Xudaozang: retained as a separate 18-Flying-Stars system. NLC shelf volumes 167/168/169 covers were checked as 卷之一/之二/之三.
+- The birth-hour passage has 36 distinct branch/position slots and 37 transcription occurrences because 亥时上四刻 appears twice under 天贯分宫 and 又天贯分宫. Both wordings remain separate. The clauses are located on Volume I PDF pages 11–24; glyph-level collation remains incomplete. No modern-minute conversion or outcome scoring is admitted.
 
-### 2. Existing-work scan before new implementation
+## Verification state
 
-- Read the current timing source maps, calendar/clock modules, source coverage matrix, task contract and current-state checkpoint.
-- The existing Chinese calendar meridian rules were not reused as birthplace civil-time offsets.
-- Existing Zi Wei cycle, annual-star, Four Transformations, civil-date and interval implementations were checked before adding new source layers.
-- The day/hour palace attribution was corrected after checking the cited Vol II lines: the current flow-day/flow-hour palace progression is a modern iztro implementation witness, not a rule established by those cited Quanshu lines.
+- Combined focused China/Zi Wei source and binding suite: 90 passed. After replacing literal personal-name strings in privacy guard tests with generic markers, the two affected modules passed all 21 tests.
+- Final full suite using the repository Python 3.12.3 virtual environment: 726 passed. The earlier system-Python full run was invalid because it lacked required dependencies.
+- Repository audit: 0 errors, 4 warnings (three hosted GitHub controls unverified and repository licence missing).
+- Changed-document relative-link check: 13 Markdown files passed. Exact public-payload privacy scan: 32 changed/new files, zero private-marker hits, zero email hits and no unexpected data/binary artifacts. IANA encoded mailing-list URL returned HTTP 200. Git whitespace check passed.
+- The AGENTS.md reference to a privacy/portability manifest remains unresolved because no such file was found in the active checkout; README and docs/astrohd/README privacy rules were followed.
+- No new commit or push is claimed in this receipt. Draft PR #54 must remain a draft and must not be merged.
 
-### 3. Source provenance and claim scope
+## Next actions
 
-- Historical clock records preserve the actual source, jurisdiction, clock context, effective dates, source uncertainty and competing readings.
-- The 1938 Guangxi government monograph's Changbai statement is internally inconsistent: it prints 125°E and UTC+08:30, while meridian arithmetic gives UTC+08:20. Both printed and derived arms remain separate.
-- The 1900 Customs milestone and 1902 wider coastal standardization remain separate.
-- The 1918 five-zone proposal and 1919 retrospective dating remain separate.
-- The 1926 Bradshaw guide's +01:23 Chinese Eastern Railway / South Manchuria Railway relation remains relative-only; no absolute UTC offset is inferred.
-- The Vol III Zi Wei annual table is represented as 36 clauses. All 36 are cross-checked against a Nanyang Hall seven-volume witness; twelve material variants are explicitly recorded, including the 巳 clause's 破财/发财 reversal.
-- The ten-ke Zi-hour rule retains the Wikisource and Shidian Guji wordings separately.
-- A Zhou Deyuan modern manual surfaced as a bibliographic lead, but the available full-text scan has unverified authorization. No rules or algorithm details from it were admitted; obtain an authorized copy or legitimate preview first.
-
-### 4. Coverage before deeper scoring
-
-- All twelve annual branches 子 through 亥 have three distinct source clause records: two Tai Sui/small-limit coincidence headings and one annual star-list heading.
-- Each clause retains its source text and source locator.
-- The twelve material witness differences remain explicit.
-- Chart-variable binding and complete parameter freeze remain open; no personal scoring or candidate ranking was performed.
-
-### 5. Verification proportional to the current iteration lane
-
-- New focused China/Zi Wei suites: 27 passed.
-- Full repository suite: 664 passed.
-- Repository preflight, fail-on-error audit, Python compilation, relative Markdown links, changed-payload privacy/source-boundary scan and git diff check passed.
-- No merge/release assurance claim is made. PR #54 remains a draft.
-
-### 6. Privacy boundary
-
-Public additions contain historical sources, generic time-standard rules, source transcriptions, synthetic tests and method documentation only. No personal birth records, interviews, private chronology, event-theme mappings, individual scores or private forecast outputs were read or published.
-
-## Mailbox result
-
-- Checked open PRs and issues in astro-research; no new external author item was found.
-- Checked the UDA suggested-fixes path for astro-research; no lane directory/result was present.
-- No local astro-research mailbox configuration was present in the handoff enforce directory.
-- No incoming runtime task was surfaced.
-
-## Current owner gap and next executable actions
-
-The owner-requested research expansion remains OPEN. The next safe actions are:
-
-1. Run the full repository suite and required repository audit.
-2. Verify changed-document links, source citations, privacy boundary and complete diff.
-3. Commit and push the verified additions to draft PR #54; do not merge.
-4. Continue chart-variable binding for the 36 Zi Wei clauses without selecting between source variants.
-5. Continue primary historical timekeeping recovery: Harbin numeric offsets, Guangxi 1942 order provenance, Xi'an/Chengdu transition notices, Tibet 1959 transition, and Macau 1942 DST decree.
-
-No new mandatory assurance gate was added beyond the current repository instructions and active task contract.
+1. Run focused Xudaozang tests and the full suite using .venv.
+2. Run repository audit, relative-link check, exact-payload privacy/source-text scan and git diff review.
+3. Commit and push only the verified public research changes to the existing task branch.
+4. Verify the exact GitHub head and hosted checks; keep PR #54 unmerged.
+5. Continue primary-source regional timekeeping recovery and Xudaozang glyph-level collation.

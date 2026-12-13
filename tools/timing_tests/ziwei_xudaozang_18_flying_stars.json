@@ -1,0 +1,2033 @@
+{
+  "schema_version": 1,
+  "system_id": "ziwei-xudaozang-1607-eighteen-flying-stars",
+  "title": "紫微斗数（《续道藏》三卷本）",
+  "status": "SOURCE_MAPPED_COMPETING_HISTORICAL_METHOD; NOT_EMPIRICALLY_TESTED_OR_SCORED",
+  "source_witnesses": [
+    {
+      "source_id": "nlc_xudaozang_vol167",
+      "title": "续道藏 第167册",
+      "volume": "卷之一 紫微斗数",
+      "compiler": "〔明〕张国祥等编",
+      "edition": "明万历三十五年（1607）内府刻本",
+      "page_count": 112,
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139580_續道藏_第167冊.pdf",
+      "institution": "National Library of China digitized ancient-book collection",
+      "source_role": "primary scan"
+    },
+    {
+      "source_id": "nlc_xudaozang_vol168",
+      "title": "续道藏 第168册",
+      "volume": "卷之二 紫微斗数",
+      "compiler": "〔明〕张国祥等编",
+      "edition": "明万历三十五年（1607）内府刻本",
+      "page_count": 67,
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139581_續道藏_第168冊.pdf",
+      "institution": "National Library of China digitized ancient-book collection",
+      "source_role": "primary scan"
+    },
+    {
+      "source_id": "nlc_xudaozang_vol169",
+      "title": "续道藏 第169册",
+      "volume": "卷之三 紫微斗数",
+      "compiler": "〔明〕张国祥等编",
+      "edition": "明万历三十五年（1607）内府刻本",
+      "page_count": 74,
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139582_續道藏_第169冊.pdf",
+      "institution": "National Library of China digitized ancient-book collection",
+      "source_role": "primary scan"
+    }
+  ],
+  "text_transcription": {
+    "source_id": "wikisource_ziwei_doushu_3_volumes",
+    "url": "https://zh.wikisource.org/zh-hans/紫微斗数",
+    "total_lines": 3039,
+    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots in Volume I are visually located on the NLC primary scan (PDF pages 11–24); the source text is preserved from the transcription. The scan confirms the clauses and page locations, but complete character-by-character collation is still pending.",
+    "important_limit": "Treat the transcription as a research witness, not a critical edition. Retain OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, and the star-name sequence variants.",
+    "birth_hour_scan_locator": {
+      "source_id": "nlc_xudaozang_vol167",
+      "volume": "卷之一 紫微斗數",
+      "pdf_pages_1_based": [
+        11,
+        24
+      ],
+      "verification": "The first NLC scan cover was checked and reads 卷之一; the 168th and 169th shelf-volume covers read 卷之二 and 卷之三 respectively.",
+      "limit": "All segment entries were visually located on the scan; exact glyph-level transcription remains partial."
+    }
+  },
+  "authorship": {
+    "catalogue_attribution": "Wikisource/catalogue metadata attributes the text to 陈抟 (Chen Tuan).",
+    "historical_status": "NOT_VERIFIED. The 2021 secondary study describes the 1607 three-volume text as an eighteen-flying-star system and says its author is unknown. Do not assert Chen Tuan authorship.",
+    "secondary_source": {
+      "author": "赵翊吾",
+      "title": "紫微斗数之起源与发展",
+      "publication": "云科汉学学刊, 第22期, July 2021, pp. 79–98",
+      "url": "https://www.yuntech.edu.tw/index.php/2019-04-10-08-06-20/2019-04-10-08-07-12/2019-04-10-08-07-36/2019-04-10-08-08-13/2019-04-10-08-08-29?download=1&id=16242",
+      "status": "secondary bibliographic/historical study; author is identified in the article as a graduate student. Use as a lead, not as primary proof."
+    }
+  },
+  "method_identity": {
+    "source_name": "照胆经四言十八飞星直指序 / 凶十八星于十二宫歌",
+    "distinct_from_modern_14_star_ziwei": true,
+    "distinction": "The 1607 text places a twelve-name year-based sequence from the birth-year branch and additional month-based stars. It does not use the modern 14 principal-star arrangement placed from Five-Element Bureau and lunar day.",
+    "taxonomy_status": "UNRESOLVED. The twelve-name placement sequence, four-star month group, two further month stars, Tian Ku birth-year-combination star, Nine Yang/Nine Yin lists, and Nine Auspicious/Nine Adverse lists do not reconcile to one consistent count. Preserve every source list separately."
+  },
+  "placement_rules": {
+    "year_based_sequence": {
+      "source_locator": "Wikisource lines 317–339, especially 329–339",
+      "verse_sequence": [
+        "紫微",
+        "天虚",
+        "天贵",
+        "天印",
+        "天寿",
+        "天空",
+        "红鸾",
+        "天库",
+        "天贯",
+        "文昌",
+        "天福",
+        "天禄"
+      ],
+      "prose_sequence": [
+        "紫微",
+        "虚",
+        "实",
+        "印",
+        "寿",
+        "空",
+        "鸾",
+        "库",
+        "贯",
+        "文",
+        "福",
+        "禄"
+      ],
+      "raw_sequence_variants": [
+        "The verse uses 虚贵印寿; the prose formula uses 虚实印寿.",
+        "The preceding 十二宫分 list prints 天寿恤天 without clear punctuation; retain this as a separate textual anomaly."
+      ],
+      "algorithm_paraphrase": "Start from 未 as the 子 position; count forward one branch per year-branch step to the native birth-year branch and place 紫微 there. Place the remaining names in reverse branch order, one star per branch.",
+      "source_example": "For an 寅-year birth, counting from 未 as 子 reaches 酉; place 紫微 at 酉 and reverse-place the remaining sequence.",
+      "normalization_status": "SOURCE-MAPPED WITH STAR-NAME VARIANTS; do not silently replace 实 with 贵 or normalize 天寿恤天."
+    },
+    "month_based_four_star_sequence": {
+      "source_locator": "Wikisource lines 341–345",
+      "stars": [
+        "天杖",
+        "天异",
+        "毛头",
+        "天刃"
+      ],
+      "algorithm_paraphrase": "Start at 子 for the first lunar month, count backward to the native birth month and place 天杖; place 天异、毛头、天刃 in successive reverse branches.",
+      "source_example": "First lunar month: 天杖 at 子, 天异 at 亥, 毛头 at 戌, 天刃 at 酉."
+    },
+    "month_based_two_star_sequence": {
+      "source_locator": "Wikisource lines 347–350 and 331–333",
+      "stars": [
+        "天刑",
+        "天姚"
+      ],
+      "algorithm_paraphrase": "天刑 starts at 酉 for lunar month one and advances with month; 天姚 starts at 丑 for lunar month one and advances with month."
+    },
+    "birth_year_combination_star": {
+      "source_locator": "Wikisource lines 351–353",
+      "star": "天哭",
+      "algorithm_paraphrase": "Place 天哭 at the Earthly Branch that combines with the natal birth-year branch; the text gives 子年生人 -> 丑宫 as its example.",
+      "composition_status": "The text supplies the Zi-Chou example and names year-branch combination; a full twelve-branch 六合 map is conventional supplementary data, not enumerated in this passage."
+    }
+  },
+  "life_and_body_palace_rules": {
+    "life_palace": {
+      "source_locator": "Wikisource lines 355–357",
+      "raw_excerpt": "凡从仗星顺数，本人生时是印时，则从子上起申，顺数至未逢卯，便是命官。",
+      "paraphrase": "The Life palace is derived by counting forward from the 天杖 star using the birth-hour branch.",
+      "unresolved": "The transcription reads 印时; whether this is 寅时 or a distinct term is not verified. The example phrase 从子上起申，顺数至未逢卯 is not sufficiently clear for an executable formula."
+    },
+    "body_palace": {
+      "source_locator": "Wikisource lines 358–360",
+      "paraphrase": "Start from 天杖 and count backward, one palace per 2.5 days (five days for two palaces), until the lunar birth day. The text says the rule is the same for both sexes.",
+      "special_boundary": "On lunar days 3, 8, 13, 18, 23 and 28, 午时 has not yet crossed to the next palace; 未时 has crossed.",
+      "algorithm_status": "A source-composed integer half-day boundary calculation is implemented separately; no modern clock-minute conversion is assumed."
+    }
+  },
+  "timing_systems": {
+    "major_limit": {
+      "source_locator": "Wikisource lines 362–364",
+      "resolution": "10 years per palace",
+      "arms": [
+        {
+          "condition": "Yang male or Yin female",
+          "start": "natal Life palace",
+          "direction": "forward"
+        },
+        {
+          "condition": "Yin male or Yang female",
+          "start": "fixed 申 branch",
+          "direction": "reverse"
+        }
+      ],
+      "age_start": "The passage states ten years per palace but does not fully define the initial age boundary here; keep age origin explicit."
+    },
+    "small_fortune_xiaoyun": {
+      "source_locator": "Wikisource lines 366–368",
+      "resolution": "one palace per year",
+      "arms": [
+        {
+          "condition": "Yang male or Yin female",
+          "start": "申 branch",
+          "direction": "reverse",
+          "status": "explicit"
+        },
+        {
+          "condition": "Yin male or Yang female",
+          "start": "命宫身",
+          "direction": "not stated clearly",
+          "status": "unresolved; may refer to Life/Body anchor or a combined count"
+        }
+      ],
+      "distinction": "This source calls the cycle 小运. Do not silently rename it modern 小限."
+    },
+    "year_stem_polarity": {
+      "source_locator": "Wikisource lines 370–372",
+      "raw_text": "甲丙戊庚王属阴，乙丁己辛癸属阳。",
+      "source_literal_yin": [
+        "甲",
+        "丙",
+        "戊",
+        "庚",
+        "王"
+      ],
+      "source_literal_yang": [
+        "乙",
+        "丁",
+        "己",
+        "辛",
+        "癸"
+      ],
+      "issues": [
+        "王 may be a transcription/character error for 壬.",
+        "The source grouping is the reverse of the conventional Heavenly Stem polarity classification."
+      ],
+      "normalization_status": "UNRESOLVED; do not infer cycle direction from a modern polarity table without retaining this alternative."
+    },
+    "annual_star_sequence": {
+      "source_locator": "Wikisource lines 312–315 and 380–382",
+      "sequence_witness_a": [
+        "太岁",
+        "太阳",
+        "丧门",
+        "太阴",
+        "官符",
+        "死符",
+        "岁破",
+        "龙德",
+        "白虎",
+        "福星",
+        "吊客",
+        "病符"
+      ],
+      "sequence_witness_b": [
+        "太岁",
+        "太阳",
+        "丧门",
+        "大阴",
+        "官符",
+        "死符",
+        "岁破",
+        "龙德",
+        "白虎",
+        "福星",
+        "吊客",
+        "病符"
+      ],
+      "anchor_status": "The text labels the list 顺排流年例 and begins with 太岁, but the exact anchor-to-branch placement instruction is not stated in the list itself. Preserve the ordered list; do not silently place it until the anchor is recovered."
+    },
+    "birth_age_cycle": {
+      "source_locator": "Wikisource lines 131–188",
+      "paraphrase": "A separate 掌法 derives birth-year/age positions using decade anchors including 10=甲戌, 20=甲子, 30=甲寅, 40=甲辰, 50=甲午 and 60=甲申.",
+      "status": "source-located; full hand-calculation steps need separate transcription before implementation."
+    },
+    "birth_hour_segments": {
+      "source_locator": "Wikisource lines 206–298; NLC Volume I (续道藏第167册) PDF pages 11–24",
+      "resolution": "Each of the twelve double-hours is divided into upper four-ke, middle four-ke and lower four-ke segments.",
+      "clause_count": 36,
+      "event_domains": [
+        "parental loss order",
+        "family relations",
+        "siblings",
+        "wealth",
+        "career",
+        "marriage",
+        "children",
+        "health",
+        "temperament"
+      ],
+      "status": "36 distinct hour-segment slots located in the primary NLC scan; 37 source text occurrences are transcribed because 亥时上四刻 appears twice under separate 天贯 headings. Raw wording is retained; glyph-level collation is incomplete.",
+      "clock_conversion": "No conversion to modern minutes or equal-duration fractions is justified by this passage.",
+      "distinct_segment_slot_count": 36,
+      "transcribed_source_occurrence_count": 37,
+      "duplicate_slot_occurrence_count": 1,
+      "duplicate_slot_note": "亥时上四刻 occurs twice, first under 天贯分宫 and again under 又天贯分宫. Preserve both outcome wordings as competing source occurrences for one time-segment slot.",
+      "segment_position_normalization": "Upper/middle/lower is an ordinal mapping of the source labels 上/初, 中, and 下/末. Preserve each literal time label; do not infer modern minutes or equal durations.",
+      "transcription_policy": "The public registry stores each literal time label, a short source anchor, a locator and a clearly marked editorial paraphrase. It does not reproduce the long historical clauses verbatim; consult the linked Wikisource transcription and NLC scan for full wording."
+    }
+  },
+  "outcome_rule_families": [
+    {
+      "rule_id": "xudaozang-12-palace-life-and-family-outcomes",
+      "source_locator": "Wikisource lines 472–approximately 1100",
+      "scope": "twelve palace topics and star/house combinations",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "marriage",
+        "children",
+        "wealth",
+        "career",
+        "health",
+        "travel",
+        "property",
+        "fortune",
+        "servants"
+      ],
+      "status": "source-located; clause-level transcription/normalization pending"
+    },
+    {
+      "rule_id": "xudaozang-nine-yang-nine-yin-modifiers",
+      "source_locator": "Wikisource lines 393–402",
+      "scope": "polarity modifiers for the Nine Yang and Nine Yin star lists",
+      "status": "source-mapped; palace yin/yang definition and relationship to the eighteen-star verse remain unresolved"
+    },
+    {
+      "rule_id": "xudaozang-strong-and-weak-palace-classes",
+      "source_locator": "Wikisource lines 423–429",
+      "strong_palaces": [
+        "命宫",
+        "田宅",
+        "妻妾",
+        "官禄"
+      ],
+      "secondary_strong": [
+        "男女福德"
+      ],
+      "near_strong": [
+        "才帛"
+      ],
+      "weak_palaces": [
+        "相貌",
+        "奴仆"
+      ],
+      "half_weak": [
+        "兄弟"
+      ],
+      "secondary_weak": [
+        "疾厄",
+        "迁移"
+      ],
+      "status": "source-mapped; palace names preserved in original wording"
+    },
+    {
+      "rule_id": "xudaozang-nine-auspicious-star-rule",
+      "source_locator": "Wikisource lines 431–433",
+      "listed_stars_raw": [
+        "紫",
+        "文",
+        "红",
+        "贵",
+        "福",
+        "绿",
+        "印",
+        "寿",
+        "库"
+      ],
+      "condition": "Three to five listed stars in/illuminating strong palaces are described as noble/favorable.",
+      "status": "source-mapped; 绿 may be a variant/typo for 禄; not silently normalized."
+    },
+    {
+      "rule_id": "xudaozang-nine-adverse-star-rule",
+      "source_locator": "Wikisource lines 435–439",
+      "listed_stars_raw": [
+        "刑",
+        "异",
+        "刃",
+        "杖",
+        "虚",
+        "哭",
+        "毛",
+        "姚"
+      ],
+      "condition": "The heading says 九凶星 but the verse enumerates eight names. In temple/旺 they may turn favorable; outside temple/旺 they are adverse.",
+      "status": "source-mapped; count mismatch retained."
+    },
+    {
+      "rule_id": "xudaozang-limit-death-and-mourning-rule",
+      "source_locator": "Wikisource lines 384–387 and 456–468",
+      "scope": "historical mortality/mourning judgment from Tian Ku, Tian Xu, Life/Body, limits and malefic stars",
+      "status": "historical claim recorded only; no personal application, scoring or calculator."
+    }
+  ],
+  "per_star_outcome_coverage": [
+    {
+      "star": "紫微",
+      "source_locator": "Wikisource lines 1808–1880",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天虚",
+      "source_locator": "Wikisource lines 1881–1956",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天贵",
+      "source_locator": "Wikisource lines 1957–2029",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天印",
+      "source_locator": "Wikisource lines 2030–2101",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天寿",
+      "source_locator": "Wikisource lines 2102–2173",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "红鸾",
+      "source_locator": "Wikisource lines 2174–2257",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天库",
+      "source_locator": "Wikisource lines 2258–2369",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "文昌",
+      "source_locator": "Wikisource lines 2370–2442",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天福",
+      "source_locator": "Wikisource lines 2443–2516",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天禄",
+      "source_locator": "Wikisource lines 2517–2594",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天杖",
+      "source_locator": "Wikisource lines 2595–2666",
+      "status": "probable section; requires exact heading collation"
+    },
+    {
+      "star": "天异",
+      "source_locator": "Wikisource lines 2667–2730",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天刃",
+      "source_locator": "Wikisource lines 2731–2794",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天姚",
+      "source_locator": "Wikisource lines 2795–2854",
+      "status": "branch-by-branch outcome section located"
+    },
+    {
+      "star": "天贯/贯索",
+      "source_locator": "Wikisource lines 2891–2915",
+      "status": "annual/limit outcome summary; no separate natal branch section confirmed"
+    },
+    {
+      "star": "天哭",
+      "source_locator": "Wikisource lines 2983–2990",
+      "status": "annual/limit outcome summary; additional mortality passage at lines 384–387"
+    }
+  ],
+  "annual_limit_star_outcomes": [
+    {
+      "star": "天虚",
+      "source_locator": "Wikisource lines 2855–2866",
+      "direction": "adverse",
+      "outcome_domains": [
+        "financial loss",
+        "empty reputation",
+        "false alarms",
+        "mourning",
+        "family loss"
+      ],
+      "condition_note": "Other benefic stars can mitigate some outcomes; conjunction with other adverse stars worsens them."
+    },
+    {
+      "star": "天贵",
+      "source_locator": "Wikisource lines 2867–2874",
+      "direction": "favorable",
+      "outcome_domains": [
+        "career advancement",
+        "official recognition",
+        "wealth",
+        "status"
+      ]
+    },
+    {
+      "star": "天印",
+      "source_locator": "Wikisource lines 2875–2879",
+      "direction": "favorable",
+      "outcome_domains": [
+        "promotion",
+        "authority",
+        "official/career success",
+        "wealth"
+      ]
+    },
+    {
+      "star": "天寿",
+      "source_locator": "Wikisource lines 2880–2883",
+      "direction": "favorable",
+      "outcome_domains": [
+        "longevity",
+        "protection from calamity"
+      ]
+    },
+    {
+      "star": "红鸾",
+      "source_locator": "Wikisource lines 2884–2890",
+      "direction": "favorable_or_mixed",
+      "outcome_domains": [
+        "marriage",
+        "romance",
+        "wealth",
+        "family happiness"
+      ]
+    },
+    {
+      "star": "天库",
+      "source_locator": "Wikisource lines 2891–2898",
+      "direction": "favorable_or_mixed",
+      "outcome_domains": [
+        "wealth",
+        "property",
+        "accumulation"
+      ]
+    },
+    {
+      "star": "贯索",
+      "source_locator": "Wikisource lines 2899–2915",
+      "direction": "mixed_conditional",
+      "outcome_domains": [
+        "wealth",
+        "career",
+        "official trouble",
+        "loss",
+        "theft",
+        "fire",
+        "family separation"
+      ]
+    },
+    {
+      "star": "文昌",
+      "source_locator": "Wikisource lines 2916–2923",
+      "direction": "favorable_or_mixed",
+      "outcome_domains": [
+        "education",
+        "examination",
+        "career",
+        "property",
+        "wealth"
+      ]
+    },
+    {
+      "star": "天福",
+      "source_locator": "Wikisource lines 2924–2934",
+      "direction": "favorable",
+      "outcome_domains": [
+        "wealth",
+        "career",
+        "family support",
+        "general fortune"
+      ]
+    },
+    {
+      "star": "天禄",
+      "source_locator": "Wikisource lines 2935–2974",
+      "direction": "favorable_or_mixed",
+      "outcome_domains": [
+        "career",
+        "income",
+        "wealth",
+        "status"
+      ]
+    },
+    {
+      "star": "天姚",
+      "source_locator": "Wikisource lines 2975–2982",
+      "direction": "mixed_conditional",
+      "outcome_domains": [
+        "illness",
+        "water-related danger",
+        "romance/sexual matters",
+        "wealth"
+      ]
+    },
+    {
+      "star": "天哭",
+      "source_locator": "Wikisource lines 2983–2990",
+      "direction": "adverse",
+      "outcome_domains": [
+        "mourning",
+        "family loss",
+        "serious calamity",
+        "mortality"
+      ]
+    }
+  ],
+  "taxonomy_variants": [
+    {
+      "axis": "18-star placement sequence",
+      "witness_a": "The verse names 紫微、虚、贵、印、寿、空、鸾、库、贯、文、福、禄, plus four month stars and two further month stars.",
+      "witness_b": "The prose 起紫微例 names 紫微、虚、实、印、寿、空、鸾、库、贯、文、福、禄.",
+      "status": "贵/实 unresolved; the 十二宫分 list prints 天寿恤天 with ambiguous punctuation."
+    },
+    {
+      "axis": "Nine Yang/Nine Yin taxonomy",
+      "witness_a": "Nine Yang: 紫、文、福、禄、印、寿、杖、库、姚.",
+      "witness_b": "Nine Yin: 贵、红、异、毛、虚、贯、刑、刃、哭.",
+      "status": "These two lists do not map cleanly onto the twelve-name year sequence and month-based star lists; preserve separately."
+    },
+    {
+      "axis": "Nine auspicious/Nine adverse taxonomy",
+      "witness_a": "Nine auspicious list: 紫、文、红、贵、福、绿、印、寿、库.",
+      "witness_b": "Nine adverse heading enumerates only 刑、异、刃、杖、虚、哭、毛、姚 (eight names).",
+      "status": "The lists differ from Nine Yang/Nine Yin and the adverse count mismatch is retained."
+    },
+    {
+      "axis": "annual star sequence",
+      "witness_a": "Line 315 uses 太阴 as the fourth star.",
+      "witness_b": "Line 382 uses 大阴.",
+      "status": "Preserve the character variant; the branch anchor is not specified in the sequence list itself."
+    }
+  ],
+  "modern_comparators": [
+    {
+      "source_id": "eamanc-lab-fortune-telling-skills-ziwei",
+      "url": "https://github.com/eamanc-lab/fortune-telling-skills/tree/main/ziwei-fortune",
+      "type": "modern prompt skill, not historical primary source",
+      "observed_variant": "Its calculation guide says 小限 direction follows 大限 direction; it supplies no primary classical citation for that rule. This differs from the 1607 text’s separate 小运 directions and from the project’s source-based minor-limit rule.",
+      "status": "non-authoritative comparator only"
+    },
+    {
+      "source_id": "anybedy-ziweidoushu",
+      "url": "https://github.com/anybedy/ziweidoushu",
+      "type": "modern implementation",
+      "observed_variant": "Uses a day/Five-Element-Bureau Zi Wei placement formula associated with the modern 14-star chart, not the 1607 birth-year-anchored 12-name sequence.",
+      "status": "implementation comparator, not independent historical evidence"
+    },
+    {
+      "source_id": "xiao-dong-wu-2025-osf-preprint",
+      "title": "安紫微星宫位商数余数方法来源考证",
+      "doi": "10.31219/osf.io/dwn8k_v1",
+      "type": "OSF preprint",
+      "status": "secondary lead on modern star-placement arithmetic; not a primary source for the 1607 method and not treated as peer-reviewed evidence."
+    }
+  ],
+  "not_admitted": [
+    "No single normalized list of eighteen stars is selected while the verse, prose placement sequence, Nine Yang/Nine Yin and Nine Auspicious/Nine Adverse lists disagree.",
+    "The year-stem polarity table is not silently corrected to the conventional Yin/Yang assignment.",
+    "The small-fortune arm for Yin male/Yang female is not implemented because 命宫身 and direction are unclear.",
+    "The annual-star sequence is not placed onto branches until its anchor instruction is independently established.",
+    "The Life-palace formula is not implemented until 印时 and the count example are collated against the facsimile.",
+    "The historical mortality rules are recorded only and are not applied to personal charts or scored.",
+    "The 36 birth-hour segment outcomes and per-star branch verses are source-located but not yet fully normalized or executable.",
+    "No personal birth records, interviews, event histories or private outcomes are used.",
+    "The two 亥时上四刻 wordings under 天贯分宫 and 又天贯分宫 remain separate source occurrences for one slot; do not select or merge them without a further witness.",
+    "Do not convert upper/middle/lower four-ke labels to modern clock minutes or assume equal segment durations."
+  ],
+  "privacy_boundary": "Public historical source research and generic algorithm definitions only. No personal birth records or private evidence.",
+  "birth_hour_segment_outcomes": [
+    {
+      "record_id": "xudaozang-birth-hour-子-upper-occurrence-1",
+      "slot_id": "子-upper",
+      "branch": "子",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "子時上四刻",
+      "raw_heading_context": "天庫宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          11,
+          12
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先刻母",
+      "editorial_paraphrase": "Records a mother-first parental marker; unstable undertakings, strained kin, insufficient livelihood and sibling estrangement.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-子-middle-occurrence-1",
+      "slot_id": "子-middle",
+      "branch": "子",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "子時中四刻",
+      "raw_heading_context": "天貫",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          11,
+          12
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; work rises and falls before later satisfaction, with livestock/property wealth and distant siblings.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-子-lower-occurrence-1",
+      "slot_id": "子-lower",
+      "branch": "子",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "子時下四刻",
+      "raw_heading_context": "天貫",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          11,
+          12
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; weak sibling support, delayed children, labor and unfinished undertakings; advises leaving the ancestral household.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-丑-upper-occurrence-1",
+      "slot_id": "丑-upper",
+      "branch": "丑",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "丑時上四刻",
+      "raw_heading_context": "紅鸞宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          12,
+          13
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; adequate livelihood and ancestral-property prospects, literary/military ability and proximity to status, but strained kin and child difficulties.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-丑-middle-occurrence-1",
+      "slot_id": "丑-middle",
+      "branch": "丑",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "丑時中四刻",
+      "raw_heading_context": "紅鸞宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          12,
+          13
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先刻父",
+      "editorial_paraphrase": "Records a father-first parental marker; food and clothing shortages, delayed advancement, disputes, frank speech, self-reliance and later improvement.",
+      "event_domains": [
+        "parents",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-丑-lower-occurrence-1",
+      "slot_id": "丑-lower",
+      "branch": "丑",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "丑時下四刻",
+      "raw_heading_context": "紅鸞宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          12,
+          13
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先刻母",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak kin and sibling support, kind/frank temperament, artistic livelihood and few children.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-寅-upper-occurrence-1",
+      "slot_id": "寅-upper",
+      "branch": "寅",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "寅時上四刻",
+      "raw_heading_context": "天空星",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          13,
+          14
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; weak family support, labor and shortages in youth, with later improvement.",
+      "event_domains": [
+        "parents"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-寅-middle-occurrence-1",
+      "slot_id": "寅-middle",
+      "branch": "寅",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "寅時中四刻",
+      "raw_heading_context": "天空星",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          13,
+          14
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; authority, wealth and adequate livelihood alongside impatience, distant kin and weaker child ties.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "career_or_status",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-寅-lower-occurrence-1",
+      "slot_id": "寅-lower",
+      "branch": "寅",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "寅時下四刻",
+      "raw_heading_context": "天空星",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          13,
+          14
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; describes a religious/monastic path, labor, weak kin support and delayed children, with later household improvement.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-卯-upper-occurrence-1",
+      "slot_id": "卯-upper",
+      "branch": "卯",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "卯時上四刻",
+      "raw_heading_context": "天壽宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          14,
+          15
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; thin sibling/kin support, early instability and children initially uncertain.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-卯-middle-occurrence-1",
+      "slot_id": "卯-middle",
+      "branch": "卯",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "卯時中四刻",
+      "raw_heading_context": "天壽宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          14,
+          15
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; windfall/skill-based livelihood, proximity to status, distant kin and middle-to-late prosperity.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-卯-lower-occurrence-1",
+      "slot_id": "卯-lower",
+      "branch": "卯",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "卯時末四刻",
+      "raw_heading_context": "天壽宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          14,
+          15
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; repeated setbacks, weak kin support, early marital complications and limited ancestral property.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "marriage"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-辰-upper-occurrence-1",
+      "slot_id": "辰-upper",
+      "branch": "辰",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "辰時上四刻",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          15,
+          16
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; proximity to status, adequate livelihood, fair conduct, harmonious siblings and children.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-辰-middle-occurrence-1",
+      "slot_id": "辰-middle",
+      "branch": "辰",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "辰時中四刻",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          15,
+          16
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; hard-earned livelihood, little ancestral property, busy/unstable work and a later self-made household.",
+      "event_domains": [
+        "parents",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-辰-lower-occurrence-1",
+      "slot_id": "辰-lower",
+      "branch": "辰",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "辰時末",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          15,
+          16
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先刻母",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak siblings/kin, early wandering and reversals, little ancestral support and later family harmony.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-巳-upper-occurrence-1",
+      "slot_id": "巳-upper",
+      "branch": "巳",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "巳時初四刻",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "inherited_heading_scope_not_certain",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          16,
+          17
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "兄弟三四",
+      "editorial_paraphrase": "No explicit parental marker; describes several siblings, literary/military ability, resilience, a desirable spouse, two or three children and late prosperity.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children",
+        "marriage",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-巳-middle-occurrence-1",
+      "slot_id": "巳-middle",
+      "branch": "巳",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "巳時中刻",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "inherited_heading_scope_not_certain",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          16,
+          17
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; cleverness and eloquence, property/household development, later improvement and children.",
+      "event_domains": [
+        "parents",
+        "wealth_or_livelihood",
+        "children",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-巳-lower-occurrence-1",
+      "slot_id": "巳-lower",
+      "branch": "巳",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "巳時末四刻",
+      "raw_heading_context": "天印官",
+      "heading_scope_status": "inherited_heading_scope_not_certain",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          16,
+          17
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "六親不得",
+      "editorial_paraphrase": "No explicit parental marker; weak kin/sibling support, early marriage/children, mixed fortune and eventual household establishment.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children",
+        "marriage"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-午-upper-occurrence-1",
+      "slot_id": "午-upper",
+      "branch": "午",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "午時上四刻",
+      "raw_heading_context": "天印宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          17,
+          18
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; proximity to status, cleverness, safety in danger, stable livelihood, harmonious kin and children.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "career_or_status",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-午-middle-occurrence-1",
+      "slot_id": "午-middle",
+      "branch": "午",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "午時中四刻",
+      "raw_heading_context": "天印宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          17,
+          18
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; difficult livelihood, repeated gains and losses, weak siblings and children initially uncertain.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-午-lower-occurrence-1",
+      "slot_id": "午-lower",
+      "branch": "午",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "午時末刻",
+      "raw_heading_context": "天印宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          17,
+          18
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋毋",
+      "editorial_paraphrase": "Records a mother-first marker using the source character 毋; weak kin/sibling support, insufficient livelihood and a self-made household.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-未-upper-occurrence-1",
+      "slot_id": "未-upper",
+      "branch": "未",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "未時上四刻",
+      "raw_heading_context": "紫微殿駕",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          18,
+          19
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; four siblings, sociability, self-made life away from the ancestral home and children.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-未-middle-occurrence-1",
+      "slot_id": "未-middle",
+      "branch": "未",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "未時中刻",
+      "raw_heading_context": "天虛",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          18,
+          19
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; adequate livelihood, public-minded conduct, weak kin/sibling support and ancestral-property fluctuations.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-未-lower-occurrence-1",
+      "slot_id": "未-lower",
+      "branch": "未",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "未時下刻",
+      "raw_heading_context": "天虛",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          18,
+          19
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; two or three siblings, adequate livelihood, kind/frank temperament and generally stable later life.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-申-upper-occurrence-1",
+      "slot_id": "申-upper",
+      "branch": "申",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "申時上四刻",
+      "raw_heading_context": "天祿分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          19,
+          20
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; cleverness, stable livelihood, safety in danger, kin/sibling harmony and children.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-申-middle-occurrence-1",
+      "slot_id": "申-middle",
+      "branch": "申",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "申時中",
+      "raw_heading_context": "天祿分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          19,
+          20
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; weak kin/siblings, self-reliance, official connections, limited ancestral property and children initially uncertain.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-申-lower-occurrence-1",
+      "slot_id": "申-lower",
+      "branch": "申",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "申時末刻",
+      "raw_heading_context": "天祿分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          19,
+          20
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/sibling support, early spouse/children, skillfulness and eventual household stability.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children",
+        "marriage"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-酉-upper-occurrence-1",
+      "slot_id": "酉-upper",
+      "branch": "酉",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "酉時上四刻",
+      "raw_heading_context": "天福分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          20,
+          21
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; adequate livelihood, ancestral-property prospects, courage, literary/military ability and possible wealth/status.",
+      "event_domains": [
+        "wealth_or_livelihood",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-酉-middle-occurrence-1",
+      "slot_id": "酉-middle",
+      "branch": "酉",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "酉時中刻",
+      "raw_heading_context": "天福分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          20,
+          21
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; weak sibling support, proximity to status, upright conduct, unfinished undertakings and distant kin.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-酉-lower-occurrence-1",
+      "slot_id": "酉-lower",
+      "branch": "酉",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "酉時末刻",
+      "raw_heading_context": "天福分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          20,
+          21
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/siblings, repeated reversals, self-made household and delayed children.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-戌-upper-occurrence-1",
+      "slot_id": "戌-upper",
+      "branch": "戌",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "戌時上四刻",
+      "raw_heading_context": "文昌分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          21,
+          22
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先刻父",
+      "editorial_paraphrase": "Records a father-first parental marker using the source form 先刻父; weak siblings/kin, children described as uncertain, adequate livelihood and self-made household.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-戌-middle-occurrence-1",
+      "slot_id": "戌-middle",
+      "branch": "戌",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "戌時中刻",
+      "raw_heading_context": "文昌分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          21,
+          22
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; cleverness and eloquence, weak kin/sibling harmony, little ancestral property and later improvement.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-戌-lower-occurrence-1",
+      "slot_id": "戌-lower",
+      "branch": "戌",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "戌時末刻",
+      "raw_heading_context": "文昌分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          21,
+          22
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; self-reliance and skill, with distant kin, variable property and children described as uncertain then improved.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-亥-upper-occurrence-1",
+      "slot_id": "亥-upper",
+      "branch": "亥",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "亥時上四刻",
+      "raw_heading_context": "天貫分宮",
+      "heading_scope_status": "explicit_heading",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          23,
+          24
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/sibling support, mid/late improvement and self-made household.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-亥-upper-occurrence-2",
+      "slot_id": "亥-upper",
+      "branch": "亥",
+      "segment_position": "upper",
+      "segment_position_order": 1,
+      "raw_time_label": "亥時上四刻",
+      "raw_heading_context": "又天貫分宮",
+      "heading_scope_status": "explicit_heading_duplicate_slot",
+      "source_occurrence_for_slot": 2,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          23,
+          24
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first parental marker in the duplicate 亥 upper-slot wording; weak kin, absent sibling support, leaving ancestral home and delayed children, with later improvement.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-亥-middle-occurrence-1",
+      "slot_id": "亥-middle",
+      "branch": "亥",
+      "segment_position": "middle",
+      "segment_position_order": 2,
+      "raw_time_label": "亥時中刻",
+      "raw_heading_context": "又天貫分宮",
+      "heading_scope_status": "explicit_heading_duplicate_slot",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          23,
+          24
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "無剋破",
+      "editorial_paraphrase": "No parental-conflict marker; parents are said to be present before age thirty, with work reversals, authority, courage and family/sibling ties.",
+      "event_domains": [
+        "siblings",
+        "family",
+        "career_or_status"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    },
+    {
+      "record_id": "xudaozang-birth-hour-亥-lower-occurrence-1",
+      "slot_id": "亥-lower",
+      "branch": "亥",
+      "segment_position": "lower",
+      "segment_position_order": 3,
+      "raw_time_label": "亥時末刻",
+      "raw_heading_context": "又天貫分宮",
+      "heading_scope_status": "explicit_heading_duplicate_slot",
+      "source_occurrence_for_slot": 1,
+      "source_locator": {
+        "primary_scan_id": "nlc_xudaozang_vol167",
+        "primary_scan_pdf_pages_1_based": [
+          23,
+          24
+        ],
+        "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+      },
+      "source_verification": {
+        "scan_presence": "visually_verified_on_primary_scan",
+        "glyph_level_collation": "partial_not_complete",
+        "transcription_authority": "Wikisource transcription; not a critical edition"
+      },
+      "outcome_status": "historical_source_claim_only; not scored or empirically validated",
+      "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
+      "source_anchor": "先剋父",
+      "editorial_paraphrase": "Records a father-first parental marker; insufficient livelihood, gentle temperament, marital difficulty, weak kin/siblings and early setbacks followed by later establishment.",
+      "event_domains": [
+        "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "marriage",
+        "temperament"
+      ],
+      "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+    }
+  ]
+}

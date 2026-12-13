@@ -60,8 +60,12 @@
 
 This repository publishes public-source research, generic methods, reusable code and synthetic tests. Personal birth records, private interviews, event histories, response codings, individual rankings, private cohort results and private forecast outputs are excluded.
 
-## New timing research (2026-12-12)
+## New timing research (2026-12-12–13)
 
 - [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, DST, Xinjiang/Tibet exceptions, and unresolved archival gaps.
+- [Harbin / Chinese Eastern Railway historical clock timeline](timing-tests/china-harbin-time-timeline-20261212.md) — source-separated railway, government and almanac clocks; relative-only changes, conditional offsets and the 1932 transition sequence.
 - [Zi Wei classical event-outcome rules and timing variants](timing-tests/ziwei-classical-outcome-rules-20261212.md) — source-located Vol. II/III outcome clauses, twelve-branch table coverage, and competing modern timing constructions.
-- Machine-readable registries: `tools/timing_tests/china_historical_civil_time_standards.json` and `tools/timing_tests/ziwei_classical_outcome_rules.json`.
+- [Quanshu Vol. III natal-star binding and Miao-status comparison](timing-tests/ziwei-quanshu-miao-and-group-binding-20261212.md) — source-bound natal-star coordinates, birth-year filters, and diagnostic-only dignity comparisons.
+- [Jielan/Jingxiang Ji annual rules and competing method](timing-tests/ziwei-jielan-competing-method-20261212.md) — provenance-qualified annual Tai Sui/minor-limit clauses and separate timing/outcome layers.
+- [1607 Xudaozang 18-Flying-Stars Zi Wei method](timing-tests/ziwei-xudaozang-18-flying-stars-20261212.md) — a distinct historical chart-construction and timing system; 36 birth-hour slots (37 source occurrences) are located on NLC Volume I pages 11–24, with glyph-level collation pending; not merged with modern 14-star Zi Wei.
+- Machine-readable registries: `tools/timing_tests/china_historical_civil_time_standards.json`, `tools/timing_tests/ziwei_classical_outcome_rules.json`, `tools/timing_tests/ziwei_jielan_competing_systems.json`, `tools/timing_tests/ziwei_xudaozang_18_flying_stars.json`.

@@ -110,7 +110,11 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [BPHS Kalachakra candidate specification and scoring boundary](bphs-kalachakra-candidate-spec-20261208.md)
 - [Moira 7.0.0 Kalachakra ayanamsa compatibility](moira-7.0.0-kalachakra-ayanamsa-compatibility-20261208.md)
 
-## 2026-12-12 additions
+## 2026-12-12–13 additions
 
 - [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md): evidence-indexed regional civil-clock rules. The query helper returns all candidates and never selects one offset automatically.
+- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative clock changes, edition-bound +08:26 evidence, conditional 1926 relation and separate 1932 government/railway implementation dates.
 - [Zi Wei classical event-outcome rules and timing variants](ziwei-classical-outcome-rules-20261212.md): source-backed outcome clauses and separate timing-coordinate variants; no new candidate has been scored.
+- [Quanshu Vol. III natal-star binding and Miao-status comparison](ziwei-quanshu-miao-and-group-binding-20261212.md): natal-star layer and group-specific birth-year filters, with unresolved dignity-heading application kept diagnostic-only.
+- [Jielan/Jingxiang Ji annual rules and competing method](ziwei-jielan-competing-method-20261212.md): editorial provenance, competing annual trigger arms and brightness/outcome variants.
+- [1607 Xudaozang 18-Flying-Stars Zi Wei method](ziwei-xudaozang-18-flying-stars-20261212.md): a separate historical system with its own placement and timing rules; 36 birth-hour slots have 37 transcribed occurrences due to a duplicated 亥 upper entry, located on NLC Volume I pages 11–24.

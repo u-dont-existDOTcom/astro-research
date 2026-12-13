@@ -192,5 +192,110 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         ))
 
 
+
+class HarbinHistoricalIntervalTests(unittest.TestCase):
+    """Harbin railway, government and almanac clocks remain separate candidates."""
+
+    def setUp(self) -> None:
+        self.registry = load_registry()
+        self.rules = {row["rule_id"]: row for row in self.registry["rules"]}
+        self.relations = {
+            row["relation_id"]: row for row in self.registry["relative_time_relations"]
+        }
+
+    def test_1917_1918_jacar_records_bound_a_relative_one_hour_change(self) -> None:
+        base = self.rules["harbin-chinese-eastern-railway-time"]
+        self.assertIsNone(base["offset_seconds"])
+        self.assertIn("Harbin_1917_JACAR", base["source_ids"])
+        self.assertIn("Harbin_1918_JACAR", base["source_ids"])
+
+        start = dst_overlays_for_date("harbin", "1917-07-16")
+        self.assertEqual(len(start), 1)
+        self.assertEqual(start[0]["offset_delta_seconds"], 3600)
+        self.assertEqual(start[0]["date_status"], "transition_date_requires_time_of_day")
+
+        interior = dst_overlays_for_date("harbin", "1917-07-17")
+        self.assertEqual(interior[0]["date_status"], "within_published_dst_interval")
+
+        restoration = dst_overlays_for_date("harbin", "1918-01-11")
+        self.assertEqual(len(restoration), 1)
+        self.assertEqual(restoration[0]["date_status"], "transition_date_requires_time_of_day")
+        self.assertIsNone(base["offset_seconds"])
+
+    def test_1919_harbin_irkutsk_relation_is_not_misclassified_as_dst(self) -> None:
+        relation = self.relations["harbin-cer-vs-irkutsk-1919-plus-90m"]
+        self.assertEqual(relation["relative_offset_seconds"], 90 * 60)
+        self.assertIsNone(relation["absolute_utc_offsets"])
+        self.assertEqual(relation["source_id"], "Harbin_1919_JACAR")
+        self.assertEqual(dst_overlays_for_date("harbin", "1919-07-01"), [])
+
+    def test_1924_guide_and_1925_timetable_support_0826_for_those_editions(self) -> None:
+        rule_1924 = next(
+            row for row in rules_for_date("harbin", "1924-12-01")
+            if row["rule_id"] == "harbin-cer-local-standard-0826-1924-1925"
+        )
+        rule_1925 = next(
+            row for row in rules_for_date("harbin", "1925-06-01")
+            if row["rule_id"] == "harbin-cer-local-standard-0826-1924-1925"
+        )
+        self.assertEqual(rule_1924["offset_seconds"], 8 * 3600 + 26 * 60)
+        self.assertEqual(rule_1925["offset_seconds"], 8 * 3600 + 26 * 60)
+        self.assertFalse(rule_1924["default_eligible"])
+
+        guide_relation = self.relations["harbin-cer-vs-china-time-1924-plus-26m"]
+        timetable_relation = self.relations["harbin-cer-vs-south-manchuria-1925-plus-26m"]
+        japan_relation = self.relations["harbin-cer-vs-japan-korea-1925-minus-34m"]
+        self.assertEqual(guide_relation["relative_offset_seconds"], 26 * 60)
+        self.assertEqual(timetable_relation["relative_offset_seconds"], 26 * 60)
+        self.assertEqual(japan_relation["relative_offset_seconds"], -34 * 60)
+        self.assertEqual(japan_relation["derived_absolute_offset_candidate_seconds"], 8 * 3600 + 26 * 60)
+
+    def test_1926_bradshaw_is_a_conditional_candidate_not_an_outlier_or_default(self) -> None:
+        relation = self.relations["harbin-cer-vs-south-manchuria-railway-1926"]
+        self.assertEqual(relation["relative_offset_seconds"], 83 * 60)
+        self.assertEqual(relation["conditional_absolute_offset_candidate_seconds"], 9 * 3600 + 23 * 60)
+        self.assertIn("not explicit", relation["conditional_assumption"].lower())
+
+        candidate = self.rules["harbin-cer-bradshaw-0923-derived-candidate-1926"]
+        self.assertEqual(candidate["offset_seconds"], 9 * 3600 + 23 * 60)
+        self.assertFalse(candidate["default_eligible"])
+        self.assertIn("conditional", candidate["adoption_status"])
+
+    def test_1932_government_and_railway_implementation_dates_are_separate(self) -> None:
+        april = rules_for_date("harbin", "1932-04-02")
+        government = next(row for row in april if row["rule_id"] == "manchukuo-120e-1932-1936")
+        self.assertEqual(government["offset_seconds"], 8 * 3600)
+        self.assertIn("November 15", government["notes"])
+        self.assertIn("November 17", government["notes"])
+
+        before_railway_change = rules_for_date("harbin", "1932-11-16")
+        self.assertFalse(any(
+            row["rule_id"] == "harbin-cer-standard-0800-from-1932-11-17"
+            for row in before_railway_change
+        ))
+
+        after_railway_change = rules_for_date("harbin", "1932-11-17")
+        railway = next(
+            row for row in after_railway_change
+            if row["rule_id"] == "harbin-cer-standard-0800-from-1932-11-17"
+        )
+        self.assertEqual(railway["offset_seconds"], 8 * 3600)
+        self.assertIn("Harbin_1932_JACAR", railway["source_ids"])
+
+    def test_1937_manchukuo_135e_standard_has_almanac_witness(self) -> None:
+        rule = next(
+            row for row in rules_for_date("harbin", "1937-01-01")
+            if row["rule_id"] == "manchukuo-135e-1937-1945"
+        )
+        self.assertEqual(rule["offset_seconds"], 9 * 3600)
+        self.assertIn("ManchuriaAlmanacs_2019", rule["source_ids"])
+        self.assertFalse(rule["default_eligible"])
+
+    def test_harbin_clock_candidates_never_select_an_automatic_default(self) -> None:
+        for when in ("1917-08-01", "1925-06-01", "1926-06-01", "1930-06-01", "1932-06-01", "1937-01-01"):
+            for row in rules_for_date("harbin", when):
+                self.assertFalse(row["default_eligible"], (when, row["rule_id"]))
+
+
 if __name__ == "__main__":
     unittest.main()

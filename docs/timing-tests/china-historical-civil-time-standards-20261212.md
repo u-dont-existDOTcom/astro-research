@@ -1,6 +1,7 @@
 # China: historical birthplace civil-time standards
 
 **Status:** source-backed regional evidence register; first archival expansion
+
 **Scope:** the clock actually used for a birth-time record, not the Zi Wei calendar meridian and not a solar-time correction.
 
 ## Main conclusion
@@ -75,28 +76,32 @@ The same 1938 book says the Central Observatory established the five-zone system
 
 ### Harbin and the Chinese Eastern Railway
 
-Wu Pengyu's 2026 article identifies **Harbin Time** as a distinct Chinese Eastern Railway standard introduced after the railway opened in 1903 and rapidly abolished after Manchukuo's establishment in 1932. It documents coexistence with other standards and several time-difference adjustments, using multilingual travel guides, timetables, maps and newspapers.
+Wu Pengyu's 2026 article identifies **Harbin Time** as a distinct Chinese Eastern Railway standard introduced after the railway opened in 1903 and rapidly abolished after Manchukuo's establishment in 1932. Its accessible abstract confirms multiple adjustments but does not provide their numeric offsets. The primary-source recovery now establishes several dated relations without pretending that one offset applied continuously:
 
-The accessible abstract does not provide exact numeric offsets or transition dates. A contemporaneous April 1926 Bradshaw railway guide does give a relative comparison: Chinese Eastern Railway Time was 1 hour 23 minutes ahead of South Manchuria Railway Time. It does not provide an absolute UTC offset in that passage, and the relation must not be converted into one without another clock anchor. Older time-zone database snapshots contain an +08:30 candidate for part of 1928–1932, but current IANA notes warn that some older pre-1970 records were unreliable. The registry therefore keeps:
-- a confirmed existence/period record with **no numeric offset**;
-- a low-confidence +08:30 legacy-database candidate;
-- the 1926 +01:23 railway-to-railway relation as a separate relative fact;
-- no automatic conversion from either.
+- JACAR records document a one-hour advance from 1917-07-16 and restoration of the original Harbin local standard from 1918-01-11. Neither record supplies the base UTC offset.
+- A 1919 JACAR railway timetable places Harbin time 90 minutes ahead of Irkutsk time. This is a relative comparison, not evidence of daylight-saving time.
+- The 1924 *Manchuria Travel Guide* states Harbin-time places were 26 minutes ahead of China time, itself one hour behind Japan/Korea time.
+- The 1925 national railway timetable transcription independently places Harbin time 34 minutes behind Japan/Korea time and 26 minutes ahead of South Manchuria/China-coast time. With Japan/Korea UTC+09:00, this supports UTC+08:26 for the 1924/1925 editions.
+- The 1926 Bradshaw guide gives a different relative relation: Chinese Eastern Railway Time was 1 hour 23 minutes ahead of South Manchuria Railway Time. The same page says Japan time south of Antung was one hour ahead of “Manchurian and Chinese Time”. If those two South Manchuria labels refer to the same clock, the conditional implication is UTC+09:23; the guide does not explicitly establish that equivalence.
+- Older time-zone database snapshots retain a low-confidence +08:30 candidate for part of 1928–1932. Current IANA notes warn that some older pre-1970 entries were unreliable.
+- JACAR records the 1932 unification sequence: general Manchukuo time based on Xinjing from April 1, implementation in the Harbin-centered area from November 15, and the Chinese Eastern Railway change at midnight on November 17.
+- The 1937 Manchukuo almanac uses the 135°E meridian; the 2018 historical study reports the associated regulation as issued in August 1936.
 
-The next Harbin pass should obtain the full article and extract its primary railway timetable, station-notice and map evidence before freezing numeric offsets.
+The registry therefore separates absolute anchors, relative-only relations, conditional derived candidates and low-confidence legacy database candidates. It has no automatic Harbin offset selector. The secondary claim of a separate 1919 Harbin summer-time period remains unconfirmed by a primary record and is not implemented as a confirmed overlay.
 
 ### Manchukuo and northeast China
 
-The decree/almanac-based 2018 study supports:
-- **1932-04-01 onward:** standard meridian 120°E, UTC+08:00;
-- a 1936 regulation made the 135°E, UTC+09:00 standard effective **1937-01-01**.
+The 2018 historical study cites State Council Order No. 4 in *Manchukuo Government Gazette* No. 2 (1932-04-15, p. 7). It quotes the requirement that administrative office hours be unified and Xinjing time adopted, and identifies the standard meridian as **120°E / UTC+08:00** from **1932-04-01**. JACAR record B04011418700 independently documents the April 1 announcement and the later Harbin/CER implementation dates.
 
-This conflicts with simplified summaries that place +09:00 in 1932. The project follows the study's more specific decree/almanac chronology while retaining the secondary-summary discrepancy.
+The 2019 study of Manchukuo astronomical almanacs independently confirms Xinjing as the reference location and a change from **120°E to 135°E beginning with the 1937 almanac**. The 2018 study reports an August 1936 regulation effective 1937-01-01, but the original regulation image has not yet been inspected. Treat the 1937 almanac meridian as verified; keep the exact legal instrument's provenance open.
+
+This conflicts with simplified summaries that place +09:00 in 1932. The project follows the decree/almanac chronology while retaining the conflicting secondary-summary claim.
 
 Do not confuse:
 - the five-zone Changbai plan (+08:30 or the 1938 source's +08:20 alternative);
-- Manchukuo's 1932–1936 standard (+08:00);
-- Manchukuo's 1937–1945 standard (+09:00).
+- Manchukuo's 1932–1936 government/almanac standard (+08:00);
+- Manchukuo's 1937–1945 government/almanac standard (+09:00);
+- Harbin's earlier institution-specific Chinese Eastern Railway clock.
 
 ### Guangxi: a separate provincial clock
 
@@ -196,7 +201,9 @@ The helper returns all candidate records; it intentionally has no “resolve one
 
 - City-by-city boundaries and actual adoption for the 1918/1919, 1939 and post-1945 five-zone systems.
 - Which Changbai meridian (125°E or 127.5°E) was operational in each locality and period.
-- Harbin Time numeric offsets and exact transitions from the 1903–1932 railway records.
+- Harbin: absolute numeric offsets outside the 1924/1925 +08:26 editions; the 1917/1918 records establish only a one-hour relative change, and the 1919 timetable only a +90-minute Harbin/Irkutsk relation.
+- Harbin: whether the secondary 1919 summer-time chronology is correct; the conditional 1926 +09:23 interpretation; the low-confidence 1928–1932 +08:30 candidate; and the practical non-railway clock used by Harbin residents during the 1932 overlap.
+- Original Manchukuo 1936 regulation changing the standard meridian to 135°E; the 1937 almanac itself confirms the meridian but the legal instrument image remains to be inspected.
 - Original 1933 Guangxi standard-time order and the 1942-11-01 change order; resolve the later-note provenance in the scanned monograph.
 - Original Xi'an and Chengdu 1949–1950 local time-change notices.
 - Exact Xinjiang institutional use and DST practice, and the source documents behind the 1969/1975/1977/1986 notices.
@@ -212,15 +219,62 @@ The helper returns all candidate records; it intentionally has no “resolve one
 - [Xinhua: 中国曾经有五个时区](https://www.xinhuanet.com/politics/2015-06/01/c_127863492.htm) and [“北京时间”是怎么来的](https://www.xinhuanet.com/politics/2015-10/28/c_1116958394.htm) — historical syntheses; use alongside contemporary documents.
 - [封磊, 从子午炮到标准钟：近代中国城市公共标准时计的引入与设置](https://www.aisixiang.com/data/163684.html) — 2025 historical research.
 - [IANA tzdb, asia](https://data.iana.org/time-zones/tzdb/asia) — technical history and explicit uncertainty notes.
-- [IANA tz mailing-list discussion, March 2014](https://lists.iana.org/hyperkitty/list/tz@iana.org/2014/3/?page=2) — correspondence quoting Guo Qingsheng's work and local time-change notices.
+- [IANA tz mailing-list discussion, March 2014](https://lists.iana.org/hyperkitty/list/tz%40iana.org/2014/3/?page=2) — correspondence quoting Guo Qingsheng's work and local time-change notices.
 - [Guangxi provincial-government monograph, 廣西標準時](https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf) — 1938 government publication; pages 5 and 7 describe national-zone and provincial-time history.
 - [申報, 1922-05-01](https://zh.wikisource.org/zh-hant/%E7%94%B3%E5%A0%B1/1922/05/01) — contemporary five-zone report, including the 127.5°E Changbai variant.
-- [Wu Pengyu, An Initial Exploration of Harbin Time (1903–1932)](https://kiss.kstudy.com/Detail/Ar?key=4236703) — 2026 scholarly article; accessible abstract inspected.
-- [Bradshaw railway guide, April 1926](https://sjk.se/wp-content/uploads/bibl/at/BradCont_192604/01_Direct.pdf#page=30) — contemporaneous railway guide; records a relative 1h23 difference between Chinese Eastern and South Manchuria Railway time, not an absolute UTC offset.
-- [朱文哲, “传统”的异化：伪满洲国时宪书时间秩序的构造](https://www.krzzjn.com/uploadfile/2020/1127/20201127105233932.pdf) — 2018 research article citing Manchukuo decrees and almanacs.
+- [Wu Pengyu, An Initial Exploration of Harbin Time (1903–1932)](https://kiss.kstudy.com/Detail/Ar?key=4236703) — 2026 scholarly article, DOI [10.35982/jcs.115.24](https://doi.org/10.35982/jcs.115.24); accessible abstract inspected.
+- [JACAR B12081037400](https://www.jacar.archives.go.jp/das/meta-en/B12081037400) — primary diplomatic record of the 1917-07-16 one-hour advance on the Chinese Eastern and Ussuri railways.
+- [JACAR B12081039400](https://www.jacar.archives.go.jp/das/meta-en/B12081039400) — primary diplomatic record of the 1918-01-11 restoration of the original Harbin local standard.
+- [JACAR B12081048900](https://www.jacar.archives.go.jp/das/meta-en/B12081048900) — primary 1919 Manzhouli–Chita timetable with Harbin/Irkutsk relative times.
+- [満洲旅行案内 (1924), NDL scan, viewer page 32](https://dl.ndl.go.jp/pid/952900/32) — primary printed guide; printed p.20 gives Harbin time 26 minutes ahead of China time and identifies the relevant railway/local-clock places.
+- [Ouchi & Yamamoto, Japan1925-GTFS (2026)](https://arxiv.org/abs/2612.05050), [dataset](https://zenodo.org/records/23200420) and [time_system_rules.csv](https://github.com/NAIST-geo-and-lang/japan1925-gtfs/blob/4b72ec8fda76f976db60c3edf89adf68d16ed522/data/tables/time_system_rules.csv) — human-reviewed transcription of the April 1925 national timetable; Harbin is 34 minutes behind Japan/Korea time and 26 minutes ahead of South Manchuria/China-coast time.
+- [Bradshaw railway guide, April 1926](https://sjk.se/wp-content/uploads/bibl/at/BradCont_192604/01_Direct.pdf#page=30) — contemporaneous railway guide, printed p. lxxvii; relative +1h23 relation is direct, while +09:23 is only a conditional derivation.
+- [JACAR B04011418700](https://www.jacar.archives.go.jp/das/meta-en/B04011418700) — primary diplomatic reports documenting the 1932-04-01 Xinjing-time announcement, Harbin-area implementation on November 15, and CER change at midnight November 17.
+- [朱文哲, “传统”的异化：伪满洲国时宪书时间秩序的构造](https://www.krzzjn.com/uploadfile/2020/1127/20201127105233932.pdf) — 2018 historical study citing State Council Order No.4 in the 1932 Government Gazette and the 1935/1937 almanacs.
+- [Choi et al., Analysis of Manchuria astronomical almanacs of 1933–1945](https://doi.org/10.1007/s12036-019-9612-3) — 2019 peer-reviewed study; full text inspected; confirms Xinjing as reference location and the 120°E to 135°E almanac-meridian change from 1937.
 - [Hong Kong Observatory: Summer Time](https://www.hko.gov.hk/en/gts/time/Summertime.htm) — official seasonal history.
 - [Macao Meteorological and Geophysical Bureau: time system](https://www.smg.gov.mo/en/subpage/48/page/22) — official time-service page; archival compilation cross-checks earlier gazettes.
 - Project Armillary, historical time-zone compilation for China/Hong Kong/Macau/Taiwan — [project site](https://projectarmillary.com/).
 - National Museum of Taiwan History historical time-zone account — official museum source; see the source ID in the JSON registry.
+
+**Privacy:** this document contains only public historical source research. No personal birth records, interviews, or private outcome evidence were used or published.
+
+## 12–13 December extension — Harbin / Chinese Eastern Railway clock history (revised)
+
+The Harbin record is a family of railway and government clock standards, not one continuous offset. The 2026 Wu abstract confirms Harbin Time as a CER standard from 1903 to 1932 and reports multiple adjustments, but it does not provide the absolute offsets. The following distinctions are now source-bound:
+
+| Date / period | Clock evidence | Offset result | Status |
+|---|---|---:|---|
+| 1903–1932-11-16 | Harbin Time existed as the Chinese Eastern Railway standard | Unknown across the full interval | 2026 scholarly abstract; no continuous absolute offset inferred. |
+| 1917-07-16 | Russian Provisional Government order advanced CER/Ussuri clocks by one hour | +01:00 relative to the preceding Harbin standard | Primary JACAR B12081037400. |
+| 1918-01-11 | CER restored the original Harbin local standard, one hour slower than the preceding clock | −01:00 relative to the preceding clock | Primary JACAR B12081039400. Neither 1917 nor 1918 record gives an absolute UTC offset. |
+| August 1919 | Manzhouli–Chita timetable compares Harbin and Irkutsk time | Harbin +01:30 relative to Irkutsk | Primary JACAR B12081048900. This is a relative zone comparison, not evidence of DST. |
+| 1924 guide edition | Harbin-time places are 26 minutes ahead of China time; China time is one hour behind Japan/Korea | UTC+08:26 derived using Japan/Korea UTC+09:00 | Primary NDL guide scan, printed p.20 / viewer page 32. Exact adoption day is unknown. |
+| 1925 timetable | Harbin is 34 minutes behind Japan/Korea and 26 minutes ahead of South Manchuria/China-coast time | UTC+08:26 derived using Japan/Korea UTC+09:00 | Human-reviewed transcription of the primary timetable; independently confirms the 1924 relation. |
+| April 1926 Bradshaw guide | CER time is 1h23 ahead of South Manchuria Railway Time; Japan time south of Antung is 1h ahead of Manchurian/Chinese Time | Conditional UTC+09:23 candidate if the two South Manchuria labels are identical | Primary printed relative relation; label equivalence is not explicit. Do not select this candidate by default. |
+| 1928–1932 | Legacy tzdb +08:30 HART/Changbai candidate | UTC+08:30 | Low-confidence technical-database candidate only; later IANA maintainers warn that older pre-1970 China data were unreliable. |
+| 1932-04-01 | Manchukuo general government/administrative standard based on Xinjing | UTC+08:00 (120°E) | 2018 study cites State Council Order No.4, Government Gazette No.2 (1932-04-15, p.7); JACAR confirms the April 1 announcement. |
+| 1932-11-15 | Xinjing time implemented in the Harbin-centered area | UTC+08:00 | Primary JACAR B04011418700. |
+| 1932-11-17, 00:00 | CER clock changed to Xinjing time after coordination with the Ussuri and Zabaikal lines | UTC+08:00 | Primary JACAR B04011418700. |
+| From the 1937 almanac | Manchukuo almanac reference meridian changed to 135°E | UTC+09:00 | 2019 almanac study confirms; 2018 study reports the August 1936 regulation. The original regulation image remains uninspected. |
+
+### Interpretation rules
+
+1. **Do not infer an absolute 1917/1918 offset from the one-hour change.** The JACAR documents establish the relative advance and restoration only; the earlier +08:23 claim is withdrawn.
+2. **Do not treat the 1919 Harbin/Irkutsk +90-minute difference as daylight-saving time.** It is a timetable comparison between two local time systems. A separate secondary claim of a 1919 Harbin summer-time interval remains unconfirmed and is not an executable overlay.
+3. **Use +08:26 only for the 1924 guide and 1925 timetable evidence.** Do not extend it automatically through 1932.
+4. **Keep the 1926 +1h23 Bradshaw relation.** It may indicate a real adjustment after the 1925 +08:26 system. A +09:23 candidate is retained only if South Manchuria Railway Time is the same clock as the page's “Manchurian and Chinese Time”; the source does not explicitly establish this.
+5. **Keep the 1928 +08:30 tzdb candidate low-confidence.** It is not an adopted fact.
+6. **Separate 1932 government time from the railway clock.** The general Manchukuo standard was announced from April 1, Harbin-area implementation began November 15, and the CER changed at midnight November 17.
+7. **Do not assume the almanac meridian proves every institution's clock.** The 1937 135°E almanac reference is confirmed; local railway and household practice still requires institutional evidence.
+
+### Remaining Harbin questions
+
+- Absolute original Harbin/CER offset before the 1924 guide and exact date of the earlier one-hour standard restoration.
+- Whether the secondary 1919 summer-time chronology is correct; no primary record was located in this pass.
+- Whether the 1926 South Manchuria Railway Time label equals the same page's Manchurian/Chinese Time label.
+- Whether the low-confidence 1928–1932 +08:30 candidate reflects actual local practice.
+- The practical non-railway clock used by Harbin residents during the 1932 government/railway overlap.
+- The original 1936 regulation image underlying the reported 1937 135°E transition.
 
 **Privacy:** this document contains only public historical source research. No personal birth records, interviews, or private outcome evidence were used or published.

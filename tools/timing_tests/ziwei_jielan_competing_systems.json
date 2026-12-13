@@ -1,0 +1,3243 @@
+{
+  "schema_version": 1,
+  "status": "source-mapped candidate; annual-table identity unresolved; 2025 modern edited witness; facsimile collation pending; not empirically tested or scored",
+  "system_id": "ziwei-jielan-jingxiangji-annual-tai-sui-minor-limit-life-palace",
+  "source_witness": {
+    "source_id": "shixingji_edited_jielan_text",
+    "title": "新刻纂集紫微斗数捷览 / 《紫微斗数捷览》",
+    "digital_url": "https://shixingji.club/public/ziweidoushujielan",
+    "edition_claim": "The modern editor identifies the base as the Ming Wanli 9 (1581) Jinling Wang-family/Luochuan printing. The original work is described as four volumes; the modern digital edition also has a fifth supplementary section.",
+    "title_page_attribution": "The title page attributes authorship to Chen Xiyi (陈希夷) and supplementation to Bai Yuchan (白玉蟾). This is a historical attribution, not an authenticated authorship finding.",
+    "colophon_counterclaim": "An undated 庚午腊月 colophon says the four-volume text was transmitted by Ming 陈道, calls the Chen Xiyi authorship attribution a pseudonym, and questions the authenticity of the second Luo Hongxian preface. The sexagenary 庚午 date is not uniquely identifiable.",
+    "1550_preface_status": "A preface attributed to Luo Hongxian and dated 嘉靖庚戌 (1550) appears in the edited text. The colophon explicitly questions the second Luo preface; it is therefore not accepted as proof that the extant text or its current form existed in 1550.",
+    "editorial_provenance": [
+      "The editor reports that an earlier working draft combined Jielan, Quanshu and Quanji material; the current edition was reworked against the claimed Ming base.",
+      "The editor reports comparison with Qing Wen Cheng Tang Quanshu and Lian Yuan Ge Quanji editions, but those two physical witnesses have not yet been independently inspected in this research pass.",
+      "The editor says missing end matter was supplemented from a Qing Quanji edition and marked in the edited text.",
+      "Variant characters were normalized in the modern transcription; missing or illegible characters and editorial corrections require separate treatment.",
+      "The modern edition is not an unmodified digital facsimile. A 2016 print edition is described by its publisher as including a color facsimile and punctuated text; that physical facsimile has not been inspected here."
+    ],
+    "annual_table_identity_status": "The Shixingji editor explicitly places this table in Jielan Vol. II subsection (五) and identifies the 1581 printing as the base. TianjiHQ labels the parallel passage 紫微斗数精详集卷之二, but that heading is not an independent witness. The table has not yet been directly collated against the 1581 facsimile; the editor's attribution is recorded but not independently verified.",
+    "source_type": "modern edited digital transcription of a claimed Ming printed witness, with documented editorial intervention",
+    "limitations": [
+      "Do not treat the 1550 Luo preface as authenticated: the colophon questions it.",
+      "Do not treat Chen Xiyi/Bai Yuchan authorship as established.",
+      "Do not attribute the annual table to the 1581 base until its placement is verified against the facsimile.",
+      "The modern digital text and TianjiHQ compilation are not independent witnesses merely because they have different page headings."
+    ],
+    "modern_edition_revision": {
+      "revision_year": 2025,
+      "status": "modern_editorial_composite_not_facsimile",
+      "editorial_history": "The Shixingji page identifies the current text as a 2025 revision of an earlier modern editorial base. It describes combining Jielan, Quanshu and Quanji material, comparing Qing editions, and supplementing missing end matter from a Qing Quanji witness.",
+      "consequence": "The claimed 1581 base is a provenance claim for the edited text; the annual table remains editor-attributed to Jielan Vol. II until it is visually collated against the 1581 facsimile."
+    }
+  },
+  "method_contract": {
+    "period_resolution": "annual; source table headings pair annual Tai Sui and minor limit at the named branch",
+    "source_trigger_arms": [
+      {
+        "arm_id": "annual_tai_sui_enters_natal_life",
+        "source_locator": "Vol. II subsection (五), concluding note, lines 1909-1910",
+        "condition": "Annual Tai Sui circulates through the twelve palaces and encounters the natal Life palace; apply the branch-specific rule.",
+        "status": "explicit in concluding explanation"
+      },
+      {
+        "arm_id": "minor_limit_enters_natal_life",
+        "source_locator": "Vol. II subsection (五), concluding note, lines 1909-1910",
+        "condition": "The minor limit arrives at the natal Life palace; the text says to apply the same judgment.",
+        "status": "explicit in concluding explanation"
+      },
+      {
+        "arm_id": "annual_tai_sui_and_minor_limit_coincide",
+        "source_locator": "Vol. II subsection (五), twelve branch headings, lines 1738-1907",
+        "condition": "The named annual Tai Sui branch and minor-limit branch both arrive at the named palace.",
+        "status": "explicit in each branch heading"
+      }
+    ],
+    "natal_star_layer": "The prose examples say named stars are in the target branch palace and 守命; treat these as natal star placements in the natal Life palace, not as annual moving-star placements.",
+    "birth_year_filter": "Birth-year Heavenly Stem groups are attached to star groups in the prose examples. Preserve verse and prose associations separately where they differ.",
+    "brightness_condition": "The annual table uses 入庙化吉 / 不入庙化凶. The same edited Vol. II has a grouped twelve-palace star-status verse and a separate per-star Miao/Wang/DeDi/Li/Ping/Fallen table. Do not collapse them or assume all listed stars aggregate by a simple AND/OR rule.",
+    "brightness_aggregation": "unresolved: source does not state whether every star, a principal star, or a conjunction threshold controls a mixed-star Life palace.",
+    "source_identity": "The annual table appears under two different digital section labels; its attribution to the 1581 Jielan base is unresolved pending facsimile inspection.",
+    "empirical_status": "not tested"
+  },
+  "annual_branch_rules": [
+    {
+      "branch": "子",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+      "favorable_groups": [
+        {
+          "stars": [
+            "七杀",
+            "破军"
+          ],
+          "birth_year_stems": [
+            "癸",
+            "庚",
+            "己"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / flourishing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-子-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "巨门",
+            "天机"
+          ],
+          "birth_year_stems": [
+            "乙",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / flourishing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-子-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天府",
+            "天相",
+            "天梁"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "己",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "wealth and wishes fulfilled",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-子-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "wealth and official/career success",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-子-favorable_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天府"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret, damage and calamity; Ren-year births are especially cautioned",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-子-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1738-1748",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 0,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "子",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "子",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "子",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-子",
+      "source_anchor_terms": [
+        "在子宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 5,
+      "verse_excerpt": "诀云：子午七杀破军逢，癸庚己夫福丰隆。巨机癸乙多添福，府相梁星丁己庚。天同壬丁发财禄，紫府丙戊壬难荣。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1740-1742",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1744-1748",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "丑",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "戊",
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天机",
+            "天同"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / wealth",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阳",
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / wealth",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天府",
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / wealth",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天相"
+          ],
+          "birth_year_stems": [
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-5",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天梁"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊",
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity / favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-favorable_groups-6",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "天机"
+          ],
+          "birth_year_stems": [
+            "戊",
+            "癸",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "乙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / harm",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "official trouble",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-adverse_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / harm",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-丑-adverse_groups-5",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1750-1767",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 1,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "丑",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "丑",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "丑",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-丑",
+      "source_anchor_terms": [
+        "在丑宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 11,
+      "verse_excerpt": "诀云：丑宫紫微甲戊辛，机同辛丙福禄臻。武阳戊丙贞府戊，天相辛人福总荣。天机戊癸壬为悔，梁丙辛戊遇长生。武曲壬癸多悔吝，太阳甲乙祸来侵。贞丙庚人偏作咎，同见庚丁福不兴。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1752-1756",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1758-1767",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "寅",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1769-1779",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "武曲",
+            "太阴",
+            "太阳",
+            "天梁",
+            "七杀"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "己",
+            "庚",
+            "甲"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "favorable standing / prosperity",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-寅-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1769-1779",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret and financial loss",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-寅-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1769-1779",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "贪狼"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-寅-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1769-1779",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "破军"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "戊",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "official trouble",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-寅-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1769-1779",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "additional_restrictions": [
+        {
+          "birth_year_branches": [
+            "申",
+            "子",
+            "辰"
+          ],
+          "limit_or_year_branches_not_favored": [
+            "寅",
+            "申"
+          ],
+          "paraphrase": "The text cautions Shen/Zi/Chen births against Yin or Shen minor-limit and annual-year contacts."
+        }
+      ],
+      "target_branch_index": 2,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "寅",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "寅",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "寅",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-寅",
+      "source_anchor_terms": [
+        "在寅宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 4,
+      "verse_excerpt": "诀云：寅微日月武曲宿，七杀庚己丁甲良。贪丙戊癸多招悔，廉贞戊丙祸无方。破壬丙戊官淡悔，申子辰人限作殃。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1771-1773",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1775-1779",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "卯",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1781-1791",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天机",
+            "太阳",
+            "天相"
+          ],
+          "birth_year_stems": [
+            "乙",
+            "辛",
+            "丁",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "dual prosperity / favorable results",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-卯-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1781-1791",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天府",
+            "天同",
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "乙",
+            "辛",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "smooth progress / favorable results",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-卯-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1781-1791",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "丙",
+            "庚",
+            "丁"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "trouble, loss and regret",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-卯-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1781-1791",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阴"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "乙",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret, financial loss and official trouble",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-卯-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1781-1791",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 3,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "卯",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "卯",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "卯",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-卯",
+      "source_anchor_terms": [
+        "在卯宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 4,
+      "verse_excerpt": "诀云：卯紫机阳天相宿，辛乙丁壬福禄浓。天府天同并武曲，乙辛壬遇运亨通。贞甲庚丙多为福，太阴庚甲乙位凶。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1783-1785",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1787-1791",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "Verse assigns 廉贞/甲庚丙 a favorable phrase (多为福), while the prose example assigns 廉贞/甲丙庚丁 悔吝. Preserve the polarity disagreement.",
+        "Verse says 廉贞/甲庚丙 多为福, while the prose example says 廉贞/甲丙庚丁 悔吝. This is a favorable/adverse polarity disagreement."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "辰",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "贪狼",
+            "七杀"
+          ],
+          "birth_year_stems": [
+            "癸",
+            "庚",
+            "甲"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "wealth and official/career success",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天机",
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "癸",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain / smooth progress",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "戊",
+            "癸",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "smooth progress",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "Editorial note says the verse has 丙辛癸; the prose gives 戊癸庚.",
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "贪狼",
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "庚",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "favorable; the verse suggests an additional 戊 after 庚癸",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "Editorial note says 戊 should be added after 庚癸 in the verse.",
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-favorable_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "天同",
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "丙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "unfavorable",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阴"
+          ],
+          "birth_year_stems": [],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [
+            "甲子"
+          ],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "戊",
+            "己"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty; the source adds that stars in this palace being fallen are unfavorable",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-adverse_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "additional_groups": [
+        {
+          "stars": [
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "smooth progress",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1793-1810",
+          "group_id": "jielan-annual-tai-sui-minor-limit-辰-additional_groups-1",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 4,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "辰",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "辰",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "辰",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-辰",
+      "source_anchor_terms": [
+        "在辰宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 9,
+      "verse_excerpt": "诀云：辰紫杀贪庚癸甲，机阳庚与癸丁荣。同丙辛癸应为福，武贪庚癸戊为荣。同门丁庚多悔吝，贞遇壬丙多灾攻。太阴甲子为不顺，天同戊己福难丰。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1795-1797",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1799-1810",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "Verse/prose stem sets differ for 天同 and 贪狼/武曲; the prose adds a favorable 巨门/丙辛 example and an adverse 天同/戊己 clause not in the verse."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "巳",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天府",
+            "天同",
+            "巨门",
+            "天相",
+            "天梁",
+            "破军"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "辛",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "advancement / flourishing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "The text transcription has a palace-character anomaly in the location phrase; the branch heading and star list are retained without silently repairing it.",
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "辛",
+            "丙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天机"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "丙",
+            "辛"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "The source transcription has the unclear stem glyph 千; 壬 is a possible reading, not an adopted correction.",
+          "raw_birth_year_stem_glyphs": [
+            "丁",
+            "千",
+            "丙",
+            "辛"
+          ],
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "贪狼"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-favorable_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "廉贞",
+            "贪狼"
+          ],
+          "birth_year_stems": [
+            "癸",
+            "丙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "verbal conflict and calamity / regret",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阴"
+          ],
+          "birth_year_stems": [
+            "乙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-巳-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1812-1822",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 5,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "巳",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "巳",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "巳",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-巳",
+      "source_anchor_terms": [
+        "在巳宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 6,
+      "verse_excerpt": "诀云：巳微府同门相宿，梁破辛丙戊为奇。太阳正遇壬辛丙，机丙辛壬丁最宜。贪狼甲戊多为美，阴乙贞癸丙尤低。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1814-1816",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1818-1822",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "The prose location phrase is printed as 巨宫 although the branch heading is 巳; do not silently correct it. The Tianji stem group contains the raw unclear glyph 千.",
+        "The prose location phrase is printed as 巨宫 although the branch heading is 巳; do not silently correct it. The Tian Ji stem group contains the raw unclear glyph 千."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "午",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1824-1837",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "太阳",
+            "武曲",
+            "天同",
+            "廉贞",
+            "天梁",
+            "七杀",
+            "破军"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "己",
+            "甲",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-午-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1824-1837",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天机"
+          ],
+          "birth_year_stems": [
+            "癸",
+            "甲",
+            "丁",
+            "乙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-午-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1824-1837",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "癸",
+            "甲",
+            "己"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "The prose transcription reads 己; an editorial footnote says the verse supports 乙. Preserve raw 己 and the suggested 乙 as alternatives.",
+          "editorial_candidate_birth_year_stems": [
+            "癸",
+            "甲",
+            "乙"
+          ],
+          "group_id": "jielan-annual-tai-sui-minor-limit-午-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1824-1837",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "贪狼"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "壬",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial loss / unfavorable result",
+          "direction": "adverse",
+          "editorial_or_transcription_note": "An editorial footnote says 癸 should be added after 丙壬.",
+          "group_id": "jielan-annual-tai-sui-minor-limit-午-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1824-1837",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 6,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "午",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "午",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "午",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-午",
+      "source_anchor_terms": [
+        "在午宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 4,
+      "verse_excerpt": "诀云：午紫阳同贞武，天梁破宿福财添。丁己甲癸方如格，机遇甲乙丁癸坚。门癸乙甲多为福，贪癸壬丙福连绵。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1826-1830",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1832-1837",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "Verse assigns 贪狼/癸壬丙 a favorable phrase (福连绵), while the prose example says 贪狼/丙壬 破财; the editorial note adds 癸 to the prose stem group. Preserve both.",
+        "Verse says 贪狼/癸壬丙 福连绵 (favorable), while prose says 贪狼/丙壬 破财 (adverse); an editorial note adds 癸 to the prose stem group. Preserve both."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "未",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天机",
+            "天府",
+            "天相",
+            "天梁",
+            "七杀"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "乙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity and financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": "The prose transcription reads 天机; an editorial footnote says the intended star is 天同 based on the verse and the dignity table. Preserve both.",
+          "editorial_candidate_stars": [
+            "紫微",
+            "天同",
+            "天府",
+            "天相",
+            "天梁",
+            "七杀"
+          ],
+          "group_id": "jielan-annual-tai-sui-minor-limit-未-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity and financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-未-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "太阴"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "乙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-未-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-未-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天相"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-未-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1839-1851",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 7,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "未",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "未",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "未",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-未",
+      "source_anchor_terms": [
+        "在未宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 5,
+      "verse_excerpt": "诀云：未紫府同梁相杀，壬乙逢之财禄丰。太阳庚人多有美，太阴甲乙悔多凶。武曲癸壬多悔吝，天相庚丁福不隆。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1841-1843",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1845-1851",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "The prose has 天机 in one favorable group; an editorial note says this should be 天同 based on the verse and the dignity table. Preserve raw and corrected readings.",
+        "The prose has 天机 in one favorable group; an editorial note says this should be 天同 based on the verse and dignity table. Preserve raw and corrected readings."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "申",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1853-1864",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "廉贞",
+            "天相",
+            "破军"
+          ],
+          "birth_year_stems": [
+            "庚",
+            "甲",
+            "癸"
+          ],
+          "outcome_paraphrase": "prosperity",
+          "direction": "favorable",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1859-1864"
+        },
+        {
+          "stars": [
+            "天机",
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "庚",
+            "癸",
+            "辛",
+            "丁"
+          ],
+          "outcome_paraphrase": "prosperity and financial gain",
+          "direction": "favorable",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1859-1864"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "庚"
+          ],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "group_id": "jielan-申-adverse-1",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1858-1864"
+        },
+        {
+          "stars": [
+            "贪狼"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "癸"
+          ],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "group_id": "jielan-申-adverse-2",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1858-1864"
+        },
+        {
+          "stars": [
+            "天机"
+          ],
+          "birth_year_stems": [
+            "戊",
+            "乙",
+            "壬"
+          ],
+          "outcome_paraphrase": "unfavorable",
+          "direction": "adverse",
+          "group_id": "jielan-申-adverse-3",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1858-1864",
+          "raw_verse_stem_glyph": "千"
+        },
+        {
+          "stars": [
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "丁"
+          ],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "group_id": "jielan-申-adverse-4",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1858-1864"
+        },
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "壬"
+          ],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "group_id": "jielan-申-adverse-5",
+          "source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1858-1864"
+        }
+      ],
+      "target_branch_index": 8,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "申",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "申",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "申",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-申",
+      "source_anchor_terms": [
+        "在申宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 7,
+      "verse_excerpt": "诀云：申微贞相逢破宿，甲庚癸遇福财荣。天机庚甲丁癸福，门甲辛庚癸最隆。同庚贪癸丙为忌，机戊乙千运不通。门丁贞丙壬多吝，不信之时运有凶。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1855-1857",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1859-1864",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "The prose has separate 天机 and 巨门 favorable stem groups; the verse has an unclear 千 glyph in the adverse 天机 group. Do not combine the favorable groups.",
+        "The verse assigns separate stem sequences to 天机 and 巨门; the prose combines them under 甲庚癸辛丁. The adverse prose 天机 group is 戊乙壬, while the verse has the unclear glyph 千. Preserve both."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "酉",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天机",
+            "太阴"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "辛",
+            "乙",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天府"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "庚",
+            "甲"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "天同",
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "乙",
+            "庚",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "庚",
+            "甲",
+            "丙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "trouble / harm",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "廉贞",
+            "武曲",
+            "天府",
+            "天相"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-酉-adverse_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1866-1878",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 9,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "酉",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "酉",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "酉",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-酉",
+      "source_anchor_terms": [
+        "在酉宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 6,
+      "verse_excerpt": "诀云：酉微丙乙戊为美，机乙丙辛福最荣。太阴辛丙戊如局，同阳甲乙庚千凶。武曲癸壬多主悔，贞庚甲丙作灾攻。天府逢庚壬甲旺，甲庚武相悔重重。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1868-1870",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1872-1878",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "The verse has an unclear 千 glyph in the 天同/太阳 stem sequence; the prose reads 壬. Preserve as an unresolved transcription variant.",
+        "The verse has an unclear 千 glyph in the 天同/太阳 stem sequence; the prose reads 壬. Preserve the character variant."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "戌",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天机"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "乙",
+            "丁",
+            "己",
+            "壬"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "prosperity",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "武曲",
+            "廉贞",
+            "太阴"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "庚",
+            "丁",
+            "己",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "financial gain",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同",
+            "贪狼",
+            "破军",
+            "七杀",
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "甲",
+            "己",
+            "辛",
+            "丁"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "favorable standing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-favorable_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "天梁",
+            "天机"
+          ],
+          "birth_year_stems": [
+            "戊",
+            "壬",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "unfavorable",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "武曲",
+            "太阳"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "丙",
+            "甲"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "unfavorable",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天同"
+          ],
+          "birth_year_stems": [
+            "庚"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "unfavorable",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-adverse_groups-3",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "巨门",
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "丁",
+            "丙"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "calamity / regret",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-戌-adverse_groups-4",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1880-1895",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 10,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "戌",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "戌",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "戌",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-戌",
+      "source_anchor_terms": [
+        "在戌宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 7,
+      "verse_excerpt": "诀云：戌宫紫壬丁己甲，天机甲乙丁己荣。武贞丁己庚甲贵，太阴丁己甲戊中。同贪破杀丁己甲，门癸丁辛己亦丰。梁癸灾攻福不至，天机壬癸运难通。武曲癸壬丙不顺，太阳甲遇最为凶。天同庚遇多灾咎，门贞丁丙悔重重。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1882-1886",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1888-1895",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "Verse and prose differ in several birth-year stem groupings; the verse includes a separate 天梁/癸 adverse phrase, while the prose groups 天梁/天机 with 戊壬癸.",
+        "Verse and prose differ in several birth-year stem groupings; the verse has a separate 天梁/癸 adverse phrase, while prose groups 天梁/天机 with 戊壬癸."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    },
+    {
+      "branch": "亥",
+      "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1897-1907",
+      "favorable_groups": [
+        {
+          "stars": [
+            "紫微",
+            "天府",
+            "天同",
+            "天梁",
+            "巨门"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "丙",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "benefit / prosperity",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-亥-favorable_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1897-1907",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "天机",
+            "太阴",
+            "天相"
+          ],
+          "birth_year_stems": [
+            "乙",
+            "壬",
+            "丙",
+            "戊",
+            "丁",
+            "己"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "advancement / flourishing",
+          "direction": "favorable",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-亥-favorable_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1897-1907",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "adverse_groups": [
+        {
+          "stars": [
+            "太阳",
+            "武曲"
+          ],
+          "birth_year_stems": [
+            "壬",
+            "戊"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-亥-adverse_groups-1",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1897-1907",
+          "star_layer": "natal star placement in the Life palace"
+        },
+        {
+          "stars": [
+            "廉贞"
+          ],
+          "birth_year_stems": [
+            "丙",
+            "癸"
+          ],
+          "birth_year_branches": [],
+          "birth_year_ganzhi": [],
+          "outcome_paraphrase": "regret / difficulty",
+          "direction": "adverse",
+          "editorial_or_transcription_note": null,
+          "group_id": "jielan-annual-tai-sui-minor-limit-亥-adverse_groups-2",
+          "source_locator": "Vol. II, 十二宫太岁流年吉凶星论, lines 1897-1907",
+          "star_layer": "natal star placement in the Life palace"
+        }
+      ],
+      "target_branch_index": 11,
+      "required_coordinates": [
+        {
+          "field": "annual_tai_sui_branch",
+          "operator": "equals",
+          "value": "亥",
+          "scope": "one explicit heading arm"
+        },
+        {
+          "field": "minor_limit_branch",
+          "operator": "equals",
+          "value": "亥",
+          "scope": "explicit co-occurrence heading arm only"
+        },
+        {
+          "field": "natal_life_palace_branch",
+          "operator": "equals",
+          "value": "亥",
+          "scope": "prose examples say the stars in this palace 守命"
+        }
+      ],
+      "star_layer": "natal star placements in the natal Life palace at the target branch",
+      "brightness_lookup_id": "jielan-per-star-branch-miao-xian",
+      "brightness_aggregation_status": "unresolved: all-stars vs principal-star vs conjunction threshold",
+      "rule_id": "jielan-jingxiangji-annual-life-branch-亥",
+      "source_anchor_terms": [
+        "在亥宫守命",
+        "annual Tai Sui + minor-limit coincidence"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "period_condition": "annual Tai Sui and minor limit both occupy the target branch",
+      "natal_life_condition": "natal Life palace also occupies the target branch",
+      "star_group_count": 4,
+      "verse_excerpt": "诀云：紫府同门梁亥地，壬丙戊癸喜相迎。太阴丙戊丁己美，机乙壬丙作财星。天相乙丙戊为贵，武阳壬戊有灾惊。贞丙癸遇非为美，流年太岁细推明。",
+      "verse_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1899-1901",
+      "prose_source_locator": "Shixingji edited digital text, Vol. II subsection (五), lines 1903-1907",
+      "source_identity_status": "Shixingji editor attributes the subsection to Jielan Vol II; TianjiHQ gives a different heading for a parallel digital rendering. The table's printed placement in the 1581 facsimile has not yet been visually collated.",
+      "source_notes": [
+        "The verse gives 壬丙戊癸 for the 紫府同门梁 group; the prose gives 壬丙戊 for 紫微天府天同天梁巨门. Preserve the extra 癸 as a verse-only variant.",
+        "The verse gives 壬丙戊癸 for 紫府同门梁; prose gives 壬丙戊 for 紫微天府天同天梁巨门. The extra 癸 is a verse-only reading."
+      ],
+      "verse_prose_comparison_status": "verse and prose examples are separate source readings; compare per group before any future normalization."
+    }
+  ],
+  "brightness_lookup_witnesses": [
+    {
+      "lookup_id": "jielan-twelve-palace-grouped-star-status",
+      "source_locator": "Vol. II, 辨十二宫诸星庙陷诀, lines 748-819",
+      "representation": "Twelve branch rows group star names under 得地/庙旺, auspicious, 陷 and 闲 categories.",
+      "normalization_status": "NOT_FULLY_NORMALIZED: raw twelve-branch grouped witness retained; shorthand and editorial glosses not expanded or harmonized with the per-star table.",
+      "branch_rows": [
+        {
+          "branch": "子",
+          "raw_verse": "子宫得地杀阴梁，相破贪狼紫府祥。陷火铃陀机左右，闲同贞巨武文乡。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 752-754",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "丑",
+          "raw_verse": "丑微贪武府同梁，天哭羊陀火破祥。闲杀相贞铃左右，陷宫惟有巨机当。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 758-760",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "寅",
+          "raw_verse": "寅庙微同与巨梁，火铃七杀并贪狼。闲贞府相破军武，陷地天机曲与昌。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 764-766",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "卯",
+          "raw_verse": "卯武机同姚哭荣，并贪府巨火铃刑。闲微左右贞梁宿，陷相羊陀杀破星。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 770-772",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "辰",
+          "raw_verse": "辰午羊陀杀姚机，府梁皆庙相贞稀。陷地火铃兼巨破，贪同左右紫微俱。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 776-778",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "巳",
+          "raw_verse": "巳宫机相火铃兴，闲巨羊陀杀破星。左右紫微皆一例，陷同梁府武贪贞。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 781-783",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "午",
+          "raw_verse": "午宫左右火铃微，府相天梁破出奇。贞机闲地羊陀陷，昌曲贪同武巨低。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 787-789",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "未",
+          "raw_verse": "未庙羊陀紫府贞，火铃贪宿破军荣。闲同左右梁相杀，陷地天机武巨门。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 793-795",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "申",
+          "raw_verse": "申微天哭杀门贞，闲府羊陀相破军。陷武火铃贪左右，机梁同宿总非荣。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 799-801",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "酉",
+          "raw_verse": "酉宜天府刃天刑，闲地贞梁左右铃。陷武破贪机巨相，火同陀杀紫微星。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 805-807",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "戌",
+          "raw_verse": "戌府机梁武杀铃，羊陀左右姚贪刑。闲宫只有廉贞相，陷破同昌曲紫门。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 811-813",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        },
+        {
+          "branch": "亥",
+          "raw_verse": "亥庙机铃姚相门，闲宫武破杀微星。羊陀左右皆闲类，陷府同梁贪火贞。",
+          "source_locator": "Shixingji edited digital text, Vol. II, grouped twelve-palace status table, lines 817-819",
+          "normalization_status": "raw grouped verse retained; shorthand not expanded into individual star states"
+        }
+      ],
+      "editor_glosses": [
+        "得地 = 庙旺",
+        "祥 = 庙",
+        "陷 = 失陷",
+        "闲 = 闲宫",
+        "兴 = 入庙",
+        "低 = 陷",
+        "荣 = 庙"
+      ],
+      "source_identity_status": "The Shixingji edited text presents this as Vol. II material; TianjiHQ indexes parallel material under 紫微斗数精详集卷之二. Relationship to the claimed 1581 base is not independently verified."
+    },
+    {
+      "lookup_id": "jielan-per-star-branch-miao-xian",
+      "source_locator": "Vol. II, 辨诸星十二宫庙陷诀与前诀参看, lines 821-948",
+      "representation": "Per-star branch lists for Miao, Wang, De Di, Li, Ping/Idle and Fallen states.",
+      "state_glosses": {
+        "de_di": "The source glosses 得地 as 庙旺.",
+        "li": "The source glosses 利 as 旺.",
+        "ping": "The source glosses 平 as 闲宫.",
+        "wang": "The source glosses 旺 as 庙."
+      },
+      "normalization_status": "SOURCE_MAPPED; categories preserved as Miao/Wang/DeDi/Li/Ping/Fallen. Do not collapse to binary; the source itself has overlapping and unglossed entries.",
+      "per_star_rules": [
+        {
+          "star": "紫微",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 823-826",
+          "raw_status_categories_preserved": true,
+          "wang": [
+            "卯",
+            "酉",
+            "巳",
+            "亥"
+          ],
+          "miao": [
+            "丑",
+            "午",
+            "未"
+          ],
+          "li": [
+            "寅",
+            "申"
+          ],
+          "fallen": [
+            "辰",
+            "戌"
+          ],
+          "idle": [
+            "子",
+            "午"
+          ],
+          "conflicts": [
+            "午 appears in both Miao and Ping/idle."
+          ]
+        },
+        {
+          "star": "天机",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 828-832",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "卯",
+            "辰",
+            "戌",
+            "亥"
+          ],
+          "de_di": [
+            "子",
+            "午"
+          ],
+          "fallen": [
+            "寅",
+            "申",
+            "丑",
+            "未",
+            "酉"
+          ]
+        },
+        {
+          "star": "太阳",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 834-838",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "寅",
+            "卯",
+            "辰",
+            "巳",
+            "午",
+            "未"
+          ],
+          "fallen": [
+            "戌",
+            "亥",
+            "子"
+          ],
+          "idle": [
+            "丑",
+            "申",
+            "酉"
+          ]
+        },
+        {
+          "star": "武曲",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 840-844",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "de_di": [
+            "卯",
+            "酉",
+            "巳",
+            "亥"
+          ],
+          "fallen": [
+            "子",
+            "午"
+          ],
+          "idle": [
+            "寅",
+            "申"
+          ]
+        },
+        {
+          "star": "天同",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 846-850",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "子",
+            "寅",
+            "卯"
+          ],
+          "de_di": [
+            "丑",
+            "未",
+            "申"
+          ],
+          "fallen": [
+            "辰",
+            "戌",
+            "午",
+            "酉",
+            "巳",
+            "亥"
+          ]
+        },
+        {
+          "star": "廉贞",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 852-856",
+          "raw_status_categories_preserved": true,
+          "wang": [
+            "子",
+            "午",
+            "卯",
+            "酉"
+          ],
+          "miao": [
+            "未",
+            "申"
+          ],
+          "fallen": [
+            "巳",
+            "亥"
+          ],
+          "de_di": [
+            "丑",
+            "寅",
+            "辰",
+            "戌"
+          ]
+        },
+        {
+          "star": "天府",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 858-862",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未",
+            "卯",
+            "酉"
+          ],
+          "de_di": [
+            "寅",
+            "申",
+            "子",
+            "午"
+          ],
+          "fallen": [
+            "巳",
+            "亥"
+          ]
+        },
+        {
+          "star": "太阴",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 864-867",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "酉",
+            "戌",
+            "亥",
+            "子",
+            "丑"
+          ],
+          "fallen": [
+            "卯",
+            "辰",
+            "巳",
+            "午"
+          ],
+          "idle": [
+            "寅",
+            "申",
+            "未"
+          ]
+        },
+        {
+          "star": "贪狼",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 869-873",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "de_di": [
+            "子",
+            "卯",
+            "酉"
+          ],
+          "fallen": [
+            "巳",
+            "午",
+            "亥"
+          ],
+          "idle": [
+            "寅",
+            "申"
+          ]
+        },
+        {
+          "star": "巨门",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 875-879",
+          "raw_status_categories_preserved": true,
+          "de_di": [
+            "子",
+            "丑",
+            "卯",
+            "午"
+          ],
+          "miao_candidate": [
+            "寅",
+            "申"
+          ],
+          "fallen": [
+            "未",
+            "酉",
+            "丑"
+          ],
+          "idle": [
+            "辰",
+            "巳",
+            "戌",
+            "亥"
+          ],
+          "conflicts": [
+            "丑 appears in both De Di and Fallen. The raw word 庭 for 寅申 is not glossed in this passage; Miao is only a candidate reading."
+          ]
+        },
+        {
+          "star": "天相",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 881-885",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "子",
+            "辰",
+            "巳",
+            "亥"
+          ],
+          "fallen": [
+            "卯",
+            "酉"
+          ],
+          "wang": [
+            "丑",
+            "寅",
+            "午",
+            "未",
+            "申",
+            "戌"
+          ],
+          "normalization_note": "The text says all remaining palaces are 旺地."
+        },
+        {
+          "star": "天梁",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 887-891",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "子",
+            "午",
+            "寅",
+            "卯",
+            "辰",
+            "戌"
+          ],
+          "de_di": [
+            "酉",
+            "丑"
+          ],
+          "fallen": [
+            "未",
+            "申",
+            "巳",
+            "亥"
+          ]
+        },
+        {
+          "star": "七杀",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 893-897",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "寅",
+            "申",
+            "子",
+            "午"
+          ],
+          "de_di": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "fallen": [
+            "卯",
+            "酉"
+          ],
+          "idle": [
+            "巳",
+            "亥"
+          ]
+        },
+        {
+          "star": "破军",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 899-903",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "寅",
+            "申",
+            "子",
+            "午"
+          ],
+          "de_di": [
+            "丑",
+            "未"
+          ],
+          "idle": [
+            "巳",
+            "亥"
+          ],
+          "fallen": [
+            "卯",
+            "酉",
+            "辰",
+            "戌"
+          ]
+        },
+        {
+          "star": "左辅右弼",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 905-909",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "寅",
+            "午",
+            "戌"
+          ],
+          "fallen": [
+            "子",
+            "辰",
+            "申"
+          ],
+          "idle": [
+            "卯",
+            "酉",
+            "巳",
+            "亥",
+            "丑",
+            "未"
+          ]
+        },
+        {
+          "star": "文曲",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 911-914",
+          "raw_status_categories_preserved": true,
+          "wang": [
+            "亥",
+            "卯",
+            "未"
+          ],
+          "miao": [
+            "巳",
+            "酉"
+          ],
+          "de_di": [
+            "子",
+            "辰",
+            "丑"
+          ],
+          "li": [
+            "申"
+          ],
+          "fallen": [
+            "寅",
+            "午",
+            "戌"
+          ]
+        },
+        {
+          "star": "文昌",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 916-920",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "巳",
+            "酉",
+            "丑",
+            "未"
+          ],
+          "fallen": [
+            "寅",
+            "午",
+            "戌"
+          ],
+          "de_di": [
+            "子",
+            "卯",
+            "辰",
+            "申",
+            "亥"
+          ]
+        },
+        {
+          "star": "禄存",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 922-926",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "子",
+            "午",
+            "卯",
+            "酉"
+          ],
+          "wang": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "other_star_fallen": [
+            "火星",
+            "铃星",
+            "天空",
+            "地劫"
+          ]
+        },
+        {
+          "star": "擎羊",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 928-932",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "idle": [
+            "寅",
+            "申",
+            "巳",
+            "亥"
+          ],
+          "fallen": [
+            "子",
+            "午",
+            "卯",
+            "酉"
+          ]
+        },
+        {
+          "star": "陀罗",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 934-938",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "idle": [
+            "寅",
+            "申",
+            "巳",
+            "亥"
+          ],
+          "fallen": [
+            "子",
+            "午",
+            "卯",
+            "酉"
+          ]
+        },
+        {
+          "star": "火铃",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 940-944",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "寅",
+            "卯",
+            "午",
+            "戌"
+          ],
+          "de_di": [
+            "辰",
+            "巳",
+            "未",
+            "申"
+          ],
+          "fallen": [
+            "子",
+            "丑",
+            "酉",
+            "亥"
+          ]
+        },
+        {
+          "star": "劫空",
+          "fallen_or_unfavorable": "all other palaces described as unfavorable",
+          "source_locator": "Shixingji edited digital text, Vol. II, per-star Miao/Xian section, lines 946-950",
+          "raw_status_categories_preserved": true,
+          "miao": [
+            "辰",
+            "戌",
+            "丑",
+            "未"
+          ],
+          "other_palaces": "all other palaces are described as unfavorable"
+        }
+      ],
+      "known_conflicts": [
+        {
+          "star": "紫微",
+          "branch": "午",
+          "conflict": "午 is listed as both 庙 and 平."
+        },
+        {
+          "star": "巨门",
+          "branch": "丑",
+          "conflict": "丑 is listed as both 得地 and 陷; the raw term 庭 for 寅申 is not glossed."
+        },
+        {
+          "star": "天相",
+          "branch": "other branches",
+          "conflict": "The text says all other palaces are 旺地; preserve as a separate general statement."
+        }
+      ],
+      "source_identity_status": "The Shixingji edited text presents this as Vol. II material; TianjiHQ indexes parallel material under 紫微斗数精详集卷之二. Relationship to the claimed 1581 base is not independently verified."
+    },
+    {
+      "lookup_id": "jielan-four-transformations-palace-strength",
+      "source_locator": "Vol. II, 十二宫禄权科忌庙陷诀, lines 952-1023",
+      "representation": "Twelve-branch table describing the strength/weakness of Hua Lu, Hua Quan, Hua Ke and Hua Ji by palace branch.",
+      "branch_statuses": [
+        {
+          "branch": "子",
+          "raw_status_text": "权得地。禄科不得地。忌不佳。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 954-958"
+        },
+        {
+          "branch": "丑",
+          "raw_status_text": "禄权科得地，福盛不怕杀。忌不宜，福薄。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 960-964"
+        },
+        {
+          "branch": "寅",
+          "raw_status_text": "禄权科中平，福慢，有杀则破。忌不宜。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 966-970"
+        },
+        {
+          "branch": "卯",
+          "raw_status_text": "禄权科并吉，亦怕杀凑合。忌得地。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 972-976"
+        },
+        {
+          "branch": "辰",
+          "raw_status_text": "禄权科最佳，杀破不为害。忌无力。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 978-982"
+        },
+        {
+          "branch": "巳",
+          "raw_status_text": "禄权科中平，福慢。忌凶。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 984-988"
+        },
+        {
+          "branch": "午",
+          "raw_status_text": "科得地。禄权不得地。忌凶。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 990-994"
+        },
+        {
+          "branch": "未",
+          "raw_status_text": "禄权科中平，福慢，杀冲反为害。忌无力。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 996-1000"
+        },
+        {
+          "branch": "申",
+          "raw_status_text": "科权得地。禄不得地。忌吉。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 1002-1006"
+        },
+        {
+          "branch": "酉",
+          "raw_status_text": "禄权科俱不得地。忌得地。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 1008-1012"
+        },
+        {
+          "branch": "戌",
+          "raw_status_text": "禄权科得地，福厚且贵。忌凶。",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 1014-1018"
+        },
+        {
+          "branch": "亥",
+          "raw_status_text": "禄科得地。权不得地。忌不佳.",
+          "source_locator": "Shixingji edited digital text, Vol. II, Four Transformations strength table, lines 1020-1024"
+        }
+      ],
+      "status": "source-mapped; raw branch wording preserved; distinct from natal star Miao/Xian and annual Four Transformations placement",
+      "empirical_status": "not tested",
+      "source_identity_status": "The Shixingji edited text presents this as Vol. II material; TianjiHQ indexes parallel material under 紫微斗数精详集卷之二. Relationship to the claimed 1581 base is not independently verified."
+    }
+  ],
+  "other_timing_rules": [
+    {
+      "rule_id": "jielan-annual-operation-travel",
+      "source_locator": "Shixingji edited digital text, Vol. II, 太岁流年营运出行吉凶论, lines 1911-1916",
+      "temporal_resolution": "annual",
+      "conditions_paraphrase": "For the annual Tai Sui year, judge whether to move or remain by the favorable/adverse stars. Regardless of which palace a star guards or illuminates, the source singles out Migration, Wealth and Official/Career as the most favorable trine. 紫微、天府、太阴、太阳、天同、天梁、天机 are especially favorable when in temple; fallen placements are ordinary, and malefics counsel staying put.",
+      "event_domains": [
+        "travel",
+        "business operations",
+        "commerce",
+        "movement versus staying put"
+      ],
+      "empirical_status": "not tested"
+    },
+    {
+      "rule_id": "jielan-yangtuo-overlap-and-qi-sha-recurrence",
+      "source_locator": "Vol. II, 羊陀迭并七杀重逢论在太岁流年上看, lines 1918-1924",
+      "temporal_resolution": "annual with natal-star and annual-moving-star interaction",
+      "conditions_paraphrase": "The source defines Yang/Tuo overlap through natal Lu Cun, natal Yang/Tuo positions and the annual Flow Lu/Flow Yang/Flow Tuo positions. It then defines Qi Sha recurrence when Qi Sha in the natal three-harmony configuration meets an annual/flying Qi Sha. The text gives an example and adds a correction note to one Geng-year branch assignment.",
+      "required_inputs": [
+        "natal_year_stem",
+        "natal_lu_cun_branch",
+        "natal_qing_yang_branch",
+        "natal_tuo_luo_branch",
+        "annual_flow_lu_branch",
+        "annual_flow_yang_branch",
+        "annual_flow_tuo_branch",
+        "natal_qi_sha_palace",
+        "annual_qi_sha_branch",
+        "major/minor limit context"
+      ],
+      "outcome_paraphrase": "Compounded recurrence is described as highly adverse; the source says temple status can lessen the severity.",
+      "editorial_correction": "The source editor questions/corrects the placement of Geng-year Tuo Luo in a footnote; preserve the source example and correction separately.",
+      "empirical_status": "not tested"
+    },
+    {
+      "rule_id": "jielan-annual-qi-sha-directional-map",
+      "source_locator": "Shixingji edited digital text, Vol. II, 流年七杀例, lines 1926-1930",
+      "temporal_resolution": "annual",
+      "cycle_group_mapping": [
+        {
+          "year_branches": [
+            "寅",
+            "午",
+            "戌"
+          ],
+          "annual_qi_sha_branches": [
+            "亥",
+            "子",
+            "丑"
+          ]
+        },
+        {
+          "year_branches": [
+            "亥",
+            "卯",
+            "未"
+          ],
+          "annual_qi_sha_branches": [
+            "申",
+            "酉",
+            "戌"
+          ]
+        },
+        {
+          "year_branches": [
+            "申",
+            "子",
+            "辰"
+          ],
+          "annual_qi_sha_branches": [
+            "巳",
+            "午",
+            "未"
+          ]
+        },
+        {
+          "year_branches": [
+            "巳",
+            "酉",
+            "丑"
+          ],
+          "annual_qi_sha_branches": [
+            "寅",
+            "卯",
+            "辰"
+          ]
+        }
+      ],
+      "empirical_status": "not tested"
+    },
+    {
+      "rule_id": "jielan-annual-three-killers-directional-map",
+      "source_locator": "Shixingji edited digital text, Vol. II, 流年飞入三杀例奏书、将军、官符, lines 1932-1937",
+      "temporal_resolution": "annual",
+      "cycle_group_mapping": [
+        {
+          "year_branches": [
+            "寅",
+            "午",
+            "戌"
+          ],
+          "three_killer_branch_group": [
+            "亥",
+            "卯",
+            "未"
+          ]
+        },
+        {
+          "year_branches": [
+            "亥",
+            "卯",
+            "未"
+          ],
+          "three_killer_branch_group": [
+            "申",
+            "子",
+            "辰"
+          ]
+        },
+        {
+          "year_branches": [
+            "申",
+            "子",
+            "辰"
+          ],
+          "three_killer_branch_group": [
+            "巳",
+            "酉",
+            "丑"
+          ]
+        },
+        {
+          "year_branches": [
+            "巳",
+            "酉",
+            "丑"
+          ],
+          "three_killer_branch_group": [
+            "寅",
+            "午",
+            "戌"
+          ]
+        }
+      ],
+      "star_families": [
+        "奏书",
+        "将军",
+        "官符"
+      ],
+      "outcome_domains": [
+        "official trouble",
+        "verbal conflict",
+        "fear/distress",
+        "general annual misfortune"
+      ],
+      "empirical_status": "not tested",
+      "star_to_branch_assignment": "not specified in this passage; only the three-branch group is given",
+      "outcome_paraphrase": "The verse associates the three stars with verbal trouble, regret/fear and official or natural calamity. It says they should be considered together with natal Qi Sha, Tai Sui and Yang/Tuo recurrence."
+    },
+    {
+      "rule_id": "jielan-five-element-star-palace-moderation",
+      "source_locator": "Shixingji edited digital text, Vol. II, 十二宫诸星生克制化论, lines 1026-1029",
+      "temporal_resolution": "natal star/palace interaction; modifier for outcome interpretation",
+      "conditions_paraphrase": "The source supplies a branch-element table, five explicit star elements, and two five-element relation sets. It gives examples showing that Miao/Xian alone is insufficient: control/generation relations can change how a placement is interpreted.",
+      "empirical_status": "not tested",
+      "admission_limit": "Only the five star elements named in this passage are directly mapped. Do not extend the element table to all stars or convert the examples into a complete universal scoring algorithm.",
+      "palace_branch_elements": {
+        "寅卯辰": "木",
+        "巳申": "土",
+        "午未": "火",
+        "酉戌": "金",
+        "亥子丑": "水"
+      },
+      "star_elements_explicit_in_passage": {
+        "武曲": "金",
+        "贪狼": "木",
+        "廉贞": "火",
+        "巨门": "土",
+        "破军": "水"
+      },
+      "source_relation_examples": {
+        "controlled_or_restrained": [
+          {
+            "star_element": "金",
+            "palace_element": "火"
+          },
+          {
+            "star_element": "木",
+            "palace_element": "金"
+          },
+          {
+            "star_element": "水",
+            "palace_element": "土"
+          },
+          {
+            "star_element": "火",
+            "palace_element": "水"
+          },
+          {
+            "star_element": "土",
+            "palace_element": "木"
+          }
+        ],
+        "source_effect": "受制则为有化，其福与祸亦不可执一例而推。",
+        "favorable_elemental_ground": [
+          {
+            "star_element": "金",
+            "palace_element": "土"
+          },
+          {
+            "star_element": "木",
+            "palace_element": "水"
+          },
+          {
+            "star_element": "水",
+            "palace_element": "金"
+          },
+          {
+            "star_element": "火",
+            "palace_element": "木"
+          },
+          {
+            "star_element": "土",
+            "palace_element": "火"
+          }
+        ],
+        "source_effect_when_grounded": "得地，虽陷有用。"
+      }
+    },
+    {
+      "rule_id": "jielan-branch-specific-limit-taboos",
+      "source_locator": "Shixingji edited digital text, Vol. II, lines 1939-1948",
+      "temporal_resolution": "major/minor limit branch and natal birth-year branch",
+      "conditions": [
+        {
+          "birth_year_branches": [
+            "子"
+          ],
+          "taboo_limit_branches": [
+            "寅"
+          ]
+        },
+        {
+          "birth_year_branches": [
+            "丑"
+          ],
+          "taboo_limit_branches": [
+            "午"
+          ]
+        },
+        {
+          "birth_year_branches": [
+            "午"
+          ],
+          "taboo_limit_branches": [
+            "丑"
+          ]
+        },
+        {
+          "birth_year_branches": [
+            "寅",
+            "卯"
+          ],
+          "taboo_limit_branches": [
+            "巳"
+          ]
+        },
+        {
+          "birth_year_branches": [
+            "辰",
+            "巳"
+          ],
+          "taboo_limit": "本命限"
+        },
+        {
+          "birth_year_branches": [
+            "申"
+          ],
+          "taboo_limit": "火限"
+        },
+        {
+          "birth_year_branches": [
+            "未"
+          ],
+          "taboo_limit_branches": [
+            "酉"
+          ]
+        },
+        {
+          "birth_year_branches": [
+            "戌",
+            "亥"
+          ],
+          "taboo_limit": "羊陀忌限"
+        },
+        {
+          "birth_year_branches": [
+            "酉"
+          ],
+          "taboo_limit": "羊陀限"
+        }
+      ],
+      "additional_relations": [
+        {
+          "birth_year_branches": [
+            "辰",
+            "巳"
+          ],
+          "danger_branch": "辰",
+          "name": "天罗"
+        },
+        {
+          "birth_year_branches": [
+            "戌",
+            "亥"
+          ],
+          "danger_branch": "戌",
+          "name": "地网"
+        },
+        {
+          "birth_year_branches": [
+            "子"
+          ],
+          "danger_branch": "午",
+          "name": "天罗"
+        },
+        {
+          "birth_year_branches": [
+            "午"
+          ],
+          "danger_branch": "子",
+          "name": "地网"
+        }
+      ],
+      "outcome_paraphrase": "The source labels these as especially important adverse limit combinations. These are recorded as historical taboo conditions; no event prediction is produced.",
+      "empirical_status": "not tested"
+    },
+    {
+      "rule_id": "jielan-multi-condition-limit-overturning",
+      "source_locator": "Shixingji edited digital text, Vol. II, lines 1949-1963",
+      "temporal_resolution": "annual Tai Sui + major/minor limits + natal and annual Qi Sha/Yang-Tuo configuration",
+      "required_conditions_paraphrase": [
+        "The text says to examine Qi Sha specifically.",
+        "Check natal Qi Sha and annual/flow Qi Sha, Three Killers and Yang/Tuo.",
+        "Major and minor limits in opposition, trine, combination or conjunction are considered together.",
+        "Tai Sui, Bai Hu, Bing Fu and Si Fu illuminating the limit are additional conditions.",
+        "The text explicitly warns not to treat the rule as unconditional where 紫微/禄存 guard or illuminate."
+      ],
+      "outcome_paraphrase": "The text describes a severe limit-reversal/danger judgment only when multiple conditions coincide; it cautions against a single-star reading.",
+      "empirical_status": "not tested",
+      "safety_note": "Historical source claim only; no individual mortality inference or personal application."
+    },
+    {
+      "rule_id": "jielan-24-annual-star-family",
+      "source_locator": "Shixingji edited digital text, Vol. II, lines 1965-1968",
+      "temporal_resolution": "annual",
+      "primary_annual_stars": [
+        "太阳",
+        "太阴",
+        "龙德",
+        "福德",
+        "太岁",
+        "丧门",
+        "吊客",
+        "白虎",
+        "官符",
+        "死符",
+        "岁破",
+        "病符"
+      ],
+      "outcome_paraphrases": {
+        "太阳太阴龙德福德": "favorable",
+        "太岁": "official trouble, illness, verbal conflict",
+        "丧门吊客": "mourning, false alarm, spouse/family concern",
+        "白虎": "injury or punitive trouble",
+        "官符": "official trouble or punishment",
+        "死符": "calamity and loss",
+        "岁破": "financial loss",
+        "病符": "illness"
+      },
+      "additional_twelve_aliases": [
+        {
+          "name": "博士",
+          "alias": "天贵"
+        },
+        {
+          "name": "力士",
+          "alias": "天功"
+        },
+        {
+          "name": "青龙",
+          "alias": "天革"
+        },
+        {
+          "name": "小耗",
+          "alias": "天马"
+        },
+        {
+          "name": "将军",
+          "alias": "天雄"
+        },
+        {
+          "name": "奏书",
+          "alias": "天禄"
+        },
+        {
+          "name": "飞廉",
+          "alias": "天孤"
+        },
+        {
+          "name": "喜神",
+          "alias": "天福"
+        },
+        {
+          "name": "病符",
+          "alias": "天伤"
+        },
+        {
+          "name": "大耗",
+          "alias": "天空"
+        },
+        {
+          "name": "伏兵",
+          "alias": "天将"
+        },
+        {
+          "name": "官符",
+          "alias": "天非"
+        }
+      ],
+      "status": "source-mapped; keep separate from the earlier twelve-star annual sequence (lines 380-382)",
+      "empirical_status": "not tested"
+    },
+    {
+      "rule_id": "jielan-female-annual-childbirth-difficulty",
+      "source_locator": "Shixingji edited digital text, Vol. II, 女命流年值产难诀, lines 1979-1983",
+      "temporal_resolution": "annual Tai Sui plus major/minor limit or natal Life/Body trine illumination",
+      "raw_verse": "甲鸡乙鼠丙羊加，戊见牛羊丁己蛇。马还庚辛己兔去，壬猪癸虎不堪夸。",
+      "verse_mapping_status": "UNRESOLVED: the line 3 wording and exact stem-to-branch segmentation require collation against the facsimile and another witness. Do not normalize the complete mapping.",
+      "explicit_worked_example": {
+        "birth_year_stem": "甲",
+        "annual_tai_sui_branch": "酉",
+        "additional_condition": "major and minor limits also arrive there, or the natal Life/Body trine illuminates it",
+        "source_claim": "beware childbirth difficulty"
+      },
+      "event_domains": [
+        "childbirth",
+        "maternal health"
+      ],
+      "empirical_status": "not tested",
+      "scoring_status": "not admitted",
+      "safety_note": "Historical source claim only; no personal application or health prediction."
+    }
+  ],
+  "competing_method_distinctions": [
+    {
+      "axis": "annual table provenance",
+      "jielan": "Shixingji places the table in Jielan Vol II subsection (五); TianjiHQ labels the same text 紫微斗数精详集卷之二. The relationship to the 1581 facsimile is unresolved.",
+      "quanshu_vol_iii": "Wikisource Vol III and Nanyang Vol V are distinct text witnesses with explicit differences. Do not treat the Shixingji/TianjiHQ rendering as a Quanshu witness."
+    },
+    {
+      "axis": "natal Life palace binding",
+      "jielan": "The prose examples explicitly say named stars in the target branch palace 守命.",
+      "quanshu_vol_iii": "The Quanshu wording varies between 守命, 守岁限, combined Life/limit, and rows where the star-palace relation is implicit."
+    },
+    {
+      "axis": "trigger scope",
+      "jielan": "Headings describe Tai Sui and minor limit together at the target branch, while the concluding note also applies the same rules when Tai Sui alone or minor limit alone arrives at natal Life. Preserve all three trigger arms.",
+      "quanshu_vol_iii": "The first two clause groups require Tai Sui/minor-limit coincidence; the third is annual Tai Sui star-list only."
+    },
+    {
+      "axis": "brightness lookup",
+      "jielan": "The edited Vol II contains a raw grouped twelve-palace table, a per-star status list, a Four Transformations palace-strength table, and Five-Element moderation. Keep these as distinct layers.",
+      "quanshu_vol_iii": "The cited branch table uses 入庙/不入庙 headings but does not provide its own per-star lookup in that passage."
+    },
+    {
+      "axis": "annual recurrence",
+      "jielan": "Detailed Yang/Tuo overlap, Qi Sha recurrence, annual Qi Sha and Three Killers group rules.",
+      "quanshu_vol_iii": "Shorter worked examples and different wording; preserve separately."
+    }
+  ],
+  "not_admitted": [
+    "The annual table is not attributed to the 1581 Jielan base until its placement is checked against the facsimile; the same passage is separately labelled 紫微斗数精详集卷之二 in a second digital compilation.",
+    "The title-page authorship claim (Chen Xiyi/Bai Yuchan) is disputed by an undated colophon; the 1550 Luo Hongxian preface is questioned by that colophon.",
+    "No Jielan/Jingxiang Ji rule or brightness mapping is scored or used to resolve Quanshu variants.",
+    "The per-star brightness categories are not collapsed to a binary Miao/not-Miao state; source overlaps and unglossed tokens remain visible.",
+    "The annual-table trigger arms (Tai Sui only, minor-limit only, and combined) remain separate; no single conjunction requirement is imposed on all uses.",
+    "Editorially corrected, supplemented or normalized readings remain distinguishable from the claimed Ming-base text.",
+    "No personal birth record or private event evidence is used.",
+    "The branch-specific taboo and limit-overturning rules and the 24-star annual family are source-mapped only; no empirical validation or personal scoring."
+  ],
+  "privacy_boundary": "Public-source research and generic method definitions only; no personal birth records, interviews or private outcome evidence.",
+  "secondary_digital_witnesses": [
+    {
+      "source_id": "tianjihq_jingxiangji_vol2_rendering",
+      "title": "紫微斗数精详集卷之二·十二宫太岁流年吉凶星论",
+      "url": "https://tianjihq.com/en/learn/books/ziwei-jielan/102",
+      "source_type": "digital compilation/transcription",
+      "observed_relationship": "The twelve-branch table text aligns with the Shixingji Vol. II subsection (五) transcription in the inspected rows.",
+      "independence_status": "UNKNOWN; the index explicitly labels this block as Jingxiang Ji, but no dated printed witness or independent transmission lineage has been established."
+    }
+  ],
+  "source_witness_relationships": [
+    {
+      "witnesses": [
+        "shixingji_edited_jielan_text",
+        "tianjihq_jingxiangji_vol2_rendering"
+      ],
+      "relationship": "Parallel digital renderings of substantially the same annual-table text. The TianjiHQ index labels the block 紫微斗数精详集卷之二; the relationship to the Jielan 1581 base is unresolved. Do not count as independent historical recensions."
+    }
+  ]
+}

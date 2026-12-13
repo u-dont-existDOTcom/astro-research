@@ -1,6 +1,7 @@
 # Zi Wei Dou Shu — cycle, annual-star and childhood-limit source map
 
-**Task:** astro-research-timing-method-coverage-20261206  
+**Task:** astro-research-timing-method-coverage-20261206
+
 **Status:** cycle/age-coordinate refactor and annual-star module implemented; childhood-limit rule identified but only partially specified; no personal chart calculation.
 
 ## Source witnesses
@@ -111,10 +112,19 @@ The source-located outcome and timing registry is now in [ziwei-classical-outcom
 
 Newly indexed Vol. III clauses include the decade-level major-limit rules, five-year subdivision, major/minor/Tai Sui interaction, annual Tai Sui triad/opposition, repeated Yang/Tuo and Qi Sha conditions, branch-conditioned taboos, and the twelve-branch annual outcome table. Vol. II coverage now explicitly includes Red Luan/Tian Xi age conditions, annual year-front stars, Dou Jun monthly placement, flow-day/hour positional rules, and annual Lu/Yang/Tuo placement.
 
-The twelve-branch table is source-located but not clause-normalized; it is not scored. Classical claims remain historical source claims, not empirical findings.
+The twelve-branch table has 36 source-located clause records with coordinate-binding contracts; its complete event conditions remain unresolved and it is not scored. Classical claims remain historical source claims, not empirical findings.
 
 ## 2026-12-12 clause-level annual table normalization
 
-The Vol. III twelve-branch annual table is now transcribed as 36 individual source clauses in the machine-readable registry and documented in [Zi Wei classical event-outcome rules](ziwei-classical-outcome-rules-20261212.md). Each of the twelve branch rows retains its two coincident Tai Sui/small-limit palace headings plus its separate annual Tai Sui star-list heading. The original Chinese text, source line ranges, birth-stem conditions and positive/adverse annual star groups are retained. All 36 clauses have been cross-checked against the Nanyang Hall seven-volume witness; twelve material differences are preserved, including a 破财/发财 polarity reversal. Chart-variable binding remains pending; none of the 36 clauses is scored.
+The Vol. III twelve-branch annual table now has 36 clause records with source line locators, authored paraphrases, structured star tokens and chart-variable binding contracts. All 36 were compared with the Nanyang Hall seven-volume witness and a third Shidian Guji digital transcription; the latter appears textually aligned with Nanyang, but edition independence is unknown. Eighteen material/moderate or low-confidence differences and six OCR/transcription anomalies are retained, including the 巳 破財/發財 polarity reversal. The binding adapter reports coordinate matches only; natal-versus-moving star layer, per-star Miao/Xian and star-group-specific birth-year filters remain unresolved. No clause is scored.
 
 Source correction: the Vol. II cited passage does not establish a classical flow-day/flow-hour palace placement algorithm. The day/hour palace progression currently used in the project is explicitly classified as a modern iztro v2.6.5 implementation witness. The Quanshu Vol. III ten-ke Zi-hour statement is separately registered as a historical birth-hour boundary candidate and has not been converted to modern minutes.
+
+
+## 2026-12-12 — 1607 Xudaozang 18-Flying-Stars candidate
+
+Located all three National Library of China scans of the Ming Wanli 35 (1607) 《续道藏》 text 《紫微斗数》 (shelf volumes 167–169; covers verify 卷之一/之二/之三). This is a separate historical system from the modern 14-major-star engine: its twelve-name year-branch sequence, month-placed stars, Tian Zhang-based Body-palace timing, major limit, separate 小运 and annual-star list are registered in [the 1607 source map](ziwei-xudaozang-18-flying-stars-20261212.md). Its birth-hour section now has 36 distinct branch/position slots and 37 source occurrences because 亥时上四刻 appears twice under separate 天贯 headings; all are located on Volume I scan pages 11–24. Glyph-level collation remains incomplete, and no outcome is scored.
+
+## 2026-12-12 — Jielan/Jingxiang Ji provenance correction
+
+The annual branch table in the Shixingji edited text appears under Jielan Vol II subsection (五), but TianjiHQ labels the same passage 紫微斗数精详集卷之二. The relationship to the claimed 1581 facsimile is unresolved. The colophon also disputes the Chen Xiyi attribution and questions the 1550 Luo preface. The table remains a separate source-mapped candidate, not verified content of the 1581 base.
