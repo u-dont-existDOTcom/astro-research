@@ -69,3 +69,10 @@
 - Repository audit: **0 errors, 4 warnings**.
 - Changed-payload scan: 9 files, zero private markers, zero email addresses, zero binaries, zero broken relative links; registry source references and critical alternatives passed; git diff check passed.
 - PR #54 remains open, draft and unmerged. New changes are ready for publication to its existing branch.
+
+
+## Publication receipt — 2026-12-13
+
+- Research content commit 1fd59ec3a23c5cd121034d69e996072fa8b0eeb5 was pushed to origin/research/timing-method-coverage-20261206 and the exact remote head was verified.
+- PR #54 is OPEN, DRAFT, unmerged and mergeable. The branch is updated in place; no duplicate PR was created.
+- Fresh hosted checks are required on the final PR head; local 729-test success is not presented as hosted CI.

@@ -84,3 +84,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Changed-payload scan: 9 files; zero private markers, email addresses, binaries or broken relative links. Registry source references and critical Macau/Tibet alternatives passed; git diff check passed.
 - No personal birth records, interviews, private outcome evidence or individual scores were used or added.
 - PR #54 remains OPEN/DRAFT/unmerged; the verified additions are ready to push to its existing head branch.
+
+
+## Publication receipt — 2026-12-13
+
+- Research content commit 1fd59ec3a23c5cd121034d69e996072fa8b0eeb5 was pushed to origin/research/timing-method-coverage-20261206 and the exact remote head was verified.
+- PR #54 is OPEN, DRAFT, unmerged and mergeable. The branch is updated in place; no duplicate PR was created.
+- Fresh hosted checks are required on the final PR head; local 729-test success is not presented as hosted CI.
