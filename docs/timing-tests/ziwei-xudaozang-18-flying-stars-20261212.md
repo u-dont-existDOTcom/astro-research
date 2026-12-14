@@ -154,13 +154,13 @@ The NLC Volume I scan (PDF pages 11–24) was compared visually with the current
 | 寅時中四刻, PDF p.14 | `輕快` | `輕怏` | Confirmed transcription variant; retain `輕快` as the scan reading. |
 | 午時末刻, PDF p.18 | `先剋母` | `先剋毋` | Confirmed transcription variant; retain `先剋母` as the scan anchor. |
 | 戌時中刻, PDF p.22 | `快樂` | `怏樂` | Confirmed transcription variant; retain `快樂` as the scan reading. |
-| 戌時上四刻, PDF p.22 | `先刻父` | `先刻父` | The witnesses agree. A prior draft report claiming `先剋父` in Wikisource was incorrect and is withdrawn. |
+| 戌時上四刻, PDF p.22 | Anchor `先刻父`; closing `損妻換續` | Anchor `先刻父`; closing `損妻換績` | The anchor agrees; the final character differs (`續` in the scan, `績` in Wikisource). A prior draft report claiming `先剋父` in Wikisource was incorrect and is withdrawn. |
 
 The NLC scan also visibly confirms both `亥時上四刻` occurrences on PDF page 23: one under `天貫分宮`, the other under `又天貫分宮`. Their wording differs, so both remain separate source occurrences for the same ordinal slot.
 
 The full 3,039-line Wikisource transcription contains exactly two occurrences of `怏` (lines 109 and 173); both are in this birth-hour passage. The corresponding NLC scan glyph is `快` in both clauses (寅中 `輕快`; 戌中 `快樂`). This suggests a repeated transcription-level 快/怏 substitution worth auditing elsewhere in the text. The full transcription contains two `毋` occurrences (lines 141 and 2911); the birth-hour occurrence at line 141 is `母` in the NLC scan, while the unrelated line 2911 has not yet been collated. These are transcription witnesses, not distinct astrological rules.
 
-This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the three confirmed differences as an exhaustive list.
+This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the four confirmed differences as an exhaustive list.
 
 ## Comparison with the modern 14-star engine
 

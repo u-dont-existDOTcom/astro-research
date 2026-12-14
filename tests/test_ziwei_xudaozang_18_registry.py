@@ -137,9 +137,12 @@ class Xudaozang18RegistryTests(unittest.TestCase):
     def test_xu_upper_scan_and_transcription_are_an_agreement_not_a_variant(self):
         row = next(x for x in self.data["birth_hour_segment_outcomes"] if x["record_id"] == "xudaozang-birth-hour-戌-upper-occurrence-1")
         self.assertEqual(row["source_anchor"], "先刻父")
-        self.assertEqual(row["source_collation"]["status"], "checked_match")
+        self.assertEqual(row["source_collation"]["status"], "anchor_match_with_additional_transcription_variant")
         self.assertEqual(row["source_collation"]["primary_scan_reading"], "先刻父")
         self.assertEqual(row["source_collation"]["transcription_reading"], "先刻父")
+        closing = row["source_collation"]["additional_transcription_variant"]
+        self.assertEqual(closing["primary_scan_reading"], "續")
+        self.assertEqual(closing["transcription_reading"], "績")
 
     def test_duplicate_hai_upper_occurrences_are_both_visible_in_primary_scan(self):
         rows = [x for x in self.data["birth_hour_segment_outcomes"] if x["slot_id"] == "亥-upper"]
