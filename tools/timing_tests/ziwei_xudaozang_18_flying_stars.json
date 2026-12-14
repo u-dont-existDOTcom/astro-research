@@ -13,7 +13,9 @@
       "page_count": 112,
       "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139580_續道藏_第167冊.pdf",
       "institution": "National Library of China digitized ancient-book collection",
-      "source_role": "primary scan"
+      "source_role": "primary scan",
+      "file_sha256": "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760",
+      "file_size_bytes": 22720525
     },
     {
       "source_id": "nlc_xudaozang_vol168",
@@ -42,8 +44,8 @@
     "source_id": "wikisource_ziwei_doushu_3_volumes",
     "url": "https://zh.wikisource.org/zh-hans/紫微斗数",
     "total_lines": 3039,
-    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots in Volume I are visually located on the NLC primary scan (PDF pages 11–24); the source text is preserved from the transcription. The scan confirms the clauses and page locations, but complete character-by-character collation is still pending.",
-    "important_limit": "Treat the transcription as a research witness, not a critical edition. Retain OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, and the star-name sequence variants.",
+    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms two transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending.",
+    "important_limit": "Treat the transcription as a research witness, not a critical edition. Preserve known OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, star-name sequence variants, and the two selected birth-hour transcription variants recorded in source_collation. Do not infer that the selected variants exhaust all differences.",
     "birth_hour_scan_locator": {
       "source_id": "nlc_xudaozang_vol167",
       "volume": "卷之一 紫微斗數",
@@ -263,14 +265,15 @@
         "health",
         "temperament"
       ],
-      "status": "36 distinct hour-segment slots located in the primary NLC scan; 37 source text occurrences are transcribed because 亥时上四刻 appears twice under separate 天贯 headings. Raw wording is retained; glyph-level collation is incomplete.",
+      "status": "All 36 distinct hour-segment slots and 37 source occurrences are visually located in the NLC primary scan. The first selected-glyph comparison confirms two transcription variants and one checked agreement; the duplicate 亥 upper occurrence is visible under two separate headings. Full glyph-level collation remains incomplete.",
       "clock_conversion": "No conversion to modern minutes or equal-duration fractions is justified by this passage.",
       "distinct_segment_slot_count": 36,
       "transcribed_source_occurrence_count": 37,
       "duplicate_slot_occurrence_count": 1,
       "duplicate_slot_note": "亥时上四刻 occurs twice, first under 天贯分宫 and again under 又天贯分宫. Preserve both outcome wordings as competing source occurrences for one time-segment slot.",
       "segment_position_normalization": "Upper/middle/lower is an ordinal mapping of the source labels 上/初, 中, and 下/末. Preserve each literal time label; do not infer modern minutes or equal durations.",
-      "transcription_policy": "The public registry stores each literal time label, a short source anchor, a locator and a clearly marked editorial paraphrase. It does not reproduce the long historical clauses verbatim; consult the linked Wikisource transcription and NLC scan for full wording."
+      "transcription_policy": "The public registry stores each literal time label, a short source anchor, a locator and a clearly marked editorial paraphrase. It does not reproduce the long historical clauses verbatim; consult the linked Wikisource transcription and NLC scan for full wording.",
+      "source_collation_id": "nlc-vol167-birth-hour-first-pass-20261214"
     }
   },
   "outcome_rule_families": [
@@ -943,7 +946,16 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "輕快",
+        "transcription_reading": "輕怏",
+        "primary_scan_pdf_pages_1_based": [
+          14
+        ],
+        "note": "The NLC scan reads 性急輕快忠直; the current Wikisource transcription reads 性急輕怏忠直. Full clause collation remains incomplete."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-寅-lower-occurrence-1",
@@ -1421,15 +1433,24 @@
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
-      "source_anchor": "先剋毋",
-      "editorial_paraphrase": "Records a mother-first marker using the source character 毋; weak kin/sibling support, insufficient livelihood and a self-made household.",
+      "source_anchor": "先剋母",
+      "editorial_paraphrase": "Records a mother-first marker using the primary-scan character 母; the Wikisource transcription variant is 毋. Weak kin/sibling support, insufficient livelihood and a self-made household.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "先剋母",
+        "transcription_reading": "先剋毋",
+        "primary_scan_pdf_pages_1_based": [
+          18
+        ],
+        "note": "Use 母 for the primary-source anchor. Preserve 毋 as a transcription variant, not as a confirmed scan reading."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-未-upper-occurrence-1",
@@ -1803,7 +1824,16 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "checked_match",
+        "primary_scan_reading": "先刻父",
+        "transcription_reading": "先刻父",
+        "primary_scan_pdf_pages_1_based": [
+          22
+        ],
+        "note": "The current Wikisource line 171 agrees with the scan. The earlier report of a 先刻父 / 先剋父 mismatch was a comparison error and is withdrawn."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-戌-middle-occurrence-1",
@@ -1914,7 +1944,16 @@
         "family"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "duplicate_source_occurrence_visually_confirmed",
+        "primary_scan_pdf_pages_1_based": [
+          23
+        ],
+        "heading_in_scan": "天貫分宮",
+        "paired_occurrence_heading": "又天貫分宮",
+        "note": "The NLC scan visibly contains this occurrence under its own heading. Keep it separate from the other 亥 upper occurrence; the wordings differ."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-亥-upper-occurrence-2",
@@ -1952,7 +1991,16 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "duplicate_source_occurrence_visually_confirmed",
+        "primary_scan_pdf_pages_1_based": [
+          23
+        ],
+        "heading_in_scan": "又天貫分宮",
+        "paired_occurrence_heading": "天貫分宮",
+        "note": "The NLC scan visibly contains this occurrence under its own heading. Keep it separate from the other 亥 upper occurrence; the wordings differ."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-亥-middle-occurrence-1",
@@ -2029,5 +2077,79 @@
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
       "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
     }
-  ]
+  ],
+  "source_collation": {
+    "collation_id": "nlc-vol167-birth-hour-first-pass-20261214",
+    "primary_source_id": "nlc_xudaozang_vol167",
+    "primary_scan_sha256": "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760",
+    "primary_scan_size_bytes": 22720525,
+    "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
+    "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298",
+    "reviewed_primary_scan_pdf_pages_1_based": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "review_method": "Manual visual comparison of the NLC Volume I scan against the current Wikisource working transcription. The 36 distinct time-segment slots and 37 text occurrences were visually located across PDF pages 11–24; selected glyph-level comparisons are recorded below.",
+    "confirmed_transcription_variants": [
+      {
+        "record_id": "xudaozang-birth-hour-寅-middle-occurrence-1",
+        "raw_time_label": "寅時中四刻",
+        "primary_scan_pdf_pages_1_based": [
+          14
+        ],
+        "primary_scan_reading": "輕快",
+        "transcription_reading": "輕怏",
+        "context": "性急輕快忠直 (scan) versus 性急輕怏忠直 (Wikisource).",
+        "decision": "Retain 輕快 as the scan reading; preserve 輕怏 as a transcription variant, not as an attested primary-scan variant."
+      },
+      {
+        "record_id": "xudaozang-birth-hour-午-lower-occurrence-1",
+        "raw_time_label": "午時末刻",
+        "primary_scan_pdf_pages_1_based": [
+          18
+        ],
+        "primary_scan_reading": "先剋母",
+        "transcription_reading": "先剋毋",
+        "context": "The source anchor ends with 母 in the NLC scan; Wikisource currently transcribes 毋.",
+        "decision": "Use 先剋母 as the source anchor; retain 毋 only as a transcription variant."
+      }
+    ],
+    "checked_agreements": [
+      {
+        "record_id": "xudaozang-birth-hour-戌-upper-occurrence-1",
+        "raw_time_label": "戌時上四刻",
+        "primary_scan_pdf_pages_1_based": [
+          22
+        ],
+        "primary_scan_reading": "先刻父",
+        "transcription_reading": "先刻父",
+        "decision": "The scan and the current Wikisource line agree. An earlier comparison that claimed the transcription read 先剋父 was incorrect and is withdrawn."
+      }
+    ],
+    "duplicate_slot_confirmation": {
+      "slot_id": "亥-upper",
+      "primary_scan_pdf_pages_1_based": [
+        23
+      ],
+      "occurrence_count": 2,
+      "headings": [
+        "天貫分宮",
+        "又天貫分宮"
+      ],
+      "status": "Both source occurrences and their distinct wordings are visible in the NLC scan. Preserve both; do not deduplicate."
+    },
+    "scope_limit": "This is a first-pass, selected-glyph collation, not a complete character-by-character collation of all 37 clauses. The full clause text, punctuation, uncommon characters and all remaining glyph variants still require systematic comparison. Do not treat the two confirmed differences as an exhaustive variant list."
+  }
 }

@@ -101,6 +101,37 @@ class Xudaozang18RegistryTests(unittest.TestCase):
             self.assertIn("not translated into a verified mortality event", row["parental_marker_semantics"])
         self.assertTrue(set(range(11, 25)).issubset(pages))
 
+    def test_primary_scan_collation_records_confirmed_transcription_variants(self):
+        collation = self.data["source_collation"]
+        self.assertEqual(collation["primary_scan_sha256"], "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760")
+        self.assertEqual(collation["reviewed_primary_scan_pdf_pages_1_based"], list(range(11, 25)))
+        variants = {x["record_id"]: x for x in collation["confirmed_transcription_variants"]}
+        rows = {x["record_id"]: x for x in self.data["birth_hour_segment_outcomes"]}
+        yin_middle = rows["xudaozang-birth-hour-寅-middle-occurrence-1"]
+        self.assertEqual(variants[yin_middle["record_id"]]["primary_scan_reading"], "輕快")
+        self.assertEqual(variants[yin_middle["record_id"]]["transcription_reading"], "輕怏")
+        self.assertEqual(yin_middle["source_collation"]["status"], "confirmed_scan_transcription_variant")
+        wu_lower = rows["xudaozang-birth-hour-午-lower-occurrence-1"]
+        self.assertEqual(wu_lower["source_anchor"], "先剋母")
+        self.assertEqual(wu_lower["source_collation"]["primary_scan_reading"], "先剋母")
+        self.assertEqual(wu_lower["source_collation"]["transcription_reading"], "先剋毋")
+        self.assertIn("primary-scan character 母", wu_lower["editorial_paraphrase"])
+
+    def test_xu_upper_scan_and_transcription_are_an_agreement_not_a_variant(self):
+        row = next(x for x in self.data["birth_hour_segment_outcomes"] if x["record_id"] == "xudaozang-birth-hour-戌-upper-occurrence-1")
+        self.assertEqual(row["source_anchor"], "先刻父")
+        self.assertEqual(row["source_collation"]["status"], "checked_match")
+        self.assertEqual(row["source_collation"]["primary_scan_reading"], "先刻父")
+        self.assertEqual(row["source_collation"]["transcription_reading"], "先刻父")
+
+    def test_duplicate_hai_upper_occurrences_are_both_visible_in_primary_scan(self):
+        rows = [x for x in self.data["birth_hour_segment_outcomes"] if x["slot_id"] == "亥-upper"]
+        self.assertEqual(len(rows), 2)
+        self.assertEqual({x["source_collation"]["status"] for x in rows}, {"duplicate_source_occurrence_visually_confirmed"})
+        self.assertEqual({x["source_collation"]["heading_in_scan"] for x in rows}, {"天貫分宮", "又天貫分宮"})
+        self.assertEqual(len({x["editorial_paraphrase"] for x in rows}), 2)
+        self.assertIn("not a complete character-by-character collation", self.data["source_collation"]["scope_limit"])
+
     def test_death_rules_are_historical_only(self):
         rule = next(x for x in self.data["outcome_rule_families"] if x["rule_id"] == "xudaozang-limit-death-and-mourning-rule")
         self.assertIn("no personal application", rule["status"])

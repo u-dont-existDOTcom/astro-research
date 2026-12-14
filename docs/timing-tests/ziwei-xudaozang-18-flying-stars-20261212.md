@@ -1,6 +1,6 @@
 # The 1607 Xudaozang 18-Flying-Stars Zi Wei method
 
-**Status:** primary-source scan located; source-mapped competing method; 36 birth-hour segment slots recorded (37 source occurrences); not empirically tested or scored.
+**Status:** primary-source scan located; source-mapped competing method; 36 birth-hour segment slots recorded (37 source occurrences); first selected-glyph collation completed; full clause-by-clause collation remains incomplete; not empirically tested or scored.
 
 **Machine-readable registry:** `tools/timing_tests/ziwei_xudaozang_18_flying_stars.json`
 
@@ -145,7 +145,19 @@ The machine-readable registry records one row for each source occurrence, with t
 
 **Interpretation limits:** upper/middle/lower is an ordinal organization of the source's 上/初, 中 and 下/末 labels only. The text does not justify converting these to modern minutes or assuming equal-duration intervals. Labels such as 辰时末, 巳时初四刻, 申时中 and 未时下刻 are preserved literally. The source's 先剋父/母 and 先刻父/母 markers are retained as wording, not translated into verified parental-death events. All outcome paraphrases are editorial summaries, not normalized scoring rules.
 
-The registry uses short source anchors rather than reproducing the long historical clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Scan presence is visually verified; glyph-level collation remains partial.
+### First scan/transcription collation pass (2026-12-14)
+
+The NLC Volume I scan (PDF pages 11–24) was compared visually with the current Wikisource working transcription. The downloaded scan is bound in the machine-readable registry by SHA-256 `ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760`.
+
+| Slot | NLC primary scan | Wikisource transcription | Finding |
+|---|---|---|---|
+| 寅時中四刻, PDF p.14 | `輕快` | `輕怏` | Confirmed transcription variant; retain `輕快` as the scan reading. |
+| 午時末刻, PDF p.18 | `先剋母` | `先剋毋` | Confirmed transcription variant; retain `先剋母` as the scan anchor. |
+| 戌時上四刻, PDF p.22 | `先刻父` | `先刻父` | The witnesses agree. A prior draft report claiming `先剋父` in Wikisource was incorrect and is withdrawn. |
+
+The NLC scan also visibly confirms both `亥時上四刻` occurrences on PDF page 23: one under `天貫分宮`, the other under `又天貫分宮`. Their wording differs, so both remain separate source occurrences for the same ordinal slot.
+
+This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the two confirmed differences as an exhaustive list.
 
 ## Comparison with the modern 14-star engine
 
