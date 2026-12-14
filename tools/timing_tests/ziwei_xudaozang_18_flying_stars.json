@@ -44,8 +44,8 @@
     "source_id": "wikisource_ziwei_doushu_3_volumes",
     "url": "https://zh.wikisource.org/zh-hans/紫微斗数",
     "total_lines": 3039,
-    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms two transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending.",
-    "important_limit": "Treat the transcription as a research witness, not a critical edition. Preserve known OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, star-name sequence variants, and the two selected birth-hour transcription variants recorded in source_collation. Do not infer that the selected variants exhaust all differences.",
+    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms three transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋; 戌中 快樂/怏樂), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending.",
+    "important_limit": "Treat the transcription as a research witness, not a critical edition. Preserve known OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, star-name sequence variants, and the three selected birth-hour transcription variants recorded in source_collation. Do not infer that the selected variants exhaust all differences.",
     "birth_hour_scan_locator": {
       "source_id": "nlc_xudaozang_vol167",
       "volume": "卷之一 紫微斗數",
@@ -265,7 +265,7 @@
         "health",
         "temperament"
       ],
-      "status": "All 36 distinct hour-segment slots and 37 source occurrences are visually located in the NLC primary scan. The first selected-glyph comparison confirms two transcription variants and one checked agreement; the duplicate 亥 upper occurrence is visible under two separate headings. Full glyph-level collation remains incomplete.",
+      "status": "All 36 distinct hour-segment slots and 37 source occurrences are visually located in the NLC primary scan. The first selected-glyph comparison confirms three transcription variants and one checked agreement; the duplicate 亥 upper occurrence is visible under two separate headings. Full glyph-level collation remains incomplete.",
       "clock_conversion": "No conversion to modern minutes or equal-duration fractions is justified by this passage.",
       "distinct_segment_slot_count": 36,
       "transcribed_source_occurrence_count": 37,
@@ -1871,7 +1871,16 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "快樂",
+        "transcription_reading": "怏樂",
+        "primary_scan_pdf_pages_1_based": [
+          22
+        ],
+        "note": "The NLC scan reads 好生快樂; the current Wikisource transcription line 172 reads 好生怏樂. Retain 快樂 as the scan reading; full clause collation remains incomplete."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-戌-lower-occurrence-1",
@@ -2124,6 +2133,17 @@
         "transcription_reading": "先剋毋",
         "context": "The source anchor ends with 母 in the NLC scan; Wikisource currently transcribes 毋.",
         "decision": "Use 先剋母 as the source anchor; retain 毋 only as a transcription variant."
+      },
+      {
+        "record_id": "xudaozang-birth-hour-戌-middle-occurrence-1",
+        "raw_time_label": "戌時中刻",
+        "primary_scan_pdf_pages_1_based": [
+          22
+        ],
+        "primary_scan_reading": "快樂",
+        "transcription_reading": "怏樂",
+        "context": "好生快樂 (scan) versus 好生怏樂 (Wikisource).",
+        "decision": "Retain 快樂 as the primary-scan reading; preserve 怏樂 as a transcription variant."
       }
     ],
     "checked_agreements": [
@@ -2150,6 +2170,38 @@
       ],
       "status": "Both source occurrences and their distinct wordings are visible in the NLC scan. Preserve both; do not deduplicate."
     },
-    "scope_limit": "This is a first-pass, selected-glyph collation, not a complete character-by-character collation of all 37 clauses. The full clause text, punctuation, uncommon characters and all remaining glyph variants still require systematic comparison. Do not treat the two confirmed differences as an exhaustive variant list."
+    "scope_limit": "This is a first-pass, selected-glyph collation, not a complete character-by-character collation of all 37 clauses. Three confirmed transcription differences are recorded, including two 快/怏 substitutions, but the full clause text, punctuation, uncommon characters and all remaining glyph variants still require systematic comparison. Do not treat the selected variants as an exhaustive list.",
+    "recurrent_glyph_note": "The current Wikisource text contains exactly two 怏 occurrences (lines 109 and 173), both in the birth-hour passage. The NLC scan reads 快 in both contexts (輕快 and 快樂). This suggests a repeated transcription-level 快/怏 substitution to audit elsewhere in the text; it is not a distinct astrological rule.",
+    "transcription_glyph_search": {
+      "source_text": "Full 3,039-line current Wikisource transcription of the three-volume text.",
+      "searches": [
+        {
+          "glyph": "怏",
+          "total_occurrences": 2,
+          "line_numbers_1_based": [
+            109,
+            173
+          ],
+          "all_occurrences_in_birth_hour_passage": true,
+          "scan_collation": "Both corresponding NLC scan clauses read 快 (輕快 at 寅中 p.14; 快樂 at 戌中 p.22).",
+          "status": "Both hits are confirmed transcription variants; no other 怏 occurs in the current full transcription."
+        },
+        {
+          "glyph": "毋",
+          "total_occurrences": 2,
+          "line_numbers_1_based": [
+            141,
+            2911
+          ],
+          "birth_hour_passage_occurrence_line_numbers_1_based": [
+            141
+          ],
+          "birth_hour_scan_collation": "The 午末 birth-hour occurrence at line 141 reads 母 in the NLC scan (PDF p.18), not 毋.",
+          "other_occurrence_status": "Line 2911 is outside the birth-hour passage and has not been collated against its primary scan page.",
+          "status": "One birth-hour transcription variant is confirmed; the other full-text occurrence remains unreviewed."
+        }
+      ],
+      "method_limit": "A character search in the current Wikisource text identifies candidate transcription issues but does not establish the scan reading unless the corresponding NLC page is visually checked."
+    }
   }
 }

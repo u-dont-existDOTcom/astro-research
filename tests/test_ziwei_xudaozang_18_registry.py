@@ -117,6 +117,23 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertEqual(wu_lower["source_collation"]["transcription_reading"], "先剋毋")
         self.assertIn("primary-scan character 母", wu_lower["editorial_paraphrase"])
 
+    def test_xu_middle_scan_reading_corrects_wikisource_怏_variant(self):
+        row = next(x for x in self.data["birth_hour_segment_outcomes"] if x["record_id"] == "xudaozang-birth-hour-戌-middle-occurrence-1")
+        self.assertEqual(row["raw_time_label"], "戌時中刻")
+        self.assertEqual(row["source_collation"]["primary_scan_reading"], "快樂")
+        self.assertEqual(row["source_collation"]["transcription_reading"], "怏樂")
+        self.assertIn(row["record_id"], {x["record_id"] for x in self.data["source_collation"]["confirmed_transcription_variants"]})
+        self.assertIn("repeated transcription-level 快/怏 substitution", self.data["source_collation"]["recurrent_glyph_note"])
+        glyph_search = self.data["source_collation"]["transcription_glyph_search"]["searches"]
+        yang = next(x for x in glyph_search if x["glyph"] == "怏")
+        self.assertEqual(yang["total_occurrences"], 2)
+        self.assertEqual(yang["line_numbers_1_based"], [109, 173])
+        self.assertTrue(yang["all_occurrences_in_birth_hour_passage"])
+        wu = next(x for x in glyph_search if x["glyph"] == "毋")
+        self.assertEqual(wu["total_occurrences"], 2)
+        self.assertEqual(wu["line_numbers_1_based"], [141, 2911])
+        self.assertIn("has not been collated", wu["other_occurrence_status"])
+
     def test_xu_upper_scan_and_transcription_are_an_agreement_not_a_variant(self):
         row = next(x for x in self.data["birth_hour_segment_outcomes"] if x["record_id"] == "xudaozang-birth-hour-戌-upper-occurrence-1")
         self.assertEqual(row["source_anchor"], "先刻父")
