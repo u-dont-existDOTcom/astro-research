@@ -102,3 +102,18 @@
 1. Verify fresh hosted workflow on the new head and record the exact run/check result.
 2. Continue full character-level collation of all 37 source occurrences.
 3. Continue original 1954 almanac and 1948 Traffic Gazette retrieval, plus remaining regional notices and Jielan facsimile.
+
+
+## 2026-12-14 further continuation — four variants and full-transcription search
+
+- Re-read the task-local state, active task lock and UDA continuation contract before this extension. Canonical repository remains `u-dont-existDOTcom/astro-research`; no write to the archived `humandesign` repository.
+- Added a fourth confirmed transcription variant: 戌時上四刻 closing glyph, NLC p.22 `續` vs Wikisource line 171 `績` in `損妻換續` / `損妻換績`. The source anchor `先刻父` agrees across witnesses.
+- Full Wikisource glyph search: 怏 2 occurrences (lines 109, 173), both scan as 快; 毋 2 occurrences (lines 141, 2911), birth-hour line 141 scans as 母 and line 2911 is outside this passage/unreviewed; 績 1 occurrence (line 171), scan reads 續. Four confirmed scan/transcription differences are now represented. Full collation remains incomplete.
+- Focused Xudaozang suite **14 passed**; full suite **737 passed** under Python 3.12.3; canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown relative links 0 broken; raw emails 0; binaries 0; personal-identifier hits 0; two expected negative-test sentinels; `git diff --check` passed.
+- Research commit `5c983a682d056d60cddfb06c13d2c942fa714332` pushed; exact remote head verified. GitHub Actions run #248 (`Universal repository compliance` / `Deterministic repository audit`) passed. PR #54 remains OPEN/DRAFT/unmerged.
+- No personal birth records, private interviews, event histories, individual scores or forecast outputs were used or published.
+
+## Remaining execution
+
+1. Continue full clause-by-clause collation, including the unrelated 毋 at line 2911 and further scan/transcription candidates.
+2. Continue original 1954 almanac and 1948 Traffic Gazette retrieval, plus Xi’an/Chengdu/Guangxi notices and Jielan facsimile research.

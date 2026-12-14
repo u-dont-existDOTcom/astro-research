@@ -139,3 +139,18 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 1. Verify fresh hosted CI on the new head; do not merge PR #54.
 2. Continue full collation of all 37 source occurrences, maintaining separate primary-scan and transcription readings.
 3. Continue original 1954 almanac and 1948 Traffic Gazette recovery, then Xi’an/Chengdu/Guangxi historical notices and Jielan facsimile research.
+
+
+## 2026-12-14 further continuation — four transcription variants and full-text glyph search
+
+- Extended the selected-glyph scan/transcription comparison. Four confirmed differences are now recorded: 寅中 輕快/輕怏 (NLC p.14); 午末 先剋母/先剋毋 (p.18); 戌中 快樂/怏樂 (p.22); 戌上 closing glyph 續/績 in 損妻換續/損妻換績 (p.22). The 戌上 anchor 先刻父 agrees; the earlier claimed anchor mismatch remains withdrawn.
+- Searched the full 3,039-line Wikisource transcription: 怏 occurs exactly twice (lines 109 and 173), both in the birth-hour passage, and both corresponding NLC glyphs are 快. 毋 occurs twice (lines 141 and 2911); line 141 is 母 in the scan, while line 2911 is outside the birth-hour passage and remains uncollated. 績 occurs once (line 171); the NLC scan reads 續.
+- Both 亥 upper occurrences remain visually confirmed on NLC p.23 under 天貫分宮 and 又天貫分宮. Full collation of all 37 occurrences is still incomplete; do not treat the selected differences as exhaustive.
+- Updated public registry, method document and tests. Focused Xudaozang tests: **14 passed**; full project suite: **737 passed**; canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown links 0 broken; raw emails 0; binaries 0; personal identifiers 0; two expected negative-test sentinel strings; `git diff --check` passed.
+- Research commit `5c983a682d056d60cddfb06c13d2c942fa714332` pushed; exact remote head verified. PR #54 remains OPEN/DRAFT/unmerged. GitHub Actions run #248 passed. No personal evidence or scores were used or published.
+
+### Next actions
+
+1. Continue full clause-by-clause collation of the 37 source occurrences; specifically inspect the non-birth-hour 毋 at Wikisource line 2911 and any other character-search candidates.
+2. Continue 1954 almanac and 1948 Traffic Gazette primary-source recovery; then regional timekeeping notices and Jielan facsimile.
+3. Keep PR #54 open and draft.
