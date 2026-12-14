@@ -91,3 +91,21 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Research content commit 1fd59ec3a23c5cd121034d69e996072fa8b0eeb5 was pushed to origin/research/timing-method-coverage-20261206 and the exact remote head was verified.
 - PR #54 is OPEN, DRAFT, unmerged and mergeable. The branch is updated in place; no duplicate PR was created.
 - Fresh hosted checks are required on the final PR head; local 729-test success is not presented as hosted CI.
+
+
+## 2026-12-14 continuation — 1948 and 1954 source recovery
+
+- 1948 Highway Bureau circular in *公路公報* vol.37 nos.24–25 directly inspected. Circular no. 72300 (1948-04-13) cites Interior Ministry letter no. 0469 (1948-03-03) and Transport Ministry order no. 6104 (1948-03-20); the preamble reports Executive Yuan approval of revised boundaries after Northeast/Taiwan restoration. Exact approval day is not printed.
+- The attached national boundary map is present and visually inspected, but not georeferenced. Its visible meridian list labels both 120°30′ and 127°30′ as Changbai; preserve this anomaly rather than infer a correction or adopted offset.
+- Feng Lei 2020 footnote 55 cites the 1948 cross-zone railway rule in *交通公報* vol.11 no.14. Operational details remain secondary until the original issue is retrieved; keep the rule railway-only.
+- The 1954 *天文年历* has catalogue identity 10253517 (Purple Mountain Observatory), but the original time-zone page remains uninspected. The reported temporary 120°E use outside Xinjiang/Tibet and unfinished formal zone division remain mediated through Guo 2003.
+- *People’s Daily* 1954-06-22 p.3 directly states that the eclipse-prediction table uses 120°E for Gansu and 90°E for Xinjiang/Tibet. This is direct evidence for the astronomical table, not universal household/institution clock use. Xinjiang UTC+06 earliest direct evidence in this registry is now 1954; exact adoption day remains unknown.
+- Registry, tests and public source document updated. Focused China civil-time suite: 30 passed; full project suite: 733 passed under Python 3.12.3. Canonical preflight passed; audit 0 errors/4 existing warnings; changed Markdown relative links 0 broken; exact changed-payload scan 0 raw emails/binaries; `git diff --check` passed. Fresh hosted CI on the new commit remains pending.
+- No personal data, private interviews, private event histories, outcome scores or forecasts used/published.
+
+## Updated next actions
+
+1. Run full `.venv` test suite and repository audit.
+2. Complete relative-link, exact public-payload privacy/source-text, preflight and diff checks.
+3. Commit/push to the existing timing-method-coverage branch; verify exact GitHub head and fresh CI; keep PR #54 draft and unmerged.
+4. Retrieve original 1954 almanac page and 1948 Traffic Gazette vol.11 no.14; georeference the 1948 map only after resolving its printed anomaly. Continue Xi’an/Chengdu notices, Guangxi 1942 order and Xudaozang glyph collation.

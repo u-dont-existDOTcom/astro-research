@@ -76,7 +76,11 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn(26_400, offsets_1938)  # 110E source documented in May 1938
         self.assertIn(28_800, offsets_1938)  # year-level Zhongyuan candidate
         local_110 = self.rules["guangxi-local-standard-110e-1933-1942"]
-        self.assertEqual(local_110["start_date"], "1933-09-01")
+        self.assertIsNone(local_110["start_date"])
+        self.assertEqual(local_110["start_not_before"], "1933-08-01")
+        self.assertEqual(local_110["policy_approval_date"], "1933-09-01")
+        self.assertEqual(local_110["candidate_first_use_notation"], "二二九五一五")
+        self.assertIn("not normalized", local_110["start_boundary_status"])
         self.assertEqual(local_110["end_year_max"], 1938)
         self.assertFalse(local_110["default_eligible"])
 
@@ -85,9 +89,14 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         longshu = self.rules["guangxi-longshu-wartime-1939"]
         self.assertIn("guangxi-longshu-wartime-1939", {r["rule_id"] for r in rows_1939})
         self.assertIn("year-level candidate", longshu["start_boundary_status"])
-        self.assertIn("inferred", longshu["end_boundary_status"])
-        self.assertIn(25_200, {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-10-31")})
-        self.assertIn(28_800, {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-11-01")})
+        self.assertIsNone(longshu["end_date"])
+        self.assertEqual(longshu["candidate_end_date"], "1942-10-31")
+        self.assertIn("not a hard boundary", longshu["end_boundary_status"])
+        offsets_oct = {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-10-31")}
+        offsets_nov = {r["offset_seconds"] for r in rules_for_date("guangxi", "1942-11-01")}
+        self.assertIn(25_200, offsets_oct)
+        self.assertIn(25_200, offsets_nov)  # uncertain Longshu end remains a candidate
+        self.assertIn(28_800, offsets_nov)  # handwritten 120E candidate also remains
 
     def test_guangxi_1933_and_1942_source_provenance_is_not_overstated(self) -> None:
         original = self.registry["sources"]["Guangxi_StandardTime_1933_Report"]
@@ -100,6 +109,51 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("Guangxi_1942_HandwrittenAnnotation", rule["source_ids"])
         self.assertFalse(rule["default_eligible"])
 
+    def test_1948_boundary_revision_is_a_separate_approved_map_variant(self) -> None:
+        source = self.registry["sources"]["RoadBulletin_1948_V11_Issues24_25_p14_15"]
+        rule = self.rules["postwar-five-zone-boundary-revision-1948"]
+        self.assertEqual(source["circular_date"], "1948-04-13")
+        self.assertEqual(source["cited_interior_ministry_letter"]["date"], "1948-03-03")
+        self.assertEqual(source["cited_transport_ministry_order"]["date"], "1948-03-20")
+        self.assertIn("Executive Yuan approval", source["approval_status"])
+        self.assertEqual(rule["start_year_min"], 1948)
+        self.assertIsNone(rule["offset_seconds"])
+        self.assertFalse(rule["default_eligible"])
+        self.assertIn("120.5°E", " ".join(source["limitations"]))
+        self.assertIn("127.5°E", " ".join(source["limitations"]))
+        self.assertIn("has not been georeferenced", source["limitations"][2])
+
+    def test_1948_cross_zone_railway_time_is_not_a_civil_clock_rule(self) -> None:
+        rule = self.rules["postwar-cross-zone-railway-time-1948"]
+        self.assertIsNone(rule["offset_seconds"])
+        self.assertEqual(rule["clock_context"], ["railway", "inter-zone", "station-time-change"])
+        self.assertIn("FengLei_2020_TimeZonePolitics", rule["source_ids"])
+        self.assertIn("original Traffic Gazette issue has not yet been retrieved", rule["adoption_status"])
+        self.assertFalse(rule["default_eligible"])
+
+    def test_1954_almanac_and_newspaper_keep_official_claim_and_direct_witness_separate(self) -> None:
+        almanac = self.registry["sources"]["ChinaAstronomicalAlmanac_1954"]
+        newspaper = self.registry["sources"]["PeopleDaily_1954_06_22_SolarEclipse"]
+        self.assertEqual(almanac["catalogue_metadata"]["catalogue_record_id"], "10253517")
+        self.assertTrue(any("temporarily used the 120°E" in item for item in almanac["supports"]))
+        self.assertTrue(any("not yet been directly inspected" in item for item in almanac["limitations"]))
+        self.assertTrue(any("Xinjiang and Tibet use 90°E" in item for item in newspaper["supports"]))
+        self.assertTrue(any("does not prove that every household" in item for item in newspaper["limitations"]))
+
+    def test_1954_regional_time_table_confirms_xinjiang_and_tibet_utc6(self) -> None:
+        xinjiang = rules_for_date("xinjiang", "1954-06-22")
+        tibet = rules_for_date("tibet", "1954-06-22")
+        self.assertIn(21_600, {r["offset_seconds"] for r in xinjiang})
+        self.assertIn(21_600, {r["offset_seconds"] for r in tibet})
+        self.assertIn(
+            "PeopleDaily_1954_06_22_SolarEclipse",
+            self.rules["tibet-utc6-until-1959"]["source_ids"],
+        )
+        self.assertIn(
+            "PeopleDaily_1954_06_22_SolarEclipse",
+            self.rules["beijing-time-utc8-general"]["source_ids"],
+        )
+
     def test_xinjiang_policy_milestones_are_distinct(self) -> None:
         beijing = self.rules["xinjiang-beijing-time"]
         self.assertEqual(beijing["start_date"], "1969-07-01")
@@ -107,6 +161,9 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertEqual(work_1975["start_date"], "1975-05-01")
         provincewide = self.rules["xinjiang-urumqi-provincewide-from-1986-02-01"]
         self.assertEqual(provincewide["start_date"], "1986-02-01")
+        local = self.rules["xinjiang-local-time-utc6"]
+        self.assertEqual(local["start_year_min"], 1954)
+        self.assertIn("PeopleDaily_1954_06_22_SolarEclipse", local["source_ids"])
 
     def test_harbin_railway_offset_is_not_silently_assigned(self) -> None:
         rows = rules_for_region("harbin_cer", 1930)
@@ -197,7 +254,10 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("beijing-time-first-broadcast-label-1949", ids)
         self.assertIn("beijing-apparent-solar-time-disputed-1949-1950", ids)
         self.assertEqual(self.rules["beijing-apparent-solar-time-disputed-1949-1950"]["offset_seconds"], 28_560)
-        self.assertEqual(self.rules["beijing-time-utc8-general"]["start_year_min"], 1954)
+        beijing = self.rules["beijing-time-utc8-general"]
+        self.assertEqual(beijing["start_year_min"], 1954)
+        self.assertIsNone(beijing["start_date"])
+        self.assertEqual(beijing["start_date_precision"], "year_only")
         self.assertEqual(self.rules["beijing-time-utc8-city-by-city-1950-1953"]["end_year_max"], 1953)
 
     def test_exact_jurisdiction_boundary_dates(self) -> None:

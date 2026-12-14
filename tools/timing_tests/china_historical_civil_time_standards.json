@@ -6,7 +6,10 @@
     "civil_clock": "The clock actually used for the recorded birth time: civil, railway, port, occupation, or customary local time.",
     "calendar_meridian": "The meridian used to label or calculate calendar/ephemeris dates. It is not automatically the birthplace civil-clock offset.",
     "solar_correction": "Local mean/apparent solar time is a separate candidate conversion after the recorded clock standard is identified.",
-    "prohibition": "Never infer a birthplace civil offset from a Zi Wei calendar meridian or from a modern IANA zone alone for pre-1970 dates."
+    "prohibition": "Never infer a birthplace civil offset from a Zi Wei calendar meridian or from a modern IANA zone alone for pre-1970 dates.",
+    "calendar_meridian_source_ids": [
+      "China_NationalCalendar_1949"
+    ]
   },
   "sources": {
     "NTSC_2021": {
@@ -207,12 +210,17 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
       "supports": [
         "The printed 1938 monograph documents the provincial 110°E / UTC+07:20 standard.",
-        "An undated handwritten annotation on PDF page 3 reports approval to change to 120°E from 1942-11-01 for wartime communications."
+        "An undated handwritten annotation on PDF page 3 reports approval to change to 120°E from 1942-11-01 for wartime communications.",
+        "The booklet records a 1937-10 wartime amendment to Guangxi’s operating instructions while retaining the province’s 110°E standard meridian; it describes coordination across transport, telegraph, radio, local clocks, and public time signals.",
+        "The booklet says its text was previously published in Guangxi Provincial Government Gazette issues 54–63, with minor editorial revisions.",
+        "Its 1933 chronology distinguishes an August province-wide notice from September Executive Yuan approval; this differs in detail from the 1933 dossier and should remain source-specific."
       ],
       "limitations": [
         "The handwritten annotation is not part of the printed 1938 text and is undated/unsigned; author and provenance are unresolved.",
         "The original 1942 provincial order has not been located.",
-        "The final handwritten phrase after the 120°E reference is not securely legible."
+        "The final handwritten phrase after the 120°E reference is not securely legible.",
+        "The 1942-11-01 statement in the scanned copy is a separate handwritten annotation, not part of the May 1938 printed text.",
+        "The 1942 annotation is not an original 1942 order and does not by itself establish the actual local clock-change date."
       ],
       "source_locator": "NLC scan PDF page 3 contains an undated handwritten note; the printed text on PDF pages 5–7 documents the 110°E standard and time-signal procedures."
     },
@@ -489,11 +497,17 @@
       "supports": [
         "Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approves the proposed provincial standard-time plan.",
         "The report selects 110°E as the provincial standard meridian, equivalent to UTC+07:20 mean solar time.",
-        "The report describes clock coordination for government offices, transport, radio/telegraph and noon time signals."
+        "The report describes clock coordination for government offices, transport, radio/telegraph and noon time signals.",
+        "The original provincial instruction No. 5784 is dated ROC 22-09-01 (1933-09-01) and approves the 110°E provincial standard-time proposal.",
+        "The dossier includes an application dated ROC 22-08-26 (1933-08-26) and separately labels a compact notation, “二二九五一五”, as the first day of implementation; that notation is not safely normalized to a calendar date or time.",
+        "The 110°E standard is 40 minutes behind the 120°E Zhongyuan meridian; the dossier describes provincial time-signal and clock-synchronization arrangements."
       ],
       "limitations": [
         "The 1933-09-01 date is the approval-order date; the report does not separately state the first day of implementation.",
-        "This report does not establish the later 1938/1939 wartime changes."
+        "This report does not establish the later 1938/1939 wartime changes.",
+        "Do not treat the 1933-09-01 approval date as the first-use date: the report separately records “二二九五一五” as the first implementation day, but the compact notation remains undecoded.",
+        "The 1938 provincial compilation reports a province-wide notice in August 1933 and Executive Yuan approval in September 1933; the chronology and the report’s first-use notation are not fully reconciled.",
+        "The exact first-use day/time remains unresolved; the report establishes the approval instrument and year, not a normalized operational timestamp."
       ]
     },
     "Guangxi_1942_HandwrittenAnnotation": {
@@ -511,7 +525,11 @@
         "The annotation is undated and unsigned; its author and authority are unknown.",
         "It is a later handwritten addition to a 1938 book, not the 1942 provincial order itself.",
         "The final phrase after 東經一百二十度 is not securely legible; it is not normalized to 平太陽時 or another technical term.",
-        "The original 1942 Guangxi provincial order has not yet been retrieved."
+        "The original 1942 Guangxi provincial order has not yet been retrieved.",
+        "The annotation appears on the scanned copy of the 1938 Guangxi Standard Time booklet; it is separate from the booklet’s printed 1938 text."
+      ],
+      "context_source_ids": [
+        "Guangxi_StandardTime_1938"
       ]
     },
     "FengLei_2020_TimeZonePolitics": {
@@ -525,11 +543,15 @@
         "Reports that during 1938 Guangxi changed to Zhongyuan time, advancing 40 minutes from 110°E to 120°E / UTC+08:00 to align with Hunan and Guangdong.",
         "Reports that after the 1939 national decision to use Longshu time, Guangxi changed to Longshu / 105°E / UTC+07:00.",
         "Footnote 50 cites 廣西標準時 in Guangxi Provincial Government Gazette 1938 issue 54; footnote 51 cites Gazette 1934 issue 45 and 1937 issue 195 for the 110°E standard and local instructions.",
-        "States that Tibet Autonomous Region adopted Beijing Time after 1959, without specifying an exact date."
+        "States that Tibet Autonomous Region adopted Beijing Time after 1959, without specifying an exact date.",
+        "The article reports that in 1948 the Ministry of Transport issued “跨越中原陇蜀两区各铁路采用标准时间办法” for the extended Ping-Sui Railway and the new Xiang-Gui-Qian Railway; the Longhai Railway cross-zone adjustment method remained unchanged, and Zhangjiakou and Dong’an were added as time-change/check stations.",
+        "Footnote 55 identifies the primary source as 交通公報第11卷第14期 (1948)."
       ],
       "limitations": [
         "The article gives years, not exact local effective days, for the 1938 and 1939 Guangxi changes.",
-        "The cited Gazette references in footnotes 50–51 document the 110°E standard and instructions, not the specific 1938/1939 change orders; those primary transition notices remain to be located."
+        "The cited Gazette references in footnotes 50–51 document the 110°E standard and instructions, not the specific 1938/1939 change orders; those primary transition notices remain to be located.",
+        "The cited 1948 Traffic Gazette issue has not been retrieved or directly inspected in this pass; the operational details are currently mediated through the article’s paraphrase and footnote 55.",
+        "The article does not establish exact implementation dates or the precise station-to-route pairing in the original 1948 text."
       ],
       "site_updated": "2020-10-24",
       "venue": "史林, 2020年第4期",
@@ -571,7 +593,7 @@
       "author": "Paul Chan",
       "publication_date": "2018-05-10",
       "source_type": "IANA tz mailing-list correspondence interpreting Macau legal decrees",
-      "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/thread/MI2QTKP2SSJM2UA3WPB2MY53LOBQ6WML/",
+      "url": "https://lists.iana.org/hyperkitty/list/tz%40iana.org/thread/MI2QTKP2SSJM2UA3WPB2MY53LOBQ6WML/",
       "supports": [
         "Lists the Macau 1942 decree sequence and interprets DIL 781 as a one-hour rollback on 1942-11-17.",
         "Lists DIL 764 as the 1942-04-30 one-hour advance and records subsequent 1943 summer-time decrees."
@@ -584,7 +606,7 @@
       "title": "tz mailing-list discussion: China time zones 1949–1980",
       "publication_date": "2010",
       "source_type": "IANA tz mailing-list correspondence summarizing Guo Qingsheng’s 2003 historical article",
-      "url": "https://lists.iana.org/hyperkitty/list/tz@iana.org/thread/ZS6Z4Z3RRHVMXZGBFQE37BHDAQRHVTKF/",
+      "url": "https://lists.iana.org/hyperkitty/list/tz%40iana.org/thread/ZS6Z4Z3RRHVMXZGBFQE37BHDAQRHVTKF/",
       "supports": [
         "Reports Guo Qingsheng’s account of early PRC city-by-city adoption, including Chengdu and Tibet.",
         "Jonathan Hassid’s 2010 translation of Guo 2003 says Tibet began using Beijing Time in the latter half of 1960.",
@@ -601,11 +623,22 @@
       "source_type": "official astronomical almanac identified through a secondary citation; original scan not inspected",
       "url": null,
       "supports": [
-        "Reported statement that in 1954 all China except Xinjiang and Tibet used the 120°E standard time."
+        "Reported statement that in 1954 all China except Xinjiang and Tibet used the 120°E standard time.",
+        "A bibliographic index lists the 1954年天文年历 under the Purple Mountain Observatory with catalogue record 10253517.",
+        "Guo Qingsheng 2003 and later citations report that the almanac says that after liberation all areas except Xinjiang and Tibet temporarily used the 120°E standard, and that a new formal zone division still awaited further study."
       ],
       "limitations": [
-        "The original almanac page and scan have not yet been retrieved; the statement is currently mediated through Guo Qingsheng 2003 and IANA correspondence."
-      ]
+        "The original almanac page and scan have not yet been retrieved; the statement is currently mediated through Guo Qingsheng 2003 and IANA correspondence.",
+        "The original almanac title page and the page containing the standard-time statement have not yet been directly inspected; the wording remains mediated through Guo Qingsheng 2003 and later citations.",
+        "The catalogue record establishes bibliographic identity, not the wording of the time-zone note."
+      ],
+      "catalogue_metadata": {
+        "catalogue_title": "1954年天文年历",
+        "compiler": "中国科学院紫金山天文台",
+        "catalogue_record_id": "10253517",
+        "catalogue_index_url": "https://www.xianzhiguan.com/wenxian/13961.html",
+        "publication_date_reported": "1953-12 (reported by a historical book listing; not independently confirmed from the imprint)"
+      }
     },
     "TubtenKhetsun_2008_AkesterIntro": {
       "title": "Memories of Life in Lhasa under Chinese Rule",
@@ -618,6 +651,240 @@
       ],
       "limitations": [
         "The cited page has not been directly inspected in this session; the specific time-zone statement is currently mediated through the IANA source note."
+      ]
+    },
+    "SouthwestRoad_1939_Weekly45": {
+      "source_type": "contemporary bureau weekly reproducing a national standard-time policy",
+      "title": "西南公路, weekly issue 45 (1939), “全國各地標準時間推行辦法”",
+      "date": "1939 (issue 45; exact issue publication day not established)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NLC404-01J001260-35365_%E8%A5%BF%E5%8D%97%E5%85%AC%E8%B7%AF_1939%E5%B9%B445%E6%9C%9F.pdf",
+      "source_locator": "Printed p. 308; PDF page 4 (zero-index page 3); National Library of China scan NLC404-01J001260-35365.",
+      "source_quality": "contemporary institutional reproduction of a national policy text; original central order not yet retrieved",
+      "supports": [
+        "The policy text lists a distinct five-zone base scheme: Zhongyuan 110°E, Longshu 105°E, Kangzang 90°E, Xinjiang 82.5°E, and Changbai 117.5°E.",
+        "It states that during the war all regions temporarily use Longshu time and that after the war the original regional arrangement is to be restored.",
+        "It describes a national time-service arrangement involving central astronomy/time services, broadcasting/telegraphy, and local government clocks and signals."
+      ],
+      "zone_scheme_as_printed": [
+        {
+          "zone_name": "中原區 (Zhongyuan)",
+          "meridian_deg_east": 110,
+          "derived_offset_seconds": 26400
+        },
+        {
+          "zone_name": "隴蜀區 (Longshu)",
+          "meridian_deg_east": 105,
+          "derived_offset_seconds": 25200
+        },
+        {
+          "zone_name": "康藏區 (Kangzang)",
+          "meridian_deg_east": 90,
+          "derived_offset_seconds": 21600
+        },
+        {
+          "zone_name": "新疆區 (Xinjiang)",
+          "meridian_deg_east": 82.5,
+          "derived_offset_seconds": 19800
+        },
+        {
+          "zone_name": "長白區 (Changbai)",
+          "meridian_deg_east": 117.5,
+          "derived_offset_seconds": 28200
+        }
+      ],
+      "wartime_override": {
+        "description": "During wartime, all regions temporarily use Longshu time; after the war, the regional scheme is to be restored.",
+        "zone_name": "隴蜀區 (Longshu)",
+        "meridian_deg_east": 105,
+        "derived_offset_seconds": 25200,
+        "exact_local_implementation": "not established by this source"
+      },
+      "limitations": [
+        "This is a contemporary bureau-weekly reproduction, not the original central order or its complete archival file.",
+        "The extracted preamble renders the ROC year before “June 1” ambiguously; the issue and surrounding notices are ROC 28 / 1939, while the national 1939-06-01 date is independently supported by other sources. Do not normalize the year glyph from OCR alone.",
+        "The five-zone scheme is a policy-text variant, not proof that local clocks followed those regional offsets during wartime; the text itself states a nationwide Longshu override.",
+        "The source does not supply geospatial zone boundaries or a local adoption date for Guangxi."
+      ]
+    },
+    "ResourceCommitteeGazette_1946_V10_p27": {
+      "source_type": "contemporary government bulletin reproducing a Ministry of Interior rule",
+      "title": "國民政府資源委員會公報, 第10卷 (民國35年1–6月), “全國各地標準時間推行辦法”",
+      "date": "1946 (bulletin volume); underlying Ministry of Interior amendment promulgated 1945-11-26",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/SSID-10006592_%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%B3%87%E6%BA%90%E5%A7%94%E5%93%A1%E6%9C%83%E5%85%AC%E5%A0%B1_%E7%AC%AC10%E5%8D%B7_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B35%E5%B9%B4_01-06_%E6%9C%88.pdf#page=29",
+      "source_locator": "Printed p. 27; PDF page 29; the text identifies the Ministry of Interior amendment as promulgated ROC 34-11-26 (1945-11-26).",
+      "source_quality": "contemporary government bulletin reproducing the full amended policy text",
+      "supports": [
+        "The postwar five-zone text lists Changbai 127.5°E, Zhongyuan 120°E, Longshu 105°E, Huizang 90°E, and Kashi 82.5°E.",
+        "It assigns time-service responsibilities to the central astronomy/time service, defense survey organization, broadcasting, local government radio/standard clocks, telegraph offices, and public signals.",
+        "Article 9 says the method takes effect only after Executive Yuan approval."
+      ],
+      "zone_scheme_as_printed": [
+        {
+          "zone_name": "長白區 (Changbai)",
+          "meridian_deg_east": 127.5,
+          "derived_offset_seconds": 30600
+        },
+        {
+          "zone_name": "中原區 (Zhongyuan)",
+          "meridian_deg_east": 120,
+          "derived_offset_seconds": 28800
+        },
+        {
+          "zone_name": "隴蜀區 (Longshu)",
+          "meridian_deg_east": 105,
+          "derived_offset_seconds": 25200
+        },
+        {
+          "zone_name": "回藏區 (Huizang)",
+          "meridian_deg_east": 90,
+          "derived_offset_seconds": 21600
+        },
+        {
+          "zone_name": "喀什區 (Kashi)",
+          "meridian_deg_east": 82.5,
+          "derived_offset_seconds": 19800
+        }
+      ],
+      "approval_clause": "Article 9: effective only after Executive Yuan approval; the approval instrument/date has not been located.",
+      "limitations": [
+        "This is a Resource Committee government-bulletin reproduction, not the original Ministry of Interior Gazette issue.",
+        "The promulgation date 1945-11-26 is not automatically the effective date: Article 9 makes effectiveness conditional on Executive Yuan approval, and the approval date is unknown.",
+        "The 82.5°E zone is labelled Kashi in this text; other contemporary sources use Kunlun. Preserve the label variant."
+      ]
+    },
+    "Shenbao_1946_05_14_SummerTime": {
+      "source_type": "contemporary newspaper article (modern text transcription)",
+      "title": "申報, 1946-05-14, “談夏時制”",
+      "date": "1946-05-14",
+      "url": "https://zh.wikisource.org/zh-hans/%E7%94%B3%E5%A0%B1/1946/05/14",
+      "source_locator": "Article “談夏時制”; Wikisource transcription of the contemporary newspaper page.",
+      "source_quality": "contemporary press description; not a government order",
+      "supports": [
+        "The article describes the postwar five-zone arrangement and places Guangxi, Sichuan, Yunnan, Guizhou, Shaanxi, and Gansu east of Jiuquan in the Longshu 105°E zone (UTC+07:00).",
+        "It describes Changbai, Zhongyuan, Longshu, Huizang, and Kunlun as the national regional time-zone framework in public circulation by 1946-05-14."
+      ],
+      "limitations": [
+        "A newspaper description is not an official promulgation or a local clock-synchronization record.",
+        "It supports the public postwar zone assignment for Guangxi by this date, not the exact date on which local clocks reverted from any wartime exception."
+      ]
+    },
+    "China_NationalCalendar_1949": {
+      "source_type": "contemporary national calendar with government-agency appendices",
+      "title": "國民曆, 民國三十八年 (1949), compiled by 國立中央研究院天文研究所",
+      "date": "1949 (ROC 38; exact publication day not established)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/NLC416-13jh008308-93301_%E5%9C%8B%E6%B0%91%E6%9B%86.pdf#page=69",
+      "source_locator": "凡例 on PDF page 1; printed p. 86 / PDF page 69, “全國各地標準時間推行辦法”.",
+      "source_quality": "contemporary official calendar; appendix authorship is not individually identified",
+      "supports": [
+        "The calendar defines 日中平時 as mean solar time at 120°E and gives a four-minutes-per-degree correction for converting local mean solar time to a standard meridian.",
+        "Its p. 86 appendix describes time-service responsibilities and a five-zone plan.",
+        "The appendix states that the method takes effect only after Executive Yuan approval."
+      ],
+      "zone_scheme_as_printed": [
+        {
+          "zone_name": "長白區 (Changbai)",
+          "meridian_deg_east": 120,
+          "derived_offset_seconds": 28800
+        },
+        {
+          "zone_name": "中原區 (Zhongyuan)",
+          "meridian_deg_east": 120,
+          "derived_offset_seconds": 28800
+        },
+        {
+          "zone_name": "隴蜀區 (Longshu)",
+          "meridian_deg_east": 105,
+          "derived_offset_seconds": 25200
+        },
+        {
+          "zone_name": "新疆區 (Xinjiang)",
+          "meridian_deg_east": 90,
+          "derived_offset_seconds": 21600
+        },
+        {
+          "zone_name": "藏區 (Tibet)",
+          "meridian_deg_east": 82.5,
+          "derived_offset_seconds": 19800
+        }
+      ],
+      "approval_status": "The appendix says the method takes effect after Executive Yuan approval; no approval instrument/date has been found. Treat this as a source-specific proposal/text, not an established effective civil-time rule.",
+      "limitations": [
+        "The printed Changbai meridian is 120°E, duplicating Zhongyuan; do not silently replace it with 127.5°E or 117.5°E.",
+        "Its labels and meridians differ from the 1939 and 1945 policy texts; the source may represent a later proposal or variant, but approval and operational status are unresolved.",
+        "This 1949 國民曆 is not the 1954 astronomical almanac cited in the Tibet-time discussion and does not resolve the 1954 Xinjiang/Tibet exception."
+      ]
+    },
+    "RoadBulletin_1948_V11_Issues24_25_p14_15": {
+      "source_type": "primary administrative circular in a contemporary government bulletin, with attached national time-zone map",
+      "title": "公路公報, 第37卷 (民國37年) 第24–25期, “全國各地標準時間推行辦法”及附圖",
+      "publisher": "交通部公路總局",
+      "date": "1948-04-13 circular; printed in 1948 *公路公報* volume 37, issues 24–25 (issue publication day not separately established)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NLC404-01J001047-35146_%E5%85%AC%E8%B7%AF%E5%85%AC%E5%A0%B1_1948%E5%B9%B424%E2%80%9325%E6%9C%9F.pdf",
+      "source_locator": "PDF page 14 (printed p.14): Highway General Bureau circular 發文編字第七二三○○號, dated 1948-04-13; cites Interior Ministry letter 字第○四六九號 dated 1948-03-03 and Transport Ministry order 郵字第六一○四號 dated 1948-03-20. PDF page 15 (printed p.15): attached map titled “全國各地標準時間區域圖”.",
+      "circular_number": "發文編字第七二三○○號",
+      "circular_date": "1948-04-13",
+      "cited_interior_ministry_letter": {
+        "number": "字第○四六九號",
+        "date": "1948-03-03"
+      },
+      "cited_transport_ministry_order": {
+        "number": "郵字第六一○四號",
+        "date": "1948-03-20"
+      },
+      "supports": [
+        "The circular states that restoration of the Northeast provinces and Taiwan changed the previous five-zone boundaries, and that the revised arrangement had received Executive Yuan approval.",
+        "The circular transmits the amended national standard-time procedure and an attached map titled “全國各地標準時間區域圖”.",
+        "The map is a contemporary witness to the revised national zone boundaries after the Northeast and Taiwan were restored.",
+        "The visible printed zone list includes “一百二十度半” and “一百二十七度半” entries, both labelled 長白區, despite introducing five regions; the text/map discrepancy is retained rather than silently corrected."
+      ],
+      "printed_zone_text_as_seen": [
+        {
+          "ordinal": "甲",
+          "meridian_text": "東經一百二十度半",
+          "meridian_deg_east": 120.5,
+          "zone_label": "長白區"
+        },
+        {
+          "ordinal": "乙",
+          "meridian_text": "東經一百二十七度半",
+          "meridian_deg_east": 127.5,
+          "zone_label": "長白區"
+        },
+        {
+          "ordinal": "丙",
+          "meridian_text": "東經一百零五度",
+          "meridian_deg_east": 105,
+          "zone_label": "隴蜀區"
+        },
+        {
+          "ordinal": "丁",
+          "meridian_text": "東經九十度",
+          "meridian_deg_east": 90,
+          "zone_label": "新疆區"
+        }
+      ],
+      "map_status": "Original scan visually inspected; national zone-boundary map is present on PDF page 15. Boundaries have not been georeferenced or digitized.",
+      "approval_status": "The 1948-03-03 Interior Ministry letter is cited as reporting Executive Yuan approval of the revised scheme; the exact Executive Yuan approval date and original approval instrument have not been located.",
+      "limitations": [
+        "The exact Executive Yuan approval day is not printed in the circular chain; 1948-03-03 is the date of the Interior Ministry letter reporting approval, not necessarily the approval date itself.",
+        "The visible printed meridian list duplicates the 長白區 label for 120.5°E and 127.5°E and does not reconcile cleanly with its stated five-region count. Do not use the anomalous 120.5°E entry as an adopted time standard.",
+        "The attached map is visually inspected but has not been georeferenced, digitized or reconciled city by city.",
+        "A policy/map revision does not establish when individual local civil clocks, households, railways or birth registers adopted each boundary."
+      ]
+    },
+    "PeopleDaily_1954_06_22_SolarEclipse": {
+      "source_type": "contemporary newspaper report reproducing Purple Mountain Observatory eclipse predictions",
+      "title": "人民日报, 1954-06-22, p.3, “我国西部本月末将见日偏食”",
+      "date": "1954-06-22",
+      "url": "https://cn.govopendata.com/renminribao/1954/06/22/3/",
+      "source_locator": "Page 3, article “我国西部本月末将见日偏食”; introductory parenthesis specifying the standard-time meridians for the published eclipse timetable.",
+      "supports": [
+        "The article reproduces Purple Mountain Observatory predictions for the 1954-06-30 solar eclipse and explicitly states that Gansu uses 120°E standard time while Xinjiang and Tibet use 90°E standard time for the listed local predictions.",
+        "The source directly confirms the UTC+06 (90°E) time basis in the published 1954 eclipse timetable for Xinjiang and Tibet."
+      ],
+      "limitations": [
+        "This is direct contemporary evidence for the time basis used in the Observatory’s published eclipse timetable; it does not prove that every household, institution or birth register in Xinjiang and Tibet used the same clock.",
+        "The article does not establish when the 90°E standard was first adopted or the exact date it ceased."
       ]
     }
   },
@@ -720,9 +987,22 @@
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
-        "Xinhua_2015"
+        "Xinhua_2015",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "82.5°E is UTC+05:30. A 2025 secondary article prints +06:30 for this meridian; that is an arithmetic error, not a supported offset."
+      "notes": "82.5°E is UTC+05:30. A 2025 secondary article prints +06:30 for this meridian; that is an arithmetic error, not a supported offset. The 1945 amended rule labels 82.5°E as Kashi (喀什區); the 1946 Shenbao article uses Kunlun (昆侖區). Preserve both source labels.",
+      "source_zone_label_variants": [
+        {
+          "source_id": "ResourceCommitteeGazette_1946_V10_p27",
+          "label": "喀什區 (Kashi)",
+          "meridian_deg_east": 82.5
+        },
+        {
+          "source_id": "Shenbao_1946_05_14_SummerTime",
+          "label": "昆侖區 (Kunlun)",
+          "meridian_deg_east": 82.5
+        }
+      ]
     },
     {
       "rule_id": "five-zone-1918-huizang",
@@ -746,7 +1026,8 @@
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
-        "Xinhua_2015"
+        "Xinhua_2015",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
       "notes": "The 1939 scheme uses the later name Xinzang for the six-hour zone."
     },
@@ -774,7 +1055,8 @@
       "source_ids": [
         "IANA_TZDB_ASIA",
         "Xinhua_2015",
-        "FengLei_2025"
+        "FengLei_2025",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
       "notes": "The later 1939 wartime national standard temporarily used Longshu time across much of government-controlled territory."
     },
@@ -801,7 +1083,8 @@
       "source_ids": [
         "IANA_TZDB_ASIA",
         "Xinhua_2015",
-        "FengLei_2025"
+        "FengLei_2025",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
       "notes": "The eastern coastal region was the area where +08:00 had the strongest practical continuity."
     },
@@ -829,7 +1112,8 @@
         "Xinhua_2015",
         "Xinhua_2015_fivezone",
         "FengLei_2025",
-        "Shenbao_1922"
+        "Shenbao_1922",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
       "notes": "Do not confuse the Changbai +08:30 zone plan with Manchukuo's later +09:00 standard. The 1938 Guangxi government monograph instead gives Changbai 125°E / UTC+08:20; see the separate 1919 retrospective rule. This 127.5°E arm is supported by the 1922 newspaper, Xinhua, Feng Lei and IANA.",
       "conflicting_source_ids": [
@@ -882,9 +1166,10 @@
         "NTSC_2021",
         "NTSC_2026",
         "Xinhua_2015",
-        "FengLei_2025"
+        "FengLei_2025",
+        "SouthwestRoad_1939_Weekly45"
       ],
-      "notes": "Do not apply to all places uniformly: occupied territories, concessions, and liberated areas could follow different authorities or clocks."
+      "notes": "Do not apply to all places uniformly: occupied territories, concessions, and liberated areas could follow different authorities or clocks. A 1939 contemporary bureau weekly reproduces the distinct base scheme (110/105/90/82.5/117.5°E) and the nationwide wartime Longshu override; do not merge that base scheme with the 1918 or 1945 variants."
     },
     {
       "rule_id": "1939-five-zone-xinzang",
@@ -1098,15 +1383,27 @@
         "government",
         "radio"
       ],
-      "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary",
+      "adoption_status": "Postwar five-zone rule text promulgated 1945-11-26, conditional on Executive Yuan approval; a contemporary 1946 newspaper describes the five-zone geography including Guangxi in Longshu. Exact approval/effective date and local clock uptake remain unresolved.",
+      "evidence_grade": "contemporary_government_bulletin_plus_contemporary_press_and_scholarly_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "ResourceCommitteeGazette_1946_V10_p27",
+        "Shenbao_1946_05_14_SummerTime",
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
       ],
-      "notes": "This is a framework record, not a single offset. Postwar Chongqing, Chengdu and Kunming reportedly continued Longshu time while eastern cities used Zhongyuan time."
+      "notes": "This is a framework record, not a single offset. Postwar Chongqing, Chengdu and Kunming reportedly continued Longshu time while eastern cities used Zhongyuan time. The 1945 bulletin labels 82.5°E as Kashi; the 1946 press article uses Kunlun. The 1949 calendar appendix is a later source-specific text with a duplicated 120°E Changbai/Zhongyuan entry and the same approval condition; it is not used as an operational default. The 1948 Highway Bureau circular documents a later approved boundary revision after the restoration of Northeast China and Taiwan; keep it as a separate 1948 policy variant. The 1945 text’s own Executive Yuan approval date remains unlocated, while the 1948 letter chain confirms approval of the revised version by 1948-03-03 (exact approval day unknown).",
+      "conflicting_source_ids": [
+        "China_NationalCalendar_1949"
+      ],
+      "start_date": null,
+      "start_not_before": "1945-11-26",
+      "policy_promulgation_date": "1945-11-26",
+      "effective_after_executive_yuan_approval": true,
+      "start_boundary_status": "The Ministry of Interior amendment is promulgated 1945-11-26; Article 9 requires Executive Yuan approval, whose date has not been located. The 1946-05-14 Shenbao article describes Guangxi in the Longshu zone by then. Use 1945-11-26 only as a lower bound, not as the effective date. The 1948 revision is separately represented by postwar-five-zone-boundary-revision-1948.",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "beijing-time-first-broadcast-label-1949",
@@ -1179,16 +1476,19 @@
         "government",
         "transport"
       ],
-      "adoption_status": "general nationwide standard, with Xinjiang/Tibet and local-practice exceptions",
-      "evidence_grade": "official_secondary_and_technical_database",
+      "adoption_status": "Temporary general 120°E / UTC+08 standard outside Xinjiang and Tibet, described in the 1954 astronomical almanac; the new formal nationwide zone division was still under study. Actual adoption during 1950–1953 was city-by-city.",
+      "evidence_grade": "official_almanac_reported_via_secondary_with_contemporary_newspaper_corroboration",
       "default_eligible": true,
       "source_ids": [
         "NTSC_2021",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "By early 1950 most regions used Beijing Time; the historical account identifies Xinjiang and Tibet as exceptions. Do not apply this record to those regions without checking their local clock practice. The 1954 Chinese Astronomical Almanac is reported to state that all of China except Xinjiang and Tibet used the 120°E standard. Adoption in 1950–1953 was gradual and city-specific; see the separate transitional record.",
-      "start_date": "1954-01-01"
+      "notes": "By early 1950 most regions used Beijing Time; the historical account identifies Xinjiang and Tibet as exceptions. Do not apply this record to those regions without checking their local clock practice. The 1954 Chinese Astronomical Almanac is reported to state that all of China except Xinjiang and Tibet used the 120°E standard. Adoption in 1950–1953 was gradual and city-specific; see the separate transitional record. The 1954 almanac’s statement is reported through Guo Qingsheng 2003; the original page remains uninspected. The 1954-06-22 People’s Daily eclipse table separately uses 90°E for Xinjiang and Tibet, corroborating those exceptions in an astronomical publication context.",
+      "start_date": null,
+      "start_date_precision": "year_only",
+      "start_boundary_status": "The 1954 almanac reports that after liberation all areas except Xinjiang and Tibet temporarily used 120°E standard time; city adoption was already gradual in 1950–1953. The almanac does not establish a single nationwide first-use day."
     },
     {
       "rule_id": "tibet-utc6-until-1959",
@@ -1215,9 +1515,10 @@
         "Guo_2003_BeijingTime_PRCEarly",
         "FengLei_2020_TimeZonePolitics",
         "ChinaAstronomicalAlmanac_1954",
-        "TubtenKhetsun_2008_AkesterIntro"
+        "TubtenKhetsun_2008_AkesterIntro",
+        "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "The 1954 almanac is reported to exempt Tibet from the national 120°E standard. IANA tzdb cites the translator’s introduction to Tubten Khétsun’s 2008 memoir for withdrawal of the separate UTC+06 time in 1959. A 2014 IANA correspondent reports UTC+06 before March 1959 and conjectures a second-half-1959 switch, but says no first-hand account had been found. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 reports that Tibet began using Beijing Time in the latter half of 1960. No original Tibetan civil-time decree has been found.",
+      "notes": "The 1954 almanac is reported to exempt Tibet from the national 120°E standard. IANA tzdb cites the translator’s introduction to Tubten Khétsun’s 2008 memoir for withdrawal of the separate UTC+06 time in 1959. A 2014 IANA correspondent reports UTC+06 before March 1959 and conjectures a second-half-1959 switch, but says no first-hand account had been found. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 reports that Tibet began using Beijing Time in the latter half of 1960. No original Tibetan civil-time decree has been found. The 1954-06-22 People’s Daily eclipse table explicitly uses 90°E standard time for Tibet’s listed eclipse predictions. This is contemporary evidence for the astronomical timetable’s regional time basis, not a complete survey of every civil clock.",
       "end_boundary_status": "year-level upper bound only; sources place the transition in 1959 or the latter half of 1960"
     },
     {
@@ -1283,7 +1584,7 @@
       "region_scope": [
         "xinjiang"
       ],
-      "start_year_min": 1960,
+      "start_year_min": 1954,
       "end_year_max": null,
       "offset_seconds": 21600,
       "time_basis": "Xinjiang/Urumqi local time",
@@ -1293,13 +1594,17 @@
         "customary",
         "some-workplaces"
       ],
-      "adoption_status": "used since at least the 1960s; regionally recognized in 1986; coexists with Beijing Time",
-      "evidence_grade": "IANA_maintainer_note_and_official_calendar",
+      "adoption_status": "UTC+06 / 90°E is directly attested in the 1954-06-22 People’s Daily solar-eclipse timetable for Xinjiang; local use may predate this evidence and coexisted with Beijing Time in some institutions from 1969 onward.",
+      "evidence_grade": "contemporary_newspaper_astronomical_times_table_plus_iana_maintainer_note",
       "default_eligible": false,
       "source_ids": [
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "1960 is an earliest-evidence lower bound, not a proven adoption date. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly."
+      "notes": "1960 is an earliest-evidence lower bound, not a proven adoption date. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly. The 1954-06-22 People’s Daily article explicitly states that Xinjiang uses 90°E standard time for the published eclipse predictions; this is direct evidence for the table’s time basis, not proof of every household or institution’s clock.",
+      "start_date": null,
+      "start_date_precision": "year_only",
+      "start_boundary_status": "Earliest direct evidence currently in this registry is the 1954-06-22 eclipse timetable; this is not the adoption date. IANA says pre-1986 Xinjiang records are poor."
     },
     {
       "rule_id": "hong-kong-local-mean-time-before-1904",
@@ -1963,7 +2268,7 @@
       ],
       "start_year_min": 1933,
       "end_year_max": 1938,
-      "start_date": "1933-09-01",
+      "start_date": null,
       "end_date": null,
       "offset_seconds": 26400,
       "time_basis": "Guangxi provincial standard time at 110°E",
@@ -1984,8 +2289,12 @@
         "Guangxi_StandardTime_1933_Report",
         "FengLei_2020_TimeZonePolitics"
       ],
-      "notes": "The 1933 report contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approving the proposed 110°E standard; no separate first-use day is stated. The May 1938 monograph still prints 110°E. Feng Lei 2020 reports a later 1938 switch to Zhongyuan time, but the specific local change order/date has not been retrieved. Keep the 1938 110°E and UTC+08 candidates separate.",
-      "start_boundary_status": "approval-order-date; first-use date not separately stated"
+      "notes": "The 1933 report contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approving the proposed 110°E standard; no separate first-use day is stated. The May 1938 monograph still prints 110°E. Feng Lei 2020 reports a later 1938 switch to Zhongyuan time, but the specific local change order/date has not been retrieved. Keep the 1938 110°E and UTC+08 candidates separate. The 1938 booklet also reproduces a 1937-10 operational amendment while retaining 110°E; this is an operating-procedure change, not a new meridian.",
+      "start_boundary_status": "The 1938 provincial booklet reports an August 1933 province-wide notice and September Executive Yuan approval; the 1933 dossier records application 1933-08-26 and provincial directive No. 5784 dated 1933-09-01, then separately labels “二二九五一五” as the first implementation day. The notation is not normalized. August 1 is only a month-level lower bound; no exact first-use date is established.",
+      "start_not_before": "1933-08-01",
+      "policy_approval_date": "1933-09-01",
+      "candidate_first_use_notation": "二二九五一五",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "guangxi-local-standard-120e-from-1942-11-01",
@@ -1994,7 +2303,7 @@
       ],
       "start_year_min": 1942,
       "end_year_max": 1945,
-      "start_date": "1942-11-01",
+      "start_date": null,
       "offset_seconds": 28800,
       "time_basis": "Guangxi standard changed to 120°E time",
       "meridian_deg_east": 120,
@@ -2010,8 +2319,11 @@
         "Guangxi_StandardTime_1938",
         "Guangxi_1942_HandwrittenAnnotation"
       ],
-      "notes": "The date and 120°E meridian are legible in an unsigned, undated handwritten note on PDF page 3 of the 1938 monograph. It is not the original 1942 order; author/provenance are unknown. The final handwritten phrase is not confidently transcribed. The 1945 end-year is only a provisional wartime research window, not a confirmed local cessation date.",
-      "end_boundary_status": "provisional research window through 1945; local cessation date/order not verified"
+      "notes": "The date and 120°E meridian are legible in an unsigned, undated handwritten note on PDF page 3 of the 1938 monograph. It is not the original 1942 order; author/provenance are unknown. The final handwritten phrase is not confidently transcribed. The 1945 end-year is only a provisional wartime research window, not a confirmed local cessation date. A 1946 contemporary newspaper places Guangxi in the Longshu zone; this is consistent with postwar reversion but does not date the local change.",
+      "end_boundary_status": "Provisional wartime candidate through 1945. The 1945 postwar policy and 1946-05-14 press description place Guangxi in the Longshu zone by 1946, but the exact local return date is not established.",
+      "start_not_before": "1942-11-01",
+      "candidate_start_date": "1942-11-01",
+      "start_boundary_status": "Candidate lower bound from an undated handwritten annotation on a 1938 booklet copy; the original 1942 provincial order has not been found. Do not treat 1942-11-01 as a verified exact transition date."
     },
     {
       "rule_id": "beijing-time-utc8-city-by-city-1950-1953",
@@ -2315,7 +2627,7 @@
         "guangxi"
       ],
       "start_year_min": 1939,
-      "end_date": "1942-10-31",
+      "end_date": null,
       "end_year_max": 1942,
       "offset_seconds": 25200,
       "time_basis": "Longshu / 105°E standard time",
@@ -2333,9 +2645,10 @@
         "Xinhua_2015_fivezone",
         "Guangxi_1942_HandwrittenAnnotation"
       ],
-      "notes": "The national 1939 policy set 1939-06-01 as the start of the revised five-zone framework and temporarily used Longshu time nationally. Feng Lei reports that Guangxi then adopted Longshu time, but no local implementation order/date was found. The 1942 handwritten note reports a new 120°E standard from 1942-11-01; the 1942-10-31 end boundary is inferred from that stated effective date, not from a retrieved Longshu repeal order.",
+      "notes": "The national 1939 policy set 1939-06-01 as the start of the revised five-zone framework and temporarily used Longshu time nationally. Feng Lei reports that Guangxi then adopted Longshu time, but no local implementation order/date was found. The 1942 handwritten note reports a new 120°E standard from 1942-11-01; the 1942-10-31 end boundary is inferred from that stated effective date, not from a retrieved Longshu repeal order. The national 1939 rule’s 1939-06-01 effective date does not establish Guangxi’s exact local first-use day.",
       "start_boundary_status": "year-level candidate; exact local effective day not found",
-      "end_boundary_status": "1942-10-31 inferred from the undated 1942-11-01 handwritten note; no original repeal order"
+      "end_boundary_status": "A separate undated handwritten annotation claims a switch to 120°E from 1942-11-01; the original 1942 order is not retrieved. Therefore 1942-10-31 is only a candidate end date, not a hard boundary. The postwar 1945 rule and 1946 newspaper later place Guangxi in Longshu, but the local interruption/reversion dates are unknown.",
+      "candidate_end_date": "1942-10-31"
     },
     {
       "rule_id": "tibet-beijing-time-1959-candidate",
@@ -2362,6 +2675,66 @@
       ],
       "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural.",
       "start_boundary_status": "year-level candidate; the source reports a 1959 withdrawal but no exact day"
+    },
+    {
+      "rule_id": "postwar-five-zone-boundary-revision-1948",
+      "region_scope": [
+        "mainland_general",
+        "zone_kunlun",
+        "zone_huizang",
+        "zone_longshu",
+        "zone_zhongyuan",
+        "zone_changbai",
+        "zone_xinzang",
+        "zone_kashi",
+        "taiwan"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1949,
+      "offset_seconds": null,
+      "time_basis": "Executive-Yuan-approved postwar five-zone boundary revision with attached national map",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "government",
+        "regional-civil-policy",
+        "zone-boundary-map"
+      ],
+      "adoption_status": "The 1948-03-03 Interior Ministry letter is cited as reporting Executive Yuan approval of revised boundaries after the restoration of Northeast China and Taiwan; the 1948-03-20 Transport Ministry order and 1948-04-13 Highway Bureau circular transmit the amended method and map. Exact approval/effective date and local clock adoption remain unresolved.",
+      "evidence_grade": "primary_administrative_circular_with_attached_map",
+      "default_eligible": false,
+      "source_ids": [
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+      ],
+      "notes": "This is a boundary-policy witness, not a single offset. The attached map is present and visually inspected but not georeferenced. The printed meridian list anomalously labels both 120.5°E and 127.5°E entries 長白區 and does not reconcile with its five-region count; do not infer an offset or polygon from the anomalous list.",
+      "start_boundary_status": "Year-level only: approval is reported in an Interior Ministry letter dated 1948-03-03; the actual Executive Yuan approval date and exact effective day are not printed.",
+      "start_date_precision": "year_only"
+    },
+    {
+      "rule_id": "postwar-cross-zone-railway-time-1948",
+      "region_scope": [
+        "railway_cross_zone",
+        "ping_sui_railway",
+        "xiang_gui_qian_railway",
+        "longhai_railway"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "offset_seconds": null,
+      "time_basis": "railway-specific cross-zone standard-time arrangement",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "railway",
+        "inter-zone",
+        "station-time-change"
+      ],
+      "adoption_status": "A 2020 scholarly historical article cites a 1948 Ministry of Transport rule for railways crossing the Zhongyuan/Longshu boundary; the original Traffic Gazette issue has not yet been retrieved.",
+      "evidence_grade": "secondary_paraphrase_of_primary_1948_transport_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "FengLei_2020_TimeZonePolitics"
+      ],
+      "notes": "Feng Lei 2020 reports that the rule addressed the extended Ping-Sui Railway and the new Xiang-Gui-Qian Railway; the Longhai Railway cross-zone adjustment method remained unchanged; Zhangjiakou and Dong’an were added as time-change/check stations. No absolute offset, exact effective day or station-to-route pairing is inferred. This is railway-specific, not evidence for household or birth-register clocks.",
+      "start_boundary_status": "Year-level secondary report; exact original order and effective date not inspected."
     }
   ],
   "dst_overlays": [
@@ -2656,7 +3029,19 @@
     "Harbin 1926: Bradshaw gives a +1h23 relative difference. A +09:23 absolute candidate follows only if South Manchuria Railway Time is the same as the guide's Manchurian/Chinese Time label; this equivalence is not explicit.",
     "Harbin 1928–1932: the legacy +08:30 tzdb candidate remains low confidence and is not corroborated by an inspected local decree.",
     "Harbin 1932: Manchukuo government time was based on Xinjing from 1932-04-01; Harbin-centered-area implementation began 1932-11-15 and the CER changed at 1932-11-17 midnight. The actual non-railway household/birth-register clock used during the overlap remains unknown.",
-    "Manchukuo 1937: the 1937 almanac confirms the 135°E meridian. The 2018 study reports an August 1936 regulation effective 1937-01-01, but the original regulation image has not been directly inspected."
+    "Manchukuo 1937: the 1937 almanac confirms the 135°E meridian. The 2018 study reports an August 1936 regulation effective 1937-01-01, but the original regulation image has not been directly inspected.",
+    "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
+    "Guangxi 1933 first-use notation “二二九五一五” remains undecoded; approval on 1933-09-01 is established, but the exact first-use day/time is not.",
+    "Guangxi 1942-11-01 change to 120°E remains a claim from an undated handwritten annotation; original 1942 order not found. A 1946 newspaper places Guangxi in Longshu, but the exact wartime change and postwar return dates remain unknown.",
+    "1945 postwar five-zone amendment was promulgated 1945-11-26, but Article 9 requires Executive Yuan approval; the approval date and exact effective date remain unknown.",
+    "The 1949 國民曆 p.86 appendix prints Changbai at 120°E (duplicating Zhongyuan) and says the method takes effect after Executive Yuan approval; locate the approval instrument and determine whether the duplicate meridian is an error or a distinct proposal.",
+    "The original 1942 Guangxi order, 1947–1948 zone revision, and the 1954 astronomical almanac cited in the Xinjiang/Tibet discussion remain outstanding; the 1949 calendar is not a substitute for the 1954 almanac.",
+    "1948 postwar five-zone boundary revision: the original Highway Bureau circular (1948-04-13) and attached national map are now directly inspected. The 1948-03-03 Interior Ministry letter reports Executive Yuan approval; exact approval day is unknown. The map is not digitized, and the visible meridian list anomalously labels both 120.5°E and 127.5°E entries 長白區.",
+    "1948 cross-zone railway time: Feng Lei 2020 footnote 55 cites 交通公報第11卷第14期 (1948), but the original issue has not been retrieved. Preserve the reported Ping-Sui, Xiang-Gui-Qian and Longhai railway arrangements as a railway-only candidate.",
+    "1954 almanac: catalogue identity is improved (1954年天文年历, Purple Mountain Observatory, catalogue record 10253517), but the original opening note/time-zone page remains uninspected. The reported temporary 120°E standard outside Xinjiang/Tibet is still mediated through Guo Qingsheng 2003.",
+    "1954-06-22 People’s Daily directly states that the Purple Mountain Observatory eclipse timetable uses 120°E for Gansu and 90°E for Xinjiang and Tibet. This establishes the published astronomical time basis, not every household/institution clock or the exact adoption date.",
+    "Xinjiang UTC+06: earliest direct evidence in the current registry is now the 1954-06-22 People’s Daily eclipse timetable; exact adoption date and institution-specific use before 1986 remain unresolved.",
+    "The original 1945 Executive Yuan approval date remains unlocated. The 1948 revised boundary scheme is a separate version whose approval is reported by the Interior Ministry letter dated 1948-03-03."
   ],
   "relative_time_relations": [
     {

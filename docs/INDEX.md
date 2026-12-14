@@ -60,7 +60,7 @@
 
 This repository publishes public-source research, generic methods, reusable code and synthetic tests. Personal birth records, private interviews, event histories, response codings, individual rankings, private cohort results and private forecast outputs are excluded.
 
-## New timing research (2026-12-12–13)
+## New timing research (2026-12-12–14)
 
 - [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, DST, Xinjiang/Tibet exceptions, and unresolved archival gaps.
 - [Harbin / Chinese Eastern Railway historical clock timeline](timing-tests/china-harbin-time-timeline-20261212.md) — source-separated railway, government and almanac clocks; relative-only changes, conditional offsets and the 1932 transition sequence.

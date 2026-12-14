@@ -76,3 +76,12 @@
 - Research content commit 1fd59ec3a23c5cd121034d69e996072fa8b0eeb5 was pushed to origin/research/timing-method-coverage-20261206 and the exact remote head was verified.
 - PR #54 is OPEN, DRAFT, unmerged and mergeable. The branch is updated in place; no duplicate PR was created.
 - Fresh hosted checks are required on the final PR head; local 729-test success is not presented as hosted CI.
+
+
+## 2026-12-14 continuation — UDA task-time application
+
+- Re-read the current UDA `AGENTS.md` and `LESSON-INDEX.md`; activated the relevant task-time lesson, source-interpretation/provenance, existing-work/scholarly-discovery, coverage-before-depth, context-compaction and exclusive-task-lock controls. Project task activation route is the current owner directive plus the active task lock and this task-local contract.
+- Re-read repository `AGENTS.md`, active task lock, current state, README, docs index, AstroHD privacy boundary and task-local contract/receipt. Canonical preflight passed before writing. The repository privacy/portability manifest referenced by `AGENTS.md` is still absent; README and `docs/astrohd/README.md` provide the operative public/private boundary.
+- Preserved source wording separately from interpretation: 1948 circular's dates/order chain, attached map, and duplicate Changbai meridian label are recorded literally as a source anomaly; the 1948 railway rule remains secondary until its original issue is retrieved; the 1954 almanac quote remains secondary pending its original page; the 1954 newspaper is direct evidence only for the eclipse table's time basis.
+- No personal birth records, private interview responses, event histories, individual outcomes or forecasts were accessed or published.
+- Focused China civil-time tests: 30 passed; full project suite: 733 passed under Python 3.12.3. Canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown relative links 0 broken; changed-payload scan 0 raw email/binary hits; `git diff --check` passed. Commit/push and fresh hosted CI remain pending.
