@@ -2219,6 +2219,16 @@
           "birth_hour_scan_collation": "The 午末 birth-hour occurrence at line 141 reads 母 in the NLC scan (PDF p.18), not 毋.",
           "other_occurrence_status": "Line 2911 is outside the birth-hour passage and has not been collated against its primary scan page.",
           "status": "One birth-hour transcription variant is confirmed; the other full-text occurrence remains unreviewed."
+        },
+        {
+          "glyph": "績",
+          "total_occurrences": 1,
+          "line_numbers_1_based": [
+            171
+          ],
+          "all_occurrences_in_birth_hour_passage": true,
+          "scan_collation": "The NLC scan on PDF p.22 reads 續 in 損妻換續.",
+          "status": "The sole current transcription occurrence is a confirmed scan/transcription variant; the primary scan reads 續."
         }
       ],
       "method_limit": "A character search in the current Wikisource text identifies candidate transcription issues but does not establish the scan reading unless the corresponding NLC page is visually checked."

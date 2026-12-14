@@ -133,6 +133,9 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertEqual(wu["total_occurrences"], 2)
         self.assertEqual(wu["line_numbers_1_based"], [141, 2911])
         self.assertIn("has not been collated", wu["other_occurrence_status"])
+        ji = next(x for x in glyph_search if x["glyph"] == "績")
+        self.assertEqual(ji["total_occurrences"], 1)
+        self.assertEqual(ji["line_numbers_1_based"], [171])
 
     def test_xu_upper_scan_and_transcription_are_an_agreement_not_a_variant(self):
         row = next(x for x in self.data["birth_hour_segment_outcomes"] if x["record_id"] == "xudaozang-birth-hour-戌-upper-occurrence-1")
