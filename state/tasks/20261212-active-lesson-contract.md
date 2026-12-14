@@ -109,3 +109,33 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 2. Complete relative-link, exact public-payload privacy/source-text, preflight and diff checks.
 3. Commit/push to the existing timing-method-coverage branch; verify exact GitHub head and fresh CI; keep PR #54 draft and unmerged.
 4. Retrieve original 1954 almanac page and 1948 Traffic Gazette vol.11 no.14; georeference the 1948 map only after resolving its printed anomaly. Continue Xi’an/Chengdu notices, Guangxi 1942 order and Xudaozang glyph collation.
+
+
+## 2026-12-14 continuation — Xudaozang scan/transcription collation
+
+### Activated UDA lessons and enforcement
+
+- Re-fetched the current `u-dont-existDOTcom/universal-dev-architecture` `AGENTS.md` and `LESSON-INDEX.md` on this turn. Applied `task-time-lesson-activation`, `source-interpretation-provenance`, `existing-work-scan-and-scholarly-discovery`, `exclusive-active-task-locks`, `context-compaction-resilience`, `outcome-advancement-and-strategy-efficacy`, `codex-github-operating-system`, and the owner-facing artifact/handoff rules.
+- Current task identity remains `astro-research-timing-method-coverage-20261206`, branch `research/timing-method-coverage-20261206`, PR #54. Canonical preflight confirms the public `astro-research` repository; the archived `humandesign` path is not a write target. Competing task sources remain suspended under the active lock.
+- Parent outcome remains source-backed expansion of distinct astrology timing methods and historical rules. This pass is evidence acquisition/source collation, not predictive validation. A scan/transcription difference must be reported as a witness discrepancy, not promoted into a new historical rule without checking the primary witness.
+
+### Primary-source findings
+
+- NLC Volume I scan PDF pages 11–24 visually reviewed. Downloaded scan size 22,720,525 bytes; SHA-256 `ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760`.
+- Two confirmed transcription variants: 寅時中四刻 scan `輕快` vs Wikisource `輕怏` (p.14); 午時末刻 scan `先剋母` vs Wikisource `先剋毋` (p.18). Registry anchor corrected to `先剋母`.
+- The earlier claim of a 戌時上四刻 mismatch was false: both scan p.22 and Wikisource line 171 read `先刻父`; the claim is withdrawn and the agreement is regression-tested.
+- Both 亥時上四刻 source occurrences are visible on NLC p.23 under `天貫分宮` and `又天貫分宮`; their different wordings are retained as separate occurrences.
+- Full clause-by-clause glyph collation remains incomplete; the two confirmed variants are not claimed to be exhaustive. No conversion to modern minutes, outcome scoring or personal validation is admitted.
+
+### Artifacts and verification
+
+- Updated public registry, Xudaozang method document and docs index; added regression tests for the two confirmed variants, the corrected 戌 agreement and the duplicate 亥 occurrences.
+- Focused Xudaozang registry tests: **13 passed**. Full project suite: **736 passed** under Python 3.12.3. Canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown relative links 0 broken; changed-payload raw email/binary scan 0 hits; `git diff --check` passed.
+- Research commit `2454b60bb5c5d4c67e2798e132c69818e89df9bd` is pushed and exact remote head verified. PR #54 remains OPEN/DRAFT/unmerged; fresh hosted check pending.
+- No personal birth records, private interview responses, private event histories, individual scores or forecasts were accessed or published.
+
+### Next actions
+
+1. Verify fresh hosted CI on the new head; do not merge PR #54.
+2. Continue full collation of all 37 source occurrences, maintaining separate primary-scan and transcription readings.
+3. Continue original 1954 almanac and 1948 Traffic Gazette recovery, then Xi’an/Chengdu/Guangxi historical notices and Jielan facsimile research.

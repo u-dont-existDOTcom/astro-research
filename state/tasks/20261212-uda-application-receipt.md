@@ -1,6 +1,6 @@
 # UDA application receipt — astrology timing-method coverage
 
-**Updated:** 2026-12-13 UTC
+**Updated:** 2026-12-14 UTC
 
 **Task:** astro-research-timing-method-coverage-20261206
 
@@ -85,3 +85,20 @@
 - Preserved source wording separately from interpretation: 1948 circular's dates/order chain, attached map, and duplicate Changbai meridian label are recorded literally as a source anomaly; the 1948 railway rule remains secondary until its original issue is retrieved; the 1954 almanac quote remains secondary pending its original page; the 1954 newspaper is direct evidence only for the eclipse table's time basis.
 - No personal birth records, private interview responses, event histories, individual outcomes or forecasts were accessed or published.
 - Focused China civil-time tests: 30 passed; full project suite: 733 passed under Python 3.12.3. Canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown relative links 0 broken; changed-payload scan 0 raw email/binary hits; `git diff --check` passed. Commit/push and fresh hosted CI remain pending.
+
+
+## 2026-12-14 continuation — selected-glyph primary-source collation
+
+- Per-turn bootstrap: re-fetched current UDA `AGENTS.md` and `LESSON-INDEX.md`; read the task-time activation, source provenance, exclusive-task-lock, outcome-advancement, context-compaction, GitHub operating-system and handoff requirements. Re-read the project `AGENTS.md`, `ACTIVE-TASK.json`, canonical current-state checkpoint, README, docs index and AstroHD privacy boundary.
+- Canonical preflight returned `CANONICAL_PUBLIC_ASTRO_RESEARCH_CHECKOUT`, origin `u-dont-existdotcom/astro-research`, repository sentinel present, no legacy HD write path. Active task and branch remained the required timing-method-coverage task and branch.
+- Existing-work scan found the current Xudaozang registry already represented 36 distinct slots / 37 occurrences and marked glyph collation incomplete; the work therefore extends the existing artifact rather than creating a competing system.
+- Primary witness: re-downloaded NLC Volume I scan, visually reviewed PDF pages 11–24; size 22,720,525 bytes; SHA-256 `ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760`. Wikisource remains a working transcription witness, not a critical edition.
+- Confirmed variants: 寅中 scan `輕快` / transcription `輕怏`; 午末 scan `先剋母` / transcription `先剋毋`. Confirmed agreement: 戌上 both witnesses `先刻父`; earlier claim of `先剋父` in Wikisource was a false comparison and is withdrawn. The duplicate 亥 upper slot is visually present twice on p.23 under separate headings with distinct wording. Full collation remains incomplete.
+- Updated registry, method document, docs index and tests; no personal evidence or scores were accessed. Focused Xudaozang suite 13 passed; full suite 736 passed; canonical preflight passed; repository audit 0 errors/4 existing warnings; changed Markdown links 0 broken; changed-payload email/binary scan 0 hits; `git diff --check` passed.
+- Commit `2454b60bb5c5d4c67e2798e132c69818e89df9bd` pushed to the existing branch; exact remote head verified. PR #54 remains open, draft and unmerged. GitHub Actions run #244 (`Universal repository compliance` / `Deterministic repository audit`) completed successfully on the new research-content head.
+
+## Remaining execution
+
+1. Verify fresh hosted workflow on the new head and record the exact run/check result.
+2. Continue full character-level collation of all 37 source occurrences.
+3. Continue original 1954 almanac and 1948 Traffic Gazette retrieval, plus remaining regional notices and Jielan facsimile.
