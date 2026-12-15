@@ -154,3 +154,13 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 1. Continue full clause-by-clause collation of the 37 source occurrences; specifically inspect the non-birth-hour 毋 at Wikisource line 2911 and any other character-search candidates.
 2. Continue 1954 almanac and 1948 Traffic Gazette primary-source recovery; then regional timekeeping notices and Jielan facsimile.
 3. Keep PR #54 open and draft.
+
+
+## 2026-12-15 continuation — executable construction coordinate and 18 limit-section inventory
+
+- Confirmed source construction pages from NLC Volume I pp.25–34. The Life rule now needs no emendation of the ambiguous 印 glyph: use the p.29 verse and p.31 explicit 申-at-子 count to 卯-at-未. This agrees with an independent enumeration across 144 known-branch combinations. Preserve the actual printed 印 and 王 glyphs, both genuine 貴/實 and 太陰/大陰 differences, and the corrected 天壽、天空 scan reading.
+- Corrected the raw wikitext logical-line count to 3,111 (snapshot pinned in registry); the prior claim of 3,039 lines is superseded for this snapshot. The four variant search counts and line positions remain unchanged. The second 毋 occurrence at raw line 2911 is visually located in Vol. III p.51; it agrees with 毋, unlike the birth-hour substitution.
+- Inspected Vol. III pp.52–67 and source-mapped all 18 sections under 星行限吉凶論; add six omitted sections and retain short source trigger anchors, distinct conditions, and paraphrased domains; missing 天空 section is not manufactured. This is section-level source coverage, not clause-complete scoring.
+- Verification: 26 focused tests and 740 full-suite tests passed; repository audit 0 errors/4 existing warnings. Measured 12.11 seconds test time for one focused and one full invocation (4.31% of 281.19-second measurement window), no forced redundant runs. No participant inputs or scores used.
+- Lesson: distinguish an unclear character in a worked example from a fully specified arithmetic instruction elsewhere in the same primary source. Use explicit source example and independent step count to validate calculations; compare the source's complete visible section headings against the prior registry to expose genuinely missing coverage. Pin the transcription representation and hash because line numbers can change between renderings.
+- Next: exact conditional/geometry binding of the 18 limit sections, full 37-clause birth-hour collation, annual anchor, other small-fortune arm, regional clock sources and Jielan facsimile. Keep PR #54 draft/unmerged.

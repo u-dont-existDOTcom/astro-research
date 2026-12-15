@@ -228,7 +228,7 @@
     "focused_tests": "21 passed (registry + coordinate-binding adapter)",
     "not_completed": [
       "Visually collate the 1581 Jielan facsimile and Qing witnesses to verify the placement of the annual table; keep the 1550 preface/authorship dispute separate.",
-      "Complete the 1607 Xudaozang three-volume scan collation, recover the Life-palace formula and annual-star anchor, and normalize all 36 four-ke clauses.",
+      "Complete the 1607 Xudaozang three-volume scan collation, recover the annual-star anchor and seek another witness for the printed 印時 anomaly (the verse-based Life coordinate is now executable), and normalize all 36 four-ke clauses.",
       "Resolve the Quanshu binary annual-heading versus per-star Miao table contradictions without imposing an aggregation rule or scoring.",
       "Resolve the Harbin 1926 Bradshaw +1h23 outlier, the exact 1923-to-1924 +3-minute transition date, the 1932 government-versus-railway civil practice, and the IANA +08:30 candidate.",
       "Continue China regional historical civil-time recovery beyond Harbin (Guangxi, Xi’an/Chengdu, Tibet, Macau, and other documented local standards)."
@@ -249,5 +249,34 @@
     "pull_request_draft": true,
     "merged": false,
     "hosted_checks": "Fresh workflow checks are required on the final PR head; do not treat local tests as hosted CI."
+  },
+  "xudaozang_construction_and_limit_checkpoint_20261215": {
+    "previous_verified_remote_head": "affc8189484a364cae16b03cafc994229bab00aa",
+    "completed": [
+      "Primary Volume I PDF pp.25–34 construction collation; Life-palace formula and worked-count verification; 144 independent stepwise combinations.",
+      "Confirmed printed 印時 and 王; 天壽、天空 scan correction, 貴/實 and 太陰/大陰 same-edition differences.",
+      "Volume III PDF p.51 second 毋 occurrence visually agrees with transcription; exact raw wikitext snapshot has 3111 logical lines, not 3039; glyph hit counts and positions unchanged.",
+      "All 18 annual/limit sections under 星行限吉凶論 mapped to Volume III pp.52–67; six previously omitted sections added, with trigger anchors/conditional topic summaries; no invented 天空 section."
+    ],
+    "remaining": [
+      "Full collation of 37 birth-hour source occurrences and per-star branch rules.",
+      "Alternate 小運 anchor/direction and annual-star placement anchor, conditional limit contact/geometry and exact timing layers; no personal predictive scoring until frozen.",
+      "Retrieve original 1954 almanac page and 1948 Traffic Gazette issue, continue Xi’an/Chengdu/Guangxi notices and independent Jielan facsimile. A renewed targeted public web search failed to retrieve original pages."
+    ],
+    "verification": {
+      "focused_tests": 26,
+      "full_tests": 740,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "test_telemetry": {
+        "focused_runs": 1,
+        "full_runs": 1,
+        "observed_test_seconds": 12.11,
+        "task_wall_seconds_at_measurement": 281.19,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "privacy_boundary": "Historical public-source records and invented tests only; no personal inputs, scores or private evidence.",
+    "publication_state": "Local research candidate passed tests; exact publication receipt recorded separately after push."
   }
 }

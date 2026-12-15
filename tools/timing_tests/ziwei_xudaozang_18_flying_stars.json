@@ -37,15 +37,17 @@
       "page_count": 74,
       "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139582_續道藏_第169冊.pdf",
       "institution": "National Library of China digitized ancient-book collection",
-      "source_role": "primary scan"
+      "source_role": "primary scan",
+      "file_sha256": "7b5bfc67bc5729800e222ded2fb6442efdca0d29a335856acc62d9aea1116e67",
+      "file_size_bytes": 14889455
     }
   ],
   "text_transcription": {
     "source_id": "wikisource_ziwei_doushu_3_volumes",
     "url": "https://zh.wikisource.org/zh-hans/紫微斗数",
-    "total_lines": 3039,
+    "total_lines": 3111,
     "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms four transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋; 戌中 快樂/怏樂; 戌上 closing 續/績), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending.",
-    "important_limit": "Treat the transcription as a research witness, not a critical edition. Preserve known OCR/character anomalies such as 王 for a possible 壬, 印时 for a possible 寅时, star-name sequence variants, and the four selected birth-hour transcription variants recorded in source_collation. Do not infer that the selected variants exhaust all differences.",
+    "important_limit": "Treat the transcription as a research witness, not a critical edition. NLC p.31 confirms printed 印時, but the concrete example counts from 申; p.32 confirms printed 王, with 壬 only an emendation; and p.27 confirms 天壽、天空 rather than 天寿恤天. Preserve source-vs-transcription distinctions, other star-name variants, and the selected birth-hour differences; the comparisons are not exhaustive.",
     "birth_hour_scan_locator": {
       "source_id": "nlc_xudaozang_vol167",
       "volume": "卷之一 紫微斗數",
@@ -55,7 +57,9 @@
       ],
       "verification": "The first NLC scan cover was checked and reads 卷之一; the 168th and 169th shelf-volume covers read 卷之二 and 卷之三 respectively.",
       "limit": "All segment entries were visually located on the scan; exact glyph-level transcription remains partial."
-    }
+    },
+    "raw_wikitext_snapshot_sha256": "223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78",
+    "locator_note": "The 3111-line raw wikitext snapshot includes markup/blank lines. Prior 3039 total and unpinned line-range references may refer to a different extraction or be erroneous; prefer NLC PDF page/heading and explicitly snapshot-bound line ranges. The four birth-hour glyph hits were rechecked in this raw snapshot."
   },
   "authorship": {
     "catalogue_attribution": "Wikisource/catalogue metadata attributes the text to 陈抟 (Chen Tuan).",
@@ -76,7 +80,7 @@
   },
   "placement_rules": {
     "year_based_sequence": {
-      "source_locator": "Wikisource lines 317–339, especially 329–339",
+      "source_locator": "Wikisource raw wikitext snapshot lines 193–195, 219–221, 227–229; NLC Volume I PDF pages 27, 29, 30",
       "verse_sequence": [
         "紫微",
         "天虚",
@@ -106,15 +110,49 @@
         "禄"
       ],
       "raw_sequence_variants": [
-        "The verse uses 虚贵印寿; the prose formula uses 虚实印寿.",
-        "The preceding 十二宫分 list prints 天寿恤天 without clear punctuation; retain this as a separate textual anomaly."
+        "NLC pp.29–30 confirm the verse 貴 and prose 實 as genuine same-edition differences; the prose worked example returns to 貴.",
+        "NLC p.27 reads 天壽、天空 as two names; Wikisource 天寿恤天 is a transcription anomaly, not a separate primary-source list."
       ],
       "algorithm_paraphrase": "Start from 未 as the 子 position; count forward one branch per year-branch step to the native birth-year branch and place 紫微 there. Place the remaining names in reverse branch order, one star per branch.",
       "source_example": "For an 寅-year birth, counting from 未 as 子 reaches 酉; place 紫微 at 酉 and reverse-place the remaining sequence.",
-      "normalization_status": "SOURCE-MAPPED WITH STAR-NAME VARIANTS; do not silently replace 实 with 贵 or normalize 天寿恤天."
+      "normalization_status": "SOURCE-MAPPED WITH STAR-NAME VARIANTS; do not silently replace 實 with 貴. Primary p.27 list confirms Heaven Longevity and Heaven Void separately.",
+      "primary_scan_pdf_pages_1_based": [
+        27,
+        29,
+        30
+      ],
+      "scan_list_p27": [
+        "紫微",
+        "天虚",
+        "天贵",
+        "天印",
+        "天寿",
+        "天空",
+        "红鸾",
+        "天库",
+        "天贯",
+        "文昌",
+        "天福",
+        "天禄"
+      ],
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          193,
+          195
+        ],
+        [
+          219,
+          221
+        ],
+        [
+          227,
+          229
+        ]
+      ],
+      "scan_list_p27_note": "The list uses the same normalized star identifiers as verse_sequence. Raw printed traditional characters are visible in the tabular scan; the line break between 天壽 and 天空 confirms separate names."
     },
     "month_based_four_star_sequence": {
-      "source_locator": "Wikisource lines 341–345",
+      "source_locator": "Wikisource raw wikitext snapshot lines 197–199, 209–211, 231–235; NLC Volume I PDF pages 28, 30",
       "stars": [
         "天杖",
         "天异",
@@ -122,40 +160,136 @@
         "天刃"
       ],
       "algorithm_paraphrase": "Start at 子 for the first lunar month, count backward to the native birth month and place 天杖; place 天异、毛头、天刃 in successive reverse branches.",
-      "source_example": "First lunar month: 天杖 at 子, 天异 at 亥, 毛头 at 戌, 天刃 at 酉."
+      "source_example": "First lunar month: 天杖 at 子, 天异 at 亥, 毛头 at 戌, 天刃 at 酉.",
+      "primary_scan_pdf_pages_1_based": [
+        28,
+        30
+      ],
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          197,
+          199
+        ],
+        [
+          209,
+          211
+        ],
+        [
+          231,
+          235
+        ]
+      ]
     },
     "month_based_two_star_sequence": {
-      "source_locator": "Wikisource lines 347–350 and 331–333",
+      "source_locator": "Wikisource raw wikitext snapshot lines 197–199, 223, 237–239; NLC Volume I PDF pages 28, 29, 30, 31",
       "stars": [
         "天刑",
         "天姚"
       ],
-      "algorithm_paraphrase": "天刑 starts at 酉 for lunar month one and advances with month; 天姚 starts at 丑 for lunar month one and advances with month."
+      "algorithm_paraphrase": "天刑 starts at 酉 for lunar month one and advances with month; 天姚 starts at 丑 for lunar month one and advances with month.",
+      "primary_scan_pdf_pages_1_based": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          197,
+          199
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          237,
+          239
+        ]
+      ]
     },
     "birth_year_combination_star": {
-      "source_locator": "Wikisource lines 351–353",
+      "source_locator": "Wikisource raw wikitext snapshot lines 197–199, 211, 241–243; NLC Volume I PDF pages 28, 31",
       "star": "天哭",
       "algorithm_paraphrase": "Place 天哭 at the Earthly Branch that combines with the natal birth-year branch; the text gives 子年生人 -> 丑宫 as its example.",
-      "composition_status": "The text supplies the Zi-Chou example and names year-branch combination; a full twelve-branch 六合 map is conventional supplementary data, not enumerated in this passage."
+      "composition_status": "The text supplies the Zi-Chou example and names year-branch combination; a full twelve-branch 六合 map is conventional supplementary data, not enumerated in this passage.",
+      "primary_scan_pdf_pages_1_based": [
+        28,
+        31
+      ],
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          197,
+          199
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          241,
+          243
+        ]
+      ]
     }
   },
   "life_and_body_palace_rules": {
     "life_palace": {
-      "source_locator": "Wikisource lines 355–357",
+      "source_locator": "Wikisource raw wikitext snapshot lines 213, 245–247; NLC Volume I PDF pages 29, 31",
       "raw_excerpt": "凡从仗星顺数，本人生时是印时，则从子上起申，顺数至未逢卯，便是命官。",
-      "paraphrase": "The Life palace is derived by counting forward from the 天杖 star using the birth-hour branch.",
-      "unresolved": "The transcription reads 印时; whether this is 寅时 or a distinct term is not verified. The example phrase 从子上起申，顺数至未逢卯 is not sufficiently clear for an executable formula."
+      "paraphrase": "Assign the birth-hour label to the palace occupied by Tian Zhang, then advance palace and hour labels one step together until the hour label 卯 is reached.",
+      "primary_scan_pdf_pages_1_based": [
+        29,
+        31
+      ],
+      "verse_locator": "NLC Volume I PDF p.29, continuation of 十八星於十二宮歌",
+      "verse_short_anchor": "杖星宮裏起生時，順數卯處安命之",
+      "example_locator": "NLC Volume I PDF p.31, 安命例",
+      "algorithm_status": "SOURCE_VERSE_AND_EXPLICIT_COUNT_EXECUTABLE",
+      "branch_index_formula": "(tianzhang_branch + index(卯) - birth_hour_branch) mod 12; 子=0",
+      "source_example": {
+        "anchor_palace": "子",
+        "assigned_hour_label": "申",
+        "target_hour_label": "卯",
+        "result_life_palace": "未"
+      },
+      "unresolved_glyph": "Printed 印時 is confirmed on p.31, including the immediately following explicit 申 count. An emendation of the unknown hour glyph to 寅 would predict 丑 instead of 未 in the example, so is not supported by that count. The proposed identification with 申 is an inference, not a silent textual correction. The executable rule uses known branch inputs and does not require resolving 印.",
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          213,
+          213
+        ],
+        [
+          245,
+          247
+        ]
+      ]
     },
     "body_palace": {
-      "source_locator": "Wikisource lines 358–360",
+      "source_locator": "Wikisource raw wikitext snapshot lines 215–217, 249–251; NLC Volume I PDF pages 29, 31, 32",
       "paraphrase": "Start from 天杖 and count backward, one palace per 2.5 days (five days for two palaces), until the lunar birth day. The text says the rule is the same for both sexes.",
       "special_boundary": "On lunar days 3, 8, 13, 18, 23 and 28, 午时 has not yet crossed to the next palace; 未时 has crossed.",
-      "algorithm_status": "A source-composed integer half-day boundary calculation is implemented separately; no modern clock-minute conversion is assumed."
+      "algorithm_status": "A source-composed integer half-day boundary calculation is implemented separately; no modern clock-minute conversion is assumed.",
+      "primary_scan_pdf_pages_1_based": [
+        29,
+        31,
+        32
+      ],
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          215,
+          217
+        ],
+        [
+          249,
+          251
+        ]
+      ]
     }
   },
   "timing_systems": {
     "major_limit": {
-      "source_locator": "Wikisource lines 362–364",
+      "source_locator": "Wikisource raw wikitext snapshot lines 253–255; NLC Volume I PDF pages 32",
       "resolution": "10 years per palace",
       "arms": [
         {
@@ -169,10 +303,17 @@
           "direction": "reverse"
         }
       ],
-      "age_start": "The passage states ten years per palace but does not fully define the initial age boundary here; keep age origin explicit."
+      "age_start": "The passage states ten years per palace but does not fully define the initial age boundary here; keep age origin explicit.",
+      "primary_scan_pdf_pages_1_based": [
+        32
+      ],
+      "raw_wikitext_line_range_1_based": [
+        253,
+        255
+      ]
     },
     "small_fortune_xiaoyun": {
-      "source_locator": "Wikisource lines 366–368",
+      "source_locator": "Wikisource raw wikitext snapshot lines 257–259; NLC Volume I PDF pages 32",
       "resolution": "one palace per year",
       "arms": [
         {
@@ -188,10 +329,17 @@
           "status": "unresolved; may refer to Life/Body anchor or a combined count"
         }
       ],
-      "distinction": "This source calls the cycle 小运. Do not silently rename it modern 小限."
+      "distinction": "This source calls the cycle 小运. Do not silently rename it modern 小限.",
+      "primary_scan_pdf_pages_1_based": [
+        32
+      ],
+      "raw_wikitext_line_range_1_based": [
+        257,
+        259
+      ]
     },
     "year_stem_polarity": {
-      "source_locator": "Wikisource lines 370–372",
+      "source_locator": "Wikisource raw wikitext snapshot lines 261–263; NLC Volume I PDF pages 32",
       "raw_text": "甲丙戊庚王属阴，乙丁己辛癸属阳。",
       "source_literal_yin": [
         "甲",
@@ -208,13 +356,20 @@
         "癸"
       ],
       "issues": [
-        "王 may be a transcription/character error for 壬.",
+        "王 is visibly printed in NLC p.32; 壬 is a proposed emendation, not an observed glyph.",
         "The source grouping is the reverse of the conventional Heavenly Stem polarity classification."
       ],
-      "normalization_status": "UNRESOLVED; do not infer cycle direction from a modern polarity table without retaining this alternative."
+      "normalization_status": "UNRESOLVED; do not infer cycle direction from a modern polarity table without retaining this alternative.",
+      "primary_scan_pdf_pages_1_based": [
+        32
+      ],
+      "raw_wikitext_line_range_1_based": [
+        261,
+        263
+      ]
     },
     "annual_star_sequence": {
-      "source_locator": "Wikisource lines 312–315 and 380–382",
+      "source_locator": "Wikisource raw wikitext snapshot lines 201–205, 271–273; NLC Volume I PDF pages 28, 33",
       "sequence_witness_a": [
         "太岁",
         "太阳",
@@ -243,7 +398,22 @@
         "吊客",
         "病符"
       ],
-      "anchor_status": "The text labels the list 顺排流年例 and begins with 太岁, but the exact anchor-to-branch placement instruction is not stated in the list itself. Preserve the ordered list; do not silently place it until the anchor is recovered."
+      "anchor_status": "The text labels the list 顺排流年例 and begins with 太岁, but the exact anchor-to-branch placement instruction is not stated in the list itself. Preserve the ordered list; do not silently place it until the anchor is recovered.",
+      "primary_scan_pdf_pages_1_based": [
+        28,
+        33
+      ],
+      "scan_confirmation": "First list on p.28 prints 太陰; second list on p.33 prints 大陰. Both variants are genuine in the same primary scan; neither list identifies an anchor-to-branch assignment.",
+      "raw_wikitext_line_ranges_1_based": [
+        [
+          201,
+          205
+        ],
+        [
+          271,
+          273
+        ]
+      ]
     },
     "birth_age_cycle": {
       "source_locator": "Wikisource lines 131–188",
@@ -443,150 +613,457 @@
     },
     {
       "star": "天贯/贯索",
-      "source_locator": "Wikisource lines 2891–2915",
-      "status": "annual/limit outcome summary; no separate natal branch section confirmed"
+      "source_locator": "Wikisource lines 2995–3009 (raw wikitext snapshot bound above); NLC Volume III PDF p.57–58",
+      "status": "annual/limit outcome summary; no separate natal branch section confirmed",
+      "primary_scan_pdf_pages_1_based": [
+        57,
+        58
+      ]
     },
     {
       "star": "天哭",
-      "source_locator": "Wikisource lines 2983–2990",
-      "status": "annual/limit outcome summary; additional mortality passage at lines 384–387"
+      "source_locator": "Wikisource lines 3101–3107 (raw wikitext snapshot bound above); NLC Volume III PDF p.66–67",
+      "status": "annual/limit outcome summary; additional mortality passage at lines 384–387",
+      "primary_scan_pdf_pages_1_based": [
+        66,
+        67
+      ]
     }
   ],
   "annual_limit_star_outcomes": [
     {
+      "star": "紫微",
+      "source_locator": "Wikisource lines 2931–2933 (raw wikitext snapshot bound above); NLC Volume III PDF p.52–53",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        52,
+        53
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2931,
+        2933
+      ],
+      "source_trigger_anchor": "紫微星拱限",
+      "direction": "favorable",
+      "outcome_domains": [
+        "career advancement",
+        "recognition",
+        "business expansion",
+        "family prosperity"
+      ],
+      "condition_note": "Role-dependent claims; meeting good stars in the 亥卯 three-direction context is separately mentioned.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
       "star": "天虚",
-      "source_locator": "Wikisource lines 2855–2866",
+      "source_locator": "Wikisource lines 2937–2939 (raw wikitext snapshot bound above); NLC Volume III PDF p.53",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        53
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2937,
+        2939
+      ],
+      "source_trigger_anchor": "星照限",
       "direction": "adverse",
       "outcome_domains": [
         "financial loss",
         "empty reputation",
         "false alarms",
         "mourning",
-        "family loss"
+        "family loss",
+        "illness"
       ],
-      "condition_note": "Other benefic stars can mitigate some outcomes; conjunction with other adverse stars worsens them."
+      "condition_note": "刑哭姚刃冲並 and 虛會刑殺並限 are separate aggravating conditions; no generic benefic mitigation formula is supplied here.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天贵",
-      "source_locator": "Wikisource lines 2867–2874",
+      "source_locator": "Wikisource lines 2943–2953 (raw wikitext snapshot bound above); NLC Volume III PDF p.53–54",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        53,
+        54
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2943,
+        2953
+      ],
+      "source_trigger_anchor": "天貴星拱限",
       "direction": "favorable",
       "outcome_domains": [
         "career advancement",
         "official recognition",
+        "examination success",
         "wealth",
         "status"
-      ]
+      ],
+      "condition_note": "The poem separately uses 入限; role-specific outcomes are not interchangeable.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天印",
-      "source_locator": "Wikisource lines 2875–2879",
+      "source_locator": "Wikisource lines 2957–2965 (raw wikitext snapshot bound above); NLC Volume III PDF p.54–55",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        54,
+        55
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2957,
+        2965
+      ],
+      "source_trigger_anchor": "天印星拱限",
       "direction": "favorable",
       "outcome_domains": [
         "promotion",
         "authority",
-        "official/career success",
+        "career success",
+        "business expansion",
         "wealth"
-      ]
+      ],
+      "condition_note": "Strong 廟旺高強 palace strengthens authority; weak palace still has a distinct near-elite/wealth claim.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天寿",
-      "source_locator": "Wikisource lines 2880–2883",
+      "source_locator": "Wikisource lines 2969–2973 (raw wikitext snapshot bound above); NLC Volume III PDF p.55",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        55
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2969,
+        2973
+      ],
+      "source_trigger_anchor": "天壽星拱限",
       "direction": "favorable",
       "outcome_domains": [
-        "longevity",
-        "protection from calamity"
-      ]
+        "general fortune",
+        "status",
+        "protection from calamity",
+        "longevity"
+      ],
+      "condition_note": "Good-star accompaniment and absence of 四破 are named; no personal longevity calculation.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "红鸾",
-      "source_locator": "Wikisource lines 2884–2890",
+      "source_locator": "Wikisource lines 2977–2979 (raw wikitext snapshot bound above); NLC Volume III PDF p.55–56",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        55,
+        56
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2977,
+        2979
+      ],
+      "source_trigger_anchor": "紅鸞星拱限",
       "direction": "favorable_or_mixed",
       "outcome_domains": [
         "marriage",
-        "romance",
         "wealth",
-        "family happiness"
-      ]
+        "family happiness",
+        "financial loss",
+        "mourning"
+      ],
+      "condition_note": "祿貴 co-occurrence supports status; not 入廟 plus 天異 changes the stated domains to loss and trouble.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天库",
-      "source_locator": "Wikisource lines 2891–2898",
+      "source_locator": "Wikisource lines 2983–2991 (raw wikitext snapshot bound above); NLC Volume III PDF p.56–57",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        56,
+        57
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2983,
+        2991
+      ],
+      "source_trigger_anchor": "天庫星拱限",
       "direction": "favorable_or_mixed",
       "outcome_domains": [
         "wealth",
-        "property",
-        "accumulation"
-      ]
+        "commercial activity",
+        "financial accumulation"
+      ],
+      "condition_note": "廟旺 and absent 刑 strengthen financial claims; the poem names a ten-year interval, not an exact-date hit.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "贯索",
-      "source_locator": "Wikisource lines 2899–2915",
+      "source_locator": "Wikisource lines 2995–3009 (raw wikitext snapshot bound above); NLC Volume III PDF p.57–58",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        57,
+        58
+      ],
+      "raw_wikitext_line_range_1_based": [
+        2995,
+        3009
+      ],
+      "source_trigger_anchor": "貫索星拱限",
       "direction": "mixed_conditional",
       "outcome_domains": [
         "wealth",
         "career",
-        "official trouble",
+        "legal trouble",
         "loss",
         "theft",
         "fire",
         "family separation"
-      ]
+      ],
+      "condition_note": "命宮廟旺, 天庫, 紅鸞, good-star 三合, and 文刑 三合 have different outcomes; adverse stars change polarity. Preserve 貫索/貫祿 wording rather than force identical star names.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "文昌",
-      "source_locator": "Wikisource lines 2916–2923",
+      "source_locator": "Wikisource lines 3011–3019 (raw wikitext snapshot bound above); NLC Volume III PDF p.58–59",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        58,
+        59
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3011,
+        3019
+      ],
+      "source_trigger_anchor": "文昌為天福星拱限",
       "direction": "favorable_or_mixed",
       "outcome_domains": [
-        "education",
-        "examination",
+        "recognition",
         "career",
         "property",
-        "wealth"
-      ]
+        "wealth",
+        "family prosperity"
+      ],
+      "condition_note": "The source calls 文昌 a 天福 star in this sentence, yet prints a separate 天福 section next. 亥卯未 limit and 貴祿 are named; do not merge two sections.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天福",
-      "source_locator": "Wikisource lines 2924–2934",
+      "source_locator": "Wikisource lines 3023–3031 (raw wikitext snapshot bound above); NLC Volume III PDF p.59–60",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        59,
+        60
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3023,
+        3031
+      ],
+      "source_trigger_anchor": "天福星拱限",
       "direction": "favorable",
       "outcome_domains": [
         "wealth",
         "career",
+        "property",
         "family support",
         "general fortune"
-      ]
+      ],
+      "condition_note": "Role-dependent career, property, household and financial outcomes; p.59/60 scans overlap part of the same text, not two independent clauses.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天禄",
-      "source_locator": "Wikisource lines 2935–2974",
+      "source_locator": "Wikisource lines 3035–3049 (raw wikitext snapshot bound above); NLC Volume III PDF p.60–61",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        60,
+        61
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3035,
+        3049
+      ],
+      "source_trigger_anchor": "天祿照限",
       "direction": "favorable_or_mixed",
       "outcome_domains": [
         "career",
         "income",
         "wealth",
-        "status"
-      ]
+        "status",
+        "business success"
+      ],
+      "condition_note": "The p.61 poem appears to read 更兼流歲紅鸞照, agreeing with the working transcription; it names a ten-year interval, not an exact event-date hit. A complete contact/condition interpretation remains pending.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
-      "star": "天姚",
-      "source_locator": "Wikisource lines 2975–2982",
+      "star": "天杖",
+      "source_locator": "Wikisource lines 3053–3055 (raw wikitext snapshot bound above); NLC Volume III PDF p.61",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        61
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3053,
+        3055
+      ],
+      "source_trigger_anchor": "天杖星拱限",
+      "direction": "adverse",
+      "outcome_domains": [
+        "illness",
+        "injury",
+        "official trouble",
+        "mourning",
+        "disputes",
+        "confinement"
+      ],
+      "condition_note": "刑刃 conjunction and 疾厄宮 are explicit modifiers. The text uses 天杖 in the scan versus 天仗 in the transcription body; no literal health prediction.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
+      "star": "天异",
+      "source_locator": "Wikisource lines 3059–3061 (raw wikitext snapshot bound above); NLC Volume III PDF p.61–62",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        61,
+        62
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3059,
+        3061
+      ],
+      "source_trigger_anchor": "天異星拱限",
+      "direction": "mixed_conditional",
+      "outcome_domains": [
+        "property loss",
+        "mourning",
+        "relocation",
+        "legal trouble",
+        "financial loss"
+      ],
+      "condition_note": "天姚 adds relocation/loss/disputes; adverse stars worsen; good stars in 三方 are mitigating. 入廟 wording is not silently treated as favorable.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
+      "star": "毛头",
+      "source_locator": "Wikisource lines 3065–3073 (raw wikitext snapshot bound above); NLC Volume III PDF p.62–63",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        62,
+        63
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3065,
+        3073
+      ],
+      "source_trigger_anchor": "毛頭照限",
       "direction": "mixed_conditional",
       "outcome_domains": [
         "illness",
+        "official trouble",
+        "relocation",
+        "fire or water damage",
+        "theft",
+        "mourning",
+        "status"
+      ],
+      "condition_note": "虛哭, 刑沖, 廟旺 plus good stars, and good-star 三方 are separate modifiers; favorable modifiers must not be collapsed into uniform adversity.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
+      "star": "天刑",
+      "source_locator": "Wikisource lines 3077–3079 (raw wikitext snapshot bound above); NLC Volume III PDF p.63–64",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        63,
+        64
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3077,
+        3079
+      ],
+      "source_trigger_anchor": "天刑星拱限",
+      "direction": "mixed_conditional",
+      "outcome_domains": [
+        "official or legal trouble",
+        "financial loss",
+        "family harm",
+        "illness",
+        "injury"
+      ],
+      "condition_note": "姚異刃, 哭, 杖 and adverse opposition/groupings are distinct; good stars in same palace mitigate. Retain the printed 刑獄之福 wording for later clause collation.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
+      "star": "天刃",
+      "source_locator": "Wikisource lines 3083–3085 (raw wikitext snapshot bound above); NLC Volume III PDF p.64–65",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        64,
+        65
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3083,
+        3085
+      ],
+      "source_trigger_anchor": "天刃星拱照",
+      "direction": "adverse",
+      "outcome_domains": [
+        "financial loss",
+        "family harm",
+        "injury",
+        "illness",
+        "official trouble",
+        "mourning"
+      ],
+      "condition_note": "正照 and 對照, 刑, and adverse-star/Tai Sui 三合 are named. Literal severity and mortality claims are historical only; no numeric risk or death scoring.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
+    },
+    {
+      "star": "天姚",
+      "source_locator": "Wikisource lines 3089–3097 (raw wikitext snapshot bound above); NLC Volume III PDF p.65–66",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        65,
+        66
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3089,
+        3097
+      ],
+      "source_trigger_anchor": "天姚星照限",
+      "direction": "mixed_conditional",
+      "outcome_domains": [
         "water-related danger",
-        "romance/sexual matters",
-        "wealth"
-      ]
+        "financial loss",
+        "disputes",
+        "romance",
+        "relationship happiness"
+      ],
+      "condition_note": "天異 association, 入廟, adverse stars, and the separate 歲限同 plus 身命會紅鸞 verse are distinct conditions.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     },
     {
       "star": "天哭",
-      "source_locator": "Wikisource lines 2983–2990",
+      "source_locator": "Wikisource lines 3101–3107 (raw wikitext snapshot bound above); NLC Volume III PDF p.66–67",
+      "primary_scan_id": "nlc_xudaozang_vol169",
+      "primary_scan_pdf_pages_1_based": [
+        66,
+        67
+      ],
+      "raw_wikitext_line_range_1_based": [
+        3101,
+        3107
+      ],
+      "source_trigger_anchor": "天哭星照限",
       "direction": "adverse",
       "outcome_domains": [
         "mourning",
         "family loss",
         "serious calamity",
-        "mortality"
-      ]
+        "illness",
+        "relocation",
+        "legal trouble",
+        "financial loss"
+      ],
+      "condition_note": "流年惡曜, 三方照, 正照/傍照, 哭虛, 刑杖刃, 哭異 and 哭異姚 are distinct conditions; mortality claims historical only.",
+      "status": "section visually located; editorial topic summary only; trigger geometry and timing not normalized or scored"
     }
   ],
   "taxonomy_variants": [
@@ -594,7 +1071,7 @@
       "axis": "18-star placement sequence",
       "witness_a": "The verse names 紫微、虚、贵、印、寿、空、鸾、库、贯、文、福、禄, plus four month stars and two further month stars.",
       "witness_b": "The prose 起紫微例 names 紫微、虚、实、印、寿、空、鸾、库、贯、文、福、禄.",
-      "status": "贵/实 unresolved; the 十二宫分 list prints 天寿恤天 with ambiguous punctuation."
+      "status": "貴/實 is genuinely printed in different passages on pp.29–30; the p.27 十二宮分 list reads 天壽、天空 and agrees with the verse."
     },
     {
       "axis": "Nine Yang/Nine Yin taxonomy",
@@ -612,7 +1089,7 @@
       "axis": "annual star sequence",
       "witness_a": "Line 315 uses 太阴 as the fourth star.",
       "witness_b": "Line 382 uses 大阴.",
-      "status": "Preserve the character variant; the branch anchor is not specified in the sequence list itself."
+      "status": "NLC pp.28 and 33 independently confirm the same-edition 太陰/大陰 wording difference. The branch anchor remains unspecified in the two lists."
     }
   ],
   "modern_comparators": [
@@ -643,12 +1120,13 @@
     "The year-stem polarity table is not silently corrected to the conventional Yin/Yang assignment.",
     "The small-fortune arm for Yin male/Yang female is not implemented because 命宫身 and direction are unclear.",
     "The annual-star sequence is not placed onto branches until its anchor instruction is independently established.",
-    "The Life-palace formula is not implemented until 印时 and the count example are collated against the facsimile.",
+    "The printed 印時 is not silently emended; do not convert historical clock inputs or treat an uncertain label as a branch. The verse-based Life coordinate is executable for a known birth-hour branch.",
     "The historical mortality rules are recorded only and are not applied to personal charts or scored.",
     "The 36 birth-hour segment outcomes and per-star branch verses are source-located but not yet fully normalized or executable.",
     "No personal birth records, interviews, event histories or private outcomes are used.",
     "The two 亥时上四刻 wordings under 天贯分宫 and 又天贯分宫 remain separate source occurrences for one slot; do not select or merge them without a further witness.",
-    "Do not convert upper/middle/lower four-ke labels to modern clock minutes or assume equal segment durations."
+    "Do not convert upper/middle/lower four-ke labels to modern clock minutes or assume equal segment durations.",
+    "The 18 星行限吉凶論 star sections are located but 拱限/照限 geometry, modifiers, condition clauses and limit resolution are not automatically converted into event-scoring rules."
   ],
   "privacy_boundary": "Public historical source research and generic algorithm definitions only. No personal birth records or private evidence.",
   "birth_hour_segment_outcomes": [
@@ -2193,7 +2671,7 @@
     "scope_limit": "This is a first-pass, selected-glyph collation, not a complete character-by-character collation of all 37 clauses. Four confirmed transcription differences are recorded, including two 快/怏 substitutions and a separate 戌 upper closing-glyph variant; the full clause text, punctuation, uncommon characters and all remaining glyph variants still require systematic comparison. Do not treat the selected variants as an exhaustive list.",
     "recurrent_glyph_note": "The current Wikisource text contains exactly two 怏 occurrences (lines 109 and 173), both in the birth-hour passage. The NLC scan reads 快 in both contexts (輕快 and 快樂). This suggests a repeated transcription-level 快/怏 substitution to audit elsewhere in the text; it is not a distinct astrological rule.",
     "transcription_glyph_search": {
-      "source_text": "Full 3,039-line current Wikisource transcription of the three-volume text.",
+      "source_text": "Raw Wikisource wikitext snapshot: 3,111 splitlines, including markup and blank lines; SHA-256 223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78. Prior 3,039 total corrected; occurrence line positions unchanged.",
       "searches": [
         {
           "glyph": "怏",
@@ -2217,8 +2695,19 @@
             141
           ],
           "birth_hour_scan_collation": "The 午末 birth-hour occurrence at line 141 reads 母 in the NLC scan (PDF p.18), not 毋.",
-          "other_occurrence_status": "Line 2911 is outside the birth-hour passage and has not been collated against its primary scan page.",
-          "status": "One birth-hour transcription variant is confirmed; the other full-text occurrence remains unreviewed."
+          "other_occurrence_status": "Line 2911, Volume III PDF p.51, 天姚 branch-申 passage: scan reads 文毋華. The long crossing stroke differs from the same-page parental 母; preserve 毋 here. It is not another demonstrated 母 transcription substitution.",
+          "status": "One birth-hour 母/毋 transcription variant; the other occurrence is a visual agreement.",
+          "other_occurrence_scan_locator": {
+            "primary_scan_id": "nlc_xudaozang_vol169",
+            "primary_scan_pdf_pages_1_based": [
+              51
+            ],
+            "transcription_line_1_based": 2911,
+            "scan_reading": "毋",
+            "transcription_reading": "毋",
+            "comparison": "Same-page 父母 provides a 母 comparison; the disputed glyph has a longer descending crossing stroke.",
+            "classification": "visual_agreement_not_a_transcription_variant"
+          }
         },
         {
           "glyph": "績",
@@ -2233,5 +2722,114 @@
       ],
       "method_limit": "A character search in the current Wikisource text identifies candidate transcription issues but does not establish the scan reading unless the corresponding NLC page is visually checked."
     }
+  },
+  "construction_source_collation": {
+    "collation_id": "nlc-vol167-construction-first-pass-20261215",
+    "primary_source_id": "nlc_xudaozang_vol167",
+    "primary_scan_sha256": "ae39779b9da3403d10b4548c80d819af9d0b12d1d69bba89b0a120b82fc50760",
+    "reviewed_primary_scan_pdf_pages_1_based": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "method": "Visually inspected the construction pages; compared selected wording and equations with the transcription. This does not certify all glyphs, diagrams, or the full 37 birth-hour clauses.",
+    "findings": [
+      {
+        "page": 27,
+        "heading": "十二宮分",
+        "scan_reading": "天壽、天空",
+        "transcription_reading": "天壽恤天",
+        "classification": "confirmed_transcription_anomaly"
+      },
+      {
+        "page": 28,
+        "heading": "順排流年例",
+        "scan_reading": "太陰",
+        "classification": "same_edition_variant_first_occurrence"
+      },
+      {
+        "page": 29,
+        "heading": "十八星於十二宮歌",
+        "scan_reading": "杖星宮裏起生時，順數卯處安命之",
+        "classification": "explicit_life_palace_rule"
+      },
+      {
+        "page": 29,
+        "heading": "起紫微例",
+        "scan_reading": "實",
+        "classification": "same_edition_variant_versus_verse_貴"
+      },
+      {
+        "page": 30,
+        "heading": "起紫微例",
+        "scan_reading": "貴",
+        "classification": "prose_worked_example_confirms_verse_name"
+      },
+      {
+        "page": 31,
+        "heading": "安命例",
+        "scan_reading": "印時；子上起申，順數至未逢卯",
+        "classification": "printed_ambiguous_glyph_and_explicit_count"
+      },
+      {
+        "page": 32,
+        "heading": "十干所屬陰陽",
+        "scan_reading": "王屬陰",
+        "classification": "confirmed_printed_not_silently_emended"
+      },
+      {
+        "page": 33,
+        "heading": "順排流年例",
+        "scan_reading": "大陰",
+        "classification": "same_edition_variant_second_occurrence"
+      }
+    ],
+    "scope_limit": "No event scoring, annual-star anchor inference, civil-hour conversion, exhaustive birth-hour collation, or normalization of the second 小運 arm."
+  },
+  "annual_limit_section_collation": {
+    "primary_scan_id": "nlc_xudaozang_vol169",
+    "primary_scan_sha256": "7b5bfc67bc5729800e222ded2fb6442efdca0d29a335856acc62d9aea1116e67",
+    "pdf_pages_1_based": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "raw_wikitext_snapshot_sha256": "223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78",
+    "raw_wikitext_lines_1_based": [
+      2929,
+      3107
+    ],
+    "heading": "星行限吉凶論",
+    "section_count": 18,
+    "added_previously_omitted_sections": [
+      "紫微",
+      "天杖",
+      "天异",
+      "毛头",
+      "天刑",
+      "天刃"
+    ],
+    "explicitly_absent_section": "天空 is named in the natal list but has no separate section under this heading. Do not synthesize one or equate it with 天虛.",
+    "scope_limit": "All eighteen section starts and ends visually located. These are section-level editorial summaries, not exhaustive character or condition-clause collation. 拱限, 照限, 拱照, 入限, and other contact terms remain source distinctions; no modern transit geometry or timing-layer default is assumed."
   }
 }

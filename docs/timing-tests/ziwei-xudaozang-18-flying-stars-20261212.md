@@ -1,6 +1,6 @@
 # The 1607 Xudaozang 18-Flying-Stars Zi Wei method
 
-**Status:** primary-source scan located; source-mapped competing method; 36 birth-hour segment slots recorded (37 source occurrences); first selected-glyph collation completed; full clause-by-clause collation remains incomplete; not empirically tested or scored.
+**Status:** primary-source scan located; source-mapped competing method; 36 birth-hour segment slots recorded (37 source occurrences); selected-glyph collation, executable Life-palace coordinate, and all 18 annual-limit star sections located; full clause-by-clause collation remains incomplete; not empirically tested or scored.
 
 **Machine-readable registry:** `tools/timing_tests/ziwei_xudaozang_18_flying_stars.json`
 
@@ -40,7 +40,7 @@ The prose formula instead reads:
 
 The rule starts from 未 as the 子 position, counts forward to the natal birth-year branch, places 紫微 there, then places the remaining names in reverse branch order, one per palace.
 
-The text's preceding 十二宫分 list prints 天寿恤天 without clear punctuation. These are preserved as source variants; 实 is not silently changed to 贵.
+NLC Volume I PDF p.27 directly shows separate 天壽 and 天空 entries in the 十二宮分 table, agreeing with the verse rather than Wikisource's garbled 天壽恤天. On pp.29–30 the actual print has 貴 in the verse, 實 in the prose list, and 貴 again in the worked example. Thus the latter disagreement is an internal same-edition difference, not a transcription error; preserve both placement names.
 
 ### Month-based stars
 
@@ -69,7 +69,15 @@ All four lists remain separate in the registry.
 
 ## Life and Body palaces
 
-The Life-palace formula is not yet executable. Its transcription includes 印时, which may be 寅时, and the example beginning 从子上起申 is not sufficiently clear to normalize.
+The Life-palace coordinate is now executable **when the historical birth-hour branch is already known**. NLC Volume I p.29 explicitly instructs assigning the birth-hour label to the Tian Zhang palace, then counting forward until the hour label 卯 is reached. The worked count on p.31 starts the 申 label at palace 子; following the forward branch sequence reaches 卯 at palace 未. The arithmetic agrees with the verse.
+
+With 子 indexed 0 and 卯 indexed 3, the coordinate is `(TianZhang + 3 - birth_hour) % 12`.
+
+| Palace during the source count | 子 | 丑 | 寅 | 卯 | 辰 | 巳 | 午 | 未 |
+|---|---|---|---|---|---|---|---|---|
+| Assigned hour label | 申 | 酉 | 戌 | 亥 | 子 | 丑 | 寅 | 卯 |
+
+The preceding **印時** is actually printed on p.31, not merely a Wikisource transcription error. The explicit count uses 申, not 寅. Reading 印 as 寅 would instead produce 丑 in this worked example; that emendation is unsupported by the example. A possible source typo or corruption for 申 remains an inference; we preserve the printed glyph and do not require its emendation to calculate the verse-defined coordinate. All 144 Tian Zhang/hour combinations were checked against an independent stepwise count. No historical clock-to-branch conversion or simultaneous outcome prediction is implied.
 
 The Body-palace rule is more explicit:
 
@@ -100,7 +108,7 @@ This is a separate cycle, not silently renamed modern 小限:
 
 ### Year-stem polarity
 
-The source prints 甲丙戊庚王属阴 and 乙丁己辛癸属阳. 王 may be 壬, but if so the polarity groups are reversed relative to the conventional Heavenly Stem classification. The major-limit helper therefore requires explicit polarity input. A separate diagnostic exposes the literal, emended and conventional variants.
+NLC Volume I p.32 confirms the print 甲丙戊庚王屬陰 and 乙丁己辛癸屬陽. 王 may be an error for 壬, but if so the polarity groups are reversed relative to the conventional Heavenly Stem classification. The major-limit helper therefore requires explicit polarity input. A separate diagnostic exposes the literal, emended and conventional variants.
 
 ### Annual stars
 
@@ -108,7 +116,7 @@ The source gives a twelve-name sequence:
 
 太岁、太阳、丧门、太阴、官符、死符、岁破、龙德、白虎、福星、吊客、病符.
 
-A second occurrence prints 大阴 rather than 太阴. The list is headed 顺排流年例, but its placement anchor is not stated in the sequence itself. The helper preserves the ordered names and does not silently place them on branches.
+NLC Volume I pp.28 and 33 directly confirm that the first occurrence prints 太陰 and the second prints 大陰; this is an internal same-edition character difference. The list is headed 顺排流年例, but its placement anchor is not stated in the sequence itself. The helper preserves the ordered names and does not silently place them on branches.
 
 ## Source-backed outcome families
 
@@ -120,7 +128,7 @@ The three-volume text contains several distinct outcome layers:
 - **Strong/weak palace classes:** the source names strong and weak houses separately.
 - **Nine Auspicious/Nine Adverse rules:** retained as a separate classification with the eight-name adverse-list mismatch.
 - **Per-star branch outcomes:** the transcription contains individual star sections and branch verses; coverage is partial and requires collation against all three scans.
-- **Annual/limit star outcomes:** twelve source-located summaries include 天虚、天贵、天印、天寿、红鸾、天库、贯索、文昌、天福、天禄、天姚 and 天哭.
+- **Annual/limit star outcomes:** all 18 sections under 星行限吉凶論 now have primary scan locators and editor-authored topic summaries (see below).
 
 The text also contains mortality and mourning rules. These are recorded as historical claims only; they are not applied to personal charts or scored. The 36 birth-hour slots are source-mapped at the ordinal segment level only; no clock-minute conversion or outcome scoring is admitted.
 
@@ -158,9 +166,38 @@ The NLC Volume I scan (PDF pages 11–24) was compared visually with the current
 
 The NLC scan also visibly confirms both `亥時上四刻` occurrences on PDF page 23: one under `天貫分宮`, the other under `又天貫分宮`. Their wording differs, so both remain separate source occurrences for the same ordinal slot.
 
-The full 3,039-line Wikisource transcription contains exactly two occurrences of `怏` (lines 109 and 173); both are in this birth-hour passage. The corresponding NLC scan glyph is `快` in both clauses (寅中 `輕快`; 戌中 `快樂`). This suggests a repeated transcription-level 快/怏 substitution worth auditing elsewhere in the text. The full transcription contains two `毋` occurrences (lines 141 and 2911); the birth-hour occurrence at line 141 is `母` in the NLC scan, while the unrelated line 2911 has not yet been collated. It contains one `績` occurrence (line 171), where the NLC scan reads `續`. These are transcription witnesses, not distinct astrological rules.
+The re-counted 3,111-line raw Wikisource wikitext snapshot (including markup/blank lines; previous 3,039 count was not reproducible for this snapshot) contains exactly two occurrences of `怏` (lines 109 and 173); both are in this birth-hour passage. The corresponding NLC scan glyph is `快` in both clauses (寅中 `輕快`; 戌中 `快樂`). This suggests a repeated transcription-level 快/怏 substitution worth auditing elsewhere in the text. The full transcription contains two `毋` occurrences (lines 141 and 2911); the birth-hour occurrence at line 141 is `母` in the NLC scan, while the unrelated line 2911 has now been located in Volume III PDF p.51: the scan reads 毋 in 文毋華. A same-page comparison against 母 in 父母 shows a longer descending crossing stroke in the disputed glyph; keep the transcription reading here rather than automatically replacing all 毋 with 母. It contains one `績` occurrence (line 171), where the NLC scan reads `續`. These are transcription witnesses, not distinct astrological rules.
 
 This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the four confirmed differences as an exhaustive list.
+
+### 2026-12-15 — full annual/limit section inventory
+
+Under 星行限吉凶論, NLC Volume III PDF pages 52–67 contain 18 identifiable star sections. The previous registry had only 12. Six omitted sections are now included: 紫微, 天杖, 天異, 毛頭, 天刑 and 天刃. This is a **section-level inventory**, not complete clause-level extraction or an executable prediction model.
+
+The raw wikitext snapshot (SHA-256 `223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78`) has 3,111 logical lines, including markup and blank lines. Earlier unpinned Wikisource locators may drift; prefer the primary PDF page and heading. Volume III PDF SHA-256: `7b5bfc67bc5729800e222ded2fb6442efdca0d29a335856acc62d9aea1116e67`.
+
+| Star | Volume III PDF pages | Selected historical claimed domains (editorial summary, not empirical results) |
+|---|---:|---|
+| 紫微 | 52–53 | Recognition, advancement, business expansion |
+| 天虛 | 53 | Loss, empty reputation, false alarms |
+| 天貴 | 53–54 | Examination, recognition, wealth |
+| 天印 | 54–55 | Authority, advancement, enterprise |
+| 天壽 | 55 | General fortune, protection |
+| 紅鸞 | 55–56 | Marriage, wealth; conditional loss |
+| 天庫 | 56–57 | Commerce, wealth, accumulation |
+| 貫索 | 57–58 | Wealth and advancement; adverse combinations |
+| 文昌 | 58–59 | Reputation, career, property |
+| 天福 | 59–60 | Family, property, career and wealth |
+| 天祿 | 60–61 | Income, enterprise and career |
+| 天杖 | 61 | Illness, disputes, official trouble |
+| 天異 | 61–62 | Relocation, loss, disputes; mitigating combinations |
+| 毛頭 | 62–63 | Disruption, illness, relocation; conditional status |
+| 天刑 | 63–64 | Official/legal trouble, loss; mitigating star conjunction |
+| 天刃 | 64–65 | Loss, harm, injury, mourning |
+| 天姚 | 65–66 | Disruption or relationship happiness under distinct conditions |
+| 天哭 | 66–67 | Mourning, loss, relocation, official trouble |
+
+Notably, the natal-list 天空 has no separate section under this heading; do not manufacture one from 天虛. 文昌 is introduced as 天福 in its own passage but the following 天福 section is distinct, so neither is collapsed into the other. The pages 59–60 include overlapping text from the 天福 section, not an independent nineteenth section. Contact terms including 拱限, 照限, 拱照 and 入限, plus same-palace, opposition and three-direction modifiers, remain distinct. The registry includes short trigger anchors and condition notes; assigning them to modern geometrical aspects, annual versus decade windows, or a net score requires further source work. Historical health/longevity claims are not clinical or individual mortality predictions.
 
 ## Comparison with the modern 14-star engine
 
@@ -168,7 +205,7 @@ This is a **selected-glyph first pass**, not a complete character-by-character c
 |---|---|---|
 | Principal-star anchor | Five-Element Bureau + lunar day | Natal birth-year branch |
 | Star set | Fourteen principal stars | Twelve-name year sequence plus month stars |
-| Life palace | Lunar month/hour rule | Tian Zhang + birth-hour rule; wording unresolved |
+| Life palace | Lunar month/hour rule | Tian Zhang + forward birth-hour-to-卯 count; printed example glyph remains anomalous |
 | Body palace | Month/hour relation | Tian Zhang + 2.5-day reverse progression |
 | Major limit | Adjacent natal palace progression | Life forward or fixed 申 reverse |
 | Minor cycle | Source-defined 小限 | Separate 小运, with one arm unresolved |
@@ -180,10 +217,10 @@ The 1607 method is not an alternative parameter setting for the modern engine. I
 ## Research status and next steps
 
 1. Collate the 18-star placement sequence and the disputed character variants against all three NLC scans.
-2. Recover the full Life-palace rule and resolve the 印时 / 寅时 reading.
+2. Preserve the now-executable verse-based Life-palace rule; seek another witness for the printed 印時 anomaly.
 3. Confirm the annual-star sequence anchor.
 4. Complete character-by-character collation of the 36 birth-hour slots against the NLC pages; resolve whether the two 亥时上四刻 entries are alternative readings or a duplicated editorial/printing passage, without merging them prematurely.
-5. Extract all per-star branch verses and annual-limit rules into source-located clauses.
+5. Expand the 18 located annual/limit sections into separately bound conditions and outcome clauses; collate per-star natal branch verses. Resolve the contact geometry and timing-layer dependencies before scoring.
 6. Compare the 1607 annual sequence with the later Year-front family and preserve the distinct lists.
 7. Freeze the complete method before any empirical evaluation.
 

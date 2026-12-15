@@ -38,11 +38,39 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertIn("anchor", timing["annual_star_sequence"]["anchor_status"])
         self.assertEqual(timing["birth_hour_segments"]["clause_count"], 36)
 
-    def test_annual_limit_outcome_coverage_is_12_rules(self):
+    def test_annual_limit_outcome_coverage_is_18_located_sections(self):
         rows = self.data["annual_limit_star_outcomes"]
-        self.assertEqual(len(rows), 12)
+        self.assertEqual([x["star"] for x in rows], [
+            "紫微","天虚","天贵","天印","天寿","红鸾","天库","贯索","文昌","天福","天禄",
+            "天杖","天异","毛头","天刑","天刃","天姚","天哭",
+        ])
         self.assertTrue(all(x["source_locator"].startswith("Wikisource lines") for x in rows))
-        self.assertTrue(all("outcome_domains" in x for x in rows))
+        self.assertTrue(all(x["outcome_domains"] and x["source_trigger_anchor"] and x["condition_note"] for x in rows))
+        self.assertTrue(all(x["primary_scan_id"] == "nlc_xudaozang_vol169" and "not normalized or scored" in x["status"] for x in rows))
+        self.assertEqual({p for x in rows for p in x["primary_scan_pdf_pages_1_based"]}, set(range(52, 68)))
+        self.assertEqual(self.data["annual_limit_section_collation"]["section_count"], 18)
+        self.assertIn("天空", self.data["annual_limit_section_collation"]["explicitly_absent_section"])
+        w = next(x for x in rows if x["star"] == "文昌")
+        self.assertIn("天福", w["source_trigger_anchor"])
+        self.assertIn("do not merge", w["condition_note"])
+        self.assertEqual(rows[0]["raw_wikitext_line_range_1_based"], [2931,2933])
+        self.assertEqual(rows[-1]["raw_wikitext_line_range_1_based"], [3101,3107])
+
+    def test_construction_scan_life_example_and_variant_boundaries(self):
+        col = self.data["construction_source_collation"]
+        self.assertEqual(col["reviewed_primary_scan_pdf_pages_1_based"], list(range(25,35)))
+        life = self.data["life_and_body_palace_rules"]["life_palace"]
+        self.assertEqual(life["algorithm_status"],"SOURCE_VERSE_AND_EXPLICIT_COUNT_EXECUTABLE")
+        self.assertEqual(life["source_example"], {"anchor_palace":"子","assigned_hour_label":"申","target_hour_label":"卯","result_life_palace":"未"})
+        self.assertIn("印時",life["unresolved_glyph"])
+        self.assertEqual(life["primary_scan_pdf_pages_1_based"], [29,31])
+        year = self.data["placement_rules"]["year_based_sequence"]
+        self.assertEqual(year["scan_list_p27"], year["verse_sequence"])
+        self.assertEqual(year["scan_list_p27"][5], "天空")
+        self.assertEqual(year["prose_sequence"][2], "实")
+        timing = self.data["timing_systems"]
+        self.assertIn("王 is visibly printed", timing["year_stem_polarity"]["issues"][0])
+        self.assertEqual(timing["annual_star_sequence"]["primary_scan_pdf_pages_1_based"],[28,33])
 
     def test_birth_hour_outcomes_cover_36_slots_and_preserve_duplicate_source_occurrence(self):
         timing = self.data["timing_systems"]["birth_hour_segments"]
@@ -132,7 +160,10 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         wu = next(x for x in glyph_search if x["glyph"] == "毋")
         self.assertEqual(wu["total_occurrences"], 2)
         self.assertEqual(wu["line_numbers_1_based"], [141, 2911])
-        self.assertIn("has not been collated", wu["other_occurrence_status"])
+        self.assertEqual(wu["other_occurrence_scan_locator"]["primary_scan_pdf_pages_1_based"], [51])
+        self.assertEqual(wu["other_occurrence_scan_locator"]["scan_reading"], "毋")
+        self.assertEqual(wu["other_occurrence_scan_locator"]["classification"], "visual_agreement_not_a_transcription_variant")
+        self.assertEqual(self.data["text_transcription"]["total_lines"],3111)
         ji = next(x for x in glyph_search if x["glyph"] == "績")
         self.assertEqual(ji["total_occurrences"], 1)
         self.assertEqual(ji["line_numbers_1_based"], [171])

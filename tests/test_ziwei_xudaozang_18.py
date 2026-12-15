@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "timing_tests"))
 from ziwei_xudaozang_18 import (
     ANNUAL_SEQUENCE_A, ANNUAL_SEQUENCE_B, BRANCH_INDEX,
-    annual_star_sequence, body_palace_branch, major_limit_branch,
+    annual_star_sequence, body_palace_branch, life_palace_branch, major_limit_branch,
     month_based_star_positions, small_fortune_contract, stem_polarity_variants,
     tian_ku_branch, year_based_star_positions,
 )
@@ -50,6 +50,25 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
         self.assertEqual(tian_ku_branch(BRANCH_INDEX["子"]), BRANCH_INDEX["丑"])
         for branch in range(12):
             self.assertEqual(tian_ku_branch(tian_ku_branch(branch)), branch)
+
+    def test_life_palace_reproduces_primary_source_count(self):
+        # First-month Tian Zhang at 子; the explicit worked example assigns
+        # 申 there, proceeding to 卯 at 未. Do not identify 印 with 寅.
+        start = dict(month_based_star_positions(1))["天杖"]
+        self.assertEqual(life_palace_branch(start, BRANCH_INDEX["申"]), BRANCH_INDEX["未"])
+        self.assertEqual(life_palace_branch(start, BRANCH_INDEX["寅"]), BRANCH_INDEX["丑"])
+
+    def test_life_palace_all_144_pairs_match_literal_forward_count(self):
+        # Independent stepwise enumeration, not a copy of modular arithmetic.
+        for month in range(1, 13):
+            start = dict(month_based_star_positions(month))["天杖"]
+            for hour in range(12):
+                labels = list(range(hour, 12)) + list(range(hour))
+                palaces = list(range(start, 12)) + list(range(start))
+                expected = dict(zip(labels, palaces))[BRANCH_INDEX["卯"]]
+                self.assertEqual(life_palace_branch(start, hour), expected)
+            self.assertEqual(life_palace_branch(start, BRANCH_INDEX["卯"]), start)
+            self.assertEqual(len({life_palace_branch(start, h) for h in range(12)}), 12)
 
     def test_body_palace_two_and_half_day_rule_and_six_boundaries(self):
         start = BRANCH_INDEX["子"]
@@ -106,6 +125,9 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
             year_based_star_positions(12)
         with self.assertRaises(ValueError):
             month_based_star_positions(0)
+        for a, b in ((-1, 0), (12, 0), (0, 12), (True, 0), (0, False), (1.0, 2)):
+            with self.assertRaises(ValueError):
+                life_palace_branch(a, b)
         with self.assertRaises(ValueError):
             body_palace_branch(0, 31, 0)
         with self.assertRaises(ValueError):

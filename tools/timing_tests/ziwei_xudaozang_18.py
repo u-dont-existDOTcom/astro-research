@@ -59,7 +59,7 @@ STEMS = ("甲", "乙", "丙", "丁", "戊", "己", "庚", "辛", "壬", "癸")
 def stem_polarity_variants(stem: int) -> dict[str, str | None]:
     """Expose the 1607 text's reversed/ambiguous stem-polarity readings.
 
-    The source prints 甲丙戊庚王 as Yin and 乙丁己辛癸 as Yang. 王 may be
+    The NLC scan p.32 prints 甲丙戊庚王 as Yin and 乙丁己辛癸 as Yang. 王 may be
     壬; the standard Heavenly-Stem polarity table is the opposite. No default
     is selected for the timing engine.
     """
@@ -122,6 +122,24 @@ def tian_ku_branch(birth_year_branch: int) -> int:
     """Return the 六合 partner branch for Tian Ku, preserving the source scope."""
     year = _branch(birth_year_branch, "birth_year_branch")
     return LIUHE_PARTNER[year]
+
+
+def life_palace_branch(
+    tianzhang_branch: int,
+    birth_hour_branch: int,
+) -> int:
+    """Implement the Volume I verse's forward counting rule.
+
+    Assign the natal double-hour label to Tian Zhang's palace, then count
+    forward in both palace and hour labels until the hour label 卯 is reached.
+    NLC 167 PDF p.29 states the anchor/direction/target; p.31's worked count
+    places 申 at 子 and reaches 卯 at 未. The preceding 印時 glyph is printed
+    as such, not silently normalized to 寅. This coordinate rule follows the
+    verse and explicit count, and does not resolve raw historical clock inputs.
+    """
+    start = _branch(tianzhang_branch, "tianzhang_branch")
+    hour = _branch(birth_hour_branch, "birth_hour_branch")
+    return (start + BRANCH_INDEX["卯"] - hour) % 12
 
 
 def body_palace_branch(
@@ -219,7 +237,7 @@ def annual_star_sequence(variant: Literal["太阴", "大阴"] = "太阴") -> tup
 __all__ = [
     "BRANCHES", "BRANCH_INDEX", "YEAR_SEQUENCE_VERSE", "YEAR_SEQUENCE_PROSE",
     "ANNUAL_SEQUENCE_A", "ANNUAL_SEQUENCE_B", "year_based_star_positions",
-    "month_based_star_positions", "tian_ku_branch", "body_palace_branch",
+    "month_based_star_positions", "tian_ku_branch", "life_palace_branch", "body_palace_branch",
     "major_limit_branch", "small_fortune_contract", "annual_star_sequence",
     "stem_polarity_variants",
 ]
