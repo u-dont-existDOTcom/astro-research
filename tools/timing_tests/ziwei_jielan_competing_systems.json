@@ -6,7 +6,7 @@
     "source_id": "shixingji_edited_jielan_text",
     "title": "新刻纂集紫微斗数捷览 / 《紫微斗数捷览》",
     "digital_url": "https://shixingji.club/public/ziweidoushujielan",
-    "edition_claim": "The modern editor identifies the base as the Ming Wanli 9 (1581) Jinling Wang-family/Luochuan printing. The original work is described as four volumes; the modern digital edition also has a fifth supplementary section.",
+    "edition_claim": "The modern editor identifies the base as the Ming Wanli 9 (1581) Jinling Wang-family/Luochuan printing. The original work is described as four volumes; the modern digital edition also has a fifth supplementary section. Independent national rare-book catalogue entry 4051, PDF p.40, directly confirms the bibliographic identity and four juan of that printing, not the modern edition’s contents.",
     "title_page_attribution": "The title page attributes authorship to Chen Xiyi (陈希夷) and supplementation to Bai Yuchan (白玉蟾). This is a historical attribution, not an authenticated authorship finding.",
     "colophon_counterclaim": "An undated 庚午腊月 colophon says the four-volume text was transmitted by Ming 陈道, calls the Chen Xiyi authorship attribution a pseudonym, and questions the authenticity of the second Luo Hongxian preface. The sexagenary 庚午 date is not uniquely identifiable.",
     "1550_preface_status": "A preface attributed to Luo Hongxian and dated 嘉靖庚戌 (1550) appears in the edited text. The colophon explicitly questions the second Luo preface; it is therefore not accepted as proof that the extant text or its current form existed in 1550.",
@@ -3239,5 +3239,32 @@
       ],
       "relationship": "Parallel digital renderings of substantially the same annual-table text. The TianjiHQ index labels the block 紫微斗数精详集卷之二; the relationship to the Jielan 1581 base is unresolved. Do not count as independent historical recensions."
     }
-  ]
+  ],
+  "independent_bibliography": {
+    "catalogue": {
+      "title": "中國古籍善本書目 子部3",
+      "entry_number": 4051,
+      "pdf_page_1_based": 40,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/SSID-13990657_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_3.pdf#page=40",
+      "pdf_sha256": "e562a7af9c9aac5daf641172110133f8f203cebeb1ebcd1bad4fd515979cf2ab",
+      "verified_observation": "Original catalogue page visually inspected; entry 4051 names four juan 新刻纂集紫微斗數捷覽 and Wanli 9 Jinling Wang Luochuan printing. This independently corroborates the (1581) edition identity, not authenticity of attributed authors or which sections it contains."
+    },
+    "facsimile_acquisition": {
+      "isbn": "9789888317127",
+      "publisher_url": "https://publish.sunyata.hk/product/972.html",
+      "publisher_status": "Original-color facsimile upper volume and punctuated lower volume listed 2016; product page shows out of stock as inspected 2026-12-15.",
+      "authorized_distributor_url": "https://store.showwe.tw/books.aspx?b=10580",
+      "ebook_preview_url": "https://play.google.com/store/books/details?id=rZRcCwAAQBAJ",
+      "worldcat_record": "https://search.worldcat.org/title/975828907",
+      "status": "No independently inspectable annual-table page obtained; distributor print-on-demand listing. Public metadata/free sample lead only. No purchase made.",
+      "thumbnail_status": "Six historical-page thumbnails viewed on Sanmin product listing; resolution insufficient to read the target section."
+    },
+    "authorship_study": {
+      "url": "https://chinese.ncku.edu.tw/var/file/142/1142/img/4253/7502.pdf#page=26",
+      "author": "陳昭吟",
+      "year": 2021,
+      "locator": "成大中文學報 75, pp.58–60",
+      "finding": "Scholar argues disputed preface is not by Luo Hongxian; absent from his collected prefaces and earlier witnesses. This concerns authorship/provenance, not annual-table content."
+    }
+  }
 }

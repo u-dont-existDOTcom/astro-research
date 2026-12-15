@@ -233,11 +233,143 @@ def annual_star_sequence(variant: Literal["太阴", "大阴"] = "太阴") -> tup
         return ANNUAL_SEQUENCE_B
     raise ValueError("variant must be '太阴' or '大阴'")
 
+def annual_star_positions(
+    tai_sui_branch: int,
+    *,
+    variant: Literal["太阴", "大阴"],
+) -> tuple[tuple[str, int], ...]:
+    """Forward sequence from an explicitly supplied Tai Sui branch.
+
+    NLC Vol I pp.28 and 33 print 順排; anchor remains an explicit input.
+    The separate Qing calendar comparator (Xieji Bianfangshu vol.9 p.64)
+    directly supports using the current-year branch as a candidate but does
+    not make the 1607 edition's implicit anchor a proven rule. No date
+    boundary or source variant is selected by this function.
+    """
+    start = _branch(tai_sui_branch, "tai_sui_branch")
+    return tuple((name, (start + step) % 12)
+                 for step, name in enumerate(annual_star_sequence(variant)))
+
+
+def annual_year_branch_candidate(
+    current_year_branch: int, *, variant: Literal["太阴", "大阴"],
+) -> dict[str, object]:
+    """A named historical-comparator candidate, not a default Xudaozang anchor."""
+    year = _branch(current_year_branch, "current_year_branch")
+    return {
+        "status": "EXTERNAL_HISTORICAL_COMPARATOR_CANDIDATE",
+        "anchor_basis": "Xieji Bianfangshu vol.9 table, PDF p.64",
+        "star_positions": annual_star_positions(year, variant=variant),
+        "year_boundary": "caller_supplied_not_inferred",
+    }
+
+
+def small_fortune_branches(
+    gender: Gender, birth_year_polarity: Polarity,
+    life_branch: int, body_branch: int, year_index: int,
+) -> dict[str, int]:
+    """One palace per supplied year index (Vol I p.32).
+
+    The first arm is source-explicit. For the ambiguous second arm return
+    four labeled candidate interpretations, not one silently chosen path.
+    An index of zero means the stated/hypothesized start, not a civil age.
+    """
+    if type(year_index) is not int or year_index < 0:
+        raise ValueError("year_index must be a nonnegative integer")
+    contract = small_fortune_contract(gender, birth_year_polarity,
+                                      life_branch, body_branch)
+    if contract["status"] == "SOURCE_RULE_MAPPED":
+        return {"source_explicit_shen_reverse":
+                (contract["start_branch"] - year_index) % 12}
+    return {
+        f"hypothesis_{name.lower()}_{label}": (branch + direction * year_index) % 12
+        for name, branch in contract["start_branch_candidates"].items()
+        for label, direction in (("forward", 1), ("reverse", -1))
+    }
+
+
+def opposite_branch(branch: int) -> int:
+    """Six-branch opposition, as exemplified by Leo/Aquarius in Vol I pp.34–35.
+
+    The zodiac-to-branch correspondence is independently supported by the
+    contemporary Gujin Lüli Kao vol.28; no generic 照 or 拱 equivalence inferred.
+    """
+    return (_branch(branch, "branch") + 6) % 12
+
+
+def gong_trine_comparator_candidate(reference_branch: int, star_branch: int) -> dict[str, object]:
+    """Historical cross-tradition 三合曰拱 candidate; never generic 照.
+
+    The Zhang Guo Xing Zong passage calls a Three Harmony relation gong.
+    This is explicit candidate geometry from another source, not a proven
+    equivalence for every Xudaozang contact phrase or the source's star layer.
+    """
+    a = _branch(reference_branch, "reference_branch")
+    b = _branch(star_branch, "star_branch")
+    return {"status": "EXTERNAL_LEXICAL_COMPARATOR_CANDIDATE",
+            "trine_partner": (b - a) % 12 in (4, 8),
+            "source_contact_equivalence": "NOT_ESTABLISHED_FOR_XUDAOZANG"}
+
+
+def yun_limit_star_placement_contract(
+    supplied_xiaoxian_branch: int, gender: Gender, birth_year_polarity: Polarity,
+    natal_life_branch: int,
+) -> dict[str, object]:
+    """Separate 運限定論 (Vol I p.110), not 起小運例 on p.32.
+
+    Its explicitly named small-limit opposition and sex/polarity direction
+    concern the one-star-per-palace layout. Whether the direction also
+    governs the small-limit cycle itself is not established; this contract
+    supplies the coordinate only, not a full star-placement sequence or age.
+    """
+    small = _branch(supplied_xiaoxian_branch, "supplied_xiaoxian_branch")
+    life = _branch(natal_life_branch, "natal_life_branch")
+    if gender not in ("male", "female"):
+        raise ValueError("gender must be 'male' or 'female'")
+    if birth_year_polarity not in ("yin", "yang"):
+        raise ValueError("birth_year_polarity must be 'yin' or 'yang'")
+    forward = ((gender == "male" and birth_year_polarity == "yang")
+               or (gender == "female" and birth_year_polarity == "yin"))
+    return {
+        "status": "SOURCE_ANCHOR_AND_LAYOUT_DIRECTION_ONLY",
+        "named_xiaoxian_start_branch": life,
+        "supplied_xiaoxian_branch": small,
+        "opposed_layout_start_branch": opposite_branch(small),
+        "layout_direction": 1 if forward else -1,
+        "cycle_direction": None,
+        "cycle_rate": None,
+        "star_sequence_status": "UNRESOLVED_PROSE",
+    }
+
 
 __all__ = [
     "BRANCHES", "BRANCH_INDEX", "YEAR_SEQUENCE_VERSE", "YEAR_SEQUENCE_PROSE",
     "ANNUAL_SEQUENCE_A", "ANNUAL_SEQUENCE_B", "year_based_star_positions",
     "month_based_star_positions", "tian_ku_branch", "life_palace_branch", "body_palace_branch",
     "major_limit_branch", "small_fortune_contract", "annual_star_sequence",
-    "stem_polarity_variants",
+    "stem_polarity_variants", "annual_star_positions", "annual_year_branch_candidate",
+    "small_fortune_branches", "opposite_branch", "yun_limit_star_placement_contract",
+    "gong_trine_comparator_candidate",
 ]
+
+
+def natal_prose_dignity_status(star: str, branch: int) -> str | None:
+    """Return one explicit scan-checked opening-prose status, or unknown.
+
+    Do not confuse this partial historical witness with table/verse statuses
+    or turn unlisted branches into unfavorable conditions.
+    """
+    import json
+    from pathlib import Path
+
+    name = BRANCHES[_branch(branch, "branch")]
+    registry = Path(__file__).with_name("ziwei_xudaozang_18_flying_stars.json")
+    rows = json.loads(registry.read_text(encoding="utf-8"))["natal_prose_dignity_checks"]["rows"]
+    matches = [
+        status for row in rows if row["star"] == star
+        for status, branches in row["explicit_branch_statuses"].items()
+        if name in branches
+    ]
+    if len(matches) > 1:
+        raise ValueError("conflicting opening-prose status evidence")
+    return matches[0] if matches else None

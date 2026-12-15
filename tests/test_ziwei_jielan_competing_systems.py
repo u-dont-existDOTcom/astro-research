@@ -13,6 +13,14 @@ class ZiWeiJielanCompetingSystemTests(unittest.TestCase):
     def setUpClass(cls):
         cls.registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
 
+    def test_catalogue_verifies_edition_not_annual_contents(self):
+        bib = self.registry["independent_bibliography"]
+        self.assertEqual(bib["catalogue"]["entry_number"],4051)
+        self.assertEqual(bib["catalogue"]["pdf_page_1_based"],40)
+        self.assertIn("not authenticity",bib["catalogue"]["verified_observation"])
+        self.assertIn("No independently inspectable annual-table page",bib["facsimile_acquisition"]["status"])
+        self.assertIn("not independently verified",self.registry["source_witness"]["annual_table_identity_status"])
+
     def test_all_twelve_branch_rules_are_covered_in_order(self):
         rows = self.registry["annual_branch_rules"]
         self.assertEqual([row["branch"] for row in rows], list("子丑寅卯辰巳午未申酉戌亥"))

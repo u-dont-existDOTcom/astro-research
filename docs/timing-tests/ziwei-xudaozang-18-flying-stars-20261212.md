@@ -203,6 +203,10 @@ Notably, the natal-list 天空 has no separate section under this heading; do no
 
 See [conditional limit-clause bindings](ziwei-xudaozang-limit-clause-bindings-20261215.md): 93 selected candidate clauses across the 18 sections, ten directly checked scan anchors and two explicit-coordinate predicates. General contact geometry and timing-layer assignments remain unresolved; these are conjunction diagnostics, not event scores.
 
+### Further historical timing geometry
+
+See [timing geometry and comparator anchors](ziwei-xudaozang-timing-geometry-20261215.md) for the source-separated forward annual candidates, four alternate small-fortune hypotheses, opposed minor-limit layout, worked opposition and external trine candidate, and corrected 17-section natal heading inventory. This does not settle the source’s implicit annual anchor or general contact equivalences.
+
 ## Comparison with the modern 14-star engine
 
 | Axis | Modern 14-star engine | 1607 Xudaozang method |

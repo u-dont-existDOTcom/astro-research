@@ -644,14 +644,15 @@
       "title": "Memories of Life in Lhasa under Chinese Rule",
       "author": "Tubten Khétsun; translator’s introduction by Matthew Akester",
       "publication_date": "2008",
-      "source_type": "published memoir cited by an IANA tzdb maintainer note",
-      "url": "https://books.google.com/books?id=8FNBoWSUh2EC",
+      "source_type": "directly inspected published translator’s retrospective introduction",
+      "url": "https://ciaotest.cc.columbia.edu/book/cup10714/cup10714.pdf#page=10",
       "supports": [
-        "The IANA tzdb maintainer note cites the translator’s introduction, p. x, for the withdrawal of Tibet’s separate UTC+06 time in 1959."
+        "Akester states that Tibet was allowed a separate time zone two hours behind Beijing Time and that it was withdrawn in 1959 and not reinstated. Relative -02:00 is explicit; UTC+06:00 is derived given Beijing UTC+08:00."
       ],
       "limitations": [
-        "The cited page has not been directly inspected in this session; the specific time-zone statement is currently mediated through the IANA source note."
-      ]
+        "Translator’s 2008 retrospective statement, not a contemporaneous legal instrument or first-hand passage from the memoir author. No exact date, clock-level adoption survey, or original directive. Conflicts with Guo’s reported latter-half-1960 transition."
+      ],
+      "source_locator": "printed p. x / full PDF page 10 (Matthew Akester)"
     },
     "SouthwestRoad_1939_Weekly45": {
       "source_type": "contemporary bureau weekly reproducing a national standard-time policy",
@@ -885,6 +886,73 @@
       "limitations": [
         "This is direct contemporary evidence for the time basis used in the Observatory’s published eclipse timetable; it does not prove that every household, institution or birth register in Xinjiang and Tibet used the same clock.",
         "The article does not establish when the 90°E standard was first adopted or the exact date it ceased."
+      ]
+    },
+    "XiJingRiBao_1936_03_26_StandardClockProposal": {
+      "title": "西安測候所建議籌設標準時鐘",
+      "publication_date": "1936-03-26",
+      "source_type": "contemporary newspaper reproducing official observatory memorandum; primary facsimile directly inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.03.26/1936.03.26.pdf#page=7",
+      "source_locator": "西京日報 第七版, PDF p.7 upper-right continuing across upper page",
+      "file_sha256": "9282fd3302947d4cb064e97d25526bc21ee7362b1ae33b322378a3c312cf08a0",
+      "supports": [
+        "Xi’an observatory reports coexistence of local apparent solar time, local mean solar time, and 120°E standard time in the city, with transport usage explicitly discussed.",
+        "Observatory recommends installation of standardized clocks using 105°E as the proposed city standard, not an implemented change. It describes a national five-zone scheme."
+      ],
+      "limitations": [
+        "Evidence of coexistence at the time of the memorandum, not a survey of every day or institution; no date of adoption of 105°E city clocks is established."
+      ]
+    },
+    "TianWuxiong_2018_XianClockEvidence": {
+      "title": "时差与西安事变时间之谜",
+      "author": "田武雄",
+      "publication_date": "2020-12-25 repost",
+      "source_type": "scholarly historical article citing contemporary newspapers",
+      "url": "https://www.aisixiang.com/data/124065.html",
+      "source_locator": "section 一, notes 6–8",
+      "supports": [
+        "Reproduces 1936-03-26 observatory memorandum; subsequent 1936-04-04 and 05-15 notices reportedly discuss preparations. July–October broadcasting listings use the 120°E/Nanjing clock and report local clock differences of roughly 45–60 minutes."
+      ],
+      "limitations": [
+        "March 26, April 4 and October 3 primary pages are now separately inspected; remaining follow-up and broadcast images not yet inspected. No unified Xi’an clock or municipal switch established."
+      ]
+    },
+    "PekingUniversityLibrary_OldPeriodicalCatalogue_TrafficGazette": {
+      "title": "北京大学图书馆中文旧期刊目录（上、中）",
+      "source_type": "library holdings catalogue; directly inspected catalog transcription, not source issue",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/SSID-10477025_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%B8%AD%E6%96%87%E8%88%8A%E6%9C%9F%E5%88%8A%E7%9B%AE%E9%8C%84_%E4%B8%8A%E3%80%81%E4%B8%AD.pdf#page=200",
+      "source_locator": "printed p.195, PDF p.200, 交通公報",
+      "supports": [
+        "Lists volume 11 issues 1–3 and 6–18 in 1948, encompassing target issue 14."
+      ],
+      "limitations": [
+        "Holdings catalogue only; no claim that original issue contents, map or current availability have been independently inspected."
+      ]
+    },
+    "XianWestCapitalDaily19361003": {
+      "title": "西京日報, 1936-10-03, 第七版 — 西安廣播電台今晚播放平劇",
+      "url": "https://archive.org/download/xijing-ribao-1936.10.03/1936.10.03.pdf#page=7",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "publication_date": "1936-10-03",
+      "source_locator": "PDF p.7, middle/lower central bordered radio notice",
+      "supports": [
+        "Explicit relative time difference of three quarter-hours, standard clock ahead of the local clock. Neither absolute offset nor identity of the local clock is stated."
+      ],
+      "limitations": [
+        "No absolute offset or universal clock adoption established."
+      ]
+    },
+    "XianWestCapitalDaily19360404": {
+      "title": "西京日報, 1936-04-04, 第七版 — 標準時鐘／在籌備設置中",
+      "publication_date": "1936-04-04",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.04.04/1936.04.04.pdf#page=7",
+      "source_locator": "PDF p.7, mid-right bordered notice",
+      "supports": [
+        "Municipal authority had decided to install standard clocks, with arrangements still being prepared as of April 4; construction committee ordered coordination between officials."
+      ],
+      "limitations": [
+        "Does not establish installation date or actual common clock standard."
       ]
     }
   },
@@ -1505,7 +1573,7 @@
         "customary"
       ],
       "adoption_status": "UTC+06 Lhasa/Tibetan local time reported before and during the unresolved 1959 transition; exact cessation date not established.",
-      "evidence_grade": "secondary_historical_reports_and_iana_source_note",
+      "evidence_grade": "secondary_historical_reports_and_iana_source_note__directly_inspected_translator_retrospective",
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
@@ -1518,7 +1586,7 @@
         "TubtenKhetsun_2008_AkesterIntro",
         "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "The 1954 almanac is reported to exempt Tibet from the national 120°E standard. IANA tzdb cites the translator’s introduction to Tubten Khétsun’s 2008 memoir for withdrawal of the separate UTC+06 time in 1959. A 2014 IANA correspondent reports UTC+06 before March 1959 and conjectures a second-half-1959 switch, but says no first-hand account had been found. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 reports that Tibet began using Beijing Time in the latter half of 1960. No original Tibetan civil-time decree has been found. The 1954-06-22 People’s Daily eclipse table explicitly uses 90°E standard time for Tibet’s listed eclipse predictions. This is contemporary evidence for the astronomical timetable’s regional time basis, not a complete survey of every civil clock.",
+      "notes": "The 1954 almanac is reported to exempt Tibet from the national 120°E standard. IANA tzdb cites the translator’s introduction to Tubten Khétsun’s 2008 memoir for withdrawal of the separate UTC+06 time in 1959. A 2014 IANA correspondent reports UTC+06 before March 1959 and conjectures a second-half-1959 switch, but says no first-hand account had been found. A 2010 IANA discussion quoting Jonathan Hassid’s translation of Guo 2003 reports that Tibet began using Beijing Time in the latter half of 1960. No original Tibetan civil-time decree has been found. The 1954-06-22 People’s Daily eclipse table explicitly uses 90°E standard time for Tibet’s listed eclipse predictions. This is contemporary evidence for the astronomical timetable’s regional time basis, not a complete survey of every civil clock. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive.",
       "end_boundary_status": "year-level upper bound only; sources place the transition in 1959 or the latter half of 1960"
     },
     {
@@ -1537,7 +1605,7 @@
         "transport"
       ],
       "adoption_status": "Beijing Time reported by the latter half of 1960 in the 2010 IANA correspondence quoting Guo 2003; IANA tzdb separately reports a 1959 withdrawal interpretation.",
-      "evidence_grade": "secondary_report_and_iana_maintainer_note",
+      "evidence_grade": "secondary_report_and_iana_maintainer_note__directly_inspected_translator_retrospective",
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
@@ -1547,7 +1615,7 @@
         "FengLei_2020_TimeZonePolitics",
         "TubtenKhetsun_2008_AkesterIntro"
       ],
-      "notes": "A 2010 IANA discussion quotes Jonathan Hassid’s translation of Guo 2003 as saying Tibet started using Beijing Time in the latter half of 1960. IANA tzdb’s maintainer note cites a memoir introduction for withdrawal in 1959; Feng Lei 2020 says “after 1959”; a 2014 correspondent’s second-half-1959 date is conjectural. The exact transition date is not established; this candidate is not default-eligible.",
+      "notes": "A 2010 IANA discussion quotes Jonathan Hassid’s translation of Guo 2003 as saying Tibet started using Beijing Time in the latter half of 1960. IANA tzdb’s maintainer note cites a memoir introduction for withdrawal in 1959; Feng Lei 2020 says “after 1959”; a 2014 correspondent’s second-half-1959 date is conjectural. The exact transition date is not established; this candidate is not default-eligible. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive.",
       "start_boundary_status": "earliest possible date is in the latter half of 1960; exact transition day unknown",
       "start_not_before": "1960-07-01"
     },
@@ -2666,14 +2734,14 @@
         "transport"
       ],
       "adoption_status": "Competing 1959 transition-year candidate: IANA tzdb’s maintainer note cites a memoir translator’s introduction for withdrawal of UTC+06 in 1959; the exact date is unknown.",
-      "evidence_grade": "iana_maintainer_note_citing_memoir_and_secondary_correspondence",
+      "evidence_grade": "iana_maintainer_note_citing_memoir_and_secondary_correspondence__directly_inspected_translator_retrospective",
       "default_eligible": false,
       "source_ids": [
         "IANA_TZDB_ASIA",
         "TubtenKhetsun_2008_AkesterIntro",
         "IANA_MailingList_2014"
       ],
-      "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural.",
+      "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive.",
       "start_boundary_status": "year-level candidate; the source reports a 1959 withdrawal but no exact day"
     },
     {
@@ -2735,6 +2803,125 @@
       ],
       "notes": "Feng Lei 2020 reports that the rule addressed the extended Ping-Sui Railway and the new Xiang-Gui-Qian Railway; the Longhai Railway cross-zone adjustment method remained unchanged; Zhangjiakou and Dong’an were added as time-change/check stations. No absolute offset, exact effective day or station-to-route pairing is inferred. This is railway-specific, not evidence for household or birth-register clocks.",
       "start_boundary_status": "Year-level secondary report; exact original order and effective date not inspected."
+    },
+    {
+      "rule_id": "tibet-utc6-1960-later-transition-candidate",
+      "region_scope": [
+        "tibet"
+      ],
+      "start_year_min": 1960,
+      "end_year_max": 1960,
+      "offset_seconds": 21600,
+      "time_basis": "Tibetan local standard time, conditional continuation if Guo later-transition report is correct",
+      "meridian_deg_east": 90,
+      "clock_context": [
+        "regional-civil",
+        "customary"
+      ],
+      "adoption_status": "Conditional candidate only; latter-half-1960 transition account implies persistence before its unspecified switch. Not direct evidence of actual clocks.",
+      "evidence_grade": "conditional_inference_from_secondary_later_transition_report",
+      "default_eligible": false,
+      "source_ids": [
+        "Guo_2003_BeijingTime_PRCEarly",
+        "IANA_MailingList_2010_ChinaTime",
+        "TubtenKhetsun_2008_AkesterIntro"
+      ],
+      "notes": "The later transition interpretation requires this pre-transition candidate in 1960; the inspected Akester 1959 retrospective statement contradicts it. Do not infer a precise end date or select this candidate by default.",
+      "end_boundary_status": "conditional year-level upper bound only"
+    },
+    {
+      "rule_id": "tibet-beijing-time-1960-earlier-transition-continuation",
+      "region_scope": [
+        "tibet"
+      ],
+      "start_year_min": 1960,
+      "end_year_max": 1960,
+      "offset_seconds": 28800,
+      "time_basis": "Beijing standard time, conditional continuation of 1959 withdrawal interpretation",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "regional-civil",
+        "government",
+        "transport"
+      ],
+      "adoption_status": "Conditional continuation after the earlier reported 1959 withdrawal. Not proof of individual clock adoption.",
+      "evidence_grade": "conditional_inference_from_inspected_translator_retrospective",
+      "default_eligible": false,
+      "source_ids": [
+        "TubtenKhetsun_2008_AkesterIntro",
+        "IANA_TZDB_ASIA"
+      ],
+      "notes": "The 1959 withdrawal interpretation implies Beijing time in 1960, including the first half when the competing latter-half-1960 transition account still implies UTC+06. No exact historical transition day is chosen."
+    },
+    {
+      "rule_id": "xian-1936-local-apparent-solar",
+      "region_scope": [
+        "xian"
+      ],
+      "start_year_min": 1936,
+      "end_year_max": 1936,
+      "offset_seconds": null,
+      "time_basis": "Xi’an local apparent solar time; exact site longitude and equation of time required",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "local",
+        "customary"
+      ],
+      "adoption_status": "Contemporary observatory memorandum documents as one of three concurrent actual practices in Xi’an on 1936-03-26. Evidence-year candidate, not a proven uniform full-year usage.",
+      "evidence_grade": "contemporary_primary_newspaper_observatory_memorandum",
+      "default_eligible": false,
+      "source_ids": [
+        "XiJingRiBao_1936_03_26_StandardClockProposal",
+        "TianWuxiong_2018_XianClockEvidence"
+      ],
+      "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name."
+    },
+    {
+      "rule_id": "xian-1936-local-mean-solar",
+      "region_scope": [
+        "xian"
+      ],
+      "start_year_min": 1936,
+      "end_year_max": 1936,
+      "offset_seconds": null,
+      "time_basis": "Xi’an local mean solar time; exact site longitude required",
+      "meridian_deg_east": null,
+      "clock_context": [
+        "local",
+        "customary"
+      ],
+      "adoption_status": "Contemporary observatory memorandum documents as one of three concurrent actual practices in Xi’an on 1936-03-26. Evidence-year candidate, not a proven uniform full-year usage.",
+      "evidence_grade": "contemporary_primary_newspaper_observatory_memorandum",
+      "default_eligible": false,
+      "source_ids": [
+        "XiJingRiBao_1936_03_26_StandardClockProposal",
+        "TianWuxiong_2018_XianClockEvidence"
+      ],
+      "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name."
+    },
+    {
+      "rule_id": "xian-1936-120e-standard",
+      "region_scope": [
+        "xian"
+      ],
+      "start_year_min": 1936,
+      "end_year_max": 1936,
+      "offset_seconds": 28800,
+      "time_basis": "120°E Zhongyuan standard time; transport/radio and other users explicitly distinguished",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "transport",
+        "radio",
+        "civil-context"
+      ],
+      "adoption_status": "Contemporary observatory memorandum documents as one of three concurrent actual practices in Xi’an on 1936-03-26. Evidence-year candidate, not a proven uniform full-year usage.",
+      "evidence_grade": "contemporary_primary_newspaper_observatory_memorandum",
+      "default_eligible": false,
+      "source_ids": [
+        "XiJingRiBao_1936_03_26_StandardClockProposal",
+        "TianWuxiong_2018_XianClockEvidence"
+      ],
+      "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name."
     }
   ],
   "dst_overlays": [
@@ -3041,7 +3228,9 @@
     "1954 almanac: catalogue identity is improved (1954年天文年历, Purple Mountain Observatory, catalogue record 10253517), but the original opening note/time-zone page remains uninspected. The reported temporary 120°E standard outside Xinjiang/Tibet is still mediated through Guo Qingsheng 2003.",
     "1954-06-22 People’s Daily directly states that the Purple Mountain Observatory eclipse timetable uses 120°E for Gansu and 90°E for Xinjiang and Tibet. This establishes the published astronomical time basis, not every household/institution clock or the exact adoption date.",
     "Xinjiang UTC+06: earliest direct evidence in the current registry is now the 1954-06-22 People’s Daily eclipse timetable; exact adoption date and institution-specific use before 1986 remain unresolved.",
-    "The original 1945 Executive Yuan approval date remains unlocated. The 1948 revised boundary scheme is a separate version whose approval is reported by the Interior Ministry letter dated 1948-03-03."
+    "The original 1945 Executive Yuan approval date remains unlocated. The 1948 revised boundary scheme is a separate version whose approval is reported by the Interior Ministry letter dated 1948-03-03.",
+    "Xi’an: identify whether and when the observatory’s 1936-03-26 proposed 105°E city standard clocks were actually installed/adopted, and recover the 1949 signed transition notice. Later broadcast comparisons may indicate Longshu usage but do not prove a universal switch.",
+    "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding."
   ],
   "relative_time_relations": [
     {
@@ -3152,6 +3341,22 @@
       "status": "source-faithful timetable transcription; UTC+08:00 derived from Japan/Korea UTC+09:00",
       "limitations": [
         "The original timetable scan is not distributed with the dataset; the paper reports human verification of the transcription."
+      ]
+    },
+    {
+      "relation_id": "xian-radio-standard-vs-local-19361003",
+      "date": "1936-10-03",
+      "source_id": "XianWestCapitalDaily19361003",
+      "clock_a": "standard time (radio notice)",
+      "clock_b": "local time here (Xi’an)",
+      "relative_offset_seconds": 2700,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "西京日報, PDF p.7, bordered radio notice",
+      "source_statement": "Standard time is 45 minutes ahead of the local time.",
+      "status": "direct primary scan verified, relative difference only",
+      "limitations": [
+        "No absolute offset, legal adoption, or universal local clock standard specified."
       ]
     }
   ],

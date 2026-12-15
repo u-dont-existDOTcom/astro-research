@@ -174,3 +174,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Next: complete clause and glyph collation, recover source contact geometry, annual anchor, alternate small-fortune arm, regional civil-time and Jielan witnesses. No personal scoring; keep draft PR open and unmerged.
 
 - Local verification: 35 focused tests before selected-scan regression; 750 full-suite tests passed including that additional regression. Audit 0 errors/4 existing warnings. Test measurement: 14.80 seconds (6.10% of 242.70 seconds), one focused and one full invocation, no forced redundant greens.
+
+## 2026-12-15 further continuation — timing geometry, regional clocks and Jielan acquisition
+
+- Preserve the annual sequence, inferred year anchor, minor-cycle alternative, distinct layout rule and explicit opposition separately. Historical trine comparator stays external; no generic contact or timing layer is defaulted. Ten direct natal-prose status checks provide only explicitly attested positive labels, no adverse inference.
+- Recover contemporary newspaper follow-ups and distinguish decision, preparation, actual local clock practice and relative comparison from a fixed absolute offset. An archival catalogue proves a holding or edition identity, not the contents of the sought page.
+- Focused invocations: six; full test suite 761 passed; audit 0 errors/4 existing warnings, canonical preflight passed. Test-efficiency measurement 17.56s of 582.12s, zero forced redundant-green seconds.
+- Next: legible independent Jielan annual table and adjacent leaves, 1948 Gazette and 1954 almanac originals; complete remaining glyph/geometry research and only then freeze alternative rules for independent empirical validation. No participant inputs or individual predictions used.

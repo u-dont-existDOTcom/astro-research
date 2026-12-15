@@ -307,5 +307,33 @@
         "forced_redundant_green_seconds": 0
       }
     }
+  },
+  "xudaozang_scope_completion_checkpoint_20261215": {
+    "previous_verified_remote_head": "374edaa23743bae5861654d7d0ebd19772167cc7",
+    "completed": [
+      "Source-separated annual forward placement, later historical year-branch anchor candidate, four explicit alternative small-fortune hypotheses, distinct small-limit coordinate contract; direct opposition and external trine candidate.",
+      "Corrected 17 natal prose headings and independently checked ten partial prose dignity clauses; missing values unknown; complete 120 chart-coordinate checks of those ten rows.",
+      "1936 Xi’an primary newspapers: three actual clock bases and proposed 105E city standard (March 26); decision but preparations ongoing (April 4); explicit relative 45-minute difference (October 3). July 28 article heading located but its continuation with clock wording not read.",
+      "Direct Tibet memoir translator introduction and competing 1959/late-1960 withdrawal alternatives; 1948 Traffic Gazette issue 14 catalogue holding; independent 1581 Jielan catalogue and archival/facsimile acquisition leads."
+    ],
+    "remaining": [
+      "Original Jielan annual table and adjacent pages: authorized legible upper-book scan unavailable in public previews, publisher out of stock. Do not claim annual-table attribution.",
+      "1948 Traffic Gazette v11 no14 and 1954 almanac original time-zone page; regional clock evidence, remaining birth-hour and natal/annual clause collation, general contact geometry and time layers. No prediction or scoring before freezing alternatives.",
+      "Independent empirical validation in separate authorized private store."
+    ],
+    "verification": {
+      "full_tests": 761,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "telemetry": {
+        "focused_runs": 6,
+        "full_runs": 1,
+        "observed_test_seconds": 17.56,
+        "task_wall_seconds_at_measurement": 582.12,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "privacy_boundary": "Public historical source records and invented coordinates only; no personal evidence or scores.",
+    "publication_state": "Local candidate validated; exact GitHub receipt follows push."
   }
 }

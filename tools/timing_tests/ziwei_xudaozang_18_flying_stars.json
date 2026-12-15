@@ -336,7 +336,8 @@
       "raw_wikitext_line_range_1_based": [
         257,
         259
-      ]
+      ],
+      "candidate_enumeration": "Source explicit Shen reverse arm executable for supplied year index; ambiguous inverse arm returns Life/Body start crossed with forward/reverse as four editorial hypotheses, not frozen."
     },
     "year_stem_polarity": {
       "source_locator": "Wikisource raw wikitext snapshot lines 261–263; NLC Volume I PDF pages 32",
@@ -413,7 +414,19 @@
           271,
           273
         ]
-      ]
+      ],
+      "placement_candidate": {
+        "source_direction": "forward from 順排 confirmed NLC vol I pp.28,33",
+        "anchor_status": "source itself has no explicit placement anchor; supplied Tai Sui branch required",
+        "external_anchor_candidate": {
+          "source": "欽定協紀辨方書 卷九 立成 年神隨歲支順行者",
+          "pdf_page_1_based": 64,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NLC892-GBZX0301011955-284829_%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%B4%80%E8%BE%A8%E6%96%B9%E6%9B%B8_%E4%B8%89%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC6%E5%86%8A.pdf#page=64",
+          "viewed_page_image_sha256": "05494123471a96aaa3f7d02ed3d305b882e987b9334cf02065936d3ad636d36f",
+          "observation": "Qing comparator explicitly matches Tai Sui branch to current year branch across all twelve rows, Sun one branch forward, Sui Po opposite. Ten visible aligned columns (0–9) include Fu De rather than Xudaozang Fu Xing. Final two columns not inspected; comparator is not the same edition.",
+          "policy": "named candidate only; no civil year boundary selected"
+        }
+      }
     },
     "birth_age_cycle": {
       "source_locator": "Wikisource lines 131–188",
@@ -444,6 +457,25 @@
       "segment_position_normalization": "Upper/middle/lower is an ordinal mapping of the source labels 上/初, 中, and 下/末. Preserve each literal time label; do not infer modern minutes or equal durations.",
       "transcription_policy": "The public registry stores each literal time label, a short source anchor, a locator and a clearly marked editorial paraphrase. It does not reproduce the long historical clauses verbatim; consult the linked Wikisource transcription and NLC scan for full wording.",
       "source_collation_id": "nlc-vol167-birth-hour-first-pass-20261214"
+    },
+    "yun_limit_layout_separate_passage": {
+      "primary_scan_id": "nlc_xudaozang_vol167",
+      "primary_scan_pdf_pages_1_based": [
+        110,
+        111
+      ],
+      "raw_wikitext_lines_1_based": [
+        1471,
+        1479
+      ],
+      "heading": "運限定論",
+      "source_anchors": [
+        "小限對沖",
+        "本生本命宮起小限"
+      ],
+      "direction": "Yang male/Yin female forward, Yin male/Yang female backward; applies to layout of one star per palace, cycle progression itself uncertain",
+      "notes": "Do not equate 小限 here with 小運 on p.32. The source repeats 羊 for fourth and tenth month in a separate month list, p.111 reads 八豬 rather than transcription 八堵; no complete month/annual flying-star algorithm inferred.",
+      "status": "opposed start and layout direction executable with supplied small-limit coordinate; star order and cycle rate unresolved"
     }
   },
   "outcome_rule_families": [
@@ -543,91 +575,156 @@
   "per_star_outcome_coverage": [
     {
       "star": "紫微",
-      "source_locator": "Wikisource lines 1808–1880",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 1843–1915",
+      "raw_wikitext_line_range_1_based": [
+        1843,
+        1915
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天虚",
-      "source_locator": "Wikisource lines 1881–1956",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 1917–1993",
+      "raw_wikitext_line_range_1_based": [
+        1917,
+        1993
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天贵",
-      "source_locator": "Wikisource lines 1957–2029",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 1995–2067",
+      "raw_wikitext_line_range_1_based": [
+        1995,
+        2067
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天印",
-      "source_locator": "Wikisource lines 2030–2101",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2069–2141",
+      "raw_wikitext_line_range_1_based": [
+        2069,
+        2141
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天寿",
-      "source_locator": "Wikisource lines 2102–2173",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2143–2215",
+      "raw_wikitext_line_range_1_based": [
+        2143,
+        2215
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "红鸾",
-      "source_locator": "Wikisource lines 2174–2257",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2217–2301",
+      "raw_wikitext_line_range_1_based": [
+        2217,
+        2301
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天库",
-      "source_locator": "Wikisource lines 2258–2369",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2303–2381",
+      "raw_wikitext_line_range_1_based": [
+        2303,
+        2381
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
+    },
+    {
+      "star": "贯索",
+      "source_locator": "Pinned raw wikitext lines 2385–2415",
+      "raw_wikitext_line_range_1_based": [
+        2385,
+        2415
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "文昌",
-      "source_locator": "Wikisource lines 2370–2442",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2419–2491",
+      "raw_wikitext_line_range_1_based": [
+        2419,
+        2491
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天福",
-      "source_locator": "Wikisource lines 2443–2516",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2495–2569",
+      "raw_wikitext_line_range_1_based": [
+        2495,
+        2569
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天禄",
-      "source_locator": "Wikisource lines 2517–2594",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2573–2651",
+      "raw_wikitext_line_range_1_based": [
+        2573,
+        2651
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天杖",
-      "source_locator": "Wikisource lines 2595–2666",
-      "status": "probable section; requires exact heading collation"
+      "source_locator": "Pinned raw wikitext lines 2655–2727",
+      "raw_wikitext_line_range_1_based": [
+        2655,
+        2727
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天异",
-      "source_locator": "Wikisource lines 2667–2730",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2731–2769",
+      "raw_wikitext_line_range_1_based": [
+        2731,
+        2769
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
+    },
+    {
+      "star": "毛头",
+      "source_locator": "Pinned raw wikitext lines 2773–2799",
+      "raw_wikitext_line_range_1_based": [
+        2773,
+        2799
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天刃",
-      "source_locator": "Wikisource lines 2731–2794",
-      "status": "branch-by-branch outcome section located"
+      "source_locator": "Pinned raw wikitext lines 2803–2831",
+      "raw_wikitext_line_range_1_based": [
+        2803,
+        2831
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
+    },
+    {
+      "star": "天刑",
+      "source_locator": "Pinned raw wikitext lines 2835–2871",
+      "raw_wikitext_line_range_1_based": [
+        2835,
+        2871
+      ],
+      "status": "opening prose located; full branch verses and primary scan collation pending"
     },
     {
       "star": "天姚",
-      "source_locator": "Wikisource lines 2795–2854",
-      "status": "branch-by-branch outcome section located"
-    },
-    {
-      "star": "天贯/贯索",
-      "source_locator": "Wikisource lines 2995–3009 (raw wikitext snapshot bound above); NLC Volume III PDF p.57–58",
-      "status": "annual/limit outcome summary; no separate natal branch section confirmed",
-      "primary_scan_pdf_pages_1_based": [
-        57,
-        58
-      ]
-    },
-    {
-      "star": "天哭",
-      "source_locator": "Wikisource lines 3101–3107 (raw wikitext snapshot bound above); NLC Volume III PDF p.66–67",
-      "status": "annual/limit outcome summary; additional mortality passage at lines 384–387",
-      "primary_scan_pdf_pages_1_based": [
-        66,
-        67
-      ]
+      "source_locator": "Pinned raw wikitext lines 2875–2927",
+      "raw_wikitext_line_range_1_based": [
+        2875,
+        2927
+      ],
+      "status": "opening prose located at 2875; following verses refer to 吊客/哭, attribution unresolved"
     }
   ],
   "annual_limit_star_outcomes": [
@@ -2831,5 +2928,252 @@
     ],
     "explicitly_absent_section": "天空 is named in the natal list but has no separate section under this heading. Do not synthesize one or equate it with 天虛.",
     "scope_limit": "All eighteen section starts and ends visually located. These are section-level editorial summaries, not exhaustive character or condition-clause collation. 拱限, 照限, 拱照, 入限, and other contact terms remain source distinctions; no modern transit geometry or timing-layer default is assumed."
+  },
+  "natal_section_inventory": {
+    "heading": "洞微十八星斷",
+    "raw_heading_line_1_based": 1841,
+    "opening_prose_count": 17,
+    "outcome_section_boundary_line": 2929,
+    "absent_precise_headings": "No independently named 天空 or 天哭 opening prose in this range; last 天姚 range includes verses with 天哭/吊客 wording, do not assign silently. 貫索 natal section now identified; previous annual-only claim superseded.",
+    "scope": "Raw transcription headings audit. Full page-level and glyph collation still pending.",
+    "mixed_verse_block": {
+      "raw_wikitext_line_range_1_based": [
+        2879,
+        2927
+      ],
+      "primary_scan_pdf_pages_checked": [
+        49,
+        50
+      ],
+      "observation": "After 天姚 prose, p49 has 子 verse beginning 吊客 and 丑 with small 哭臨 text; p50 has 辰 verse beginning 破軍. No separate heading establishes attribution; preserve as mixed block."
+    }
+  },
+  "contact_geometry_evidence": {
+    "primary_scan_id": "nlc_xudaozang_vol167",
+    "primary_scan_pdf_pages_1_based": [
+      34,
+      35
+    ],
+    "raw_wikitext_line_1_based": 279,
+    "opposition_example": "Leo palace versus Aquarius palace explicitly called 對照. Contemporary historical convention maps Leo=午, Aquarius=子; same-source 子=寶瓶 and 寅=人馬 headings checked separately.",
+    "punctuation": "未 in 交限之年未便 is the negation 未便, not the Goat branch as date. Repetition of 人馬寅宮 limits in source is printed, not digital duplication.",
+    "same_branch_example": "人馬寅 palace and limit at 人馬寅 palace, no general outcome inference.",
+    "historical_comparators": [
+      {
+        "work": "古今律厯考 卷28",
+        "url": "https://zh.wikisource.org/zh-hant/古今律厯考_(四庫全書本)/卷28",
+        "locator": "zodiac branch mapping; line 122",
+        "role": "external historical mapping, not automatic correction of internal discordance"
+      },
+      {
+        "work": "古今圖書集成·藝術典 張果星宗四",
+        "url": "https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpfcu3dod6w2",
+        "locator": "三合曰拱，兩傍曰夾",
+        "role": "external lexical comparator only; trine partners ±4 candidate; not a universal Xudaozang rule"
+      }
+    ],
+    "internal_heading_variants": [
+      "Vol II p49 酉 金牛 vs Vol III p19 丑 祿到金牛; preserve conflict.",
+      "Vol III p14 scans 丑、寅、卯; raw transcription reverses 寅 and 卯."
+    ],
+    "unresolved": "Meaning and target layer for generic 拱限, 照限, 正照, 傍照, 三方; do not use opposing/harmony/adjacency arithmetic as automatic mappings."
+  },
+  "natal_prose_dignity_checks": {
+    "scope": "Ten opening-prose status clauses visually checked against primary NLC scans. Not the separate table or verse status method. Unlisted branches and categories are unknown, not weak or adverse. No scores, no alias inference.",
+    "rows": [
+      {
+        "star": "天贵",
+        "raw_wikitext_line_1_based": 1995,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 40,
+        "scan_reading": "廟樂旺宮辰廟寅樂亥旺",
+        "explicit_branch_statuses": {
+          "廟": [
+            "辰"
+          ],
+          "旺": [
+            "亥"
+          ],
+          "樂": [
+            "寅"
+          ]
+        },
+        "collation_note": ""
+      },
+      {
+        "star": "天印",
+        "raw_wikitext_line_1_based": 2069,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 45,
+        "scan_reading": "廟子旺辰樂卯",
+        "explicit_branch_statuses": {
+          "廟": [
+            "子"
+          ],
+          "旺": [
+            "辰"
+          ],
+          "樂": [
+            "卯"
+          ]
+        },
+        "collation_note": ""
+      },
+      {
+        "star": "天寿",
+        "raw_wikitext_line_1_based": 2143,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 50,
+        "scan_reading": "廟亥旺酉樂寅",
+        "explicit_branch_statuses": {
+          "廟": [
+            "亥"
+          ],
+          "旺": [
+            "酉"
+          ],
+          "樂": [
+            "寅"
+          ]
+        },
+        "collation_note": ""
+      },
+      {
+        "star": "天福",
+        "raw_wikitext_line_1_based": 2497,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 12,
+        "scan_reading": "廟卯旺寅申樂巳",
+        "explicit_branch_statuses": {
+          "廟": [
+            "卯"
+          ],
+          "旺": [
+            "寅",
+            "申"
+          ],
+          "樂": [
+            "巳"
+          ]
+        },
+        "collation_note": "Raw omits 巳 after 樂."
+      },
+      {
+        "star": "天杖",
+        "raw_wikitext_line_1_based": 2655,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 23,
+        "scan_reading": "廟子申亥旺未",
+        "explicit_branch_statuses": {
+          "廟": [
+            "子",
+            "申",
+            "亥"
+          ],
+          "旺": [
+            "未"
+          ]
+        },
+        "collation_note": "No explicit 樂."
+      },
+      {
+        "star": "天异",
+        "raw_wikitext_line_1_based": 2731,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 28,
+        "scan_reading": "廟丑未樂辰",
+        "explicit_branch_statuses": {
+          "廟": [
+            "丑",
+            "未"
+          ],
+          "樂": [
+            "辰"
+          ]
+        },
+        "collation_note": "No explicit 旺."
+      },
+      {
+        "star": "毛头",
+        "raw_wikitext_line_1_based": 2773,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 34,
+        "scan_reading": "廟子卯旺未戌樂寅",
+        "explicit_branch_statuses": {
+          "廟": [
+            "子",
+            "卯"
+          ],
+          "旺": [
+            "未",
+            "戌"
+          ],
+          "樂": [
+            "寅"
+          ]
+        },
+        "collation_note": "Raw punctuation missegments 旺."
+      },
+      {
+        "star": "天刃",
+        "raw_wikitext_line_1_based": 2803,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 38,
+        "scan_reading": "廟巳申旺午樂寅",
+        "explicit_branch_statuses": {
+          "廟": [
+            "巳",
+            "申"
+          ],
+          "旺": [
+            "午"
+          ],
+          "樂": [
+            "寅"
+          ]
+        },
+        "collation_note": ""
+      },
+      {
+        "star": "天刑",
+        "raw_wikitext_line_1_based": 2835,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 43,
+        "scan_reading": "廟寅戌旺酉樂午宮",
+        "explicit_branch_statuses": {
+          "廟": [
+            "寅",
+            "戌"
+          ],
+          "旺": [
+            "酉"
+          ],
+          "樂": [
+            "午"
+          ]
+        },
+        "collation_note": "Raw 成 is 戌 in scan."
+      },
+      {
+        "star": "天姚",
+        "raw_wikitext_line_1_based": 2875,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 47,
+        "scan_reading": "廟卯戌旺辰樂亥",
+        "explicit_branch_statuses": {
+          "廟": [
+            "卯",
+            "戌"
+          ],
+          "旺": [
+            "辰"
+          ],
+          "樂": [
+            "亥"
+          ]
+        },
+        "collation_note": ""
+      }
+    ]
   }
 }

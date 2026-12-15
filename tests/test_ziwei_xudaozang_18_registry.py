@@ -11,6 +11,28 @@ class Xudaozang18RegistryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads(REGISTRY.read_text(encoding="utf-8"))
 
+    def test_natal_prose_dignity_source_anchors(self):
+        rows = self.data["natal_prose_dignity_checks"]["rows"]
+        self.assertEqual(len(rows), 10)
+        known = {r["star"]: r for r in rows}
+        self.assertEqual(known["天福"]["explicit_branch_statuses"]["樂"], ["巳"])
+        self.assertEqual(known["天刑"]["explicit_branch_statuses"]["廟"], ["寅", "戌"])
+        self.assertNotIn("樂", known["天杖"]["explicit_branch_statuses"])
+        self.assertNotIn("旺", known["天异"]["explicit_branch_statuses"])
+        self.assertEqual(known["天福"]["pdf_page_1_based"], 12)
+        self.assertTrue(all(r["source_id"] in {"nlc_xudaozang_vol168", "nlc_xudaozang_vol169"} for r in rows))
+
+    def test_corrected_natal_inventory_preserves_unassigned_mixed_block(self):
+        rows=self.data["per_star_outcome_coverage"]
+        self.assertEqual(len(rows),17)
+        found={r["star"]: r["raw_wikitext_line_range_1_based"] for r in rows}
+        self.assertEqual(found["贯索"],[2385,2415])
+        self.assertEqual(found["毛头"],[2773,2799])
+        self.assertEqual(found["天刑"],[2835,2871])
+        self.assertNotIn("天哭",found)
+        self.assertNotIn("天空",found)
+        self.assertEqual(self.data["natal_section_inventory"]["mixed_verse_block"]["raw_wikitext_line_range_1_based"],[2879,2927])
+
     def test_three_primary_scan_volumes_are_present(self):
         volumes = self.data["source_witnesses"]
         self.assertEqual([x["volume"] for x in volumes], [

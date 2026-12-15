@@ -19,6 +19,17 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
             row["overlay_id"]: row for row in self.registry["dst_overlays"]
         }
 
+    def test_xian_followups_do_not_imply_fixed_local_clock(self):
+        source_ids = self.registry["sources"]
+        self.assertIn("XianWestCapitalDaily19360404", source_ids)
+        self.assertIn("still being prepared", source_ids["XianWestCapitalDaily19360404"]["supports"][0])
+        row = next(r for r in self.registry["relative_time_relations"]
+                   if r["relation_id"] == "xian-radio-standard-vs-local-19361003")
+        self.assertEqual(row["relative_offset_seconds"], 2700)
+        self.assertEqual(row["direction"], "clock_a_ahead_of_clock_b")
+        self.assertIsNone(row["absolute_utc_offsets"])
+        self.assertIn(row["source_id"], source_ids)
+
     def test_every_rule_has_sources_and_explicit_default_policy(self) -> None:
         source_ids = set(self.registry["sources"])
         self.assertTrue(self.rules)
@@ -196,7 +207,7 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn(21_600, {r["offset_seconds"] for r in before})
         self.assertIn(21_600, {r["offset_seconds"] for r in transition_1959})
         self.assertIn(28_800, {r["offset_seconds"] for r in transition_1959})
-        self.assertEqual({r["offset_seconds"] for r in transition_1960}, {28_800})
+        self.assertEqual({r["offset_seconds"] for r in transition_1960}, {21_600,28_800})
         self.assertIn(
             "conjectures a second-half-1959 switch",
             self.rules["tibet-utc6-until-1959"]["notes"],
@@ -237,6 +248,27 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("does not name the month", end_source["limitations"][0])
         result = dst_overlays_for_date("macau", "1942-05-01")
         self.assertEqual(result[0]["date_status"], "possible_overlay_but_exact_dates_not_in_registry")
+
+    def test_tibet_1960_conditional_continuation_is_not_a_default(self):
+        candidate = self.rules["tibet-utc6-1960-later-transition-candidate"]
+        self.assertEqual(candidate["offset_seconds"], 21600)
+        self.assertFalse(candidate["default_eligible"])
+        self.assertIn("conditional", candidate["evidence_grade"])
+        self.assertIn(candidate["rule_id"], {r["rule_id"] for r in rules_for_date("tibet", "1960-01-01")})
+        self.assertEqual({r["offset_seconds"] for r in rules_for_date("tibet", "1960-01-01")}, {21_600,28_800})
+        self.assertIn(candidate["rule_id"], {r["rule_id"] for r in rules_for_date("tibet", "1960-12-31")})
+        self.assertNotIn(candidate["rule_id"], {r["rule_id"] for r in rules_for_date("tibet", "1961-01-01")})
+        self.assertIn("directly inspected", self.rules["tibet-beijing-time-1959-candidate"]["evidence_grade"].replace("_"," "))
+
+    def test_xian_concurrent_1936_source_not_proposed_offset(self):
+        candidates=rules_for_date("xian","1936-03-26")
+        actual=[r for r in candidates if r["rule_id"].startswith("xian-1936-")]
+        self.assertEqual(len(actual),3)
+        self.assertEqual({r["offset_seconds"] for r in actual},{None,28800})
+        self.assertTrue(all(not r["default_eligible"] for r in actual))
+        self.assertTrue(all("XiJingRiBao_1936_03_26_StandardClockProposal" in r["source_ids"] for r in actual))
+        self.assertTrue(all("proposed" in r["notes"] for r in actual))
+        self.assertEqual(sum(r["offset_seconds"] is None for r in actual),2)
 
     def test_xian_and_chengdu_local_notice_provenance_remains_visible(self) -> None:
         xian = self.rules["xian-beijing-time-from-1949-11-03"]

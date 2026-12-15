@@ -10,11 +10,35 @@ from ziwei_xudaozang_18 import (
     ANNUAL_SEQUENCE_A, ANNUAL_SEQUENCE_B, BRANCH_INDEX,
     annual_star_sequence, body_palace_branch, life_palace_branch, major_limit_branch,
     month_based_star_positions, small_fortune_contract, stem_polarity_variants,
-    tian_ku_branch, year_based_star_positions,
+    tian_ku_branch, year_based_star_positions, annual_star_positions,
+    annual_year_branch_candidate, small_fortune_branches, opposite_branch,
+    yun_limit_star_placement_contract, gong_trine_comparator_candidate,
+    natal_prose_dignity_status,
 )
 
 
 class Xudaozang18FlyingStarsTests(unittest.TestCase):
+    def test_natal_prose_dignity_known_and_unknown(self):
+        checked = {
+            "天贵": ("辰", "亥", "寅"),
+            "天印": ("子", "辰", "卯"),
+            "天寿": ("亥", "酉", "寅"),
+            "天福": ("卯", "寅申", "巳"),
+            "天杖": ("子申亥", "未", ""),
+            "天异": ("丑未", "", "辰"),
+            "毛头": ("子卯", "未戌", "寅"),
+            "天刃": ("巳申", "午", "寅"),
+            "天刑": ("寅戌", "酉", "午"),
+            "天姚": ("卯戌", "辰", "亥"),
+        }
+        for name, groups in checked.items():
+            expected = {b: status for g, status in zip(groups, ("廟", "旺", "樂")) for b in g}
+            for b, idx in BRANCH_INDEX.items():
+                self.assertEqual(natal_prose_dignity_status(name, idx), expected.get(b))
+        self.assertIsNone(natal_prose_dignity_status("天空", 0))
+        with self.assertRaises(ValueError):
+            natal_prose_dignity_status("天印", 12)
+
     def test_year_based_sequence_uses_birth_year_branch_not_lunar_day(self):
         for year in range(12):
             verse = year_based_star_positions(year, sequence_variant="verse")
@@ -119,6 +143,54 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
         self.assertIsNone(ren["source_literal_raw"])
         self.assertEqual(ren["source_literal_if_王_is_壬"], "yin")
         self.assertEqual(ren["conventional_standard"], "yang")
+
+    def test_annual_forward_with_explicit_anchor_two_variants(self):
+        for start in range(12):
+            expected = list(range(start, 12)) + list(range(start))
+            for variant in ("太阴", "大阴"):
+                actual = annual_star_positions(start, variant=variant)
+                self.assertEqual([b for _,b in actual], expected)
+                self.assertEqual(dict(actual)["岁破"], opposite_branch(start))
+                self.assertEqual(actual[3][0], variant)
+                candidate = annual_year_branch_candidate(start, variant=variant)
+                self.assertEqual(candidate["star_positions"], actual)
+                self.assertEqual(candidate["status"], "EXTERNAL_HISTORICAL_COMPARATOR_CANDIDATE")
+
+    def test_small_fortune_source_arm_and_unselected_other_arm(self):
+        for n in range(25):
+            self.assertEqual(small_fortune_branches("male","yang",2,5,n),
+                {"source_explicit_shen_reverse": (8-n)%12})
+            other = small_fortune_branches("female","yang",2,5,n)
+            self.assertEqual(other, {"hypothesis_life_forward":(2+n)%12,
+                "hypothesis_life_reverse":(2-n)%12, "hypothesis_body_forward":(5+n)%12,
+                "hypothesis_body_reverse":(5-n)%12})
+        with self.assertRaises(ValueError):
+            small_fortune_branches("male","yang",0,0,-1)
+
+    def test_opposed_layout_does_not_select_small_limit_cycle(self):
+        for b in range(12):
+            self.assertEqual(opposite_branch(opposite_branch(b)),b)
+            for gender,polarity,expected in [
+                ("male","yang",1),("female","yin",1),
+                ("male","yin",-1),("female","yang",-1)]:
+                c=yun_limit_star_placement_contract(b,gender,polarity,2)
+                self.assertEqual(c["named_xiaoxian_start_branch"],2)
+                self.assertEqual(c["opposed_layout_start_branch"],(b+6)%12)
+                self.assertEqual(c["layout_direction"],expected)
+                self.assertIsNone(c["cycle_rate"])
+                self.assertIsNone(c["cycle_direction"])
+        self.assertEqual(opposite_branch(BRANCH_INDEX["午"]),BRANCH_INDEX["子"])
+        with self.assertRaises(ValueError):
+            opposite_branch(True)
+
+    def test_trine_lexical_comparator_is_not_historical_default(self):
+        groups = [{0,4,8},{1,5,9},{2,6,10},{3,7,11}]
+        for a in range(12):
+            group = next(g for g in groups if a in g)
+            for b in range(12):
+                result = gong_trine_comparator_candidate(a,b)
+                self.assertEqual(result["trine_partner"],b in group-{a})
+                self.assertEqual(result["source_contact_equivalence"],"NOT_ESTABLISHED_FOR_XUDAOZANG")
 
     def test_invalid_inputs_fail_closed(self):
         with self.assertRaises(ValueError):
