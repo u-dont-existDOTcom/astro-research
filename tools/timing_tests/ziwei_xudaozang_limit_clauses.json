@@ -1,0 +1,2356 @@
+{
+  "schema_version": 1,
+  "system_id": "xudaozang_1607_18_flying_stars",
+  "status": "PROVISIONAL_TRANSCRIPTION_CLAUSE_BINDINGS_NOT_PREDICTIVE",
+  "source_scan_sha256": "7b5bfc67bc5729800e222ded2fb6442efdca0d29a335856acc62d9aea1116e67",
+  "raw_wikitext_sha256": "223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78",
+  "coverage_scope": "Selected test-relevant clauses in every located section; not all glyphs, all role conditions, or all clauses. Historical mortality statements intentionally not rendered as individual prediction predicates. Inherited conditions and group logic are editorial hypotheses, not source-settled conjunctions.",
+  "condition_semantics": "Each row is a candidate AND of named conditions; undefined terms/groups are atomic unresolved evidence, not expanded or silently equated to other terms. Missing evidence is unknown. No geometry, duration, layer, dignity, star identity, or score default.",
+  "rows": [
+    {
+      "id": "XDL-001",
+      "section_star": "紫微",
+      "source_line": 2931,
+      "source_anchor": "拱限",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition",
+        "career advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-002",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "營業增産",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "business expansion"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "commoner_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-003",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "學主名譽",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "scholarly reputation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "student_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-004",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "貴人加官",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "official advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "official_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-005",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "亥卯三方",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition",
+        "social advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "hai_mao_three_direction_good_star_contact",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-006",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "僧道有清高",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "religious or scholarly standing"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "religious_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-007",
+      "section_star": "紫微",
+      "source_line": 2933,
+      "source_anchor": "婦人必旺夫家",
+      "source_section_pdf_pages": [
+        52,
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "spouse household prosperity (historical role claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ziwei_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "woman_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-008",
+      "section_star": "天虚",
+      "source_line": 2939,
+      "source_anchor": "星照限",
+      "source_section_pdf_pages": [
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "financial loss",
+        "false alarms",
+        "reputation loss"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxu_zhao_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-009",
+      "section_star": "天虚",
+      "source_line": 2939,
+      "source_anchor": "刑哭姚刃沖並",
+      "source_section_pdf_pages": [
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "tianxu_zhao_limit;xing_ku_yao_ren_chong_bing_group_unresolved"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxu_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_ku_yao_ren_chong_bing_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-010",
+      "section_star": "天虚",
+      "source_line": 2939,
+      "source_anchor": "虛會刑殺並限",
+      "source_section_pdf_pages": [
+        53
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "family adversity",
+        "official trouble",
+        "historical illness claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "xu_xing_sha_hui_bing_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-011",
+      "section_star": "天贵",
+      "source_line": 2945,
+      "source_anchor": "天貴星拱限",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "general fortune"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-012",
+      "section_star": "天贵",
+      "source_line": 2947,
+      "source_anchor": "文人及第",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "examination success"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "scholar_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-013",
+      "section_star": "天贵",
+      "source_line": 2947,
+      "source_anchor": "官貴升遷",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "official advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "official_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-014",
+      "section_star": "天贵",
+      "source_line": 2947,
+      "source_anchor": "士庶發財",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "commoner_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-015",
+      "section_star": "天贵",
+      "source_line": 2947,
+      "source_anchor": "僧道衣缽",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "religious-role prosperity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "religious_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-016",
+      "section_star": "天贵",
+      "source_line": 2947,
+      "source_anchor": "女人遇此",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "spouse wealth",
+        "title (historical role claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "woman_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-017",
+      "section_star": "天贵",
+      "source_line": 2951,
+      "source_anchor": "貴星入限",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_entry",
+      "direction": "favorable",
+      "historical_domains": [
+        "general fortune despite adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_ru_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-018",
+      "section_star": "天贵",
+      "source_line": 2953,
+      "source_anchor": "文者遇之",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_entry",
+      "direction": "favorable",
+      "historical_domains": [
+        "examination success"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_ru_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "scholar_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-019",
+      "section_star": "天贵",
+      "source_line": 2953,
+      "source_anchor": "官貴逢此",
+      "source_section_pdf_pages": [
+        53,
+        54
+      ],
+      "timing_qualifier": "limit_entry",
+      "direction": "favorable",
+      "historical_domains": [
+        "official recognition"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tiangui_ru_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "official_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-020",
+      "section_star": "天印",
+      "source_line": 2959,
+      "source_anchor": "天印星拱限",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "career advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "official_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-021",
+      "section_star": "天印",
+      "source_line": 2959,
+      "source_anchor": "士庶則創業",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "business creation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "commoner_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-022",
+      "section_star": "天印",
+      "source_line": 2959,
+      "source_anchor": "廟旺高強",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "authority and leadership"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "miao_wang_high_strength_palace",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-023",
+      "section_star": "天印",
+      "source_line": 2959,
+      "source_anchor": "不入局者",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "wealth and influential contacts despite weakness"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "not_in_configuration",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "weak_palace",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-024",
+      "section_star": "天印",
+      "source_line": 2959,
+      "source_anchor": "僧道清職",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "religious-role office"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "religious_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-025",
+      "section_star": "天印",
+      "source_line": 2963,
+      "source_anchor": "運限如逢",
+      "source_section_pdf_pages": [
+        54,
+        55
+      ],
+      "timing_qualifier": "limit_unspecified",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition",
+        "official advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyin_yun_limit_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-026",
+      "section_star": "天寿",
+      "source_line": 2971,
+      "source_anchor": "天壽星拱限",
+      "source_section_pdf_pages": [
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "general fortune"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianshou_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-027",
+      "section_star": "天寿",
+      "source_line": 2971,
+      "source_anchor": "更遇吉星",
+      "source_section_pdf_pages": [
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition",
+        "protection"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianshou_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-028",
+      "section_star": "天寿",
+      "source_line": 2973,
+      "source_anchor": "四破無侵",
+      "source_section_pdf_pages": [
+        55
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "additional favorable events"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianshou_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_encounter",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "four_breaks_absent",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-029",
+      "section_star": "红鸾",
+      "source_line": 2979,
+      "source_anchor": "紅鸾星拱限",
+      "source_section_pdf_pages": [
+        55,
+        56
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "wealth",
+        "marriage"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "hongluan_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-030",
+      "section_star": "红鸾",
+      "source_line": 2979,
+      "source_anchor": "會祿貴",
+      "source_section_pdf_pages": [
+        55,
+        56
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition",
+        "advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "hongluan_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "lu_gui_hui_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-031",
+      "section_star": "红鸾",
+      "source_line": 2979,
+      "source_anchor": "不入廟",
+      "source_section_pdf_pages": [
+        55,
+        56
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "loss",
+        "mourning",
+        "disruption"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "hongluan_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "not_in_miao",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianyi_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-032",
+      "section_star": "天库",
+      "source_line": 2985,
+      "source_anchor": "天庫星拱限",
+      "source_section_pdf_pages": [
+        56,
+        57
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianku_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-033",
+      "section_star": "天库",
+      "source_line": 2985,
+      "source_anchor": "入廟旺方",
+      "source_section_pdf_pages": [
+        56,
+        57
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "commerce",
+        "substantial wealth"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianku_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "miao_wang_location",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-034",
+      "section_star": "天库",
+      "source_line": 2985,
+      "source_anchor": "無刑星",
+      "source_section_pdf_pages": [
+        56,
+        57
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "substantial wealth"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianku_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "miao_wang_location",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_star_absent",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-035",
+      "section_star": "天库",
+      "source_line": 2989,
+      "source_anchor": "十年之內",
+      "source_section_pdf_pages": [
+        56,
+        57
+      ],
+      "timing_qualifier": "explicit_decade",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain within decade"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianku_palace_in_configuration",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-036",
+      "section_star": "天库",
+      "source_line": 2991,
+      "source_anchor": "外位相逢",
+      "source_section_pdf_pages": [
+        56,
+        57
+      ],
+      "timing_qualifier": "explicit_decade",
+      "direction": "favorable",
+      "historical_domains": [
+        "official recognition"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianku_palace_in_configuration",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "favorable_outer_position_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-037",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "貫索星拱限",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-038",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "天庫會之",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "windfall"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "life_palace_miao_wang_context",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianku_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-039",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "紅鸾拱之",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain",
+        "recommendation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "hongluan_gong",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-040",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "三合會吉星",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "general fortune"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_sanhe_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-041",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "三合文刑",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "legal dispute"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "wen_xing_sanhe_gong",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-042",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "吉星拱合",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "mitigating",
+      "historical_domains": [
+        "legal relief"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "wen_xing_sanhe_gong",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_gong_he",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-043",
+      "section_star": "贯索",
+      "source_line": 2997,
+      "source_anchor": "加惡曜",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "separation",
+        "loss",
+        "disputes"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "adverse_star_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-044",
+      "section_star": "贯索",
+      "source_line": 3003,
+      "source_anchor": "歲限相逢",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "annual_limit_interaction",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guansuo_sui_limit_encounter",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_gong_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-045",
+      "section_star": "贯索",
+      "source_line": 3009,
+      "source_anchor": "歲限相逢處",
+      "source_section_pdf_pages": [
+        57,
+        58
+      ],
+      "timing_qualifier": "annual_limit_interaction",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "guanlu_literal_name_sui_limit_encounter",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 58,
+        "reading": "貫祿",
+        "note": "Printed name in this verse differs from 貫索 section heading. Identity is not unified."
+      }
+    },
+    {
+      "id": "XDL-046",
+      "section_star": "文昌",
+      "source_line": 3013,
+      "source_anchor": "文昌爲天福",
+      "source_section_pdf_pages": [
+        58,
+        59
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "official recognition",
+        "property gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "wenchang_named_tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 58,
+        "reading": "文昌為天福星拱限",
+        "note": "The same volume prints a separate 天福 section on p.59."
+      }
+    },
+    {
+      "id": "XDL-047",
+      "section_star": "文昌",
+      "source_line": 3013,
+      "source_anchor": "限到亥卯未宮",
+      "source_section_pdf_pages": [
+        58,
+        59
+      ],
+      "timing_qualifier": "limit_branch_explicit",
+      "direction": "favorable",
+      "historical_domains": [
+        "financial gain",
+        "advancement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "wenchang_named_tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "limit_hai_mao_wei",
+          "kind": "limit_branch_in",
+          "allowed_branches": [
+            3,
+            7,
+            11
+          ]
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 58,
+        "reading": "限到亥卯未宮",
+        "note": "Branch set and preceding 文昌為天福 wording visually confirmed; no limit-type default."
+      }
+    },
+    {
+      "id": "XDL-048",
+      "section_star": "文昌",
+      "source_line": 3013,
+      "source_anchor": "遇貴祿星",
+      "source_section_pdf_pages": [
+        58,
+        59
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition or bestowed title"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "wenchang_named_tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "gui_lu_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-049",
+      "section_star": "文昌",
+      "source_line": 3013,
+      "source_anchor": "女人臨此",
+      "source_section_pdf_pages": [
+        58,
+        59
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "family prosperity (historical role claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "wenchang_named_tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "woman_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-050",
+      "section_star": "文昌",
+      "source_line": 3017,
+      "source_anchor": "吉星相照",
+      "source_section_pdf_pages": [
+        58,
+        59
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "reputation",
+        "property gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "wenchang_good_star_mutual_zhao",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-051",
+      "section_star": "天福",
+      "source_line": 3025,
+      "source_anchor": "天福星供限",
+      "source_section_pdf_pages": [
+        59,
+        60
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "career",
+        "property",
+        "financial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 59,
+        "reading": "天福星拱限",
+        "note": "Raw transcription has 供; scan has 拱. Corrected operational lexical atom, preserving raw locator."
+      }
+    },
+    {
+      "id": "XDL-052",
+      "section_star": "天福",
+      "source_line": 3025,
+      "source_anchor": "女人膺此",
+      "source_section_pdf_pages": [
+        59,
+        60
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "family prosperity (historical role claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianfu_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "woman_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-053",
+      "section_star": "天福",
+      "source_line": 3029,
+      "source_anchor": "限逢天福",
+      "source_section_pdf_pages": [
+        59,
+        60
+      ],
+      "timing_qualifier": "limit_unspecified",
+      "direction": "favorable",
+      "historical_domains": [
+        "household prosperity",
+        "property",
+        "family growth"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianfu_limit_encounter",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 60,
+        "reading": "限逢天福",
+        "note": "The property line ends 田莊, not the raw transcription 田注."
+      }
+    },
+    {
+      "id": "XDL-054",
+      "section_star": "天禄",
+      "source_line": 3037,
+      "source_anchor": "天祿照限",
+      "source_section_pdf_pages": [
+        60,
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "plans fulfilled",
+        "financial gain",
+        "career"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianlu_zhao_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-055",
+      "section_star": "天禄",
+      "source_line": 3039,
+      "source_anchor": "災困徒流",
+      "source_section_pdf_pages": [
+        60,
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "reprieve",
+        "reinstatement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianlu_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "adversity_or_official_reversal_context",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-056",
+      "section_star": "天禄",
+      "source_line": 3041,
+      "source_anchor": "商人暗覓",
+      "source_section_pdf_pages": [
+        60,
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "commercial gain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianlu_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "merchant_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-057",
+      "section_star": "天禄",
+      "source_line": 3041,
+      "source_anchor": "文武須持",
+      "source_section_pdf_pages": [
+        60,
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "official authority"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianlu_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "civil_or_military_official_role",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-058",
+      "section_star": "天禄",
+      "source_line": 3049,
+      "source_anchor": "流歲紅鸾照",
+      "source_section_pdf_pages": [
+        60,
+        61
+      ],
+      "timing_qualifier": "annual_and_explicit_decade",
+      "direction": "favorable",
+      "historical_domains": [
+        "recognition within decade"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianlu_palace_context",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "annual_hongluan_zhao",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 61,
+        "reading": "流歲紅鸞照",
+        "note": "The same line explicitly continues with a ten-year qualifier; not an exact-year event date."
+      }
+    },
+    {
+      "id": "XDL-059",
+      "section_star": "天杖",
+      "source_line": 3055,
+      "source_anchor": "天仗星拱限",
+      "source_section_pdf_pages": [
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "disruption",
+        "historical illness claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianzhang_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 61,
+        "reading": "天杖星拱限",
+        "note": "Raw transcription has 仗; scan has 杖."
+      }
+    },
+    {
+      "id": "XDL-060",
+      "section_star": "天杖",
+      "source_line": 3055,
+      "source_anchor": "若加刑刃",
+      "source_section_pdf_pages": [
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "legal trouble",
+        "confinement"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianzhang_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_ren_added_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-061",
+      "section_star": "天杖",
+      "source_line": 3055,
+      "source_anchor": "在疾厄宮",
+      "source_section_pdf_pages": [
+        61
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "historical illness claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianzhang_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianzhang_in_health_palace",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-062",
+      "section_star": "天异",
+      "source_line": 3061,
+      "source_anchor": "天異星拱限",
+      "source_section_pdf_pages": [
+        61,
+        62
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "property loss",
+        "mourning"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyi_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-063",
+      "section_star": "天异",
+      "source_line": 3061,
+      "source_anchor": "若加天姚",
+      "source_section_pdf_pages": [
+        61,
+        62
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "relocation",
+        "loss",
+        "dispute"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyi_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianyao_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-064",
+      "section_star": "天异",
+      "source_line": 3061,
+      "source_anchor": "加惡星",
+      "source_section_pdf_pages": [
+        61,
+        62
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "serious adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyi_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "adverse_star_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-065",
+      "section_star": "天异",
+      "source_line": 3061,
+      "source_anchor": "入廟者",
+      "source_section_pdf_pages": [
+        61,
+        62
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "qualified",
+      "historical_domains": [
+        "adversity still mentioned",
+        "wording unresolved"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyi_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "in_miao",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-066",
+      "section_star": "天异",
+      "source_line": 3061,
+      "source_anchor": "三方有吉星",
+      "source_section_pdf_pages": [
+        61,
+        62
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "mitigating",
+      "historical_domains": [
+        "harm mitigation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyi_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_three_direction_presence",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-067",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "毛頭照限",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "disruption",
+        "relocation",
+        "official trouble"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-068",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "虛哭星釣合",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "maotou_zhao_limit;xu_ku_diaohe_group_unresolved"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xu_ku_diaohé_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-069",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "刑星並沖",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "loss",
+        "mourning"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_star_bing_chong",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-070",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "限廟旺之地",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "favorable",
+      "historical_domains": [
+        "status",
+        "leadership"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "limit_miao_wang",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_added",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 63,
+        "reading": "主富貴",
+        "note": "Raw transcription 主當貴 differs from printed 主富貴 in this qualified outcome."
+      }
+    },
+    {
+      "id": "XDL-071",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "不入廟旺",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "disruption"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "not_in_miao_wang",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-072",
+      "section_star": "毛头",
+      "source_line": 3067,
+      "source_anchor": "三方有吉星拱會",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "mitigating",
+      "historical_domains": [
+        "harm mitigation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "good_star_three_direction_gong_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-073",
+      "section_star": "毛头",
+      "source_line": 3073,
+      "source_anchor": "歲歲限皆臨",
+      "source_section_pdf_pages": [
+        62,
+        63
+      ],
+      "timing_qualifier": "annual_limit_interaction_uncertain",
+      "direction": "qualified",
+      "historical_domains": [
+        "intensification wording uncertain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "maotou_sui_sui_limit_all_lin_literal",
+          "kind": "explicit_evidence"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 63,
+        "reading": "歲歲限皆臨",
+        "note": "Repeated 歲 is visible; no silent emendation or automatic clock binding."
+      }
+    },
+    {
+      "id": "XDL-074",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "天刑星拱限",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "legal trouble",
+        "financial loss",
+        "family adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-075",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "加姚異刃星",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "historical injury claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "yao_yi_ren_added_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-076",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "加哭星",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "fear",
+        "separation",
+        "loss"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tian_ku_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-077",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "加天杖",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "legal trouble"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianzhang_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-078",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "會惡曜沖並",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "historical illness claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "adverse_star_hui_chong_bing",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-079",
+      "section_star": "天刑",
+      "source_line": 3079,
+      "source_anchor": "與吉星同宮",
+      "source_section_pdf_pages": [
+        63,
+        64
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "mitigating",
+      "historical_domains": [
+        "harm may change to favorable"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianxing_gong_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_good_same_palace",
+          "kind": "xing_good_same_palace"
+        }
+      ],
+      "selected_primary_scan_check": {
+        "pdf_page_1_based": 64,
+        "reading": "與吉星同宮",
+        "note": "Explicit same-palace condition visually confirmed; source does not select an input layer or a benefic membership algorithm."
+      }
+    },
+    {
+      "id": "XDL-080",
+      "section_star": "天刃",
+      "source_line": 3085,
+      "source_anchor": "天刃星拱照",
+      "source_section_pdf_pages": [
+        64,
+        65
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "financial loss",
+        "family disruption",
+        "historical injury claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianren_gong_zhao",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-081",
+      "section_star": "天刃",
+      "source_line": 3085,
+      "source_anchor": "正照並對照",
+      "source_section_pdf_pages": [
+        64,
+        65
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "serious adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianren_zheng_or_dui_zhao_candidate",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-082",
+      "section_star": "天刃",
+      "source_line": 3085,
+      "source_anchor": "刑星中並",
+      "source_section_pdf_pages": [
+        64,
+        65
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianren_gong_zhao",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "xing_star_zhong_bing_literal",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-083",
+      "section_star": "天刃",
+      "source_line": 3085,
+      "source_anchor": "太歲三合",
+      "source_section_pdf_pages": [
+        64,
+        65
+      ],
+      "timing_qualifier": "annual_limit_interaction",
+      "direction": "adverse",
+      "historical_domains": [
+        "severe household adversity (historical claim only)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "adverse_stars_in_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tai_sui_sanhe",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "adverse_star_in_configuration",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-084",
+      "section_star": "天姚",
+      "source_line": 3091,
+      "source_anchor": "天姚星照限",
+      "source_section_pdf_pages": [
+        65,
+        66
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "water-related adversity (historical claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyao_zhao_limit",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-085",
+      "section_star": "天姚",
+      "source_line": 3091,
+      "source_anchor": "若加天異",
+      "source_section_pdf_pages": [
+        65,
+        66
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "adverse",
+      "historical_domains": [
+        "loss",
+        "dispute"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyao_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "tianyi_added",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-086",
+      "section_star": "天姚",
+      "source_line": 3091,
+      "source_anchor": "如入廟者",
+      "source_section_pdf_pages": [
+        65,
+        66
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "mitigating",
+      "historical_domains": [
+        "adversity changes to favorable"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyao_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "in_miao",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-087",
+      "section_star": "天姚",
+      "source_line": 3095,
+      "source_anchor": "歲限同",
+      "source_section_pdf_pages": [
+        65,
+        66
+      ],
+      "timing_qualifier": "annual_limit_interaction",
+      "direction": "favorable",
+      "historical_domains": [
+        "relationship happiness"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tianyao_yun_encounter",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "sui_limit_same",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "body_life_hongluan_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-088",
+      "section_star": "天哭",
+      "source_line": 3103,
+      "source_anchor": "又遇流年惡曜",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "annual_limit_interaction",
+      "direction": "adverse",
+      "historical_domains": [
+        "severe adversity (historical claim)"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tian_ku_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "annual_adverse_star_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-089",
+      "section_star": "天哭",
+      "source_line": 3103,
+      "source_anchor": "三方拱照",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "limit_contact",
+      "direction": "qualified",
+      "historical_domains": [
+        "external or mourning context",
+        "wording uncertain"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tian_ku_zhao_limit",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "three_direction_gong_zhao",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-090",
+      "section_star": "天哭",
+      "source_line": 3107,
+      "source_anchor": "正照傍照",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "explicit_decade_context",
+      "direction": "adverse",
+      "historical_domains": [
+        "adversity"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tian_ku_zheng_or_pang_zhao_candidate",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-091",
+      "section_star": "天哭",
+      "source_line": 3107,
+      "source_anchor": "哭虛相會",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "explicit_decade_context",
+      "direction": "adverse",
+      "historical_domains": [
+        "official trouble",
+        "historical illness claim"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "tian_ku_zheng_or_pang_zhao_candidate",
+          "kind": "explicit_evidence"
+        },
+        {
+          "id": "ku_xu_hui",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-092",
+      "section_star": "天哭",
+      "source_line": 3107,
+      "source_anchor": "哭異相逢",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "explicit_decade_context",
+      "direction": "adverse",
+      "historical_domains": [
+        "relocation",
+        "loss",
+        "litigation"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ku_yi_encounter",
+          "kind": "explicit_evidence"
+        }
+      ]
+    },
+    {
+      "id": "XDL-093",
+      "section_star": "天哭",
+      "source_line": 3107,
+      "source_anchor": "哭異姚相會",
+      "source_section_pdf_pages": [
+        66,
+        67
+      ],
+      "timing_qualifier": "explicit_decade_context",
+      "direction": "adverse",
+      "historical_domains": [
+        "financial loss",
+        "disruption"
+      ],
+      "conditions_all_provisional": [
+        {
+          "id": "ku_yi_yao_hui_group_unresolved",
+          "kind": "explicit_evidence"
+        }
+      ]
+    }
+  ],
+  "selected_scan_checks_count": 10
+}

@@ -199,6 +199,10 @@ The raw wikitext snapshot (SHA-256 `223de663bfa45e5421a07f5af8b718d1c725e9ceda1f
 
 Notably, the natal-list 天空 has no separate section under this heading; do not manufacture one from 天虛. 文昌 is introduced as 天福 in its own passage but the following 天福 section is distinct, so neither is collapsed into the other. The pages 59–60 include overlapping text from the 天福 section, not an independent nineteenth section. Contact terms including 拱限, 照限, 拱照 and 入限, plus same-palace, opposition and three-direction modifiers, remain distinct. The registry includes short trigger anchors and condition notes; assigning them to modern geometrical aspects, annual versus decade windows, or a net score requires further source work. Historical health/longevity claims are not clinical or individual mortality predictions.
 
+### 2026-12-15 — provisional clause bindings
+
+See [conditional limit-clause bindings](ziwei-xudaozang-limit-clause-bindings-20261215.md): 93 selected candidate clauses across the 18 sections, ten directly checked scan anchors and two explicit-coordinate predicates. General contact geometry and timing-layer assignments remain unresolved; these are conjunction diagnostics, not event scores.
+
 ## Comparison with the modern 14-star engine
 
 | Axis | Modern 14-star engine | 1607 Xudaozang method |

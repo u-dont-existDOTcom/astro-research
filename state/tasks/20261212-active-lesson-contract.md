@@ -164,3 +164,13 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Verification: 26 focused tests and 740 full-suite tests passed; repository audit 0 errors/4 existing warnings. Measured 12.11 seconds test time for one focused and one full invocation (4.31% of 281.19-second measurement window), no forced redundant runs. No participant inputs or scores used.
 - Lesson: distinguish an unclear character in a worked example from a fully specified arithmetic instruction elsewhere in the same primary source. Use explicit source example and independent step count to validate calculations; compare the source's complete visible section headings against the prior registry to expose genuinely missing coverage. Pin the transcription representation and hash because line numbers can change between renderings.
 - Next: exact conditional/geometry binding of the 18 limit sections, full 37-clause birth-hour collation, annual anchor, other small-fortune arm, regional clock sources and Jielan facsimile. Keep PR #54 draft/unmerged.
+
+
+## 2026-12-15 further continuation — bounded limit-clause bindings
+
+- Applied source-interpretation-provenance, active canonical task routing, test-efficiency measurement and existing public Zi Wei clause-binding approach. The active branch and exact prior remote head were verified before edits.
+- Selected 93 provisional outcome-clause bindings across all 18 sections; exact raw anchors checked against pinned text at their line. Rechecked selected load-bearing primary-image glyphs and conditions on six PDF pages. No generic geometry or clock assumption introduced.
+- Transferable lesson: do not equate lexical star-contact verbs or reuse modern-system geometry just because terms look familiar; a Boolean condition adapter should preserve unknown evidence and refuse input overrides of explicit coordinate checks. Primary scan and raw wording are distinct records.
+- Next: complete clause and glyph collation, recover source contact geometry, annual anchor, alternate small-fortune arm, regional civil-time and Jielan witnesses. No personal scoring; keep draft PR open and unmerged.
+
+- Local verification: 35 focused tests before selected-scan regression; 750 full-suite tests passed including that additional regression. Audit 0 errors/4 existing warnings. Test measurement: 14.80 seconds (6.10% of 242.70 seconds), one focused and one full invocation, no forced redundant greens.

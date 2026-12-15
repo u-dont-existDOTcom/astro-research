@@ -278,5 +278,34 @@
     },
     "privacy_boundary": "Historical public-source records and invented tests only; no personal inputs, scores or private evidence.",
     "publication_state": "Local research candidate passed tests; exact publication receipt recorded separately after push."
+  },
+  "xudaozang_limit_clause_checkpoint_20261215": {
+    "previous_verified_remote_head": "75ffe4e30becd1ebecd5b02952c38c9d969a7d7e",
+    "completed": [
+      "93 selected provisional clauses across 18 sections; all raw anchors checked at exact pinned transcription line.",
+      "Ten primary-image anchor checks on PDF pages 58, 59, 60, 61, 63, 64. Corrected raw 供/拱, 仗/杖, 田注/田莊 and 當貴/富貴 discrepancies or preserved raw/scan side by side.",
+      "Two executable explicit branch predicates (12 branch and 144 branch-pair fixtures), no default timing layer, benefic taxonomy or contact geometry, tri-state conjunction diagnostic."
+    ],
+    "remaining": [
+      "Complete clause/glyph collation and explicit group logic, annual anchor, other small-fortune arm, contact geometry, natal per-star branches.",
+      "Regional timekeeping notices and independent Jielan witness.",
+      "Freeze alternatives before independent empirical validation."
+    ],
+    "privacy_boundary": "Historical source-derived clauses and invented test coordinates only. No participant records or scores.",
+    "publication_state": "Local increment; verify exact remote head and hosted CI in separate receipt.",
+    "verification": {
+      "focused_tests_before_selected_scan_regression": 35,
+      "full_tests": 750,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "telemetry": {
+        "elapsed_seconds": 242.7,
+        "observed_test_seconds": 14.8,
+        "test_share_percent": 6.1,
+        "focused_runs": 1,
+        "full_runs": 1,
+        "forced_redundant_green_seconds": 0
+      }
+    }
   }
 }
