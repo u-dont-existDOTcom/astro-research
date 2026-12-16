@@ -224,6 +224,29 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("original Traffic Gazette issue has not yet been retrieved", rule["adoption_status"])
         self.assertFalse(rule["default_eligible"])
 
+    def test_pingjin_1948_train_order_distinguishes_office_clock_and_national_rule(self):
+        sid = "PingjinRailwayGazette_1948_V3_No42_p2"
+        source = self.registry["sources"][sid]
+        self.assertEqual(source["order_date"], "1948-05-04")
+        self.assertEqual(source["publication_date"], "1948-05-04")
+        self.assertIn("PDF p149", source["source_locator"])
+        for token in ("ping_sui_railway","pingjin_railway_administration"):
+            self.assertFalse(any(r["rule_id"].startswith("pingjin-1948-")
+                for r in rules_for_date(token,"1948-05-03")))
+            rows = {r["rule_id"]:r for r in rules_for_date(token,"1948-05-04") if r["rule_id"].startswith("pingjin-1948-")}
+            self.assertEqual(len(rows),2)
+            train = rows["pingjin-1948-zhongyuan-train-operations"]
+            office = rows["pingjin-1948-regional-office-clock-permission"]
+            self.assertEqual(train["offset_seconds"],28800)
+            self.assertIsNone(office["offset_seconds"])
+            self.assertEqual(train["clock_context"],["railway","train-operations"])
+            self.assertIn("administrative-office", office["clock_context"])
+            self.assertTrue(all(r["start_date_resolution"] == "not_before_day" and not r["default_eligible"] for r in rows.values()))
+        for token in ("xian","zone_zhongyuan","railway_cross_zone","longhai_railway"):
+            self.assertFalse(any(r["rule_id"].startswith("pingjin-1948-")
+                for r in rules_for_date(token,"1948-05-04")))
+        self.assertIsNone(self.rules["postwar-cross-zone-railway-time-1948"]["offset_seconds"])
+
     def test_1954_almanac_and_newspaper_keep_official_claim_and_direct_witness_separate(self) -> None:
         almanac = self.registry["sources"]["ChinaAstronomicalAlmanac_1954"]
         newspaper = self.registry["sources"]["PeopleDaily_1954_06_22_SolarEclipse"]

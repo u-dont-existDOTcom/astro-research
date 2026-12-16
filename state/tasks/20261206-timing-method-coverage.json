@@ -430,5 +430,33 @@
     },
     "privacy_boundary": "Public sources and invented coordinates only; no personal records, scores, correspondence or cost authorization.",
     "publication_state": "Local verified candidate; exact GitHub head and hosted CI receipt to be recorded after push."
+  },
+  "pingjin_railway_order_checkpoint_20261216": {
+    "previous_verified_remote_head": "3973ea51ff8dafddacf94e83bd6b5c1efcee9bd2",
+    "previous_hosted_ci": {
+      "run_number": 255,
+      "status": "success"
+    },
+    "completed": [
+      "Direct vol3 no42 Pingjin Gazette order and date, 1948-05-04, PDF p3 index, 148 issue cover, 149 original bureau order.",
+      "Separate scoped train-operation UTC+08 and permitted office regional-clock candidate without a specified offset, both nondefault and date-bounded by attestation only. National railway order remains separate."
+    ],
+    "remaining": [
+      "National 1948 Traffic Gazette v11 issue14, 1954 almanac page, Jielan table and regional clock-use originals; no actual adoption/DST assumed."
+    ],
+    "privacy_boundary": "Public historical primary scans and synthetic tests only.",
+    "verification": {
+      "focused_china": 37,
+      "full_tests": 792,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "telemetry": {
+        "focused_runs": 1,
+        "full_runs": 1,
+        "observed_test_seconds": 13.75,
+        "task_wall_seconds_at_measurement": 63.51,
+        "forced_redundant_green_seconds": 0
+      }
+    }
   }
 }

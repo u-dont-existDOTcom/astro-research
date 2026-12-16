@@ -1210,6 +1210,39 @@
         "The source lists a common Zhongyuan signal-clock as well as local regional standards; do not infer which clock an individual recording used or whether seasonal DST applied."
       ],
       "policy_effective_date": "1948-07-01"
+    },
+    "PingjinRailwayGazette_1948_V3_No42_p2": {
+      "source_type": "primary regional railway-administration order in contemporary gazette, with national standard-time method reprint",
+      "title": "交通部平津區鐵路管理局公報 第三卷第四二期, 局令",
+      "publisher": "交通部平津區鐵路管理局",
+      "date": "1948-05-04 order and issue",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC404-00J002284-88162_交通部平津區鐵路管理局公報_1948年第三卷第三十一六十期.pdf",
+      "source_locator": "Combined v3 issues 31–60: PDF p3 printed index p2 lists 總文37字第九八號, vol3 issue42; PDF p148 cover printed 1(3.42-493), dated 1948-05-04; PDF p149 printed 2(3.42-494), bureau order and eight-article attached national method (map omitted). Visually verified at 190 dpi.",
+      "pdf_sha256": "1d7d7c92cbf0b1f8250efa40c1f4e224ed4f447401d3a85e03051a7b337d880b",
+      "publication_date": "1948-05-04",
+      "order_number": "總文37字第九八號",
+      "order_date": "1948-05-04",
+      "cited_transport_ministry_order": {
+        "number": "第六一○四號",
+        "date": "1948-03-30"
+      },
+      "cited_interior_ministry_letter": {
+        "number": "第○四六九號",
+        "date": "1948-03-03"
+      },
+      "short_anchors": [
+        "本區行車時刻概以中原區時間為標準",
+        "辦公時間得分別"
+      ],
+      "supports": [
+        "The bureau notes its Ping-Sui line crosses the Zhongyuan and Longshu regions. It permits office hours to match the local administrative agency regional standard while instructing all train-operation times in its jurisdiction to use Zhongyuan time to avoid divergent schedules.",
+        "The reprinted national method lists five meridians, including Zhongyuan at 120 degrees east, Longshu 105, Xinzang 90, Kunlun 82.5 and Changbai 127.5; it explicitly omits the attached map. The 120-meridian train-time offset is thus derived from the same printed witness.",
+        "Order and publication both dated May 4; no separately stated implementation or cancellation date."
+      ],
+      "limitations": [
+        "Regional administrative order, not the independently cited national cross-zone railway order in Traffic Gazette v11 issue14; their relation, later changes and timing-station details require the national original.",
+        "Train-operation clock differs from office hours; no station-specific civil, household or birth-register clock, actual compliance, DST observation, or end date is proved."
+      ]
     }
   },
   "rules": [
@@ -3295,7 +3328,7 @@
       "source_ids": [
         "FengLei_2020_TimeZonePolitics"
       ],
-      "notes": "Feng Lei 2020 reports that the rule addressed the extended Ping-Sui Railway and the new Xiang-Gui-Qian Railway; the Longhai Railway cross-zone adjustment method remained unchanged; Zhangjiakou and Dong’an were added as time-change/check stations. No absolute offset, exact effective day or station-to-route pairing is inferred. This is railway-specific, not evidence for household or birth-register clocks.",
+      "notes": "Feng Lei 2020 reports that the rule addressed the extended Ping-Sui Railway and the new Xiang-Gui-Qian Railway; the Longhai Railway cross-zone adjustment method remained unchanged; Zhangjiakou and Dong’an were added as time-change/check stations. No absolute offset, exact effective day or station-to-route pairing is inferred. This is railway-specific, not evidence for household or birth-register clocks. A separate directly inspected Pingjin bureau order of 1948-05-04 specifies Zhongyuan train operations and local regional office hours; do not collapse it with this national secondary witness.",
       "start_boundary_status": "Year-level secondary report; exact original order and effective date not inspected."
     },
     {
@@ -3419,6 +3452,61 @@
         "XianWestCapitalDaily19360801"
       ],
       "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name. July 28 identifies 120°E clock for scheduled weather report from August 1; August 5 identifies Nanjing clock approximately 50 minutes ahead of Xi’an clock. Keep this institutional usage distinct from citywide adoption."
+    },
+    {
+      "region_scope": [
+        "pingjin_railway_administration",
+        "ping_sui_railway"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_not_before": "1948-05-04",
+      "start_date_precision": "not_before_day",
+      "adoption_status": "Dated bureau order attests the rule on 1948-05-04; no separate implementation, compliance or termination day is established. Lookup limited to the witness year.",
+      "evidence_grade": "primary_regional_railway_administration_gazette",
+      "default_eligible": false,
+      "source_ids": [
+        "PingjinRailwayGazette_1948_V3_No42_p2"
+      ],
+      "start_boundary_status": "Document/order-date lower bound; not a separately observed clock-change day.",
+      "rule_id": "pingjin-1948-zhongyuan-train-operations",
+      "offset_seconds": 28800,
+      "meridian_deg_east": 120,
+      "zone_name": "Zhongyuan",
+      "time_basis": "prescribed train-operation standard for Pingjin administration",
+      "clock_context": [
+        "railway",
+        "train-operations"
+      ],
+      "notes": "Zhongyuan is prescribed for all train schedules in the bureau jurisdiction, including cross-zone Ping-Sui; this is not a household/office clock default or a claim about actual compliance or later national railway rules."
+    },
+    {
+      "region_scope": [
+        "pingjin_railway_administration",
+        "ping_sui_railway"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_not_before": "1948-05-04",
+      "start_date_precision": "not_before_day",
+      "adoption_status": "Dated bureau order attests the rule on 1948-05-04; no separate implementation, compliance or termination day is established. Lookup limited to the witness year.",
+      "evidence_grade": "primary_regional_railway_administration_gazette",
+      "default_eligible": false,
+      "source_ids": [
+        "PingjinRailwayGazette_1948_V3_No42_p2"
+      ],
+      "start_boundary_status": "Document/order-date lower bound; not a separately observed clock-change day.",
+      "rule_id": "pingjin-1948-regional-office-clock-permission",
+      "offset_seconds": null,
+      "meridian_deg_east": null,
+      "zone_name": null,
+      "time_basis": "permission for railway office hours to follow local administration regional time",
+      "clock_context": [
+        "railway",
+        "administrative-office",
+        "government-policy"
+      ],
+      "notes": "Local regional office hours may follow the corresponding administrative clock; no actual office-specific offset is attested. The train-operation offset must not be substituted."
     }
   ],
   "dst_overlays": [

@@ -62,7 +62,7 @@ This repository publishes public-source research, generic methods, reusable code
 
 ## New timing research (2026-12-12–14)
 
-- [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, original 1945 national gazette, corrected 1948 five-zone map and postal/telegraph standards, DST, Xinjiang/Tibet exceptions, and unresolved archival gaps.
+- [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, original 1945 national gazette, corrected 1948 five-zone map, postal/telegraph standards and directly inspected Pingjin railway order, DST, Xinjiang/Tibet exceptions, and unresolved archival gaps.
 - [Harbin / Chinese Eastern Railway historical clock timeline](timing-tests/china-harbin-time-timeline-20261212.md) — source-separated railway, government and almanac clocks; relative-only changes, conditional offsets and the 1932 transition sequence.
 - [Zi Wei classical event-outcome rules and timing variants](timing-tests/ziwei-classical-outcome-rules-20261212.md) — source-located Vol. II/III outcome clauses, twelve-branch table coverage, and competing modern timing constructions.
 - [Quanshu Vol. III natal-star binding and Miao-status comparison](timing-tests/ziwei-quanshu-miao-and-group-binding-20261212.md) — source-bound natal-star coordinates, birth-year filters, and diagnostic-only dignity comparisons.

@@ -379,3 +379,12 @@ The [original 國民政府公報, 渝字第945號, 1945-12-29, p6/PDF p6](https:
 - The [1946 主計通訊 issue 72 p20/PDF20](https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC404-01J001145-47991_%E4%B8%BB%E8%A8%88%E9%80%9A%E8%A8%8A_1946%E5%B9%B472%E6%9C%9F.pdf#page=20) is an independently inspected reprint of the companion letter.
 
 The source registry now separates prior authorization, amendment, approval by the dated letter, original publication, reported policy start and actual local use. Each postwar five-zone candidate carries the primary source and a lower-bound policy date, not an exact effective day or default clock. The 1948 map geometry, national railway rules and 1954 almanac remain distinct outstanding source problems; the 1948 circular’s printed meridians and telegraph calibration have now been directly inspected.
+
+
+## 16 December — direct 1948 Pingjin bureau train-operation order
+
+The [Pingjin Railway Administration Gazette, vol.3 no.42](https://commons.wikimedia.org/wiki/File:NLC404-00J002284-88162_交通部平津區鐵路管理局公報_1948年第三卷第三十一六十期.pdf) is now directly inspected: combined issues 31–60, PDF p3 (printed index p2), PDF p148 (cover, printed 1/493), PDF p149 (printed 2/494). Both issue and bureau order 總文37字第九八號 are dated 1948-05-04. The order cites the same Interior 1948-03-03 and Transport 1948-03-30 notices; its attached reprint repeats the five policy meridians but omits the map.
+
+The bureau expressly identifies its Ping-Sui line crossing Zhongyuan and Longshu. It permits railway office hours to follow the corresponding regional time used by the local administrative authority, while prescribing Zhongyuan time for all train operations in its jurisdiction. The reprinted 120°E entry yields UTC+08:00 as the prescribed railway standard, distinct from the optional regional office clock. This is a dated institutional rule rather than evidence of actual clock use, DST observance or a separate implementation day.
+
+Two non-default candidate rows return from the dated order for explicitly selected Pingjin-administration/Ping-Sui tokens only. The office-clock row intentionally provides no offset; no general civil clock or broader railway default follows. The national railway-specific order cited by Feng Lei in 交通公報 v11 no14 remains independently unresolved. Its reported station-change details are not merged with this local bureau rule.
