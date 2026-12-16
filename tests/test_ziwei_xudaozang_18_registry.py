@@ -286,6 +286,46 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertEqual(len({x["editorial_paraphrase"] for x in rows}), 2)
         self.assertIn("not a complete character-by-character collation", self.data["source_collation"]["scope_limit"])
 
+    def test_later_birth_hour_selected_editorial_review_preserves_attested_domains(self):
+        rows = [
+            row for row in self.data["birth_hour_segment_outcomes"]
+            if row["branch"] in "未申酉戌亥"
+        ]
+        by_line = {}
+        for row in rows:
+            by_line.setdefault(row["source_locator"]["raw_wikitext_line_1_based"], []).append(row)
+            review = row["selected_editorial_review"]
+            self.assertEqual(review["source_id"], "nlc_xudaozang_vol167")
+            self.assertEqual(review["pdf_pages_1_based"],
+                             row["source_locator"]["primary_scan_pdf_pages_1_based"])
+            self.assertIn("collation remains incomplete", review["status"])
+            self.assertEqual(row["source_verification"]["glyph_level_collation"], "partial_not_complete")
+        self.assertEqual(len(rows), 16)
+        self.assertEqual({page for row in rows for page in
+                          row["selected_editorial_review"]["pdf_pages_1_based"]}, set(range(18, 25)))
+        def occurrence(line, position=None):
+            return next(r for r in by_line[line] if position is None or r["segment_position"] == position)
+        self.assertIn("throughout life (not specifically later life)", occurrence(151)["editorial_paraphrase"])
+        self.assertIn("career_or_status", occurrence(155)["event_domains"])
+        self.assertIn("marriage", occurrence(157)["event_domains"])
+        self.assertIn("does not establish early childbearing", occurrence(159)["editorial_paraphrase"])
+        self.assertIn("妻室早諧子桃花夾竹", occurrence(159)["selected_editorial_review"]["interpretive_limit"])
+        self.assertTrue({"wealth_or_livelihood", "children"}.issubset(occurrence(165)["event_domains"]))
+        self.assertIn("realized then uncertain", occurrence(171)["editorial_paraphrase"])
+        self.assertIn("windfall wealth", occurrence(171)["editorial_paraphrase"])
+        self.assertIn("marriage", occurrence(171)["event_domains"])
+        self.assertIn("children", occurrence(173)["event_domains"])
+        self.assertIn("line 173", occurrence(173)["source_collation"]["note"])
+        self.assertIn("出家 remains unresolved", occurrence(175)["editorial_paraphrase"])
+        self.assertIn("career_or_status", occurrence(175)["event_domains"])
+        self.assertNotIn("children", occurrence(179)["event_domains"])
+        self.assertIn("children", occurrence(183)["event_domains"])
+        hai_middle = occurrence(185, "middle")
+        self.assertTrue({"parents", "wealth_or_livelihood", "temperament"}.issubset(hai_middle["event_domains"]))
+        self.assertIn("not a death-age claim", hai_middle["editorial_paraphrase"])
+        self.assertIn("first marriage", occurrence(185, "lower")["editorial_paraphrase"])
+        self.assertEqual(len(self.data["source_collation"]["confirmed_transcription_variants"]), 7)
+
     def test_death_rules_are_historical_only(self):
         rule = next(x for x in self.data["outcome_rule_families"] if x["rule_id"] == "xudaozang-limit-death-and-mourning-rule")
         self.assertIn("no personal application", rule["status"])

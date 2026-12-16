@@ -208,3 +208,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Use the combined volume printed index to identify issue and order number, then verify the actual issue cover and order facsimile rather than treating catalogued wording as substantive evidence.
 - A cross-zone railway can distinguish train-operation time from local office policy. Exact signed/publication day is not a separate demonstrated clock-change day. The regional bureau order does not establish the national railway order or actual station-specific time. Do not make civil defaults.
 - Verification: 37 focused / 792 full tests; audit 0 errors / 4 existing warnings. Observer 13.75s/63.51s; one focused, one full; zero forced redundant green time.
+
+## 2026-12-16 — parallel transcription and numbered-house evidence
+
+- A parallel digital transcription can clarify ordinal terms while disagreeing on nearby branch tokens. Preserve both witnesses rather than using mnemonic agreement as a definitive emendation. Keep literal annual versus limit coordinates, source-worked examples versus generalized geometry, and raw ordinal versus modern clock date distinct; missing coordinates are unknown, not non-events.
+- Direct numbered headings and qualitative groups need not use modern house labels; neither diagram orientation nor a printed sequence alone proves functional spatial orientation. Explicitly test both coordinate hypotheses and refuse weights/defaults. Review clause paraphrases and domains even where glyph anchors agree.
+- Catalogue acquisition identifiers are not shelfmarks or contents; targeted issue-range recovery can advance an archive enquiry without changing clock rules.
+- Focused parent runs 8/239, separate 23/38/5 lane tests, 807 full tests; canonical preflight and audit 0 errors/4 existing warnings. Parent observer 19.27s/245.37s; zero forced redundant-green time. Original archival returns, character-level collation and independently frozen prediction scoring remain open.

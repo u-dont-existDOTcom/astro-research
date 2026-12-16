@@ -2444,15 +2444,26 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); four siblings, sociability, self-made life away from the ancestral home and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); four siblings, outward friendliness and upright conduct, and kindness said to attract resentment. Establishing a household away from the ancestral home, an unclear extended-kin phrase, children described as not solitary and ancestral property being received are also mentioned.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "children"
+        "children",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          18,
+          19
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "Unpunctuated kin/children boundary around 六親稀招和子息; do not infer a precise kin outcome or number of children."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-未-middle-occurrence-1",
@@ -2488,15 +2499,24 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; adequate livelihood, public-minded conduct, weak kin/sibling support and ancestral-property fluctuations.",
+      "editorial_paraphrase": "Records a father-first parental marker; sufficient livelihood, friendly and fair conduct, but kindness said to attract resentment; establishing a household away from the ancestral home, little reliance on kin, distant siblings and fluctuations of ancestral property.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
-        "wealth_or_livelihood"
+        "wealth_or_livelihood",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          19
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-未-lower-occurrence-1",
@@ -2532,7 +2552,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker; two or three siblings, adequate livelihood, kind/frank temperament and generally stable later life.",
+      "editorial_paraphrase": "Records a mother-first parental marker; two or three siblings, adequate livelihood, kindness and directness, benefiting others, alternating joys and worries and rising and falling fortunes. Courage in danger and stability throughout life (not specifically later life) are also claimed.",
       "event_domains": [
         "parents",
         "siblings",
@@ -2541,7 +2561,15 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          19
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-申-upper-occurrence-1",
@@ -2577,16 +2605,25 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); cleverness, stable livelihood, safety in danger, kin/sibling harmony and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); proximity to people of status, cleverness, difficulties described as diminishing rather than escalating, lifelong stability, livelihood without lack, harmony with kin and siblings, and children described as not solitary.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood",
         "children",
-        "temperament"
+        "temperament",
+        "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          20
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-申-middle-occurrence-1",
@@ -2622,17 +2659,28 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; weak kin/siblings, self-reliance, official connections, limited ancestral property and children initially uncertain.",
+      "editorial_paraphrase": "Records a father-first parental marker; weak kin and difficult sibling relations; self-reliance, cleverness and contact with officials, little ancestral property and eventual establishment of a household. A marriage clause refers to both partners being hard or strong (meaning requires interpretation), and the child clause describes initial uncertainty.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
         "wealth_or_livelihood",
         "children",
-        "career_or_status"
+        "career_or_status",
+        "marriage",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          20
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "妻宜兩硬 is retained as a marriage-domain phrase, not a normalized spousal compatibility condition."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-申-lower-occurrence-1",
@@ -2668,16 +2716,27 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/sibling support, early spouse/children, skillfulness and eventual household stability.",
+      "editorial_paraphrase": "Records a mother-first parental marker; no reliance on kin or siblings, early marital harmony and a separate or adjoining ambiguous children/peach-blossom phrase; the text does not establish early childbearing. Multiple skills, lifelong stability and household establishment are also mentioned.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
         "children",
-        "marriage"
+        "marriage",
+        "wealth_or_livelihood",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          20
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "The unpunctuated scan contains 妻室早諧子桃花夾竹. The scope of 早 and the idiom require further interpretation; do not assign early timing to children."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-酉-upper-occurrence-1",
@@ -2713,13 +2772,23 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); adequate livelihood, ancestral-property prospects, courage, literary/military ability and possible wealth/status.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); sufficient livelihood, receiving ancestral property, cleverness and courage, proficiency in literary and martial arts, possible wealth or rank and household establishment.",
       "event_domains": [
         "wealth_or_livelihood",
-        "career_or_status"
+        "career_or_status",
+        "family",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          21
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-酉-middle-occurrence-1",
@@ -2755,15 +2824,26 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; weak sibling support, proximity to status, upright conduct, unfinished undertakings and distant kin.",
+      "editorial_paraphrase": "Records a father-first parental marker; little reliance on siblings, proximity to people of rank, upright conduct and livelihood coming naturally; undertakings with a beginning but no completion, establishing a household away from the ancestral home, limited harmony with kin and children described as not solitary.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
-        "career_or_status"
+        "career_or_status",
+        "wealth_or_livelihood",
+        "children",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          21
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-酉-lower-occurrence-1",
@@ -2799,15 +2879,24 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/siblings, repeated reversals, self-made household and delayed children.",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak kin support, unaffectionate siblings, repeated successes and failures, attracting resentment, independent household livelihood, children described as delayed and repeated advances and retreats in undertakings.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
-        "children"
+        "children",
+        "wealth_or_livelihood"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          21
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-戌-upper-occurrence-1",
@@ -2843,13 +2932,15 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先刻父",
-      "editorial_paraphrase": "Records a father-first parental marker using the source form 先刻父; weak siblings/kin, children described as uncertain, adequate livelihood and self-made household.",
+      "editorial_paraphrase": "Records a father-first parental marker using the source form 先刻父; weak siblings and sparse kin, children described as realized then uncertain, sufficient livelihood, kindness and directness, windfall wealth, independent household establishment away from ancestors and limited filial conduct. The closing marriage clause mentions loss of a spouse and continuation or replacement; the primary scan reading 續 differs from the transcription.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "children"
+        "children",
+        "marriage",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
       "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
@@ -2870,6 +2961,15 @@
           "context": "損妻換續 (NLC scan) versus 損妻換績 (Wikisource line 171).",
           "note": "The source anchor 先刻父 agrees across witnesses; this separate closing-glyph difference is recorded independently."
         }
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          22
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "The child clause explicitly orders 實 then 虛; these historical terms are not verified events. The marriage closing uses primary-scan 續."
       }
     },
     {
@@ -2906,13 +3006,14 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker; cleverness and eloquence, weak kin/sibling harmony, little ancestral property and later improvement.",
+      "editorial_paraphrase": "Records a mother-first parental marker; much deliberation, cleverness, pleasure or cheerfulness (primary scan 快樂), loyalty and generosity, eloquence and capacity to act; sparse harmony with kin and a separate sibling phrase requiring cautious interpretation. Establishing a household without ancestral property, middle-to-late favor and children described as not solitary.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "temperament"
+        "temperament",
+        "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
       "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
@@ -2923,7 +3024,16 @@
         "primary_scan_pdf_pages_1_based": [
           22
         ],
-        "note": "The NLC scan reads 好生快樂; the current Wikisource transcription line 172 reads 好生怏樂. Retain 快樂 as the scan reading; full clause collation remains incomplete."
+        "note": "The NLC scan reads 好生快樂; the current Wikisource transcription line 173 reads 好生怏樂. Retain 快樂 as the scan reading; full clause collation remains incomplete."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          22
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "The scan does not simply say weak sibling harmony; the unpunctuated transition 兄弟須有無祖業興家 leaves a sibling-phrase parsing question. No exact age bounds."
       }
     },
     {
@@ -2961,15 +3071,27 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); self-reliance and skill, with distant kin, variable property and children described as uncertain then improved.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); a difficult support-related phrase, deliberation and intelligence, literary and martial skills, authority associated with going out from the household (the sense of 出家 remains unresolved), possible wealth or rank. Sparse kin and uncertain sibling wording, little ancestral estate and children described as initially uncertain then realized.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "children"
+        "children",
+        "career_or_status",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          22,
+          23
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "出家 and 兄弟有無情 require contextual interpretation; do not equate 出家 with ordination or 出祖, or normalize the sibling claim. 子息先虛後實 is the likely clause segmentation."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-亥-upper-occurrence-1",
@@ -3005,11 +3127,13 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker; weak kin/sibling support, mid/late improvement and self-made household.",
+      "editorial_paraphrase": "Records a mother-first parental marker; some competence in undertakings, little kin support and unaffectionate siblings; middle-to-late favor and establishing a household independently.",
       "event_domains": [
         "parents",
         "siblings",
-        "family"
+        "family",
+        "wealth_or_livelihood",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
       "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
@@ -3021,6 +3145,15 @@
         "heading_in_scan": "天貫分宮",
         "paired_occurrence_heading": "又天貫分宮",
         "note": "The NLC scan visibly contains this occurrence under its own heading. Keep it separate from the other 亥 upper occurrence; the wordings differ."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          23
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "Middle-to-late is an editorial contextual reading of 中未則吉, not an operational age boundary."
       }
     },
     {
@@ -3057,13 +3190,14 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first parental marker in the duplicate 亥 upper-slot wording; weak kin, absent sibling support, leaving ancestral home and delayed children, with later improvement.",
+      "editorial_paraphrase": "Records a mother-first parental marker in the duplicate 亥 upper-slot wording; some competence in undertakings, no kin support and little expected from siblings, establishing a household away from ancestors, children described as delayed and favor in later years.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "children"
+        "children",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
       "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
@@ -3075,6 +3209,14 @@
         "heading_in_scan": "又天貫分宮",
         "paired_occurrence_heading": "天貫分宮",
         "note": "The NLC scan visibly contains this occurrence under its own heading. Keep it separate from the other 亥 upper occurrence; the wordings differ."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          23
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
       }
     },
     {
@@ -3111,14 +3253,26 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); parents are said to be present before age thirty, with work reversals, authority, courage and family/sibling ties.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); parents described as present before age thirty (not a death-age claim), fluctuations in undertakings, authority, courageous and resolute character, and stated safety in danger. Sparse harmony with kin, an ambiguous sibling-relationship phrase and ancestral property described as present.",
       "event_domains": [
         "siblings",
         "family",
-        "career_or_status"
+        "career_or_status",
+        "parents",
+        "wealth_or_livelihood",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          24
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "三十年前父母在 is a separate parental statement, not a claim of death at age thirty. The unpunctuated phrase 兄弟須有情疎祖業有 leaves the sibling-clause boundary ambiguous."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-亥-lower-occurrence-1",
@@ -3154,7 +3308,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; insufficient livelihood, gentle temperament, marital difficulty, weak kin/siblings and early setbacks followed by later establishment.",
+      "editorial_paraphrase": "Records a father-first parental marker; insufficient livelihood, gentle disposition, difficulty concerning the first marriage (exact sense unresolved), little kin support and unaffectionate siblings; early successes alternating with failures, with household establishment described as coming only in later years.",
       "event_domains": [
         "parents",
         "siblings",
@@ -3164,7 +3318,16 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          24
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete",
+        "interpretive_limit": "難爲頭夫妻 is a first-marriage phrase, not a normalized divorce or remarriage event."
+      }
     }
   ],
   "source_collation": {

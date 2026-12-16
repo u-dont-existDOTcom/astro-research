@@ -132,6 +132,23 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("Guangxi_1942_HandwrittenAnnotation", rule["source_ids"])
         self.assertFalse(rule["default_eligible"])
 
+    def test_guangxi_gazette_holdings_are_acquisition_leads_not_clock_evidence(self) -> None:
+        sources = self.registry["sources"]
+        nccu_id = "Guangxi_Gazette_NCCU_A0154"
+        nii_id = "Guangxi_Gazette_NII_AA12806367"
+        nccu = sources[nccu_id]["catalogue_metadata"]
+        nii = sources[nii_id]["catalogue_metadata"]
+        self.assertEqual(nccu["acquisition_item_id"], "A0154")
+        self.assertEqual((nccu["coverage_start_month"], nccu["coverage_end_month"]),
+                         ("1942-10", "1942-12"))
+        self.assertEqual((nccu["issue_start"], nccu["issue_end"]), (1500, 1576))
+        self.assertEqual(nii["catalogue_record_id"], "AA12806367")
+        for row in self.rules.values():
+            self.assertTrue({nccu_id, nii_id}.isdisjoint(row["source_ids"]))
+        rows = rules_for_date("guangxi", "1942-11-01")
+        self.assertTrue({25_200, 28_800} <= {row["offset_seconds"] for row in rows})
+        self.assertFalse(self.rules["guangxi-local-standard-120e-from-1942-11-01"]["default_eligible"])
+
     def test_original_1945_gazette_distinguishes_approval_from_local_use(self):
         key = "NationalGovernmentGazette_1945_Yu945_p6"
         source = self.registry["sources"][key]

@@ -532,6 +532,57 @@
         "Guangxi_StandardTime_1938"
       ]
     },
+    "Guangxi_Gazette_NCCU_A0154": {
+      "title": "補助人文及社會科學研究圖書計畫規劃主題：中國近現代史 I：近代國家體制史研究 — 成果報告",
+      "author": "劉維開；劉吉軒",
+      "publication_date": "2011-02-24",
+      "source_type": "university microfilm acquisition report; holdings lead only",
+      "url": "https://nccur.lib.nccu.edu.tw/retrieve/79926/972420H004.pdf#page=38",
+      "source_locator": "NCCU History Department project NSC 97-2420-H-004-163-2E, report pp. 2–3 and appendix 1 printed p. 37, acquisition item A0154.",
+      "catalogue_metadata": {
+        "institution": "National Chengchi University Library (Taiwan)",
+        "source_collection": "KMT Party History Institute holdings on microfilm",
+        "acquisition_item_id": "A0154",
+        "gazette_title": "廣西省政府公報",
+        "coverage_start_month": "1942-10",
+        "coverage_end_month": "1942-12",
+        "issue_start": 1500,
+        "issue_end": 1576
+      },
+      "supports": [
+        "The 2011 report lists 廣西省政府公報 民國31年10~12月(1500~1576期) under acquisition item A0154.",
+        "The project reports its microfilm acquisitions from KMT Party History Institute holdings and that the acquired reels had been catalogued and shelved."
+      ],
+      "limitations": [
+        "Acquisition-list record, not the original 1942 Guangxi clock order or a confirmation of the reported 1942-11-01 change.",
+        "A0154 is an acquisition-list item, not a verified current shelfmark. Current availability, relevant individual issue(s), pages, and order contents are unverified."
+      ]
+    },
+    "Guangxi_Gazette_NII_AA12806367": {
+      "title": "廣西省政府公報 [マイクロフィルム版]",
+      "source_type": "Japan NII catalogue of microfilm holdings; bibliographic lead only",
+      "url": "https://ge.nii.ac.jp/ncid/AA12806367",
+      "source_locator": "NII NCID AA12806367, National Museum of Ethnology holdings and reel notes.",
+      "catalogue_metadata": {
+        "institution": "National Museum of Ethnology (Japan)",
+        "catalogue_record_id": "AA12806367",
+        "holding_code": "015",
+        "volume_sequences": "1934–1937: 1–196; 1937–1949: 1–2361",
+        "microfilm_reel_label": "8/J-0810",
+        "container_label": "CJ-11209",
+        "microfilm_publisher": "中华全国图书馆文献缩微中心",
+        "microfilm_publication_year": 1996,
+        "photographed_by": "湖南图书馆"
+      },
+      "supports": [
+        "The catalogue records holdings for the two Gazette sequences 1934–1937 and 1937–1949, with issues 1–196 and 1–2361 respectively.",
+        "The separately catalogued Hunan Library-produced microfilm is a search route for the 1938, 1939 and 1942 local orders."
+      ],
+      "limitations": [
+        "The catalogue does not identify the issue or page of any standard-time order and does not establish that the 1938/1939/1942 clock changes occurred.",
+        "Potential coverage does not imply the presence, condition or current access to the specific desired issues."
+      ]
+    },
     "FengLei_2020_TimeZonePolitics": {
       "title": "從海關時到北京時：近代中國的「時區政治」及其嬗替",
       "author": "封磊",
@@ -3805,6 +3856,7 @@
     "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
     "Guangxi 1933 first-use notation “二二九五一五” remains undecoded; approval on 1933-09-01 is established, but the exact first-use day/time is not.",
     "Guangxi 1942-11-01 change to 120°E remains a claim from an undated handwritten annotation; original 1942 order not found. A 1946 newspaper places Guangxi in Longshu, but the exact wartime change and postwar return dates remain unknown.",
+    "Guangxi archive acquisition lead: NCCU project item A0154 lists Gazette issues 1500–1576 (1942 October–December); NII AA12806367 lists the separate 1937–1949 microfilm run at the National Museum of Ethnology. Neither catalogue verifies the clock order or the local change; exact issue/page and access remain outstanding.",
     "1945 Ministry letter confirms Executive Yuan revision approval by 1945-11-26; exact separate approval/effective date and local implementation remain unknown; original gazette published 1945-12-29.",
     "The 1949 國民曆 p.86 appendix prints Changbai at 120°E (duplicating Zhongyuan) and says the method takes effect after Executive Yuan approval; locate the approval instrument and determine whether the duplicate meridian is an error or a distinct proposal.",
     "The original 1942 Guangxi order, 1947–1948 zone revision, and the 1954 astronomical almanac cited in the Xinjiang/Tibet discussion remain outstanding; the 1949 calendar is not a substitute for the 1954 almanac.",

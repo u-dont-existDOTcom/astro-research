@@ -458,5 +458,43 @@
         "forced_redundant_green_seconds": 0
       }
     }
+  },
+  "parallel_quanshu_functional_houses_guangxi_checkpoint_20261216": {
+    "previous_verified_remote_head": "66ce6c3b32f4660363ed8d5f77694633e16e8fe0",
+    "completed": [
+      "Two digital Quanshu witnesses: independent literal birth-branch/歲限/限/年 coordinate atoms including 未 and closing verse variants; no outcome score, no witness default.",
+      "Ten-ke supplied ordinal classifier and exact named clamp example; generalized ordered/unordered clamp geometry separately labeled as non-source-established.",
+      "1607 Vol I direct twelve numbered houses, seven/five qualitative grouping, named angular/trine-pair geometry and two unselected consecutive-direction hypotheses.",
+      "Sixteen selected late birth-hour clause reviews, including duplicate 亥 upper, ambiguity retained, seven selected glyph variants unchanged.",
+      "NCCU A0154 October–December 1942 Gazette issues 1500–1576 and NII AA12806367 catalogue leads only; no clock rule/default changes."
+    ],
+    "remaining": [
+      "Original Guangxi order, national railway Gazette, 1954 almanac, Jielan facsimile and regional notices; archive replies and access not confirmed.",
+      "Full character/condition collation, house/period direction, star layers and contact semantics, exact clock-time conversion and independently frozen outcome validation."
+    ],
+    "verification": {
+      "parent_focused": [
+        8,
+        239
+      ],
+      "lane_focused": {
+        "birth_hour": 23,
+        "china": 38,
+        "functional_houses": 5
+      },
+      "full_tests": 807,
+      "telemetry": {
+        "focused_runs": 2,
+        "full_runs": 1,
+        "observed_test_seconds": 19.27,
+        "task_wall_seconds_at_measurement": 245.37,
+        "forced_redundant_green_seconds": 0
+      },
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "canonical_preflight": "passed"
+    },
+    "privacy_boundary": "Public historical source records and synthetic coordinates only; no personal birth records, event histories, individual scores or correspondence.",
+    "publication_state": "Local verified candidate; remote and hosted receipt follow push."
   }
 }

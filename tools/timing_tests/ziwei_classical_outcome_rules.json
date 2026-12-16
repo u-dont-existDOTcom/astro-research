@@ -95,7 +95,9 @@
       "source_metadata": "Page attributes the work to Chen Tuan but does not identify a dated edition or establish textual independence from the Nanyang Hall seven-volume witness.",
       "relevant_sections": [
         "annual Tai Sui/minor-limit branch table, lines 109-174",
-        "ten-ke Zi-hour split, line 42"
+        "ten-ke Zi-hour split, line 42",
+        "named clamp example, lines 52–54",
+        "birth-branch taboos, lines 82–102"
       ],
       "edition_status": "Third digital witness; use as a transcription cross-check only. It appears textually aligned with the Nanyang witness in the annual table; edition independence is unknown."
     },
@@ -343,7 +345,7 @@
     {
       "rule_id": "quanshu-v3-natal-branch-annual-limit-taboo",
       "source_id": "quanshu_volume_3",
-      "source_locator": "Vol. III, 大小限星辰過十二宮遇十二支所忌訣, lines 297-308",
+      "source_locator": "Vol. III, 大小限星辰過十二宮遇十二支所忌訣, lines 297-310",
       "rule_type": "event_outcome",
       "timing_scope": "natal_year_branch_against_moving_limit_or_year_branch",
       "conditions": [
@@ -361,7 +363,9 @@
       "temporal_resolution": "year/limit",
       "empirical_status": "not tested",
       "limitations": [
-        "The precise branch referent and each clause need collation before executable normalization."
+        "Two transcription witnesses are collated in ziwei_quanshu_birth_branch_taboos.py; individual 歲限, 限 and 年 comparisons are implemented only as coordinate diagnostics.",
+        "The 未 prose differs between editions (酉戌 / 酉亥); the closing 戌亥 verse differs (蛇 / 陀). No selected default or event trigger.",
+        "The referent of 歲限, the major/minor role of 限, star encounters, opposition conjunctions and outcome predicates remain unresolved."
       ]
     },
     {
@@ -633,11 +637,12 @@
       "outcome_summary": "A ten-ke split inside Zi hour is described: one portion belongs to the previous night Hai side and the other to the current-day Zi side.",
       "polarity": "not_applicable",
       "temporal_resolution": "half of Zi hour, expressed as ten ke",
-      "empirical_status": "source_mapped_not_implemented",
+      "empirical_status": "not tested; ordinal-only source diagnostic",
       "limitations": [
         "The passage does not give a conversion of the ten-ke division to modern clock minutes.",
         "Do not equate this automatically with the software same-day/next-day policy or with a modern 23:00/00:00 split.",
-        "A second edition and historical clock-unit interpretation are required before implementation."
+        "Shidian explicitly partitions the ordinal positions 1–5 and 6–10; ziwei_quanshu_source_diagnostics.py implements only this supplied-ordinal classification. Wikisource normalization depends on the parallel text.",
+        "A historical clock-unit interpretation is still required before any actual clock-time conversion."
       ],
       "source_alternatives": [
         {
@@ -773,7 +778,7 @@
       "source_id": "quanshu_volume_3",
       "resolution": "ten-ke split within Zi hour",
       "role": "historical birth-hour classification boundary",
-      "status": "source-mapped; clock-unit conversion unresolved"
+      "status": "source-mapped; explicit-ordinal diagnostic available; clock-unit conversion unresolved"
     }
   ],
   "competing_variants": [
@@ -940,7 +945,7 @@
     "Modern software documentation is an implementation witness, not proof of a classical lineage or predictive validity.",
     "No new Zi Wei candidate is scored until the source clauses, calculation parameters, and competing variants are frozen.",
     "The Vol. II/III day/hour palace placement algorithm is not admitted as classical on the cited passages; the current day/hour geometry is explicitly a modern iztro implementation witness.",
-    "The Quanshu Vol. III ten-ke Zi-hour split is source-mapped but not converted to modern minutes or implemented.",
+    "The Quanshu ten-ke Zi-hour split has an ordinal-only diagnostic; no conversion to modern minutes, chart date or civil-day offset is admitted.",
     "Zhou Deyuan’s modern 130-rule monthly/daily outcome corpus and two-minute flow-minute chart are separate source candidates; neither is empirically validated or merged with classical Quanshu/iztro methods.",
     "The Zhou Deyuan modern manual is only a bibliographic lead: its surfaced full-text scan has unverified authorization. No method details or outcome rules are admitted until an authorized copy or legitimate preview is obtained.",
     "The 36 annual clauses now expose coordinate bindings but remain non-executable as outcome rules until per-star Miao/Xian, natal-vs-moving star layer, and star-group-specific birth-year filters are source-bound.",

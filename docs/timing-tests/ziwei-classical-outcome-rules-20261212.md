@@ -62,7 +62,24 @@ Neither clause should be flattened into “annual Yang or Tuo means injury” or
 
 ### 6. Birth-branch and moving-branch taboos
 
-“大小限星辰過十二宮遇十二支所忌訣” (lines 297–308) supplies branch-conditioned taboos. The twelve branch conditions must remain distinct. The exact referent of each branch and its relationship to natal-year, annual-year and limit branches still needs collation before executable normalization.
+The two digital transcriptions, Wikisource Vol. III lines 297–310 and Shidian Vol. V lines 82–102, give birth-year-branch-conditioned clauses. Their independence and facsimile agreement are unknown. The new [coordinate diagnostic](../../tools/timing_tests/ziwei_quanshu_birth_branch_taboos.py) requires an explicit witness and a supplied birth-year branch. Its separate optional axes are literal 歲限, generic 限, and annual 年; none substitutes for another.
+
+| Birth-year branch | 歲限 branch | Generic 限 branch | Annual 年 branch | Remaining textual conditions |
+|---|---|---|---|---|
+| 子 | 寅 / 申 | — | — | 子午 opposition |
+| 丑, 午 | 丑 / 午 | — | — | Qi Sha encounter |
+| 寅, 卯 | 巳 / 亥 | — | — | opposition; Shidian displays 己 in prose and 已 in verse |
+| 辰 | — | 辰 (Heavenly Net); 戌 (Earthly Net) | 辰 | contextual limit referent |
+| 巳 | — | 巳 | 巳 | Shidian displays 已 for annual branch |
+| 未 | 酉 / 戌 (Wikisource); 酉 / 亥 (Shidian) | — | — | Yang in four tomb palaces |
+| 申 | — | — | 寅 | Fire/Bell encounter |
+| 酉 | — | 卯 | 卯 | Yang/Tuo encounter |
+| 戌 | 戌 (Earthly Net); 辰 (Heavenly Net) | — | — | Yang/Tuo and closing verse |
+| 亥 | — | — | — | Yang/Tuo and closing verse; no admitted coordinate atom |
+
+The Goat-row mnemonic refers to pig/chicken, agreeing with Shidian's displayed prose rather than Wikisource's dog/chicken prose. The closing dog/pig verse differs between the snake token (Wikisource) and Tuo-star token (Shidian); neither is promoted to a timed predicate. Each atom returns an individual true/false/unknown comparison, not a compound trigger or forecast. The empty 亥 coordinate row is explicitly incomplete, not a negative prediction. The birth-year calendar, 歲限 referent, generic limit role, star layer and cross-clause conjunctions remain unfrozen.
+
+The same two witnesses (Vol. III 259–262 and Vol. V 52–54) also explicitly place Tian Shang at 子, Tian Shi at 寅, and the 歲限 coordinate at 丑 as a clamp example. [A separate diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) compares the exact named example, a circular ordered-neighbor hypothesis, and a circular unordered-neighbor hypothesis. Only the exact example is directly attested: the generalized hypotheses are intentionally not source-established rules. Star layer and period role remain unspecified.
 
 ### 7. Twelve-branch annual outcome table: 36 source clauses
 
@@ -123,7 +140,7 @@ This source passage is a worked example, not by itself a fully verified ten-stem
 
 Vol. III, “論人生時要審的確” (lines 241–245), states: “如子時有十刻，上午刻屬昨夜亥時，下午刻屬今日子時.”
 
-The passage divides the Zi hour into ten ke, assigning the first/upper five ke to the previous night's Hai side and the latter/lower five ke to the current day's Zi side. A parallel Vol. V witness from the Shidian Guji transcription explicitly reads 上五刻 / 下五刻, while Wikisource Vol. III reads 上午刻 / 下午刻. This is a distinct historical birth-hour classification rule. It has not been converted into modern minutes or equated with the project's same-day/next-day late-Zi options. A second-edition and clock-unit interpretation are required before implementation.
+The passage divides the Zi hour into ten ke, assigning the first/upper five ke to the previous night's Hai side and the latter/lower five ke to the current day's Zi side. A parallel Vol. V witness from the Shidian Guji transcription explicitly reads 上五刻 / 下五刻, while Wikisource Vol. III reads 上午刻 / 下午刻. This is a distinct historical birth-hour classification rule. It has not been converted into modern minutes or equated with the project's same-day/next-day late-Zi options. The [ordinal-only diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) follows the Shidian witness explicitly for ordinals 1–5 versus 6–10 and identifies the Wikisource reading as parallel-witness normalization. It returns the textual previous-night/current-day side but never a civil-day offset, modern minute interval or chart date. Clock-unit interpretation and historical time conversion remain unresolved.
 
 ### 13. Moral mitigation is preserved but not scored
 
@@ -194,7 +211,7 @@ All rules remain **not tested**. The second witness expands the textual-variant 
 - [紫微斗數全書, 卷二](https://zh.wikisource.org/wiki/紫微斗數全書/卷二) — Red Luan/Tian Xi, annual stars, Dou Jun and the worked annual Lu/Yang/Tuo example.
 - [紫微斗數全書, 卷三](https://zh.wikisource.org/wiki/紫微斗數全書/卷三) — major/minor limits, annual Tai Sui, five-year/six-month Dipper subdivisions, recurrence rules, twelve-branch annual table, ten-ke Zi-hour statement and moral mitigation.
 - [Nanyang Hall seven-volume edition, Vol. V, 論太歲小限庙陷顺逆](https://www.chenshupaipan.com/books/1/3289.html) — parallel witness for all 36 annual-branch clauses; twelve material textual differences are preserved.
-- [Shidian Guji, 新锓希夷陈先生紫微斗数全书, Vol. V](https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm) — third digital annual-table transcription (lines 113–174) and parallel ten-ke Zi-hour wording (上五刻 / 下五刻); edition independence from Nanyang is unknown.
+- [Shidian Guji, 新锓希夷陈先生紫微斗数全书, Vol. V](https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzop58rvdbm) — third digital annual-table transcription (lines 113–174), birth-branch taboos (82–102), named clamp (52–54) and parallel ten-ke Zi-hour wording (上五刻 / 下五刻); edition independence from Nanyang is unknown.
 - [Xingge, 論羊陀迭並](https://xingge.tw/zh-hant/quanshu/yangtuo-diebing) — modern explanatory transcription of the natal-plus-annual worked example; not an independent critical edition.
 - [iztro v2.6.5 documentation](https://docs.iztro.com/zh_TW/learn/setup) — modern placement and school-option comparison; not a classical authority.
 - [iztro horoscope documentation](https://docs.iztro.com/en_US/posts/horoscope) — modern year/month/day/hour and Four Transformations implementation.
