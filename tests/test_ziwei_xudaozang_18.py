@@ -13,7 +13,10 @@ from ziwei_xudaozang_18 import (
     tian_ku_branch, year_based_star_positions, annual_star_positions,
     annual_year_branch_candidate, small_fortune_branches, opposite_branch,
     yun_limit_star_placement_contract, gong_trine_comparator_candidate,
-    natal_prose_dignity_status,
+    natal_prose_dignity_status, natal_prose_dignity_evidence,
+    preferred_place_summary_evidence, longchi_fengge_positions,
+    santai_bazuo_position_candidates, xudaozang_sanfang_trine_candidate,
+    birth_year_age_palm_residue_candidate, xudaozang_sizheng_house_candidate,
 )
 
 
@@ -45,6 +48,136 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
         self.assertIsNone(natal_prose_dignity_status("天空", 0))
         with self.assertRaises(ValueError):
             natal_prose_dignity_status("天印", 12)
+
+    def test_preferred_place_summary_preserves_every_group(self):
+        # Independently transcribed from the selected source rows; 16 x 12.
+        groups = {
+            "purple-star": ("申子巳酉亥",),
+            "tian-xu": ("午未酉亥", "辰丑午"),
+            "tian-gui": ("寅辰亥卯未", "寅辰亥卯"),
+            "tian-yin": ("子卯辰",),
+            "tian-shou": ("亥酉寅",),
+            "hong-luan": ("辰丑寅卯亥",),
+            "ku-gui": ("卯巳午未", "亥"),
+            "wen-chang": ("寅午戌",),
+            "fu-lu": ("寅卯巳午",),
+            "tian-zhang": ("子申亥", "子申亥未"),
+            "two-stars-mao": ("子卯未", "子卯未寅戌"),
+            "tian-yi": ("丑寅辰", "丑寅辰未"),
+            "tian-ren": ("申巳午寅",),
+            "tian-yao": ("卯辰戌亥",),
+            "tian-xing": ("寅酉戌",),
+            "tian-ku": ("丑申卯午",),
+        }
+        for row_id, lists in groups.items():
+            for branch, index in BRANCH_INDEX.items():
+                result = preferred_place_summary_evidence(row_id, index)
+                self.assertEqual(result["positive_mentions_by_group"],
+                                 tuple(True if branch in group else None for group in lists))
+                self.assertEqual(result["status"], "SELECTED_PREFERRED_GROUP_WITNESS_ONLY")
+                self.assertIn(result["source_locator"]["pdf_page_1_based"], (102, 103, 104))
+
+    def test_preferred_place_does_not_merge_or_assign_dignity(self):
+        b = BRANCH_INDEX
+        self.assertEqual(preferred_place_summary_evidence("tian-xu", b["丑"])["positive_mentions_by_group"], (None, True))
+        self.assertEqual(preferred_place_summary_evidence("tian-xu", b["丑"])["unresolved_printed_glyphs"], ("五",))
+        self.assertEqual(preferred_place_summary_evidence("fu-lu", b["寅"])["source_group"], "福祿")
+        self.assertIsNone(natal_prose_dignity_status("天禄", b["寅"]))
+        self.assertEqual(natal_prose_dignity_status("天刑", b["午"]), "樂")
+        self.assertEqual(preferred_place_summary_evidence("tian-xing", b["午"])["positive_mentions_by_group"], (None,))
+        for bad in ("天福", "天库", "毛头", "nonexistent"):
+            with self.assertRaises(ValueError):
+                preferred_place_summary_evidence(bad, 0)
+        with self.assertRaises(ValueError):
+            preferred_place_summary_evidence("wen-chang", True)
+
+    def test_combined_status_groups_do_not_resolve_individual_dignity(self):
+        for name, branch in BRANCH_INDEX.items():
+            evidence = natal_prose_dignity_evidence("文昌", branch)
+            self.assertIsNone(evidence["explicit_individual_status"])
+            self.assertEqual(evidence["unallocated_status_groups"],
+                             (("旺", "樂"),) if name in ("午", "戌") else ())
+            self.assertEqual(evidence["source_locator"]["pdf_page_1_based"], 7)
+        self.assertEqual(natal_prose_dignity_evidence("天刑", BRANCH_INDEX["午"])["explicit_individual_status"], "樂")
+        self.assertIsNone(natal_prose_dignity_evidence("天空", 0)["source_locator"])
+
+    def test_auxiliary_hour_stars_explicit_directions(self):
+        # Enumerate from the literal starting palaces as a separate check.
+        dragon = [4,5,6,7,8,9,10,11,0,1,2,3]
+        phoenix = [10,9,8,7,6,5,4,3,2,1,0,11]
+        for hour in range(12):
+            self.assertEqual(longchi_fengge_positions(hour),
+                             {"龙池": dragon[hour], "凤阁": phoenix[hour]})
+        for bad in (True, -1, 12):
+            with self.assertRaises(ValueError):
+                longchi_fengge_positions(bad)
+
+    def test_auxiliary_month_day_stars_preserve_direction_alternatives(self):
+        # Independent list rotations, all 12 lunar months × 30 day labels.
+        for month in range(1, 13):
+            for day in range(1, 31):
+                out = santai_bazuo_position_candidates(month, day)
+                for star, first in (("三台", 10), ("八座", 4)):
+                    months = list(range(first, 12)) + list(range(first))
+                    start = months[month-1]
+                    forward = list(range(start, 12)) + list(range(start))
+                    backward = list(range(start, -1, -1)) + list(range(11, start, -1))
+                    self.assertEqual(out["star_candidates"][star], {
+                        "month_count_end_branch": start,
+                        "inherited_forward_day": (forward * 3)[day-1],
+                        "reverse_day_hypothesis": (backward * 3)[day-1]})
+                self.assertEqual(out["status"], "DAY_DIRECTION_NOT_SEPARATELY_STATED")
+        for month, day in ((0, 1), (13, 1), (1, 0), (1, 31), (True, 1), (1, False)):
+            with self.assertRaises(ValueError):
+                santai_bazuo_position_candidates(month, day)
+
+    def test_internal_sanfang_anchor_and_generalization_not_contact_default(self):
+        b = BRANCH_INDEX
+        anchor = xudaozang_sanfang_trine_candidate(b["亥"], b["卯"])
+        self.assertTrue(anchor["trine_partner"])
+        self.assertEqual(anchor["source_locator"]["pdf_pages_1_based"], (52, 53, 57))
+        trines = ({0,4,8}, {1,5,9}, {2,6,10}, {3,7,11})
+        for a in range(12):
+            group = next(g for g in trines if a in g)
+            for z in range(12):
+                result = xudaozang_sanfang_trine_candidate(a, z)
+                self.assertEqual(result["trine_partner"], z in group-{a})
+                self.assertEqual(result["generic_contact_equivalence"], "NOT_ESTABLISHED")
+                self.assertIsNone(result["target_or_star_layer"])
+        with self.assertRaises(ValueError):
+            xudaozang_sanfang_trine_candidate(0, 12)
+
+    def test_age_palm_six_literal_anchors_and_reverse_candidate(self):
+        # Six decade anchors identified by actual sexagenary pairs.
+        anchors = {10: 10, 0: 20, 50: 30, 40: 40, 30: 50, 20: 0}
+        for idx, residue in anchors.items():
+            self.assertEqual(birth_year_age_palm_residue_candidate(idx)["age_residue_mod_60"], residue)
+        pairs = list(range(20, -1, -1)) + list(range(59, 20, -1))
+        for residue, idx in enumerate(pairs):
+            outcome = birth_year_age_palm_residue_candidate(idx)
+            self.assertEqual(outcome["age_residue_mod_60"], residue)
+            self.assertIsNone(outcome["absolute_age"])
+            self.assertIsNone(outcome["current_year_anchor"])
+            self.assertIsNone(outcome["age_convention"])
+        for bad in (True, -1, 60, 1.5):
+            with self.assertRaises(ValueError):
+                birth_year_age_palm_residue_candidate(bad)
+
+    def test_internal_sizheng_house_ordinals_not_modern_four_contacts(self):
+        for life in range(12):
+            actual = xudaozang_sizheng_house_candidate(life)
+            self.assertEqual(actual["source_house_numbers"], {"命宫":1,"田宅":4,"妻妾":7,"官禄":10})
+            forward = list(range(life,12)) + list(range(life))
+            reverse = list(range(life,-1,-1)) + list(range(11,life,-1))
+            for name, sequence in (("forward_consecutive",forward),("reverse_consecutive",reverse)):
+                branch_map = actual["branch_map_candidates"][name]
+                self.assertEqual(list(branch_map.values()), [sequence[i] for i in (0,3,6,9)])
+                self.assertEqual(tuple(sorted(branch_map.values())), actual["common_branch_group"])
+            self.assertNotEqual(set(actual["common_branch_group"]),
+                                {life,(life+4)%12,(life+6)%12,(life+8)%12})
+            self.assertEqual(actual["generic_contact_equivalence"], "NOT_ESTABLISHED")
+        with self.assertRaises(ValueError):
+            xudaozang_sizheng_house_candidate(False)
 
     def test_year_based_sequence_uses_birth_year_branch_not_lunar_day(self):
         for year in range(12):

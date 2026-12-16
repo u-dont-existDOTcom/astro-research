@@ -364,5 +364,36 @@
     },
     "publication_state": "Local validation complete; exact remote/CI receipt follows push.",
     "privacy_boundary": "Public historical sources and synthetic inputs only; no private participant data or correspondence."
+  },
+  "auxiliary_stars_contact_geometry_and_original_gazette_checkpoint_20261216": {
+    "previous_verified_remote_head": "b44af0a68e03f401329759a57d6e01ff77aab9ea",
+    "completed": [
+      "Primary-scan auxiliary star formulas: two explicit hour placements; two month/day placements with independent inherited-forward/reverse day-count variants, not modern defaults.",
+      "Six directly checked birth-year age-palm decade anchors; reverse sexagenary residue candidate with no absolute epoch or age convention.",
+      "Source-internal four-step trine pair and 三合-qualified contact, full trine limit-place row, independently verified 四正 verse and numbered houses 1/4/7/10; separate consecutive-house coordinate hypotheses, no generic contact equivalence.",
+      "Nine primary-scan semantic layer/target records; no annual/natal or initial/decade limit collapse. Separate preferred-place group diagnostic 192 coordinates, explicit combined-status evidence.",
+      "Original ROC national government gazette Yu945 pp6, 1945-12-29, and rechecked contemporary reproductions: earlier authorization 1939-05-11, amendment and approval by 1945-11-26, exact separate approval/effective/local adoption unknown. Both original and reprint visually confirm Kunlun at 82.5E, withdrawing erroneous prior OCR Kashi label. Daily clock calibration directly verified. Postwar policy arms remain nondefault."
+    ],
+    "remaining": [
+      "Original 1948 Traffic Gazette v11 issue14, 1954 almanac and independent Jielan annual-table leaves requested, no replies at this checkpoint; Guangxi 1942 and original Xi’an/Chengdu transition notices still missing.",
+      "Complete historical time geometry, full birth-hour and natal/annual glyph and clause collation, age-palm epoch and minor-cycle ambiguity; preserve alternatives. No universal historical clock adoption, generic contact geometry, or outcome scoring established.",
+      "Freeze independently testable methods and validate against separate authorized evidence, not in public source repository."
+    ],
+    "verification": {
+      "focused_xudaozang_tests_before_final_angular_addition": 54,
+      "focused_china_tests": 35,
+      "full_tests": 776,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "telemetry": {
+        "focused_runs": 2,
+        "full_runs": 1,
+        "observed_test_seconds": 13.93,
+        "task_wall_seconds_at_measurement": 348.56,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "privacy_boundary": "Public historical sources and invented coordinates only; no birth records, personal outcomes, interviews, correspondence or costs.",
+    "publication_state": "Local verified candidate; exact GitHub head and hosted CI receipt to be recorded after push."
   }
 }

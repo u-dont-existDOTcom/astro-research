@@ -11,6 +11,35 @@ class Xudaozang18RegistryTests(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads(REGISTRY.read_text(encoding="utf-8"))
 
+    def test_auxiliary_stars_and_age_palm_source_constraints(self):
+        placement = self.data["placement_rules"]
+        month = placement["auxiliary_month_day_stars"]
+        self.assertEqual(month["birth_lunar_month_anchor"], {"三台": "戌", "八座": "辰"})
+        self.assertIsNone(month["day_count_direction"])
+        self.assertEqual(month["pdf_pages_1_based"], [38, 39])
+        self.assertEqual(placement["auxiliary_hour_stars"]["directions"],
+                         {"龙池": "forward", "凤阁": "reverse"})
+        palm = self.data["timing_systems"]["birth_year_age_palm_method"]
+        self.assertEqual(palm["age_anchors"], {"甲戌":10,"甲子":20,"甲寅":30,"甲辰":40,"甲午":50,"甲申":60})
+        self.assertIsNone(palm["absolute_age"])
+        self.assertIsNone(palm["current_year_anchor"])
+
+    def test_primary_contact_anchors_and_temporal_layer_distinctions(self):
+        new = self.data["contact_geometry_evidence"]["internal_sanfang_sanhe_candidates"]
+        self.assertEqual([x["raw_line"] for x in new["anchors"]], [2933, 2997, 3013])
+        self.assertIn("generic 拱 or 照 equivalence", new["unresolved"])
+        rows = {r["id"]:r for r in self.data["layer_binding_source_evidence"]["rows"]}
+        self.assertEqual(rows["birth-actor-first-limit"]["temporal_context"], "initial limit")
+        self.assertEqual(rows["cry-body-life"]["target"], "Body/Life")
+        self.assertEqual(rows["separate-limit-contact"]["target"], "limit")
+        self.assertIn("placement layer", rows["cry-body-life"]["unresolved"])
+        self.assertIn("natal-auxiliary-star-contact", rows)
+        self.assertIn("annual adverse encounter", rows["cry-limit-annual-adverse"]["temporal_context"])
+        self.assertEqual(rows["cry-decade-window"]["temporal_context"], "ten-year window")
+        square = self.data["contact_geometry_evidence"]["internal_sizheng_house_group"]
+        self.assertEqual(square["verse_pdf_page_1_based"], 27)
+        self.assertEqual([h["number"] for h in square["source_houses"]], [1,4,7,10])
+
     def test_natal_prose_dignity_source_anchors(self):
         rows = self.data["natal_prose_dignity_checks"]["rows"]
         self.assertEqual(len(rows), 17)

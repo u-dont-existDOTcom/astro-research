@@ -132,6 +132,34 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("Guangxi_1942_HandwrittenAnnotation", rule["source_ids"])
         self.assertFalse(rule["default_eligible"])
 
+    def test_original_1945_gazette_distinguishes_approval_from_local_use(self):
+        key = "NationalGovernmentGazette_1945_Yu945_p6"
+        source = self.registry["sources"][key]
+        reprint = self.registry["sources"]["ResourceCommitteeGazette_1946_V10_p27"]
+        self.assertEqual(source["prior_policy_approval_date"], "1939-05-11")
+        self.assertEqual(source["revision_date"], "1945-11-26")
+        self.assertEqual(source["executive_yuan_revision_approval_not_later_than"], "1945-11-26")
+        self.assertEqual(source["publication_date"], "1945-12-29")
+        self.assertIsNone(source["revision_approval_exact_date"])
+        self.assertIsNone(source["local_implementation_exact_date"])
+        self.assertEqual(source["institutional_clock_calibration"], "daily")
+        self.assertEqual({(r["zone_name"], r["derived_offset_seconds"]) for r in source["zone_scheme_as_printed"]},
+                         {(r["zone_name"], r["derived_offset_seconds"]) for r in reprint["zone_scheme_as_printed"]})
+        self.assertIn("崑崙區 (Kunlun)", {r["zone_name"] for r in source["zone_scheme_as_printed"]})
+        rule = self.rules["postwar-five-zone-restoration"]
+        self.assertIsNone(rule["start_date"])
+        self.assertFalse(rule["default_eligible"])
+        self.assertIn(key, rule["source_ids"])
+        for zone in ("kunlun","huizang","longshu","zhongyuan","changbai"):
+            rid = "postwar-five-zone-"+zone
+            self.assertNotIn(rid, {r["rule_id"] for r in rules_for_date("zone_"+zone, "1945-11-25")})
+            row = next(r for r in rules_for_date("zone_"+zone, "1945-11-26") if r["rule_id"] == rid)
+            self.assertFalse(row["default_eligible"])
+            self.assertEqual(row["start_date_resolution"], "not_before_day")
+            self.assertIn(key, row["source_ids"])
+        self.assertEqual(self.rules["1939-national-longshu-temporary"]["start_date"], "1939-06-01")
+        self.assertEqual(self.rules["1939-national-longshu-temporary"]["prior_policy_authorization_date"], "1939-05-11")
+
     def test_1948_boundary_revision_is_a_separate_approved_map_variant(self) -> None:
         source = self.registry["sources"]["RoadBulletin_1948_V11_Issues24_25_p14_15"]
         rule = self.rules["postwar-five-zone-boundary-revision-1948"]

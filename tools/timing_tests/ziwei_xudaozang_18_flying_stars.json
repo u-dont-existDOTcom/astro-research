@@ -231,6 +231,71 @@
           243
         ]
       ]
+    },
+    "auxiliary_month_day_stars": {
+      "source_id": "nlc_xudaozang_vol167",
+      "pdf_pages_1_based": [
+        38,
+        39
+      ],
+      "raw_wikitext_lines_1_based": [
+        297,
+        299,
+        301,
+        303
+      ],
+      "star_names": [
+        "三台",
+        "八座"
+      ],
+      "birth_lunar_month_anchor": {
+        "三台": "戌",
+        "八座": "辰"
+      },
+      "month_count_direction": "forward",
+      "month_count_start": 1,
+      "day_count_start": 1,
+      "day_count_direction": null,
+      "day_count_candidates": [
+        "inherited_forward_day",
+        "reverse_day_hypothesis"
+      ],
+      "scan_transcription_differences": [
+        {
+          "raw": "肩戌",
+          "scan": "自戌",
+          "line": 301
+        },
+        {
+          "raw": "起恤一",
+          "scan": "起初一",
+          "line": 303
+        }
+      ],
+      "source_status": "primary scan checked; text sets month count forward and day count from one but does not separately state day direction",
+      "contact_note": "Raw299 / scan p38 distinguishes Body/Life and 命限 targets; no general geometry or layer re-placement inferred.",
+      "calculator": "santai_bazuo_position_candidates"
+    },
+    "auxiliary_hour_stars": {
+      "source_id": "nlc_xudaozang_vol167",
+      "pdf_pages_1_based": [
+        40
+      ],
+      "raw_wikitext_lines_1_based": [
+        309,
+        311
+      ],
+      "birth_hour_start_label": "子",
+      "anchors": {
+        "龙池": "辰",
+        "凤阁": "戌"
+      },
+      "directions": {
+        "龙池": "forward",
+        "凤阁": "reverse"
+      },
+      "source_status": "primary scan explicit, both sexes; hour already supplied",
+      "calculator": "longchi_fengge_positions"
     }
   },
   "life_and_body_palace_rules": {
@@ -476,6 +541,37 @@
       "direction": "Yang male/Yin female forward, Yin male/Yang female backward; applies to layout of one star per palace, cycle progression itself uncertain",
       "notes": "Do not equate 小限 here with 小運 on p.32. The source repeats 羊 for fourth and tenth month in a separate month list, p.111 reads 八豬 rather than transcription 八堵; no complete month/annual flying-star algorithm inferred.",
       "status": "opposed start and layout direction executable with supplied small-limit coordinate; star order and cycle rate unresolved"
+    },
+    "birth_year_age_palm_method": {
+      "source_id": "nlc_xudaozang_vol167",
+      "pdf_pages_1_based": [
+        9,
+        10
+      ],
+      "raw_wikitext_lines_1_based": [
+        61,
+        63,
+        65,
+        67,
+        69,
+        71
+      ],
+      "age_anchors": {
+        "甲戌": 10,
+        "甲子": 20,
+        "甲寅": 30,
+        "甲辰": 40,
+        "甲午": 50,
+        "甲申": 60
+      },
+      "cycle_index_convention": "甲子 index 0; forward sexagenary cycle",
+      "candidate_age_residue": "(20 - birth_cycle_index) modulo 60",
+      "current_year_anchor": null,
+      "absolute_age": null,
+      "age_convention": null,
+      "status": "primary scan confirms anchors and reverse wording; modular reconstruction fits six anchors, not a validated age or calendar conversion",
+      "note": "Raw 天十 is visibly printed across columns; exact prose arithmetic and reference epoch unresolved.",
+      "calculator": "birth_year_age_palm_residue_candidate"
     }
   },
   "outcome_rule_families": [
@@ -3345,7 +3441,84 @@
       "Vol II p49 酉 金牛 vs Vol III p19 丑 祿到金牛; preserve conflict.",
       "Vol III p14 scans 丑、寅、卯; raw transcription reverses 寅 and 卯."
     ],
-    "unresolved": "Meaning and target layer for generic 拱限, 照限, 正照, 傍照, 三方; do not use opposing/harmony/adjacency arithmetic as automatic mappings."
+    "unresolved": "Generic 拱限, 照限, 正照, 傍照, full 三方 semantics and star-layer assignments remain unresolved. The internal source pair supports a named trine candidate but not a universal contact rule.",
+    "internal_sanfang_sanhe_candidates": {
+      "source_id": "nlc_xudaozang_vol169",
+      "anchors": [
+        {
+          "pdf_pages_1_based": [
+            52,
+            53
+          ],
+          "raw_line": 2933,
+          "short_anchor": "亥卯三方",
+          "observation": "Explicit pair separated by four branches, third not stated in this phrase."
+        },
+        {
+          "pdf_pages_1_based": [
+            57
+          ],
+          "raw_line": 2997,
+          "short_anchor": "三合文刑來拱",
+          "observation": "三合 qualifies 拱 without distinct actor/target coordinates."
+        },
+        {
+          "pdf_pages_1_based": [
+            58
+          ],
+          "raw_line": 3013,
+          "short_anchor": "限到亥卯未宮",
+          "observation": "All three conventional branches are named in a limit-place context, not a separate actor-target example."
+        }
+      ],
+      "candidate_relation": "distinct branch pair at offsets 4 or 8; generalized from the internal pair, not a literal complete definition",
+      "unresolved": [
+        "generic 拱 or 照 equivalence",
+        "正照",
+        "傍照",
+        "actor/target layers and coordinates"
+      ],
+      "calculator": "xudaozang_sanfang_trine_candidate"
+    },
+    "internal_sizheng_house_group": {
+      "verse_source_id": "nlc_xudaozang_vol168",
+      "verse_pdf_page_1_based": 27,
+      "verse_raw_line_range_1_based": [
+        1805,
+        1811
+      ],
+      "short_anchor": "四正宮中最要強",
+      "numbered_house_source_id": "nlc_xudaozang_vol167",
+      "source_houses": [
+        {
+          "house": "命宫",
+          "number": 1,
+          "pdf_page_1_based": 45,
+          "raw_line": 367
+        },
+        {
+          "house": "田宅",
+          "number": 4,
+          "pdf_page_1_based": 56,
+          "raw_line": 557
+        },
+        {
+          "house": "妻妾",
+          "number": 7,
+          "pdf_page_1_based": 60,
+          "raw_line": 623
+        },
+        {
+          "house": "官禄",
+          "number": 10,
+          "pdf_page_1_based": 66,
+          "raw_line": 701
+        }
+      ],
+      "observation": "Verse names these four houses; numbered headings confirm 1,4,7,10.",
+      "coordinate_candidate": "If ordinal houses occupy consecutive branches, both directions yield offsets 0,3,6,9; no universal geometric or modern Zi Wei equivalence inferred.",
+      "calculator": "xudaozang_sizheng_house_candidate"
+    }
   },
   "natal_prose_dignity_checks": {
     "scope": "All 17 named opening prose sections visually checked. Sixteen contain separable explicit branch statuses; 文昌 has unresolved combined 旺樂 group. Not the separate table or verse status method. Unlisted branches and categories are unknown, not weak or adverse. No scores, no alias inference.",
@@ -4029,6 +4202,131 @@
         ],
         "unresolved_printed_glyphs": [],
         "note": "Present here despite no separately identified opening prose section."
+      }
+    ]
+  },
+  "layer_binding_source_evidence": {
+    "status": "source checked semantic distinctions; not a timing-engine or outcome binding",
+    "rows": [
+      {
+        "id": "birth-actor-first-limit",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          23
+        ],
+        "raw_line": 1767,
+        "short_anchor": "凡人當生…身命宮初限",
+        "actor_context": "explicit at-birth group 紫紅貴",
+        "target": "Body/Life",
+        "temporal_context": "initial limit",
+        "unresolved": "group logic, initial limit age, exact star aliases; raw 官 is scan 宮"
+      },
+      {
+        "id": "limit-polarity-match",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          23
+        ],
+        "raw_line": 1765,
+        "short_anchor": "限入陽宮遇陽星",
+        "actor_context": "encountered star polarity",
+        "target": "limit-entered palace polarity",
+        "temporal_context": "limit",
+        "unresolved": "palace polarity enumeration and layer; no branch-parity assumption"
+      },
+      {
+        "id": "limit-tian-yin",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          24
+        ],
+        "raw_line": 1769,
+        "short_anchor": "天印入運限",
+        "actor_context": "天印",
+        "target": "high-strength palace / 入廟",
+        "temporal_context": "運限",
+        "unresolved": "exact layer and strong palace rule; scan 則 not raw 財"
+      },
+      {
+        "id": "cry-body-life",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          24,
+          25
+        ],
+        "raw_line": 1771,
+        "short_anchor": "限內天哭星正照身命",
+        "actor_context": "天哭 during limit",
+        "target": "Body/Life",
+        "temporal_context": "within limit",
+        "unresolved": "正照 geometry and placement layer"
+      },
+      {
+        "id": "separate-limit-contact",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          24,
+          25
+        ],
+        "raw_line": 1771,
+        "short_anchor": "正照限與於對照",
+        "actor_context": "contextual star",
+        "target": "limit",
+        "temporal_context": "within limit",
+        "unresolved": "正照 and 對照 conjunction/group grammar; distinct named same-passage alternative 杖貫哭"
+      },
+      {
+        "id": "natal-auxiliary-star-contact",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          38,
+          39
+        ],
+        "raw_line": 299,
+        "short_anchor": "二星照人命身或命限",
+        "actor_context": "三台/八座 calculated from birth month/day in adjacent rules",
+        "target": "Body/Life or 命限",
+        "temporal_context": "contact target 命限",
+        "unresolved": "compound 命限 interpretation and 照 geometry"
+      },
+      {
+        "id": "yao-year-limit-body-life",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_pages_1_based": [
+          66
+        ],
+        "raw_line": 3095,
+        "short_anchor": "運遇天姚歲限同",
+        "actor_context": "天姚 encountered in 運; separately 紅鸞",
+        "target": "Body/Life for 紅鸞",
+        "temporal_context": "歲限同",
+        "unresolved": "whether sameness is coordinate or temporal, geometry and layer of each actor"
+      },
+      {
+        "id": "cry-limit-annual-adverse",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_pages_1_based": [
+          66
+        ],
+        "raw_line": 3103,
+        "short_anchor": "天哭星照限又遇流年惡曜",
+        "actor_context": "天哭 and separately annual adverse stars",
+        "target": "limit; separate 身官 literally printed, not silently normalized to 身宮",
+        "temporal_context": "limit-contact plus annual adverse encounter",
+        "unresolved": "天哭 placement layer, adverse taxonomy, contact geometry"
+      },
+      {
+        "id": "cry-decade-window",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_pages_1_based": [
+          66
+        ],
+        "raw_line": 3107,
+        "short_anchor": "十年中",
+        "actor_context": "adjacent named star/condition verse",
+        "target": "not explicitly assigned here",
+        "temporal_context": "ten-year window",
+        "unresolved": "does not establish every generic 照限 as 大限"
       }
     ]
   }

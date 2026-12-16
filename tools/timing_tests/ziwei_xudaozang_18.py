@@ -349,7 +349,11 @@ __all__ = [
     "major_limit_branch", "small_fortune_contract", "annual_star_sequence",
     "stem_polarity_variants", "annual_star_positions", "annual_year_branch_candidate",
     "small_fortune_branches", "opposite_branch", "yun_limit_star_placement_contract",
-    "gong_trine_comparator_candidate",
+    "gong_trine_comparator_candidate", "natal_prose_dignity_status",
+    "natal_prose_dignity_evidence", "preferred_place_summary_evidence",
+    "longchi_fengge_positions", "santai_bazuo_position_candidates",
+    "xudaozang_sanfang_trine_candidate", "birth_year_age_palm_residue_candidate",
+    "xudaozang_sizheng_house_candidate",
 ]
 
 
@@ -373,3 +377,166 @@ def natal_prose_dignity_status(star: str, branch: int) -> str | None:
     if len(matches) > 1:
         raise ValueError("conflicting opening-prose status evidence")
     return matches[0] if matches else None
+
+def natal_prose_dignity_evidence(star: str, branch: int) -> dict[str, object]:
+    """Keep the explicit status and unresolved combined status groups distinct.
+
+    A combined group does not establish either individual status; no status
+    or adverse interpretation follows from a missing entry.
+    """
+    import json
+    from pathlib import Path
+
+    name = BRANCHES[_branch(branch, "branch")]
+    registry = Path(__file__).with_name("ziwei_xudaozang_18_flying_stars.json")
+    rows = json.loads(registry.read_text(encoding="utf-8"))["natal_prose_dignity_checks"]["rows"]
+    row = next((r for r in rows if r["star"] == star), None)
+    groups = () if row is None else tuple(
+        tuple(g["status_labels"]) for g in row.get("combined_status_groups", ())
+        if name in g["branches"]
+    )
+    return {
+        "star": star, "branch": branch,
+        "explicit_individual_status": natal_prose_dignity_status(star, branch),
+        "unallocated_status_groups": groups,
+        "source_locator": None if row is None else {
+            "source_id": row["source_id"], "pdf_page_1_based": row["pdf_page_1_based"],
+            "raw_wikitext_line_1_based": row["raw_wikitext_line_1_based"],
+        },
+        "status": "PARTIAL_OPENING_PROSE_WITNESS_ONLY",
+    }
+
+
+def preferred_place_summary_evidence(row_id: str, branch: int) -> dict[str, object]:
+    """Expose selected positive mention per source group, never union groups.
+
+    The caller must identify the exact registered row (not a guessed star
+    alias). A True is explicit membership in a selected normalized list;
+    None means no positive mention in that list, not unfavorable. Combined
+    source headings stay combined. This is not an individual dignity lookup.
+    """
+    import json
+    from pathlib import Path
+
+    name = BRANCHES[_branch(branch, "branch")]
+    registry = Path(__file__).with_name("ziwei_xudaozang_18_flying_stars.json")
+    witness = json.loads(registry.read_text(encoding="utf-8"))["preferred_place_summary_witness"]
+    rows = [row for row in witness["rows"] if row["row_id"] == row_id]
+    if len(rows) != 1:
+        raise ValueError("exact registered preferred-place row_id required")
+    row = rows[0]
+    return {
+        "row_id": row_id,
+        "source_group": row["source_group"],
+        "branch": branch,
+        "positive_mentions_by_group": tuple(
+            True if name in group else None
+            for group in row["selected_normalized_branch_groups"]
+        ),
+        "unresolved_printed_glyphs": tuple(row["unresolved_printed_glyphs"]),
+        "source_locator": {
+            "source_id": witness["source_id"],
+            "pdf_page_1_based": row["pdf_page_1_based"],
+            "raw_wikitext_lines_1_based": tuple(row["raw_wikitext_lines_1_based"]),
+        },
+        "status": "SELECTED_PREFERRED_GROUP_WITNESS_ONLY",
+    }
+
+def longchi_fengge_positions(birth_hour_branch: int) -> dict[str, int]:
+    """Vol I p40: 龍池, 鳳閣, birth-hour-based placement for both sexes.
+
+    Start at 辰 and 戌 respectively, assign 子 there, and count forward
+    and backward respectively to the supplied birth hour. No civil-time
+    or hour-boundary mapping is implied.
+    """
+    hour = _branch(birth_hour_branch, "birth_hour_branch")
+    return {"龙池": (BRANCH_INDEX["辰"] + hour) % 12,
+            "凤阁": (BRANCH_INDEX["戌"] - hour) % 12}
+
+
+def santai_bazuo_position_candidates(
+    birth_lunar_month: int, birth_lunar_day: int,
+) -> dict[str, object]:
+    """Vol I pp38–39: month start and forward count are explicit.
+
+    The day count restarts at 初一; its direction is not separately
+    specified. Expose the inherited-forward reading and reverse hypothesis
+    independently for each star, rather than import modern 八座 rules.
+    Lunar day/month inputs are already resolved; leap-month policy is
+    not supplied by this passage.
+    """
+    month = _month(birth_lunar_month)
+    if type(birth_lunar_day) is not int or not 1 <= birth_lunar_day <= 30:
+        raise ValueError("birth_lunar_day must be an integer in 1..30")
+    result = {}
+    for star, anchor in (("三台", "戌"), ("八座", "辰")):
+        start = (BRANCH_INDEX[anchor] + month - 1) % 12
+        result[star] = {
+            "month_count_end_branch": start,
+            "inherited_forward_day": (start + birth_lunar_day - 1) % 12,
+            "reverse_day_hypothesis": (start - birth_lunar_day + 1) % 12,
+        }
+    return {"star_candidates": result,
+            "status": "DAY_DIRECTION_NOT_SEPARATELY_STATED",
+            "source_id": "nlc_xudaozang_vol167", "pdf_pages_1_based": (38, 39)}
+
+
+def xudaozang_sanfang_trine_candidate(
+    reference_branch: int, star_branch: int,
+) -> dict[str, object]:
+    """Source-internal evidence for 三方 and 三合-qualified 拱, not all contacts.
+
+    Vol III pp52–53 gives 亥卯三方 (a four-branch separation); p57
+    uses 三合-qualified 拱, without specifying star-target coordinates.
+    Generalize the 4/8 modular relation only as a named coordinate candidate.
+    The complete 三方 triple, target identity, layers, 正照 and 傍照
+    are not established by these anchors.
+    """
+    a = _branch(reference_branch, "reference_branch")
+    b = _branch(star_branch, "star_branch")
+    return {"trine_partner": (b - a) % 12 in (4, 8),
+            "status": "SOURCE_INTERNAL_TRINE_COORDINATE_CANDIDATE",
+            "source_locator": {"source_id": "nlc_xudaozang_vol169",
+                               "pdf_pages_1_based": (52, 53, 57),
+                               "raw_wikitext_lines_1_based": (2933, 2997)},
+            "generic_contact_equivalence": "NOT_ESTABLISHED",
+            "target_or_star_layer": None}
+
+def birth_year_age_palm_residue_candidate(birth_cycle_index: int) -> dict[str, object]:
+    """Reconstruct the six decade anchors of 推論生歲掌法 (Vol I pp9–10).
+
+    Index 0 denotes 甲子; 1 乙丑, etc. All six stated anchors fit one
+    reverse sixty-pair residue. The incomplete prose does not tell us
+    which current year or actual age convention to use.
+    """
+    if type(birth_cycle_index) is not int or not 0 <= birth_cycle_index < 60:
+        raise ValueError("birth_cycle_index must be an integer in 0..59")
+    return {
+        "age_residue_mod_60": (20 - birth_cycle_index) % 60,
+        "status": "SIX_DECADE_ANCHOR_RECONSTRUCTION_ONLY",
+        "absolute_age": None, "current_year_anchor": None,
+        "age_convention": None,
+        "source_locator": {"source_id": "nlc_xudaozang_vol167",
+                           "pdf_pages_1_based": (9, 10),
+                           "raw_wikitext_lines_1_based": (61, 63, 65, 67, 69, 71)},
+    }
+
+def xudaozang_sizheng_house_candidate(life_branch: int) -> dict[str, object]:
+    """Four named angular houses in Vol II p27, numbered in Vol I.
+
+    Literal source house indices 1,4,7,10 are known. If the numbered
+    houses occupy consecutive branches, either direction gives steps
+    of three from Life. Keep their labeled assignments in both variants;
+    do not identify this candidate with modern opposition-plus-trines.
+    """
+    life = _branch(life_branch, "life_branch")
+    numbers = {"命宫":1, "田宅":4, "妻妾":7, "官禄":10}
+    variants = {
+        label: {house: (life + sign*(num-1)) % 12 for house,num in numbers.items()}
+        for label, sign in (("forward_consecutive",1),("reverse_consecutive",-1))
+    }
+    return {"source_house_numbers": numbers,
+            "branch_map_candidates": variants,
+            "common_branch_group": tuple(sorted(variants["forward_consecutive"].values())),
+            "status": "SOURCE_HOUSE_GROUP_CONSECUTIVE_BRANCH_CANDIDATE",
+            "generic_contact_equivalence": "NOT_ESTABLISHED"}

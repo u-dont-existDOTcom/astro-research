@@ -68,3 +68,27 @@ Seven remaining primary-scan openings have now been checked; sixteen of the 17 n
 The 己/已-shaped glyphs normalized to 巳 in branch lists are recorded as contextual normalization, not unequivocal glyph emendation. 天祿 樂 is clear in the scan where raw transcription reads 業. 貫索 Vol III p4 visibly prints anomalous 五 and 一 in the first branch verses; the hypothesized 丑/寅 assignments are not defaulted. Scan 一漚 differs from raw 一嘔.
 
 A separate Vol I pp102–104 summary (raw logical lines 1321–1367) describes broad preferred-place groups rather than explicit separate 廟/旺/樂 categories. The registry maps sixteen selected group clauses, preserving overlapping group labels and anomalous 五 (天虛). It explicitly retains 文昌 寅午戌, different from opening-prose 旺樂午戌; 天刑 寅酉戌 differs from opening-prose 廟寅戌、旺酉、樂午; 天哭 丑申卯午 is present here despite having no separate natal prose opening. 福祿 and 庫貴/庫貫 combined labels remain unassigned to individual stars. Do not union or override strength groups, infer negative statuses, or score outcomes. The tests examine all 204 coordinates for 17 prose rows (including unknown for the ambiguous combined row).
+
+
+## 16 December continuation — four auxiliary stars, age residue and internal geometry
+
+Direct visual checks of [NLC Vol I (167)](https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139580_續道藏_第167冊.pdf), [Vol II (168)](https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139581_續道藏_第168冊.pdf) and [Vol III (169)](https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139582_續道藏_第169冊.pdf) support new, source-separated calculations. These are synthetic coordinate tests, not astrological outcome validation.
+
+| Auxiliary placement | Direct scan / pinned raw | Relation |
+|---|---|---|
+| 龍池 | I p40 / 309 | 辰 assigns 子 hour; count forward to birth hour. |
+| 鳳閣 | I p40 / 311 | 戌 assigns 子 hour; count backward to birth hour. |
+| 三台 | I p38 / 301 | 戌 assigns first lunar month; forward to birth month then count from lunar day one. |
+| 八座 | I p39 / 303 | 辰 assigns first lunar month; forward to birth month then count from lunar day one. |
+
+The day-count direction is not separately stated in either month/day passage. The separately named inherited-forward reading and reverse hypothesis are returned for each star; no modern reverse Eight Seats rule is imported. The scan corrects 肩戌 to 自戌 and 起恤一 to 起初一. The nearby prose explicitly distinguishes contacts of these birth-calculated stars with Life/Body and 命限, whose compound reading remains unresolved.
+
+**Age-palm candidate.** Vol I pp9–10, raw 61–71, heading 推論生歲掌法, gives six illustrative birth-pair/decade anchors: 甲戌→10, 甲子→20, 甲寅→30, 甲辰→40, 甲午→50, 甲申→60. A reverse sexagenary modular hypothesis exactly fits all six: if 甲子 has index 0, residue = (20 − birth-cycle index) mod 60. The last anchor produces residue zero, not an actual age of zero. The text's current-year origin and actual age convention are absent; the ambiguous 天十 is visibly printed across columns. The callable returns a residue only, not an age, date, forecast, or assumed link to the previously reconstructed major or minor cycle.
+
+**Internal trine and four-angular-house evidence.** Vol III pp52–53/raw 2933 explicitly associates 亥 and 卯 with 三方. P57/raw 2997 qualifies an instance of 拱 with 三合; p58/raw 3013 identifies the 亥卯未 triplet as limit places, not an actor/target example. Hence a distinct-branch 4/8-step relation is executable as a source-internal candidate, not as the universal meaning of 拱 or 照. Vol II p27/raw 1805–1811 names 田宅, 妻妾, 官祿 and 命宮 in the 四正 verse; Vol I pp45/56/60/66 independently identifies their numbered headings 1/4/7/10. Under consecutive-branch house assignment this is the 0/3/6/9 group, independent of forward versus reverse direction (named assignments still differ). Both candidates are explicit; the source is NOT assumed to use modern opposition-plus-trines as its four angular houses. Vol I p44/raw 341 and p57/64 headings mention 三合 and the 男女/遷移 houses (5/9); this is corroboration, not an unambiguous third-house specification.
+
+**Temporal contexts and target distinctions.** Vol II p23, raw 1765/1767, distinguishes an encountered star/palace polarity condition from an explicit at-birth group and first-limit condition. P24/raw 1769 reads 則, not raw 财. Pp24–25/raw 1771 explicitly distinguishes Body/Life and limit targets, 正照 and 對照, and a separate named three-star formulation; no common contact geometry or star re-placement default is inferred. Vol III p66/raw 3095, 3103, 3107 separately mentions an annual/limit coincidence, Body/Life contact, annual adverse encounter, and a ten-year window; the printed 身官 is retained without silently normalizing to 身宮. The machine registry preserves these nine layer/target records separately from the 93 provisional outcome clauses.
+
+**Strength witnesses.** The new diagnostics expose each preferred-place group independently for all 16 rows × 12 branches. A positive mention is distinct from absent evidence; no status or adverse interpretation is inferred, and compound headings are not assigned to separate stars. The opening-prose helper additionally exposes 文昌's unallocated 旺/樂 group at 午/戌 without assigning either individual status. The original separate explicit individual lookup is unchanged.
+
+**Remaining:** exact generic 正照/傍照/拱/照 grammar, complete star-layer and time-span assignment, anchor and direction ambiguities, full glyph/clause collation, and independent validation. The new calculations are source-derived candidates only.

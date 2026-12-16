@@ -712,14 +712,14 @@
     },
     "ResourceCommitteeGazette_1946_V10_p27": {
       "source_type": "contemporary government bulletin reproducing a Ministry of Interior rule",
-      "title": "國民政府資源委員會公報, 第10卷 (民國35年1–6月), “全國各地標準時間推行辦法”",
+      "title": "國民政府資源委員會公報, 第10卷 第1–2期 (民國35年), “全國各地標準時間推行辦法”",
       "date": "1946 (bulletin volume); underlying Ministry of Interior amendment promulgated 1945-11-26",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/SSID-10006592_%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%B3%87%E6%BA%90%E5%A7%94%E5%93%A1%E6%9C%83%E5%85%AC%E5%A0%B1_%E7%AC%AC10%E5%8D%B7_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B35%E5%B9%B4_01-06_%E6%9C%88.pdf#page=29",
-      "source_locator": "Printed p. 27; PDF page 29; the text identifies the Ministry of Interior amendment as promulgated ROC 34-11-26 (1945-11-26).",
+      "source_locator": "Outer printed p.27/PDF p.29, inner p.21; combined issue 1–2; article 1 and article 6 visually rechecked. Heading identifies 1945-11-26 amendment.",
       "source_quality": "contemporary government bulletin reproducing the full amended policy text",
       "supports": [
-        "The postwar five-zone text lists Changbai 127.5°E, Zhongyuan 120°E, Longshu 105°E, Huizang 90°E, and Kashi 82.5°E.",
-        "It assigns time-service responsibilities to the central astronomy/time service, defense survey organization, broadcasting, local government radio/standard clocks, telegraph offices, and public signals.",
+        "The postwar five-zone text lists Changbai 127.5°E, Zhongyuan 120°E, Longshu 105°E, Huizang 90°E and Kunlun 82.5°E.",
+        "It assigns time-service duties to Academia Sinica, central broadcasting, telecommunications offices, local authorities, standard clocks and public signals; agency clocks must be checked daily.",
         "Article 9 says the method takes effect only after Executive Yuan approval."
       ],
       "zone_scheme_as_printed": [
@@ -744,17 +744,18 @@
           "derived_offset_seconds": 21600
         },
         {
-          "zone_name": "喀什區 (Kashi)",
+          "zone_name": "崑崙區 (Kunlun)",
           "meridian_deg_east": 82.5,
           "derived_offset_seconds": 19800
         }
       ],
-      "approval_clause": "Article 9: effective only after Executive Yuan approval; the approval instrument/date has not been located.",
+      "approval_clause": "Article 9 requires Executive Yuan approval; the original gazette accompanying letter confirms approval by 1945-11-26, exact separately dated instrument not found.",
       "limitations": [
-        "This is a Resource Committee government-bulletin reproduction, not the original Ministry of Interior Gazette issue.",
-        "The promulgation date 1945-11-26 is not automatically the effective date: Article 9 makes effectiveness conditional on Executive Yuan approval, and the approval date is unknown.",
-        "The 82.5°E zone is labelled Kashi in this text; other contemporary sources use Kunlun. Preserve the label variant."
-      ]
+        "Government-bulletin reproduction; original national government gazette now separately inspected.",
+        "The 1945-11-26 amendment date does not establish exact local implementation.",
+        "Earlier OCR reading 喀什區 was incorrect: high-resolution visual inspection of both witnesses confirms 崑崙區."
+      ],
+      "correction_history": "Supersedes prior OCR-derived Kashi label. Original and reprint agree; the 1946 newspaper uses orthographic Kunlun variant 昆侖."
     },
     "Shenbao_1946_05_14_SummerTime": {
       "source_type": "contemporary newspaper article (modern text transcription)",
@@ -1021,6 +1022,69 @@
       "limitations": [
         "Historical catalogue holding, not current circulation record or original page content."
       ]
+    },
+    "NationalGovernmentGazette_1945_Yu945_p6": {
+      "title": "國民政府公報 渝字第945號 — 全國各地標準時間推行辦法",
+      "source_type": "original contemporary national government gazette facsimile, directly visually inspected",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ROC1945-12-29%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1%E6%B8%9D945.pdf#page=6",
+      "publication_date": "1945-12-29",
+      "source_locator": "printed p.6/PDF p.6, Ministry of Interior public letter dated 1945-11-26 (supplementary publication), adjacent policy heading and articles 1–9",
+      "prior_policy_approval_date": "1939-05-11",
+      "revision_date": "1945-11-26",
+      "executive_yuan_revision_approval_not_later_than": "1945-11-26",
+      "revision_approval_exact_date": null,
+      "local_implementation_exact_date": null,
+      "supports": [
+        "The heading dates the earlier policy authorization for implementation to 1939-05-11 and the amendment to 1945-11-26.",
+        "The accompanying Interior Ministry letter states the revision had already been authorized by the Executive Yuan; the exact separate approval day is not printed.",
+        "Article 1 lists five standard meridians; article 6 requires daily institutional clock calibration. Article 9 provides for implementation after Executive Yuan approval.",
+        "Time coordination includes the Academia Sinica time service and central broadcasting, telecommunications clocks, local public standard clocks or noon signals, and daily calibration duties."
+      ],
+      "zone_scheme_as_printed": [
+        {
+          "zone_name": "中原區 (Zhongyuan)",
+          "meridian_deg_east": 120,
+          "derived_offset_seconds": 28800
+        },
+        {
+          "zone_name": "隴蜀區 (Longshu)",
+          "meridian_deg_east": 105,
+          "derived_offset_seconds": 25200
+        },
+        {
+          "zone_name": "回藏區 (Huizang)",
+          "meridian_deg_east": 90,
+          "derived_offset_seconds": 21600
+        },
+        {
+          "zone_name": "崑崙區 (Kunlun)",
+          "meridian_deg_east": 82.5,
+          "derived_offset_seconds": 19800
+        },
+        {
+          "zone_name": "長白區 (Changbai)",
+          "meridian_deg_east": 127.5,
+          "derived_offset_seconds": 30600
+        }
+      ],
+      "institutional_clock_calibration": "daily",
+      "limitations": [
+        "The 1945-12-29 issue publication, 1945-11-26 letter/revision, approval by that date and exact local implementation are distinct.",
+        "The 1939-05-11 approval date is not an assertion of universal local clock change that day.",
+        "The five-zone policy text does not establish which clock was used in any individual record."
+      ]
+    },
+    "AccountingBulletin_1946_No72_p20": {
+      "title": "主計通訊 1946 issue 72, Ministry of Interior public letter",
+      "source_type": "contemporary reprint of government letter; visually checked",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC404-01J001145-47991_%E4%B8%BB%E8%A8%88%E9%80%9A%E8%A8%8A_1946%E5%B9%B472%E6%9C%9F.pdf#page=20",
+      "source_locator": "printed p.20/PDF p.20; letter dated 1945-11-26",
+      "supports": [
+        "The prior temporary national Longshu policy is described as circulated during wartime; the postwar revision had received Executive Yuan authorization by the dated letter."
+      ],
+      "limitations": [
+        "Companion letter confirms authorization by that date, not the separate approval instrument or individual local adoption date."
+      ]
     }
   },
   "rules": [
@@ -1123,18 +1187,24 @@
       "source_ids": [
         "IANA_TZDB_ASIA",
         "Xinhua_2015",
-        "ResourceCommitteeGazette_1946_V10_p27"
+        "ResourceCommitteeGazette_1946_V10_p27",
+        "NationalGovernmentGazette_1945_Yu945_p6"
       ],
-      "notes": "82.5°E is UTC+05:30. A 2025 secondary article prints +06:30 for this meridian; that is an arithmetic error, not a supported offset. The 1945 amended rule labels 82.5°E as Kashi (喀什區); the 1946 Shenbao article uses Kunlun (昆侖區). Preserve both source labels.",
+      "notes": "82.5°E is UTC+05:30. A 2025 secondary article prints +06:30 for this meridian; arithmetic error. Original 1945 and 1946 reprint scans both name 崑崙區; 1946 Shenbao uses 昆侖區. Prior Kashi OCR reading withdrawn.",
       "source_zone_label_variants": [
         {
           "source_id": "ResourceCommitteeGazette_1946_V10_p27",
-          "label": "喀什區 (Kashi)",
+          "label": "崑崙區 (Kunlun)",
           "meridian_deg_east": 82.5
         },
         {
           "source_id": "Shenbao_1946_05_14_SummerTime",
           "label": "昆侖區 (Kunlun)",
+          "meridian_deg_east": 82.5
+        },
+        {
+          "source_id": "NationalGovernmentGazette_1945_Yu945_p6",
+          "label": "崑崙區 (Kunlun)",
           "meridian_deg_east": 82.5
         }
       ]
@@ -1302,9 +1372,12 @@
         "NTSC_2026",
         "Xinhua_2015",
         "FengLei_2025",
-        "SouthwestRoad_1939_Weekly45"
+        "SouthwestRoad_1939_Weekly45",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "AccountingBulletin_1946_No72_p20"
       ],
-      "notes": "Do not apply to all places uniformly: occupied territories, concessions, and liberated areas could follow different authorities or clocks. A 1939 contemporary bureau weekly reproduces the distinct base scheme (110/105/90/82.5/117.5°E) and the nationwide wartime Longshu override; do not merge that base scheme with the 1918 or 1945 variants."
+      "notes": "Do not apply to all places uniformly: occupied territories, concessions, and liberated areas could follow different authorities or clocks. A 1939 contemporary bureau weekly reproduces the distinct base scheme (110/105/90/82.5/117.5°E) and the nationwide wartime Longshu override; do not merge that base scheme with the 1918 or 1945 variants. Original 1945 gazette heading retrospectively states Executive Yuan authorization on 1939-05-11. Preserve separately from the reported 1939-06-01 start and do not infer local first use from either.",
+      "prior_policy_authorization_date": "1939-05-11"
     },
     {
       "rule_id": "1939-five-zone-xinzang",
@@ -1518,8 +1591,8 @@
         "government",
         "radio"
       ],
-      "adoption_status": "Postwar five-zone rule text promulgated 1945-11-26, conditional on Executive Yuan approval; a contemporary 1946 newspaper describes the five-zone geography including Guangxi in Longshu. Exact approval/effective date and local clock uptake remain unresolved.",
-      "evidence_grade": "contemporary_government_bulletin_plus_contemporary_press_and_scholarly_context",
+      "adoption_status": "Amended policy dated 1945-11-26, approved by Executive Yuan no later than that date; printed in original national government gazette 1945-12-29. Exact separate approval and local implementation dates unresolved.",
+      "evidence_grade": "original_contemporary_government_gazette_and_reprints_plus_contemporary_press",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
@@ -1527,9 +1600,11 @@
         "IANA_TZDB_ASIA",
         "ResourceCommitteeGazette_1946_V10_p27",
         "Shenbao_1946_05_14_SummerTime",
-        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+        "RoadBulletin_1948_V11_Issues24_25_p14_15",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "AccountingBulletin_1946_No72_p20"
       ],
-      "notes": "This is a framework record, not a single offset. Postwar Chongqing, Chengdu and Kunming reportedly continued Longshu time while eastern cities used Zhongyuan time. The 1945 bulletin labels 82.5°E as Kashi; the 1946 press article uses Kunlun. The 1949 calendar appendix is a later source-specific text with a duplicated 120°E Changbai/Zhongyuan entry and the same approval condition; it is not used as an operational default. The 1948 Highway Bureau circular documents a later approved boundary revision after the restoration of Northeast China and Taiwan; keep it as a separate 1948 policy variant. The 1945 text’s own Executive Yuan approval date remains unlocated, while the 1948 letter chain confirms approval of the revised version by 1948-03-03 (exact approval day unknown).",
+      "notes": "This is a framework, not a single offset. Original and reprint name 82.5°E Kunlun; prior Kashi OCR reading withdrawn. The 1949 calendar anomaly and separately approved 1948 boundary map remain distinct. Reported local adoption is not proof of the clock used by any record.",
       "conflicting_source_ids": [
         "China_NationalCalendar_1949"
       ],
@@ -1537,8 +1612,11 @@
       "start_not_before": "1945-11-26",
       "policy_promulgation_date": "1945-11-26",
       "effective_after_executive_yuan_approval": true,
-      "start_boundary_status": "The Ministry of Interior amendment is promulgated 1945-11-26; Article 9 requires Executive Yuan approval, whose date has not been located. The 1946-05-14 Shenbao article describes Guangxi in the Longshu zone by then. Use 1945-11-26 only as a lower bound, not as the effective date. The 1948 revision is separately represented by postwar-five-zone-boundary-revision-1948.",
-      "start_date_precision": "not_before_day"
+      "start_boundary_status": "The 1945-11-26 Ministry letter confirms Executive Yuan approval by that day. The exact separate approval/effective day and local adoption date remain unknown. Keep 1945-11-26 as a policy lower bound rather than an exact local adoption day; original publication is 1945-12-29.",
+      "start_date_precision": "not_before_day",
+      "revision_approval_not_later_than": "1945-11-26",
+      "revision_approval_exact_date": null,
+      "original_gazette_publication_date": "1945-12-29"
     },
     {
       "rule_id": "beijing-time-first-broadcast-label-1949",
@@ -2004,14 +2082,18 @@
         "radio"
       ],
       "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "evidence_grade": "original_contemporary_government_gazette_and_secondary_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework. Original 1945 gazette verifies this policy meridian, not a particular civil clock. Lower bound is the dated amendment; effective/local implementation day is unresolved.",
+      "start_not_before": "1945-11-26",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "postwar-five-zone-huizang",
@@ -2030,14 +2112,18 @@
         "radio"
       ],
       "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "evidence_grade": "original_contemporary_government_gazette_and_secondary_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework. Original 1945 gazette verifies this policy meridian, not a particular civil clock. Lower bound is the dated amendment; effective/local implementation day is unresolved.",
+      "start_not_before": "1945-11-26",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "postwar-five-zone-longshu",
@@ -2056,14 +2142,18 @@
         "radio"
       ],
       "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "evidence_grade": "original_contemporary_government_gazette_and_secondary_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework. Original 1945 gazette verifies this policy meridian, not a particular civil clock. Lower bound is the dated amendment; effective/local implementation day is unresolved.",
+      "start_not_before": "1945-11-26",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "postwar-five-zone-zhongyuan",
@@ -2082,14 +2172,18 @@
         "radio"
       ],
       "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "evidence_grade": "original_contemporary_government_gazette_and_secondary_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework. Original 1945 gazette verifies this policy meridian, not a particular civil clock. Lower bound is the dated amendment; effective/local implementation day is unresolved.",
+      "start_not_before": "1945-11-26",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "postwar-five-zone-changbai",
@@ -2108,14 +2202,18 @@
         "radio"
       ],
       "adoption_status": "restored after 1945; boundaries modified in 1948; local uptake uneven",
-      "evidence_grade": "scholarly_secondary_and_technical_database",
+      "evidence_grade": "original_contemporary_government_gazette_and_secondary_context",
       "default_eligible": false,
       "source_ids": [
         "FengLei_2025",
         "Xinhua_2015",
-        "IANA_TZDB_ASIA"
+        "IANA_TZDB_ASIA",
+        "NationalGovernmentGazette_1945_Yu945_p6",
+        "ResourceCommitteeGazette_1946_V10_p27"
       ],
-      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework."
+      "notes": "The 1948 boundary changes are not yet represented as geospatial polygons; use only as a candidate framework. Original 1945 gazette verifies this policy meridian, not a particular civil clock. Lower bound is the dated amendment; effective/local implementation day is unresolved.",
+      "start_not_before": "1945-11-26",
+      "start_date_precision": "not_before_day"
     },
     {
       "rule_id": "hong-kong-gmt8-1904-1941",
@@ -3290,7 +3388,7 @@
     "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
     "Guangxi 1933 first-use notation “二二九五一五” remains undecoded; approval on 1933-09-01 is established, but the exact first-use day/time is not.",
     "Guangxi 1942-11-01 change to 120°E remains a claim from an undated handwritten annotation; original 1942 order not found. A 1946 newspaper places Guangxi in Longshu, but the exact wartime change and postwar return dates remain unknown.",
-    "1945 postwar five-zone amendment was promulgated 1945-11-26, but Article 9 requires Executive Yuan approval; the approval date and exact effective date remain unknown.",
+    "1945 Ministry letter confirms Executive Yuan revision approval by 1945-11-26; exact separate approval/effective date and local implementation remain unknown; original gazette published 1945-12-29.",
     "The 1949 國民曆 p.86 appendix prints Changbai at 120°E (duplicating Zhongyuan) and says the method takes effect after Executive Yuan approval; locate the approval instrument and determine whether the duplicate meridian is an error or a distinct proposal.",
     "The original 1942 Guangxi order, 1947–1948 zone revision, and the 1954 astronomical almanac cited in the Xinjiang/Tibet discussion remain outstanding; the 1949 calendar is not a substitute for the 1954 almanac.",
     "1948 postwar five-zone boundary revision: the original Highway Bureau circular (1948-04-13) and attached national map are now directly inspected. The 1948-03-03 Interior Ministry letter reports Executive Yuan approval; exact approval day is unknown. The map is not digitized, and the visible meridian list anomalously labels both 120.5°E and 127.5°E entries 長白區.",
@@ -3298,7 +3396,7 @@
     "1954 almanac: catalogue identity is improved (1954年天文年历, Purple Mountain Observatory, catalogue record 10253517), but the original opening note/time-zone page remains uninspected. The reported temporary 120°E standard outside Xinjiang/Tibet is still mediated through Guo Qingsheng 2003.",
     "1954-06-22 People’s Daily directly states that the Purple Mountain Observatory eclipse timetable uses 120°E for Gansu and 90°E for Xinjiang and Tibet. This establishes the published astronomical time basis, not every household/institution clock or the exact adoption date.",
     "Xinjiang UTC+06: earliest direct evidence in the current registry is now the 1954-06-22 People’s Daily eclipse timetable; exact adoption date and institution-specific use before 1986 remain unresolved.",
-    "The original 1945 Executive Yuan approval date remains unlocated. The 1948 revised boundary scheme is a separate version whose approval is reported by the Interior Ministry letter dated 1948-03-03.",
+    "The original 1945 approval instrument/exact approval day remains unlocated, but the original gazette companion letter confirms approval by 1945-11-26. The 1948 revised boundary scheme remains separate.",
     "Xi’an: identify whether and when the observatory’s 1936-03-26 proposed 105°E city standard clocks were actually installed/adopted, and recover the 1949 signed transition notice. Later broadcast comparisons may indicate Longshu usage but do not prove a universal switch.",
     "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding."
   ],

@@ -188,3 +188,11 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - For historical clocks distinguish exact institutional meridian from approximate relative comparisons; directly verify continuation columns before interpreting newspaper evidence. Catalogue institution-code index plus institution directory can verify historical holding but cannot prove present access or text contents.
 - Authenticated nonbinding document inquiries pending, no fees authorized or correspondence published.
 - Verification: 35 focused, 765 full tests, 0 audit errors/4 existing warnings. Telemetry 13.32s of 355.58s, one focused and one full, no redundant-green time. Next: remaining source-access responses and full glyph/geometry collation; preserve separate private evidence store.
+
+
+## 2026-12-16 — original-source geometry and policy correction
+
+- Direct source rules need not match modern star placement or four-angular-house geometry. Preserve explicit month/hour counts, separately unresolved day count direction, sexagenary residue vs absolute age, and named star/target/time-context anchors. Compare alternate witnesses without collapsing their categories or treating unlisted strength as weak.
+- Recover original government gazettes where a reprint or OCR supplied prior wording. The 1945 original and reprint independently read Kunlun, not Kashi; original dated letter distinguishes approval by a date from a separate approval day, publication and demonstrated local implementation. Add the original source to individual zone candidates without creating a universal civil offset.
+- Focused Xudaozang 54 before final angular addition, China 35; 776 full suite tests, audit 0 errors/4 existing warnings. Observer 13.93s/348.56s, two focused and one full; no forced redundant greens. Public primary evidence and synthetic coordinates only; no individual records or outcomes.
+- Next: outstanding archival sources and historical layer/geometry/glyph questions, freeze candidates and independently validate in authorized private evidence store. Keep draft PR unmerged.
