@@ -168,7 +168,7 @@ The NLC scan also visibly confirms both `亥時上四刻` occurrences on PDF pag
 
 The re-counted 3,111-line raw Wikisource wikitext snapshot (including markup/blank lines; previous 3,039 count was not reproducible for this snapshot) contains exactly two occurrences of `怏` (lines 109 and 173); both are in this birth-hour passage. The corresponding NLC scan glyph is `快` in both clauses (寅中 `輕快`; 戌中 `快樂`). This suggests a repeated transcription-level 快/怏 substitution worth auditing elsewhere in the text. The full transcription contains two `毋` occurrences (lines 141 and 2911); the birth-hour occurrence at line 141 is `母` in the NLC scan, while the unrelated line 2911 has now been located in Volume III PDF p.51: the scan reads 毋 in 文毋華. A same-page comparison against 母 in 父母 shows a longer descending crossing stroke in the disputed glyph; keep the transcription reading here rather than automatically replacing all 毋 with 母. It contains one `績` occurrence (line 171), where the NLC scan reads `續`. These are transcription witnesses, not distinct astrological rules.
 
-This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the four confirmed differences as an exhaustive list.
+This is a **selected-glyph first pass**, not a complete character-by-character collation of all 37 clauses. Full wording remains accessible in the linked Wikisource transcription and NLC scan. Other uncommon glyphs, punctuation, line breaks and possible transcription variants remain open; do not treat the initial four confirmed differences as an exhaustive list. A subsequent review recorded three more selected differences and confirmed all 37 opening anchors with exact scan-page and pinned-line locators, described below.
 
 ### 2026-12-15 — full annual/limit section inventory
 
@@ -242,3 +242,9 @@ The 1607 method is not an alternative parameter setting for the modern engine. I
 - [2025 OSF preprint on Zi Wei star-placement arithmetic](https://doi.org/10.31219/osf.io/dwn8k_v1) — modern placement-method lead, not a source for the 1607 system.
 
 **Privacy:** this document contains public historical research and generic method definitions only. No personal birth records, interviews, event histories or individual scores are included.
+
+## 16 December — all birth-hour opening anchors
+
+Directly re-opened all fourteen Vol I PDF pages 11–24. Each of the 37 occurrences has a visually checked normalized opening marker and exact raw logical line (93–185 in the pinned 3,111-line snapshot), including distinct 亥 upper records at lines 179/183. The digital line contains multiple clauses at lines 97, 103 and 185; occurrence IDs remain distinct. The graphically related 尅/剋 forms are explicitly normalized, without equating 刻 to 剋. Three further selected differences are 丑 upper 子息 (raw 於息, p12), 卯 upper 奔波 (raw 奔彼, p14), and the 辰 heading 天印宮 (raw 天印官, p15; also preceding 巳 without a new heading). All seven differences are recorded; stem/branch clock conversion and exhaustive character-level collation are not completed.
+
+See [timing geometry and natal witnesses](ziwei-xudaozang-timing-geometry-20261215.md) for the completed 17-section opening-prose check and conflicting broad preference witness.

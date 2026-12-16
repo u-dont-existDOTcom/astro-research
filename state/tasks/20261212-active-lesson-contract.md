@@ -181,3 +181,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Recover contemporary newspaper follow-ups and distinguish decision, preparation, actual local clock practice and relative comparison from a fixed absolute offset. An archival catalogue proves a holding or edition identity, not the contents of the sought page.
 - Focused invocations: six; full test suite 761 passed; audit 0 errors/4 existing warnings, canonical preflight passed. Test-efficiency measurement 17.56s of 582.12s, zero forced redundant-green seconds.
 - Next: legible independent Jielan annual table and adjacent leaves, 1948 Gazette and 1954 almanac originals; complete remaining glyph/geometry research and only then freeze alternative rules for independent empirical validation. No participant inputs or individual predictions used.
+
+## 2026-12-16 — source coverage and archive acquisitions
+
+- Direct 37 occurrence opening anchors with line/page identity supersede older drifted transcription locator; keep scope distinct from complete clause collation. All 17 natal prose opening sections checked; preserve unresolved combined status and separate broad summary witness; no automatic strength-group union.
+- For historical clocks distinguish exact institutional meridian from approximate relative comparisons; directly verify continuation columns before interpreting newspaper evidence. Catalogue institution-code index plus institution directory can verify historical holding but cannot prove present access or text contents.
+- Authenticated nonbinding document inquiries pending, no fees authorized or correspondence published.
+- Verification: 35 focused, 765 full tests, 0 audit errors/4 existing warnings. Telemetry 13.32s of 355.58s, one focused and one full, no redundant-green time. Next: remaining source-access responses and full glyph/geometry collation; preserve separate private evidence store.

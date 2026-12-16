@@ -50,3 +50,21 @@ Primary scan checks give the following explicit branch groups; blank means unrec
 - Independent same-edition or parallel witnesses for the ambiguous 小運 arm and the actual 1607 annual anchor; exact civil calendar/year boundary and start-age choices.
 - General contact geometry and time layers before connecting the 93 selected provisional outcomes to chart positions; full natal and outcome glyph collation and dignity lookup.
 - Independent outcomes for empirical validation; synthetic tests establish computation only.
+
+## 16 December extension — every named natal prose opening and separate summary witness
+
+Seven remaining primary-scan openings have now been checked; sixteen of the 17 named sections furnish explicit individual branch statuses. 文昌 instead prints the combined group 旺樂午戌, whose individual categories are unresolved.
+
+| Star | NLC shelf volume / PDF page | 廟 | 旺 | 樂 |
+|---|---|---|---|---|
+| 紫微 | 168/29 | 巳酉 | 子 | 申亥 |
+| 天虛 | 168/34 | — | 丑 | — |
+| 紅鸞 | 168/55 | 丑 | — | — |
+| 天庫 | 168/61 | 午 | 亥巳 | 卯未 |
+| 貫索 | 169/2 | 未 | 巳 | 亥卯午 |
+| 天祿 | 169/17 | 申 | 巳 | 卯 |
+| 文昌 | 169/7 | — | Combined 午戌 | Combined 午戌 |
+
+The 己/已-shaped glyphs normalized to 巳 in branch lists are recorded as contextual normalization, not unequivocal glyph emendation. 天祿 樂 is clear in the scan where raw transcription reads 業. 貫索 Vol III p4 visibly prints anomalous 五 and 一 in the first branch verses; the hypothesized 丑/寅 assignments are not defaulted. Scan 一漚 differs from raw 一嘔.
+
+A separate Vol I pp102–104 summary (raw logical lines 1321–1367) describes broad preferred-place groups rather than explicit separate 廟/旺/樂 categories. The registry maps sixteen selected group clauses, preserving overlapping group labels and anomalous 五 (天虛). It explicitly retains 文昌 寅午戌, different from opening-prose 旺樂午戌; 天刑 寅酉戌 differs from opening-prose 廟寅戌、旺酉、樂午; 天哭 丑申卯午 is present here despite having no separate natal prose opening. 福祿 and 庫貴/庫貫 combined labels remain unassigned to individual stars. Do not union or override strength groups, infer negative statuses, or score outcomes. The tests examine all 204 coordinates for 17 prose rows (including unknown for the ambiguous combined row).

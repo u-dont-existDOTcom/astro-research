@@ -30,6 +30,13 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
             "天刃": ("巳申", "午", "寅"),
             "天刑": ("寅戌", "酉", "午"),
             "天姚": ("卯戌", "辰", "亥"),
+            "紫微": ("巳酉", "子", "申亥"),
+            "天虚": ("", "丑", ""),
+            "红鸾": ("丑", "", ""),
+            "天库": ("午", "亥巳", "卯未"),
+            "贯索": ("未", "巳", "亥卯午"),
+            "天禄": ("申", "巳", "卯"),
+            "文昌": ("", "", ""),
         }
         for name, groups in checked.items():
             expected = {b: status for g, status in zip(groups, ("廟", "旺", "樂")) for b in g}

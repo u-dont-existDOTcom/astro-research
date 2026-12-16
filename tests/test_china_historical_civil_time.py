@@ -30,6 +30,18 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIsNone(row["absolute_utc_offsets"])
         self.assertIn(row["source_id"], source_ids)
 
+    def test_radio_source_differences_preserve_approximation_and_clock_context(self):
+        rows = {r["relation_id"]:r for r in self.registry["relative_time_relations"]}
+        for date,seconds in (("19360801",3600),("19360805",3000)):
+            r = rows["xian-radio-nanjing-vs-local-"+date]
+            self.assertEqual(r["relative_offset_seconds"],seconds)
+            self.assertIn("approximate",r["relative_offset_precision"])
+            self.assertIsNone(r["absolute_utc_offsets"])
+        s=self.registry["sources"]
+        self.assertIn("120°E",s["XianWestCapitalDaily19360728"]["supports"][0])
+        self.assertIn("investigate",s["XianWestCapitalDaily19360515"]["supports"][0])
+        self.assertFalse(self.rules["xian-1936-120e-standard"]["default_eligible"])
+
     def test_every_rule_has_sources_and_explicit_default_policy(self) -> None:
         source_ids = set(self.registry["sources"])
         self.assertTrue(self.rules)

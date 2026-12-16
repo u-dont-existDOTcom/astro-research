@@ -46,7 +46,7 @@
     "source_id": "wikisource_ziwei_doushu_3_volumes",
     "url": "https://zh.wikisource.org/zh-hans/紫微斗数",
     "total_lines": 3111,
-    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms four transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋; 戌中 快樂/怏樂; 戌上 closing 續/績), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending.",
+    "status": "Full three-volume Wikisource transcription consulted. The 36 birth-hour segment slots and 37 source occurrences are visually located on the NLC Volume I primary scan (PDF pages 11–24). A first selected-glyph collation confirms four transcription variants (寅中 輕快/輕怏; 午末 先剋母/先剋毋; 戌中 快樂/怏樂; 戌上 closing 續/績), while 戌上 先刻父 is an agreement. The duplicate 亥 upper occurrence is visible under both headings. Complete clause-by-clause glyph collation remains pending. Second primary-scan review verifies opening anchors for all 37 occurrences, pins exact entry lines, and adds selected 於息/子息, 奔彼/奔波 and 天印官/天印宮 comparisons; full character collation remains incomplete.",
     "important_limit": "Treat the transcription as a research witness, not a critical edition. NLC p.31 confirms printed 印時, but the concrete example counts from 申; p.32 confirms printed 王, with 壬 only an emendation; and p.27 confirms 天壽、天空 rather than 天寿恤天. Preserve source-vs-transcription distinctions, other star-name variants, and the selected birth-hour differences; the comparisons are not exhaustive.",
     "birth_hour_scan_locator": {
       "source_id": "nlc_xudaozang_vol167",
@@ -1240,16 +1240,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          11,
-          12
+          11
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 93",
+        "raw_wikitext_line_1_based": 93
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 11,
+          "scan_reading_normalized": "先刻母",
+          "raw_wikitext_reading": "先刻母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1277,16 +1284,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          11,
           12
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 97",
+        "raw_wikitext_line_1_based": 97
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 12,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1313,16 +1327,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          11,
           12
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 97",
+        "raw_wikitext_line_1_based": 97
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 12,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1351,16 +1372,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          12,
-          13
+          12
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 101",
+        "raw_wikitext_line_1_based": 101
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 12,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1374,7 +1402,16 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "子息",
+        "transcription_reading": "於息",
+        "primary_scan_pdf_pages_1_based": [
+          12
+        ],
+        "note": "Scan reads 子息 (children), not 於息."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-丑-middle-occurrence-1",
@@ -1393,12 +1430,20 @@
           13
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 103",
+        "raw_wikitext_line_1_based": 103
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 12,
+          "scan_reading_normalized": "先刻父",
+          "raw_wikitext_reading": "先刻父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1424,16 +1469,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          12,
           13
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 103",
+        "raw_wikitext_line_1_based": 103
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 13,
+          "scan_reading_normalized": "先刻母",
+          "raw_wikitext_reading": "先刻母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1463,16 +1515,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          13,
-          14
+          13
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 107",
+        "raw_wikitext_line_1_based": 107
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 13,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1497,16 +1556,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          13,
           14
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 109",
+        "raw_wikitext_line_1_based": 109
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 14,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1545,16 +1611,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          13,
           14
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 111",
+        "raw_wikitext_line_1_based": 111
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 14,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1586,12 +1659,20 @@
           15
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 115",
+        "raw_wikitext_line_1_based": 115
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 14,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1604,7 +1685,16 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "奔波",
+        "transcription_reading": "奔彼",
+        "primary_scan_pdf_pages_1_based": [
+          14
+        ],
+        "note": "Scan reads 奔波 rather than 奔彼."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-卯-middle-occurrence-1",
@@ -1619,16 +1709,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          14,
           15
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 117",
+        "raw_wikitext_line_1_based": 117
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 15,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1656,16 +1753,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          14,
           15
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 119",
+        "raw_wikitext_line_1_based": 119
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 15,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1698,12 +1802,22 @@
           16
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 123",
+        "raw_wikitext_line_1_based": 123
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 15,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1717,7 +1831,16 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "source_collation": {
+        "status": "confirmed_scan_transcription_variant",
+        "primary_scan_reading": "天印宮",
+        "transcription_reading": "天印官",
+        "primary_scan_pdf_pages_1_based": [
+          15
+        ],
+        "note": "Section heading in scan precedes 辰, then 巳 without a new heading."
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-辰-middle-occurrence-1",
@@ -1732,16 +1855,25 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          15,
           16
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 125",
+        "raw_wikitext_line_1_based": 125
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 16,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1767,16 +1899,25 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          15,
           16
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 127",
+        "raw_wikitext_line_1_based": 127
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 16,
+          "scan_reading_normalized": "先刻母",
+          "raw_wikitext_reading": "先刻母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1808,12 +1949,22 @@
           17
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 129",
+        "raw_wikitext_line_1_based": 129
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 16,
+          "scan_reading_normalized": "兄弟三四",
+          "raw_wikitext_reading": "兄弟三四",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1843,16 +1994,25 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          16,
           17
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 131",
+        "raw_wikitext_line_1_based": 131
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 17,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1880,16 +2040,25 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          16,
           17
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 133",
+        "raw_wikitext_line_1_based": 133
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 17,
+          "scan_reading_normalized": "六親不得",
+          "raw_wikitext_reading": "六親不得",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        },
+        "heading_scan_reading": "天印宮",
+        "heading_scan_pdf_page_1_based": 15
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1922,12 +2091,20 @@
           18
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 137",
+        "raw_wikitext_line_1_based": 137
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 17,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1957,16 +2134,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          17,
           18
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 139",
+        "raw_wikitext_line_1_based": 139
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 18,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -1995,16 +2179,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          17,
           18
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 141",
+        "raw_wikitext_line_1_based": 141
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 18,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋毋",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2044,12 +2235,20 @@
           19
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 145",
+        "raw_wikitext_line_1_based": 145
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 18,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2077,16 +2276,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          18,
           19
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 149",
+        "raw_wikitext_line_1_based": 149
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 19,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2114,16 +2320,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          18,
           19
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 151",
+        "raw_wikitext_line_1_based": 151
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 19,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2152,16 +2365,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          19,
           20
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 155",
+        "raw_wikitext_line_1_based": 155
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 20,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2190,16 +2410,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          19,
           20
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 157",
+        "raw_wikitext_line_1_based": 157
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 20,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2229,16 +2456,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          19,
           20
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 159",
+        "raw_wikitext_line_1_based": 159
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 20,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2267,16 +2501,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          20,
           21
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 163",
+        "raw_wikitext_line_1_based": 163
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 21,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2302,16 +2543,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          20,
           21
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 165",
+        "raw_wikitext_line_1_based": 165
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 21,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2339,16 +2587,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          20,
           21
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 167",
+        "raw_wikitext_line_1_based": 167
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 21,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2376,16 +2631,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          21,
           22
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 171",
+        "raw_wikitext_line_1_based": 171
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 22,
+          "scan_reading_normalized": "先刻父",
+          "raw_wikitext_reading": "先刻父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2432,16 +2694,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          21,
           22
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 173",
+        "raw_wikitext_line_1_based": 173
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 22,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2479,16 +2748,24 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          21,
-          22
+          22,
+          23
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 175",
+        "raw_wikitext_line_1_based": 175
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 22,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2516,16 +2793,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          23,
-          24
+          23
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 179",
+        "raw_wikitext_line_1_based": 179
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 23,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2561,16 +2845,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          23,
-          24
+          23
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 183",
+        "raw_wikitext_line_1_based": 183
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 23,
+          "scan_reading_normalized": "先剋母",
+          "raw_wikitext_reading": "先剋母",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2608,16 +2899,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          23,
           24
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 185",
+        "raw_wikitext_line_1_based": 185
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 24,
+          "scan_reading_normalized": "無剋破",
+          "raw_wikitext_reading": "無剋破",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2644,16 +2942,23 @@
       "source_locator": {
         "primary_scan_id": "nlc_xudaozang_vol167",
         "primary_scan_pdf_pages_1_based": [
-          23,
           24
         ],
         "transcription_source_id": "wikisource_ziwei_doushu_3_volumes",
-        "transcription_locator": "《紫微斗數》卷之一「命星時刻度數總論」; Wikisource lines 206–298"
+        "transcription_locator": "Pinned raw Wikisource snapshot, logical line 185",
+        "raw_wikitext_line_1_based": 185
       },
       "source_verification": {
         "scan_presence": "visually_verified_on_primary_scan",
         "glyph_level_collation": "partial_not_complete",
-        "transcription_authority": "Wikisource transcription; not a critical edition"
+        "transcription_authority": "Wikisource transcription; not a critical edition",
+        "opening_anchor_check": {
+          "status": "visually_verified_on_primary_scan",
+          "pdf_page_1_based": 24,
+          "scan_reading_normalized": "先剋父",
+          "raw_wikitext_reading": "先剋父",
+          "normalization": "Traditional graphic 尅/剋 forms normalized to 剋; 刻 retained separately. No conversion to minute durations."
+        }
       },
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
@@ -2739,6 +3044,39 @@
         "transcription_reading": "績",
         "context": "損妻換續 (scan) versus 損妻換績 (Wikisource line 171).",
         "decision": "Retain 續 as the primary-scan reading; preserve 績 as a transcription variant. The separate source anchor 先刻父 agrees."
+      },
+      {
+        "record_id": "xudaozang-birth-hour-丑-upper-occurrence-1",
+        "raw_time_label": "丑時上四刻",
+        "primary_scan_pdf_pages_1_based": [
+          12
+        ],
+        "primary_scan_reading": "子息",
+        "transcription_reading": "於息",
+        "context": "Scan reads 子息 (children), not 於息.",
+        "decision": "Preserve raw wording separately; use scan reading for selected comparison."
+      },
+      {
+        "record_id": "xudaozang-birth-hour-卯-upper-occurrence-1",
+        "raw_time_label": "卯時上四刻",
+        "primary_scan_pdf_pages_1_based": [
+          14
+        ],
+        "primary_scan_reading": "奔波",
+        "transcription_reading": "奔彼",
+        "context": "Scan reads 奔波 rather than 奔彼.",
+        "decision": "Preserve raw wording separately; use scan reading for selected comparison."
+      },
+      {
+        "record_id": "xudaozang-birth-hour-辰-upper-occurrence-1",
+        "raw_time_label": "辰時上四刻",
+        "primary_scan_pdf_pages_1_based": [
+          15
+        ],
+        "primary_scan_reading": "天印宮",
+        "transcription_reading": "天印官",
+        "context": "Section heading in scan precedes 辰, then 巳 without a new heading.",
+        "decision": "Preserve raw wording separately; use scan reading for selected comparison."
       }
     ],
     "checked_agreements": [
@@ -2765,7 +3103,7 @@
       ],
       "status": "Both source occurrences and their distinct wordings are visible in the NLC scan. Preserve both; do not deduplicate."
     },
-    "scope_limit": "This is a first-pass, selected-glyph collation, not a complete character-by-character collation of all 37 clauses. Four confirmed transcription differences are recorded, including two 快/怏 substitutions and a separate 戌 upper closing-glyph variant; the full clause text, punctuation, uncommon characters and all remaining glyph variants still require systematic comparison. Do not treat the selected variants as an exhaustive list.",
+    "scope_limit": "All 37 opening anchors and exact occurrence page/line locators were visually checked; seven selected transcription differences are recorded, not a complete character-by-character collation of all 37 clauses. No empirical scoring or minute conversion.",
     "recurrent_glyph_note": "The current Wikisource text contains exactly two 怏 occurrences (lines 109 and 173), both in the birth-hour passage. The NLC scan reads 快 in both contexts (輕快 and 快樂). This suggests a repeated transcription-level 快/怏 substitution to audit elsewhere in the text; it is not a distinct astrological rule.",
     "transcription_glyph_search": {
       "source_text": "Raw Wikisource wikitext snapshot: 3,111 splitlines, including markup and blank lines; SHA-256 223de663bfa45e5421a07f5af8b718d1c725e9ceda1f84e3480e100104e9cf78. Prior 3,039 total corrected; occurrence line positions unchanged.",
@@ -2818,6 +3156,37 @@
         }
       ],
       "method_limit": "A character search in the current Wikisource text identifies candidate transcription issues but does not establish the scan reading unless the corresponding NLC page is visually checked."
+    },
+    "opening_anchor_coverage": {
+      "source_occurrences": 37,
+      "distinct_slots": 36,
+      "reviewed_pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pinned_lines": [
+        93,
+        185
+      ],
+      "method": "Re-opened each primary scan page and compared the opening marker with the exact raw wikitext line. Shared raw lines retain separate occurrences; duplicate 亥-upper remains separate."
+    },
+    "heading_variant_locator": {
+      "raw_line": 121,
+      "pdf_page": 15,
+      "raw": "天印官",
+      "scan": "天印宮"
     }
   },
   "construction_source_collation": {
@@ -2979,7 +3348,7 @@
     "unresolved": "Meaning and target layer for generic 拱限, 照限, 正照, 傍照, 三方; do not use opposing/harmony/adjacency arithmetic as automatic mappings."
   },
   "natal_prose_dignity_checks": {
-    "scope": "Ten opening-prose status clauses visually checked against primary NLC scans. Not the separate table or verse status method. Unlisted branches and categories are unknown, not weak or adverse. No scores, no alias inference.",
+    "scope": "All 17 named opening prose sections visually checked. Sixteen contain separable explicit branch statuses; 文昌 has unresolved combined 旺樂 group. Not the separate table or verse status method. Unlisted branches and categories are unknown, not weak or adverse. No scores, no alias inference.",
     "rows": [
       {
         "star": "天贵",
@@ -3173,6 +3542,493 @@
           ]
         },
         "collation_note": ""
+      },
+      {
+        "star": "紫微",
+        "raw_wikitext_line_1_based": 1843,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 29,
+        "scan_reading": "巳酉廟是入廟格申亥樂子旺",
+        "explicit_branch_statuses": {
+          "廟": [
+            "巳",
+            "酉"
+          ],
+          "旺": [
+            "子"
+          ],
+          "樂": [
+            "申",
+            "亥"
+          ]
+        },
+        "collation_note": "Raw 己 normalized to 巳 in branch context; named patterns are not independent statuses."
+      },
+      {
+        "star": "天虚",
+        "raw_wikitext_line_1_based": 1917,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 34,
+        "scan_reading": "廟中旺丑",
+        "explicit_branch_statuses": {
+          "旺": [
+            "丑"
+          ]
+        },
+        "collation_note": "廟 contains no explicit branch."
+      },
+      {
+        "star": "红鸾",
+        "raw_wikitext_line_1_based": 2217,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 55,
+        "scan_reading": "廟樂旺官丑廟見入廟格",
+        "explicit_branch_statuses": {
+          "廟": [
+            "丑"
+          ]
+        },
+        "collation_note": "p54 亥 names a pattern, not status."
+      },
+      {
+        "star": "天库",
+        "raw_wikitext_line_1_based": 2303,
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 61,
+        "scan_reading": "廟午旺亥巳樂卯未",
+        "explicit_branch_statuses": {
+          "廟": [
+            "午"
+          ],
+          "旺": [
+            "亥",
+            "巳"
+          ],
+          "樂": [
+            "卯",
+            "未"
+          ]
+        },
+        "collation_note": "Raw 己 normalized to 巳 in branch context."
+      },
+      {
+        "star": "贯索",
+        "raw_wikitext_line_1_based": 2385,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 2,
+        "scan_reading": "廟未旺巳樂亥卯午",
+        "explicit_branch_statuses": {
+          "廟": [
+            "未"
+          ],
+          "旺": [
+            "巳"
+          ],
+          "樂": [
+            "亥",
+            "卯",
+            "午"
+          ]
+        },
+        "collation_note": "Raw 己 normalized to 巳 in branch context."
+      },
+      {
+        "star": "天禄",
+        "raw_wikitext_line_1_based": 2573,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 17,
+        "scan_reading": "旺巳廟申樂卯",
+        "explicit_branch_statuses": {
+          "廟": [
+            "申"
+          ],
+          "旺": [
+            "巳"
+          ],
+          "樂": [
+            "卯"
+          ]
+        },
+        "collation_note": "Raw 已 normalized to 巳 in branch context; raw 業 misreads 樂."
+      },
+      {
+        "star": "文昌",
+        "raw_wikitext_line_1_based": 2419,
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 7,
+        "scan_reading": "旺樂午戌",
+        "explicit_branch_statuses": {},
+        "collation_note": "Combined 旺樂 group; no separate assignment to individual branches.",
+        "combined_status_groups": [
+          {
+            "branches": [
+              "午",
+              "戌"
+            ],
+            "status_labels": [
+              "旺",
+              "樂"
+            ],
+            "allocation": "unresolved; do not assign either individually"
+          }
+        ]
+      }
+    ],
+    "verse_label_anomaly": {
+      "star": "贯索",
+      "source_id": "nlc_xudaozang_vol169",
+      "pdf_page_1_based": 4,
+      "raw_wikitext_line_range_1_based": [
+        2393,
+        2399
+      ],
+      "scan_label_sequence": [
+        "子",
+        "五",
+        "一",
+        "卯"
+      ],
+      "selected_raw_scan_difference": {
+        "raw": "一嘔",
+        "scan": "一漚"
+      },
+      "interpretation": "Printed 五 and 一 are anomalous; 丑/寅 are only sequence-position hypotheses. Do not bind to branches by default."
+    }
+  },
+  "preferred_place_summary_witness": {
+    "source_id": "nlc_xudaozang_vol167",
+    "pdf_pages_1_based": [
+      102,
+      103,
+      104
+    ],
+    "scope": "Separate primary-scan-checked broad preferred-place group witness with selected group labels. Not a complete clause binding, do not use as individual 廟/旺/樂 status or collapse compound names. Some clauses within the source differ.",
+    "rows": [
+      {
+        "row_id": "purple-star",
+        "source_group": "紫微",
+        "raw_wikitext_lines_1_based": [
+          1323
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "申",
+            "子",
+            "巳",
+            "酉",
+            "亥"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Raw 已 normalized to 巳 in branch context."
+      },
+      {
+        "row_id": "tian-xu",
+        "source_group": "天虚",
+        "raw_wikitext_lines_1_based": [
+          1325
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "午",
+            "未",
+            "酉",
+            "亥"
+          ],
+          [
+            "辰",
+            "丑",
+            "午"
+          ]
+        ],
+        "unresolved_printed_glyphs": [
+          "五"
+        ],
+        "note": "First list visibly 五, do not normalize to 丑; second statement differs."
+      },
+      {
+        "row_id": "tian-gui",
+        "source_group": "天贵",
+        "raw_wikitext_lines_1_based": [
+          1327
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "寅",
+            "辰",
+            "亥",
+            "卯",
+            "未"
+          ],
+          [
+            "寅",
+            "辰",
+            "亥",
+            "卯"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Two groups differ."
+      },
+      {
+        "row_id": "tian-yin",
+        "source_group": "天印",
+        "raw_wikitext_lines_1_based": [
+          1329
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "子",
+            "卯",
+            "辰"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Repeated preferred group."
+      },
+      {
+        "row_id": "tian-shou",
+        "source_group": "天寿",
+        "raw_wikitext_lines_1_based": [
+          1331
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "亥",
+            "酉",
+            "寅"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Combined preferred/dignity group; no separate 廟/旺 assignment."
+      },
+      {
+        "row_id": "hong-luan",
+        "source_group": "红鸾",
+        "raw_wikitext_lines_1_based": [
+          1333
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "辰",
+            "丑",
+            "寅",
+            "卯",
+            "亥"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Broader than opening prose."
+      },
+      {
+        "row_id": "ku-gui",
+        "source_group": "庫貴/庫貫",
+        "raw_wikitext_lines_1_based": [
+          1335
+        ],
+        "pdf_page_1_based": 102,
+        "selected_normalized_branch_groups": [
+          [
+            "卯",
+            "巳",
+            "午",
+            "未"
+          ],
+          [
+            "亥"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Compound naming; do not assign to separate 天庫 or 貫索."
+      },
+      {
+        "row_id": "wen-chang",
+        "source_group": "文昌",
+        "raw_wikitext_lines_1_based": [
+          1337,
+          1339
+        ],
+        "pdf_page_1_based": 103,
+        "selected_normalized_branch_groups": [
+          [
+            "寅",
+            "午",
+            "戌"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Only repeated explicit 喜/佳 group; other line clauses left separate."
+      },
+      {
+        "row_id": "fu-lu",
+        "source_group": "福祿",
+        "raw_wikitext_lines_1_based": [
+          1341,
+          1343
+        ],
+        "pdf_page_1_based": 103,
+        "selected_normalized_branch_groups": [
+          [
+            "寅",
+            "卯",
+            "巳",
+            "午"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Combined named group; do not assign to 天福 or 天祿."
+      },
+      {
+        "row_id": "tian-zhang",
+        "source_group": "天杖",
+        "raw_wikitext_lines_1_based": [
+          1345,
+          1347
+        ],
+        "pdf_page_1_based": 103,
+        "selected_normalized_branch_groups": [
+          [
+            "子",
+            "申",
+            "亥"
+          ],
+          [
+            "子",
+            "申",
+            "亥",
+            "未"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Second group combined 廟旺; no category assignment."
+      },
+      {
+        "row_id": "two-stars-mao",
+        "source_group": "兩星/毛星",
+        "raw_wikitext_lines_1_based": [
+          1349,
+          1351
+        ],
+        "pdf_page_1_based": 103,
+        "selected_normalized_branch_groups": [
+          [
+            "子",
+            "卯",
+            "未"
+          ],
+          [
+            "子",
+            "卯",
+            "未",
+            "寅",
+            "戌"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Distinct headings; do not merge both into 毛頭."
+      },
+      {
+        "row_id": "tian-yi",
+        "source_group": "天异",
+        "raw_wikitext_lines_1_based": [
+          1353,
+          1355
+        ],
+        "pdf_page_1_based": 104,
+        "selected_normalized_branch_groups": [
+          [
+            "丑",
+            "寅",
+            "辰"
+          ],
+          [
+            "丑",
+            "寅",
+            "辰",
+            "未"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Two groups differ; other wealth phrase not treated as generic preference."
+      },
+      {
+        "row_id": "tian-ren",
+        "source_group": "天刃",
+        "raw_wikitext_lines_1_based": [
+          1357
+        ],
+        "pdf_page_1_based": 104,
+        "selected_normalized_branch_groups": [
+          [
+            "申",
+            "巳",
+            "午",
+            "寅"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Broad preference group."
+      },
+      {
+        "row_id": "tian-yao",
+        "source_group": "天姚",
+        "raw_wikitext_lines_1_based": [
+          1359
+        ],
+        "pdf_page_1_based": 104,
+        "selected_normalized_branch_groups": [
+          [
+            "卯",
+            "辰",
+            "戌",
+            "亥"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Broad preference group."
+      },
+      {
+        "row_id": "tian-xing",
+        "source_group": "天刑",
+        "raw_wikitext_lines_1_based": [
+          1361,
+          1363
+        ],
+        "pdf_page_1_based": 104,
+        "selected_normalized_branch_groups": [
+          [
+            "寅",
+            "酉",
+            "戌"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Does not list 午, which is explicit 樂 in opening prose."
+      },
+      {
+        "row_id": "tian-ku",
+        "source_group": "天哭",
+        "raw_wikitext_lines_1_based": [
+          1365,
+          1367
+        ],
+        "pdf_page_1_based": 104,
+        "selected_normalized_branch_groups": [
+          [
+            "丑",
+            "申",
+            "卯",
+            "午"
+          ]
+        ],
+        "unresolved_printed_glyphs": [],
+        "note": "Present here despite no separately identified opening prose section."
       }
     ]
   }

@@ -13,7 +13,7 @@ class Xudaozang18RegistryTests(unittest.TestCase):
 
     def test_natal_prose_dignity_source_anchors(self):
         rows = self.data["natal_prose_dignity_checks"]["rows"]
-        self.assertEqual(len(rows), 10)
+        self.assertEqual(len(rows), 17)
         known = {r["star"]: r for r in rows}
         self.assertEqual(known["天福"]["explicit_branch_statuses"]["樂"], ["巳"])
         self.assertEqual(known["天刑"]["explicit_branch_statuses"]["廟"], ["寅", "戌"])
@@ -21,6 +21,37 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertNotIn("旺", known["天异"]["explicit_branch_statuses"])
         self.assertEqual(known["天福"]["pdf_page_1_based"], 12)
         self.assertTrue(all(r["source_id"] in {"nlc_xudaozang_vol168", "nlc_xudaozang_vol169"} for r in rows))
+
+    def test_combined_prose_and_preferred_place_witness_stay_distinct(self):
+        rows = {r["star"]: r for r in self.data["natal_prose_dignity_checks"]["rows"]}
+        self.assertEqual(rows["文昌"]["explicit_branch_statuses"], {})
+        self.assertEqual(rows["文昌"]["combined_status_groups"][0]["branches"], ["午","戌"])
+        self.assertEqual(rows["文昌"]["combined_status_groups"][0]["status_labels"], ["旺","樂"])
+        preferred = {r["row_id"]: r for r in self.data["preferred_place_summary_witness"]["rows"]}
+        self.assertEqual(len(preferred),16)
+        self.assertEqual(preferred["wen-chang"]["selected_normalized_branch_groups"], [list("寅午戌")])
+        self.assertEqual(preferred["tian-xu"]["unresolved_printed_glyphs"], ["五"])
+        self.assertEqual(preferred["tian-xing"]["selected_normalized_branch_groups"], [list("寅酉戌")])
+        self.assertEqual(rows["天刑"]["explicit_branch_statuses"]["樂"], ["午"])
+        self.assertEqual(preferred["tian-ku"]["source_group"], "天哭")
+        self.assertNotIn("天哭", rows)
+        self.assertEqual(self.data["natal_prose_dignity_checks"]["verse_label_anomaly"]["scan_label_sequence"], ["子","五","一","卯"])
+
+    def test_all_birth_hour_opening_anchors_and_pin_exact_occurrences(self):
+        rows = self.data["birth_hour_segment_outcomes"]
+        checked = self.data["source_collation"]["opening_anchor_coverage"]
+        self.assertEqual((checked["source_occurrences"],checked["distinct_slots"]),(37,36))
+        self.assertEqual(len(self.data["source_collation"]["confirmed_transcription_variants"]),7)
+        for row in rows:
+            c = row["source_verification"]["opening_anchor_check"]
+            self.assertEqual(c["scan_reading_normalized"], row["source_anchor"])
+            self.assertIn(c["pdf_page_1_based"],row["source_locator"]["primary_scan_pdf_pages_1_based"])
+            self.assertGreaterEqual(row["source_locator"]["raw_wikitext_line_1_based"],93)
+            self.assertLessEqual(row["source_locator"]["raw_wikitext_line_1_based"],185)
+        dup = [r["source_locator"]["raw_wikitext_line_1_based"] for r in rows if r["slot_id"]=="亥-upper"]
+        self.assertEqual(dup,[179,183])
+        self.assertEqual(self.data["source_collation"]["heading_variant_locator"]["raw_line"],121)
+        self.assertEqual(self.data["source_collation"]["heading_variant_locator"]["scan"],"天印宮")
 
     def test_corrected_natal_inventory_preserves_unassigned_mixed_block(self):
         rows=self.data["per_star_outcome_coverage"]

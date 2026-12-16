@@ -98,3 +98,9 @@ Neither system is used to resolve the other. Both remain unscored candidates.
 - [Quanshu Vol. III](https://zh.wikisource.org/wiki/紫微斗數全書/卷三) — separate historical source family.
 
 **Privacy:** public-source research and generic method definitions only. No personal birth records, interviews or private outcome evidence are included.
+
+## 16 December — historical holding and library access
+
+The rare-book catalogue's [entry-to-institution index (子部7, PDF p136)](https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=136) explicitly maps entry 4051 to institution code 1881; its [institution table (PDF p20)](https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=20) identifies 1881 as 安徽省博物館 (Anhui Provincial Museum). Both pages visually checked. Paired with the previously verified title/edition entry, this gives an independently verified historical holding, not a current possession guarantee and not the annual table itself.
+
+The [Hong Kong Central Library reference service](https://www.hkpl.gov.hk/en/about-us/HKCL/services/enquiry.html) is a second route for the 2016 facsimile via [book registration holdings](https://www.hkpl.gov.hk/en/about-us/services/book-registration/introduction.html). Whether this particular ISBN is deposited or accessible remains unverified. A nonbinding request is outstanding; no fee authorized. The annual-table identity is still unverified.

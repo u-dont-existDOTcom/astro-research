@@ -637,7 +637,10 @@
         "compiler": "中国科学院紫金山天文台",
         "catalogue_record_id": "10253517",
         "catalogue_index_url": "https://www.xianzhiguan.com/wenxian/13961.html",
-        "publication_date_reported": "1953-12 (reported by a historical book listing; not independently confirmed from the imprint)"
+        "publication_date_reported": "1953-12 (reported by a historical book listing; not independently confirmed from the imprint)",
+        "historical_holding_source_id": "TianjinLibrary_Catalogue_1954Almanac",
+        "historical_call_number": "323.024/56277-3",
+        "year_on_catalogue_record": "1953 (almanac for 1954; original imprint not inspected)"
       }
     },
     "TubtenKhetsun_2008_AkesterIntro": {
@@ -914,7 +917,7 @@
         "Reproduces 1936-03-26 observatory memorandum; subsequent 1936-04-04 and 05-15 notices reportedly discuss preparations. July–October broadcasting listings use the 120°E/Nanjing clock and report local clock differences of roughly 45–60 minutes."
       ],
       "limitations": [
-        "March 26, April 4 and October 3 primary pages are now separately inspected; remaining follow-up and broadcast images not yet inspected. No unified Xi’an clock or municipal switch established."
+        "March 26, April 4, May 15, July 28, August 1, August 5 and October 3 primary pages separately inspected. No unified Xi’an clock or municipal switch established."
       ]
     },
     "PekingUniversityLibrary_OldPeriodicalCatalogue_TrafficGazette": {
@@ -953,6 +956,70 @@
       ],
       "limitations": [
         "Does not establish installation date or actual common clock standard."
+      ]
+    },
+    "XianWestCapitalDaily19360728": {
+      "title": "西京日報, 1936-07-28, 第七版 — 西安廣播電台播放氣象報告",
+      "publication_date": "1936-07-28",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.07.28/1936.07.28.pdf#page=7",
+      "source_locator": "PDF p.7, upper-left opening and second-row middle-right continuation",
+      "supports": [
+        "Meteorological report to be phoned to broadcasting station each evening from August 1 at 9 pm, using the 120°E standard clock."
+      ],
+      "limitations": [
+        "Scheduled procedure, not proof all city clocks or actual broadcasts used it. No local-clock difference stated."
+      ]
+    },
+    "XianWestCapitalDaily19360805": {
+      "title": "西京日報, 1936-08-05, 第七版 — 邵今在廣播電台講檢舉烟民登記",
+      "publication_date": "1936-08-05",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.08.05/1936.08.05.pdf#page=7",
+      "source_locator": "PDF p.7, upper-middle article, final sentence",
+      "supports": [
+        "Broadcast schedule was based on Nanjing standard clock, approximately 50 minutes ahead of Xi’an clock."
+      ],
+      "limitations": [
+        "Approximate relative difference only; not proof of fixed absolute local offset."
+      ]
+    },
+    "XianWestCapitalDaily19360515": {
+      "title": "西京日報, 1936-05-15, 第七版 — 測候所主任李毅艇昨赴陝",
+      "publication_date": "1936-05-15",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.05.15/1936.05.15.pdf#page=7",
+      "source_locator": "PDF p.7, top-center opening and continuation below",
+      "supports": [
+        "Observatory director went to Shanghai to investigate preparing Xi’an standard clocks; material to be organized and submitted to municipal authorities."
+      ],
+      "limitations": [
+        "Preparatory investigation; no installation or adopted meridian specified."
+      ]
+    },
+    "XianWestCapitalDaily19360801": {
+      "title": "西京日報, 1936-08-01, 第七版 — 西安廣播電台今日正式開幕",
+      "publication_date": "1936-08-01",
+      "source_type": "primary contemporary newspaper scan; visually inspected",
+      "url": "https://archive.org/download/xijing-ribao-1936.08.01/1936.08.01.pdf#page=7",
+      "source_locator": "PDF p.7, boxed special broadcast schedule beneath opening notice",
+      "supports": [
+        "Opening broadcast schedule used Nanjing Central Radio station standard time, approximately one hour ahead of local time."
+      ],
+      "limitations": [
+        "Approximate relative difference for this broadcaster; no absolute local UTC offset or citywide adoption specified."
+      ]
+    },
+    "TianjinLibrary_Catalogue_1954Almanac": {
+      "title": "天津圖書館中文普通圖書館藏目錄 1949–1975 自然科學分冊（一、二）",
+      "source_type": "historical public library catalogue primary scan; visually inspected",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SSID-11172738_%E5%A4%A9%E6%B4%A5%E5%9C%96%E6%9B%B8%E9%A4%A8%E4%B8%AD%E6%96%87%E6%99%AE%E9%80%9A%E5%9C%96%E6%9B%B8%E9%A4%A8%E8%97%8F%E7%9B%AE%E9%8C%84_1949-1975_%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%B8%E5%88%86%E5%86%8A_%E4%B8%80%E3%80%81%E4%BA%8C.pdf#page=124",
+      "source_locator": "printed p112 / PDF p124, entry 02093, call number 323.024/56277-3",
+      "supports": [
+        "Full catalogue entry identifies 一九五四年天文年历 compiled by 中国科学院紫金山天文台, published Beijing: 中国科学院, 1953."
+      ],
+      "limitations": [
+        "Historical catalogue holding, not current circulation record or original page content."
       ]
     }
   },
@@ -2919,9 +2986,12 @@
       "default_eligible": false,
       "source_ids": [
         "XiJingRiBao_1936_03_26_StandardClockProposal",
-        "TianWuxiong_2018_XianClockEvidence"
+        "TianWuxiong_2018_XianClockEvidence",
+        "XianWestCapitalDaily19360728",
+        "XianWestCapitalDaily19360805",
+        "XianWestCapitalDaily19360801"
       ],
-      "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name."
+      "notes": "105°E standard was proposed, not established by the observed source. Resolve actual record institution and basis; local solar time cannot be assigned a fixed official offset by city name. July 28 identifies 120°E clock for scheduled weather report from August 1; August 5 identifies Nanjing clock approximately 50 minutes ahead of Xi’an clock. Keep this institutional usage distinct from citywide adoption."
     }
   ],
   "dst_overlays": [
@@ -3358,6 +3428,40 @@
       "limitations": [
         "No absolute offset, legal adoption, or universal local clock standard specified."
       ]
+    },
+    {
+      "relation_id": "xian-radio-nanjing-vs-local-19360805",
+      "date": "1936-08-05",
+      "source_id": "XianWestCapitalDaily19360805",
+      "clock_a": "Nanjing standard clock (broadcast scheduling)",
+      "clock_b": "Xi’an clock",
+      "relative_offset_seconds": 3000,
+      "relative_offset_precision": "approximate (約)",
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "西京日報 PDF p.7, upper-middle article final sentence",
+      "source_statement": "Schedule based on Nanjing standard clock, approximately fifty minutes ahead of Xi’an clock.",
+      "status": "direct primary scan; approximate relative difference only",
+      "limitations": [
+        "Do not subtract from 120°E standard to assert a universal fixed local offset. Evidence concerns a specific broadcast schedule."
+      ]
+    },
+    {
+      "relation_id": "xian-radio-nanjing-vs-local-19360801",
+      "date": "1936-08-01",
+      "source_id": "XianWestCapitalDaily19360801",
+      "clock_a": "Nanjing Central Radio time (broadcast scheduling)",
+      "clock_b": "Xi’an local clock",
+      "relative_offset_seconds": 3600,
+      "relative_offset_precision": "approximate (約)",
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "西京日報 PDF p.7, boxed special schedule annotation",
+      "source_statement": "Station scheduled by Nanjing Central Radio time, approximately one hour ahead of local time.",
+      "status": "direct primary scan; approximate relative difference only",
+      "limitations": [
+        "No fixed local offset or universal legal clock inferred."
+      ]
     }
   ],
   "harbin_timeline": [
@@ -3429,6 +3533,26 @@
       "offset_seconds": 32400,
       "context": "Manchukuo 135°E government/almanac standard",
       "status": "2019 almanac study confirms the 135°E reference meridian; 2018 study reports the 1936 regulation."
+    }
+  ],
+  "archive_access_routes": [
+    {
+      "target": "1948 Traffic Gazette v11 issue 14",
+      "service": "Peking University Library external reader document delivery",
+      "url": "https://www.lib.pku.edu.cn/portal/cn/fw/gjhj/fuwuneirong",
+      "status": "Institutional public service verified, nonbinding scan/fee inquiry sent; no paid service authorized."
+    },
+    {
+      "target": "1954 astronomical almanac time-zone page",
+      "service": "Purple Mountain Observatory institutional contact",
+      "url": "https://www.pmo.cas.cn/ztjj2019/lxfs2019/201910/t20191022_5411227.html",
+      "status": "Institutional public contact verified, nonbinding inquiry sent; no paid service authorized."
+    },
+    {
+      "target": "1954 astronomical almanac time-zone page",
+      "service": "Tianjin Library online reference/document delivery",
+      "url": "https://www.tjl.tj.cn/ArticleChannel.aspx?ChannelID=299",
+      "status": "Historical holding catalogue confirmed; online service exists; current holding and access not confirmed."
     }
   ]
 }

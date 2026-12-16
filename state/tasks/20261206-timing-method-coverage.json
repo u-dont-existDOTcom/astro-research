@@ -335,5 +335,34 @@
     },
     "privacy_boundary": "Public historical source records and invented coordinates only; no personal evidence or scores.",
     "publication_state": "Local candidate validated; exact GitHub receipt follows push."
+  },
+  "birth_hour_and_archive_followup_checkpoint_20261216": {
+    "previous_verified_remote_head": "0b96412b6c9a2398147461d8ab21f8a622f795b9",
+    "completed": [
+      "Direct primary scan checks of all 37 birth-hour opening anchors, exact PDF pages and raw logical lines from pinned snapshot; three further selected variants (seven total); no full-character collation claim.",
+      "Checked seven remaining natal openings (17 total), including unresolved combined 文昌 旺樂午戌; 16 with separable explicit strengths. Separate preferred-place group witness, 16 selected entries, pp102–104; conflicts and combined names retained.",
+      "All primary 1936 Xi’an followups inspected: May 15 investigation, July 28 weather schedule 120E, Aug1 approx 60m, Aug5 approx 50m, Oct3 45m differences. No universal offset.",
+      "Historical Jielan catalogue holder institution code 1881 Anhui Provincial Museum verified from two additional index pages; 1954 almanac historical Tianjin full catalogue entry 02093/323.024/56277-3, not original page.",
+      "Authorized nonbinding informational requests pending for Jielan, Gazette, and almanac; no cost authorized. No email contents or private correspondence in public repo."
+    ],
+    "remaining": [
+      "Legible original independent Jielan annual-table leaves, original 1948 Gazette and 1954 almanac pages pending access. Current library holdings not confirmed.",
+      "Full birth-hour clause/glyph comparisons, remaining natal verse and general contact geometry; independent empirical validation using separate private evidence."
+    ],
+    "verification": {
+      "focused_tests": 35,
+      "full_tests": 765,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "telemetry": {
+        "focused_runs": 1,
+        "full_runs": 1,
+        "observed_test_seconds": 13.32,
+        "task_wall_seconds_at_measurement": 355.58,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "publication_state": "Local validation complete; exact remote/CI receipt follows push.",
+    "privacy_boundary": "Public historical sources and synthetic inputs only; no private participant data or correspondence."
   }
 }

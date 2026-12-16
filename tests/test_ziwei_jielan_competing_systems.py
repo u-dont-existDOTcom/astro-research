@@ -21,6 +21,14 @@ class ZiWeiJielanCompetingSystemTests(unittest.TestCase):
         self.assertIn("No independently inspectable annual-table page",bib["facsimile_acquisition"]["status"])
         self.assertIn("not independently verified",self.registry["source_witness"]["annual_table_identity_status"])
 
+    def test_historical_holding_index_verifies_institution_not_contents(self):
+        r = self.registry["independent_bibliography"]["historical_holding_index"]
+        self.assertEqual((r["entry_number"],r["institution_code"]),(4051,1881))
+        self.assertEqual((r["entry_index_pdf_page_1_based"],r["institution_code_pdf_page_1_based"]),(136,20))
+        self.assertEqual(r["institution"],"安徽省博物館")
+        self.assertIn("current possession/access unconfirmed",r["status"])
+        self.assertIn("not independently verified",self.registry["source_witness"]["annual_table_identity_status"])
+
     def test_all_twelve_branch_rules_are_covered_in_order(self):
         rows = self.registry["annual_branch_rules"]
         self.assertEqual([row["branch"] for row in rows], list("子丑寅卯辰巳午未申酉戌亥"))

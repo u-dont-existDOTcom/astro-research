@@ -3257,7 +3257,10 @@
       "ebook_preview_url": "https://play.google.com/store/books/details?id=rZRcCwAAQBAJ",
       "worldcat_record": "https://search.worldcat.org/title/975828907",
       "status": "No independently inspectable annual-table page obtained; distributor print-on-demand listing. Public metadata/free sample lead only. No purchase made.",
-      "thumbnail_status": "Six historical-page thumbnails viewed on Sanmin product listing; resolution insufficient to read the target section."
+      "thumbnail_status": "Six historical-page thumbnails viewed on Sanmin product listing; resolution insufficient to read the target section.",
+      "library_reference_route": "https://www.hkpl.gov.hk/en/about-us/HKCL/services/enquiry.html",
+      "deposit_information": "https://www.hkpl.gov.hk/en/about-us/services/book-registration/introduction.html",
+      "library_status": "Hong Kong Central Library public reference service is verified; deposit or present holding of this ISBN is not yet confirmed. Nonbinding inquiry authorized and sent; no paid service ordered."
     },
     "authorship_study": {
       "url": "https://chinese.ncku.edu.tw/var/file/142/1142/img/4253/7502.pdf#page=26",
@@ -3265,6 +3268,17 @@
       "year": 2021,
       "locator": "成大中文學報 75, pp.58–60",
       "finding": "Scholar argues disputed preface is not by Luo Hongxian; absent from his collected prefaces and earlier witnesses. This concerns authorship/provenance, not annual-table content."
+    },
+    "historical_holding_index": {
+      "title": "中國古籍善本書目 子部7",
+      "entry_number": 4051,
+      "institution_code": 1881,
+      "institution": "安徽省博物館",
+      "entry_index_pdf_page_1_based": 136,
+      "institution_code_pdf_page_1_based": 20,
+      "entry_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=136",
+      "institution_code_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=20",
+      "status": "Both primary catalogue pages visually inspected; entry 4051 maps to institution 1881, which the code table identifies as Anhui Provincial Museum. Historical holding, current possession/access unconfirmed; not evidence of table content."
     }
   }
 }
