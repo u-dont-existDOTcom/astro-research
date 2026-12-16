@@ -499,11 +499,11 @@
       "status": "source-located; full hand-calculation steps need separate transcription before implementation."
     },
     "birth_hour_segments": {
-      "source_locator": "Wikisource lines 206–298; NLC Volume I (续道藏第167册) PDF pages 11–24",
-      "resolution": "Each of the twelve double-hours is divided into upper four-ke, middle four-ke and lower four-ke segments.",
+      "source_locator": "Pinned raw Wikisource snapshot logical lines 93–185; NLC Volume I (续道藏第167册) PDF pages 11–24",
+      "resolution": "Twelve double-hours, each with upper, middle and lower ordinal source labels; some omit 四刻. No minute duration or equal-time partition established.",
       "clause_count": 36,
       "event_domains": [
-        "parental loss order",
+        "literal parental opening markers (not mortality events)",
         "family relations",
         "siblings",
         "wealth",
@@ -513,7 +513,7 @@
         "health",
         "temperament"
       ],
-      "status": "All 36 distinct hour-segment slots and 37 source occurrences are visually located in the NLC primary scan. The first selected-glyph comparison confirms four transcription variants and one checked anchor agreement; the duplicate 亥 upper occurrence is visible under two separate headings. Full glyph-level collation remains incomplete.",
+      "status": "All 36 distinct ordinal slots and 37 source occurrences have visually verified opening anchors. Seven selected transcription variants and the duplicated 亥 upper wording are documented; full glyph/condition collation is incomplete.",
       "clock_conversion": "No conversion to modern minutes or equal-duration fractions is justified by this passage.",
       "distinct_segment_slot_count": 36,
       "transcribed_source_occurrence_count": 37,
@@ -521,7 +521,14 @@
       "duplicate_slot_note": "亥时上四刻 occurs twice, first under 天贯分宫 and again under 又天贯分宫. Preserve both outcome wordings as competing source occurrences for one time-segment slot.",
       "segment_position_normalization": "Upper/middle/lower is an ordinal mapping of the source labels 上/初, 中, and 下/末. Preserve each literal time label; do not infer modern minutes or equal durations.",
       "transcription_policy": "The public registry stores each literal time label, a short source anchor, a locator and a clearly marked editorial paraphrase. It does not reproduce the long historical clauses verbatim; consult the linked Wikisource transcription and NLC scan for full wording.",
-      "source_collation_id": "nlc-vol167-birth-hour-first-pass-20261214"
+      "source_collation_id": "nlc-vol167-birth-hour-first-pass-20261214",
+      "source_occurrence_lookup": "ziwei_xudaozang_birth_hour_segments.birth_hour_segment_evidence",
+      "opening_marker_class_counts": {
+        "mother_first_text": 13,
+        "father_first_text": 11,
+        "no_conflict_text": 11,
+        "not_stated_in_opening": 2
+      }
     },
     "yun_limit_layout_separate_passage": {
       "primary_scan_id": "nlc_xudaozang_vol167",
@@ -1365,7 +1372,7 @@
         "wealth_or_livelihood"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-子-middle-occurrence-1",
@@ -1401,14 +1408,14 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; work rises and falls before later satisfaction, with livestock/property wealth and distant siblings.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); work rises and falls before later satisfaction, with livestock/property wealth and distant siblings.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-子-lower-occurrence-1",
@@ -1453,7 +1460,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-丑-upper-occurrence-1",
@@ -1489,7 +1496,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; adequate livelihood and ancestral-property prospects, literary/military ability and proximity to status, but strained kin and child difficulties.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); adequate livelihood and ancestral-property prospects, literary/military ability and proximity to status, but strained kin and child difficulties.",
       "event_domains": [
         "siblings",
         "family",
@@ -1498,7 +1505,7 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "子息",
@@ -1544,13 +1551,26 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先刻父",
-      "editorial_paraphrase": "Records a father-first parental marker; food and clothing shortages, delayed advancement, disputes, frank speech, self-reliance and later improvement.",
+      "editorial_paraphrase": "Records a father-first parental marker; livelihood shortages, delayed advancement, little ancestral support, frank speech and disputes, strained sibling and kin relations, later improvement and difficulty/delay concerning children.",
       "event_domains": [
         "parents",
+        "siblings",
+        "family",
+        "wealth_or_livelihood",
+        "children",
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          12,
+          13
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-丑-lower-occurrence-1",
@@ -1596,7 +1616,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-寅-upper-occurrence-1",
@@ -1632,12 +1652,23 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; weak family support, labor and shortages in youth, with later improvement.",
+      "editorial_paraphrase": "Records a father-first parental marker; weak kin and ancestral support, self-reliance, youth labor and livelihood shortages, anxiety and later improvement.",
       "event_domains": [
-        "parents"
+        "parents",
+        "family",
+        "wealth_or_livelihood",
+        "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          13
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-寅-middle-occurrence-1",
@@ -1673,7 +1704,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; authority, wealth and adequate livelihood alongside impatience, distant kin and weaker child ties.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); mixed success, authority, sufficient livelihood and wealth, quick and frank temperament, weak extended-kin support. The separate sibling and child wording is present; its unpunctuated relation and child metaphor require caution.",
       "event_domains": [
         "siblings",
         "family",
@@ -1683,7 +1714,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "輕快",
@@ -1692,6 +1723,14 @@
           14
         ],
         "note": "The NLC scan reads 性急輕快忠直; the current Wikisource transcription reads 性急輕怏忠直. Full clause collation remains incomplete."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          14
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
       }
     },
     {
@@ -1736,7 +1775,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-卯-upper-occurrence-1",
@@ -1773,15 +1812,16 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; thin sibling/kin support, early instability and children initially uncertain.",
+      "editorial_paraphrase": "Records a father-first parental marker; strained sibling/kin relations, early wandering, ancestral-estate fluctuations and reversals; child wording contrasts initial uncertainty with later realization.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
+        "wealth_or_livelihood",
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "奔波",
@@ -1790,6 +1830,15 @@
           14
         ],
         "note": "Scan reads 奔波 rather than 奔彼."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          14,
+          15
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
       }
     },
     {
@@ -1826,15 +1875,24 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; windfall/skill-based livelihood, proximity to status, distant kin and middle-to-late prosperity.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); windfall/skill-based livelihood, proximity to status, little sibling support, strained kin, middle-to-late prosperity and children.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood",
-        "career_or_status"
+        "career_or_status",
+        "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          15
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-卯-lower-occurrence-1",
@@ -1879,7 +1937,7 @@
         "marriage"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-辰-upper-occurrence-1",
@@ -1918,7 +1976,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; proximity to status, adequate livelihood, fair conduct, harmonious siblings and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); proximity to status, adequate livelihood, fair conduct, harmonious siblings and children.",
       "event_domains": [
         "siblings",
         "family",
@@ -1927,7 +1985,7 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "天印宮",
@@ -1974,13 +2032,22 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋父",
-      "editorial_paraphrase": "Records a father-first parental marker; hard-earned livelihood, little ancestral property, busy/unstable work and a later self-made household.",
+      "editorial_paraphrase": "Records a father-first parental marker; hard-earned livelihood, scarce ancestral resources, busy/unstable work, children described as not solitary, and an initial reversal before household establishment.",
       "event_domains": [
         "parents",
-        "wealth_or_livelihood"
+        "wealth_or_livelihood",
+        "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          16
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-辰-lower-occurrence-1",
@@ -2018,15 +2085,25 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先刻母",
-      "editorial_paraphrase": "Records a mother-first parental marker; weak siblings/kin, early wandering and reversals, little ancestral support and later family harmony.",
+      "editorial_paraphrase": "Records a mother-first parental marker; weak siblings/kin, early wandering and reversals, little ancestral support, children described as initially uncertain and later realized, and marital harmony.",
       "event_domains": [
         "parents",
         "siblings",
         "family",
-        "wealth_or_livelihood"
+        "wealth_or_livelihood",
+        "children",
+        "marriage"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          16
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-巳-upper-occurrence-1",
@@ -2075,7 +2152,7 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-巳-middle-occurrence-1",
@@ -2121,7 +2198,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-巳-lower-occurrence-1",
@@ -2168,7 +2245,7 @@
         "marriage"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-午-upper-occurrence-1",
@@ -2205,17 +2282,25 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; proximity to status, cleverness, safety in danger, stable livelihood, harmonious kin and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); proximity to status, sufficient livelihood, literary/martial skill or artistic self-support. The sibling phrase is ambiguous; the kin image indicates discord rather than harmony. The child clause describes children as not solitary.",
       "event_domains": [
         "siblings",
         "family",
         "wealth_or_livelihood",
         "children",
-        "career_or_status",
-        "temperament"
+        "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          17,
+          18
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
+      }
     },
     {
       "record_id": "xudaozang-birth-hour-午-middle-occurrence-1",
@@ -2260,7 +2345,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-午-lower-occurrence-1",
@@ -2296,14 +2381,16 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "先剋母",
-      "editorial_paraphrase": "Records a mother-first marker using the primary-scan character 母; the Wikisource transcription variant is 毋. Weak kin/sibling support, insufficient livelihood and a self-made household.",
+      "editorial_paraphrase": "Records a mother-first marker using the primary-scan character 母; the Wikisource transcription variant is 毋. Weak kin/sibling support, repeated setbacks, insufficient livelihood and scant ancestral support, children described as not solitary, and self-made household establishment.",
       "event_domains": [
+        "parents",
         "siblings",
         "family",
-        "wealth_or_livelihood"
+        "wealth_or_livelihood",
+        "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "先剋母",
@@ -2312,6 +2399,14 @@
           18
         ],
         "note": "Use 母 for the primary-source anchor. Preserve 毋 as a transcription variant, not as a confirmed scan reading."
+      },
+      "selected_editorial_review": {
+        "date": "2026-12-16",
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_pages_1_based": [
+          18
+        ],
+        "status": "selected primary-image paraphrase/domain review only; full glyph and condition collation remains incomplete"
       }
     },
     {
@@ -2349,7 +2444,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; four siblings, sociability, self-made life away from the ancestral home and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); four siblings, sociability, self-made life away from the ancestral home and children.",
       "event_domains": [
         "siblings",
         "family",
@@ -2357,7 +2452,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-未-middle-occurrence-1",
@@ -2401,7 +2496,7 @@
         "wealth_or_livelihood"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-未-lower-occurrence-1",
@@ -2446,7 +2541,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-申-upper-occurrence-1",
@@ -2482,7 +2577,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; cleverness, stable livelihood, safety in danger, kin/sibling harmony and children.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); cleverness, stable livelihood, safety in danger, kin/sibling harmony and children.",
       "event_domains": [
         "siblings",
         "family",
@@ -2491,7 +2586,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-申-middle-occurrence-1",
@@ -2537,7 +2632,7 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-申-lower-occurrence-1",
@@ -2582,7 +2677,7 @@
         "marriage"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-酉-upper-occurrence-1",
@@ -2618,13 +2713,13 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; adequate livelihood, ancestral-property prospects, courage, literary/military ability and possible wealth/status.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); adequate livelihood, ancestral-property prospects, courage, literary/military ability and possible wealth/status.",
       "event_domains": [
         "wealth_or_livelihood",
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-酉-middle-occurrence-1",
@@ -2668,7 +2763,7 @@
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-酉-lower-occurrence-1",
@@ -2712,7 +2807,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-戌-upper-occurrence-1",
@@ -2757,7 +2852,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "anchor_match_with_additional_transcription_variant",
         "primary_scan_reading": "先刻父",
@@ -2820,7 +2915,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "confirmed_scan_transcription_variant",
         "primary_scan_reading": "快樂",
@@ -2866,7 +2961,7 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; self-reliance and skill, with distant kin, variable property and children described as uncertain then improved.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); self-reliance and skill, with distant kin, variable property and children described as uncertain then improved.",
       "event_domains": [
         "siblings",
         "family",
@@ -2874,7 +2969,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-亥-upper-occurrence-1",
@@ -2917,7 +3012,7 @@
         "family"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "duplicate_source_occurrence_visually_confirmed",
         "primary_scan_pdf_pages_1_based": [
@@ -2971,7 +3066,7 @@
         "children"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event.",
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening.",
       "source_collation": {
         "status": "duplicate_source_occurrence_visually_confirmed",
         "primary_scan_pdf_pages_1_based": [
@@ -3016,14 +3111,14 @@
       "outcome_status": "historical_source_claim_only; not scored or empirically validated",
       "clock_interpretation": "ordinal segment label only; no conversion to modern minutes or equal-duration assumption",
       "source_anchor": "無剋破",
-      "editorial_paraphrase": "No parental-conflict marker; parents are said to be present before age thirty, with work reversals, authority, courage and family/sibling ties.",
+      "editorial_paraphrase": "Explicit no-conflict wording (literal marker only); parents are said to be present before age thirty, with work reversals, authority, courage and family/sibling ties.",
       "event_domains": [
         "siblings",
         "family",
         "career_or_status"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     },
     {
       "record_id": "xudaozang-birth-hour-亥-lower-occurrence-1",
@@ -3069,7 +3164,7 @@
         "temperament"
       ],
       "source_wording_policy": "Short source anchor only; full wording remains in the linked transcription. Paraphrase is editorial and does not replace the source.",
-      "parental_marker_semantics": "Retained as the text’s literal first-parent marker; not translated into a verified mortality event."
+      "parental_marker_semantics": "Literal opening text only; not translated into a verified mortality event. Explicit no-conflict wording is distinct from absence of a marker in the opening."
     }
   ],
   "source_collation": {
@@ -3420,7 +3515,7 @@
       35
     ],
     "raw_wikitext_line_1_based": 279,
-    "opposition_example": "Leo palace versus Aquarius palace explicitly called 對照. Contemporary historical convention maps Leo=午, Aquarius=子; same-source 子=寶瓶 and 寅=人馬 headings checked separately.",
+    "opposition_example": "Leo palace versus Aquarius palace explicitly called 對照. The same edition's Vol I pp26–27 zodiac table directly maps Leo=午, Aquarius=子; supplementary same-source headings and contemporary external witness corroborate the mapping. Vol III p19 competing Taurus heading remains unresolved.",
     "punctuation": "未 in 交限之年未便 is the negation 未便, not the Goat branch as date. Repetition of 人馬寅宮 limits in source is printed, not digital duplication.",
     "same_branch_example": "人馬寅 palace and limit at 人馬寅 palace, no general outcome inference.",
     "historical_comparators": [
@@ -3518,6 +3613,257 @@
       "observation": "Verse names these four houses; numbered headings confirm 1,4,7,10.",
       "coordinate_candidate": "If ordinal houses occupy consecutive branches, both directions yield offsets 0,3,6,9; no universal geometric or modern Zi Wei equivalence inferred.",
       "calculator": "xudaozang_sizheng_house_candidate"
+    },
+    "internal_zodiac_table_witness": {
+      "status": "DIRECT_PRIMARY_SCAN_LABELS_ONLY",
+      "source_id": "nlc_xudaozang_vol167",
+      "pdf_pages_1_based": [
+        26,
+        27
+      ],
+      "heading": "樂廟旺之圖式",
+      "raw_wikitext_line_1_based": null,
+      "transcription_note": "Diagram cells are not individually transcribed in the pinned Wikisource witness; use PDF page and cell locators.",
+      "rows": [
+        {
+          "branch": "子",
+          "printed_region": "齊",
+          "printed_zodiac": "寶瓶",
+          "normalized_zodiac": "寶瓶",
+          "modern_english_correspondence": "Aquarius",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            3,
+            2
+          ]
+        },
+        {
+          "branch": "丑",
+          "printed_region": "吳",
+          "printed_zodiac": "磨蝎",
+          "normalized_zodiac": "摩羯",
+          "modern_english_correspondence": "Capricorn",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            3,
+            1
+          ]
+        },
+        {
+          "branch": "寅",
+          "printed_region": "燕",
+          "printed_zodiac": "人馬",
+          "normalized_zodiac": "人馬",
+          "modern_english_correspondence": "Sagittarius",
+          "pdf_page_1_based": 27,
+          "reconstructed_grid_cell_zero_based": [
+            3,
+            0
+          ]
+        },
+        {
+          "branch": "卯",
+          "printed_region": "宋",
+          "printed_zodiac": "天堨",
+          "normalized_zodiac": "天蠍",
+          "modern_english_correspondence": "Scorpio",
+          "pdf_page_1_based": 27,
+          "reconstructed_grid_cell_zero_based": [
+            2,
+            0
+          ]
+        },
+        {
+          "branch": "辰",
+          "printed_region": "鄭",
+          "printed_zodiac": "天枰",
+          "normalized_zodiac": "天秤",
+          "modern_english_correspondence": "Libra",
+          "pdf_page_1_based": 27,
+          "reconstructed_grid_cell_zero_based": [
+            1,
+            0
+          ]
+        },
+        {
+          "branch": "巳",
+          "printed_region": "楚",
+          "printed_zodiac": "双女",
+          "normalized_zodiac": "雙女",
+          "modern_english_correspondence": "Virgo",
+          "pdf_page_1_based": 27,
+          "reconstructed_grid_cell_zero_based": [
+            0,
+            0
+          ]
+        },
+        {
+          "branch": "午",
+          "printed_region": "周",
+          "printed_zodiac": "獅子",
+          "normalized_zodiac": "獅子",
+          "modern_english_correspondence": "Leo",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            0,
+            1
+          ]
+        },
+        {
+          "branch": "未",
+          "printed_region": "秦",
+          "printed_zodiac": "巨蟹",
+          "normalized_zodiac": "巨蟹",
+          "modern_english_correspondence": "Cancer",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            0,
+            2
+          ]
+        },
+        {
+          "branch": "申",
+          "printed_region": "晉",
+          "printed_zodiac": "陰陽",
+          "normalized_zodiac": "陰陽",
+          "modern_english_correspondence": "Gemini",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            0,
+            3
+          ]
+        },
+        {
+          "branch": "酉",
+          "printed_region": "趙",
+          "printed_zodiac": "金牛",
+          "normalized_zodiac": "金牛",
+          "modern_english_correspondence": "Taurus",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            1,
+            3
+          ]
+        },
+        {
+          "branch": "戌",
+          "printed_region": "魯",
+          "printed_zodiac": "白羊",
+          "normalized_zodiac": "白羊",
+          "modern_english_correspondence": "Aries",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            2,
+            3
+          ]
+        },
+        {
+          "branch": "亥",
+          "printed_region": "衛",
+          "printed_zodiac": "双魚",
+          "normalized_zodiac": "雙魚",
+          "modern_english_correspondence": "Pisces",
+          "pdf_page_1_based": 26,
+          "reconstructed_grid_cell_zero_based": [
+            3,
+            3
+          ]
+        }
+      ],
+      "glyph_notes": [
+        "丑 cell prints 磨 (stone radical) and 蝎 (虫 + 曷), not 摩羯 or 蠍.",
+        "卯 cell visibly has 土 + 曷 (堨-shaped glyph); normalize as 天蠍 only in a separate field.",
+        "辰 cell prints 枰 (木 + 平), normalized separately as 秤.",
+        "巳 and 亥 print 双 rather than 雙; retain both forms separately."
+      ],
+      "competing_heading": {
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 19,
+        "raw_wikitext_line_1_based": 2589,
+        "printed_branch": "丑",
+        "short_anchor": "祿到金牛",
+        "table_taurus_branch": "酉",
+        "status": "SAME_TEXT_CONTRADICTION_NOT_RESOLVED",
+        "note": "The printed natal heading for 丑 names 金牛, contrary to the table's 酉趙金牛. Do not override either witness."
+      },
+      "chart_layouts": [
+        {
+          "source_id": "nlc_xudaozang_vol167",
+          "pdf_pages_1_based": [
+            26,
+            27
+          ],
+          "heading": "樂廟旺之圖式",
+          "grid_top_to_bottom": [
+            [
+              "巳",
+              "午",
+              "未",
+              "申"
+            ],
+            [
+              "辰",
+              null,
+              null,
+              "酉"
+            ],
+            [
+              "卯",
+              null,
+              null,
+              "戌"
+            ],
+            [
+              "寅",
+              "丑",
+              "子",
+              "亥"
+            ]
+          ],
+          "increasing_branch_order": "clockwise",
+          "scope": "reconstructed diagram perimeter; p27 left, p26 right"
+        },
+        {
+          "source_id": "nlc_xudaozang_vol167",
+          "pdf_pages_1_based": [
+            25
+          ],
+          "heading": "術天機",
+          "grid_top_to_bottom": [
+            [
+              "戌",
+              "亥",
+              "子",
+              "丑"
+            ],
+            [
+              "酉",
+              null,
+              null,
+              "寅"
+            ],
+            [
+              "申",
+              null,
+              null,
+              "卯"
+            ],
+            [
+              "未",
+              "午",
+              "巳",
+              "辰"
+            ]
+          ],
+          "increasing_branch_order": "clockwise",
+          "scope": "birth-branch cells marked 生; distinct diagram orientation"
+        }
+      ],
+      "functional_house_allocation_direction": null,
+      "generic_contact_equivalence": "NOT_ESTABLISHED",
+      "prediction_default": null,
+      "calculator": "xudaozang_zodiac_table_evidence",
+      "layout_calculator": "xudaozang_branch_chart_layout_evidence"
     }
   },
   "natal_prose_dignity_checks": {

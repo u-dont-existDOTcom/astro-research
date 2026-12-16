@@ -821,61 +821,74 @@
     },
     "RoadBulletin_1948_V11_Issues24_25_p14_15": {
       "source_type": "primary administrative circular in a contemporary government bulletin, with attached national time-zone map",
-      "title": "公路公報, 第37卷 (民國37年) 第24–25期, “全國各地標準時間推行辦法”及附圖",
+      "title": "公路公報, 民國37年 第24–25期, 全國各地標準時間推行辦法及附圖",
       "publisher": "交通部公路總局",
-      "date": "1948-04-13 circular; printed in 1948 *公路公報* volume 37, issues 24–25 (issue publication day not separately established)",
+      "date": "1948-04-13 circular; issue cover dated 1948-04-30",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NLC404-01J001047-35146_%E5%85%AC%E8%B7%AF%E5%85%AC%E5%A0%B1_1948%E5%B9%B424%E2%80%9325%E6%9C%9F.pdf",
-      "source_locator": "PDF page 14 (printed p.14): Highway General Bureau circular 發文編字第七二三○○號, dated 1948-04-13; cites Interior Ministry letter 字第○四六九號 dated 1948-03-03 and Transport Ministry order 郵字第六一○四號 dated 1948-03-20. PDF page 15 (printed p.15): attached map titled “全國各地標準時間區域圖”.",
-      "circular_number": "發文編字第七二三○○號",
+      "source_locator": "PDF page 1: issue cover, dated 1948-04-30. PDF page 14 (printed p.14): Highway General Bureau circular 發文總字第七二三○○號, dated 1948-04-13; cites Interior Ministry letter no. ○四六九 dated 1948-03-03 and Transport Ministry order no. 六一○四 dated 1948-03-30 (the printed day is 卅, thirty). PDF page 15 (printed p.15): attached map titled 中國各地標準時區圖.",
+      "circular_number": "發文總字第七二三○○號",
       "circular_date": "1948-04-13",
       "cited_interior_ministry_letter": {
-        "number": "字第○四六九號",
+        "number": "第○四六九號 (prefix not fully resolved)",
         "date": "1948-03-03"
       },
       "cited_transport_ministry_order": {
-        "number": "郵字第六一○四號",
-        "date": "1948-03-20"
+        "number": "第六一○四號 (prefix not fully resolved)",
+        "date": "1948-03-30"
       },
       "supports": [
         "The circular states that restoration of the Northeast provinces and Taiwan changed the previous five-zone boundaries, and that the revised arrangement had received Executive Yuan approval.",
-        "The circular transmits the amended national standard-time procedure and an attached map titled “全國各地標準時間區域圖”.",
-        "The map is a contemporary witness to the revised national zone boundaries after the Northeast and Taiwan were restored.",
-        "The visible printed zone list includes “一百二十度半” and “一百二十七度半” entries, both labelled 長白區, despite introducing five regions; the text/map discrepancy is retained rather than silently corrected."
+        "The circular transmits the amended national standard-time procedure and an attached map titled 中國各地標準時區圖.",
+        "The five printed entries are Changbai 127.5°E, Zhongyuan 120°E, Longshu 105°E, Xinzang 90°E and Kunlun 82.5°E; these are all legible in the scan. The earlier reported duplicate Changbai, 120.5°E and Xinjiang label were transcription errors, not source anomalies.",
+        "Article 8 provides that the method takes effect after Executive Yuan approval. The 1948-03-03 Ministry letter reports that approval, but the actual day is not printed. Articles 2–7 provide for institutional regional clock calibration and public time signalling."
       ],
       "printed_zone_text_as_seen": [
         {
           "ordinal": "甲",
-          "meridian_text": "東經一百二十度半",
-          "meridian_deg_east": 120.5,
-          "zone_label": "長白區"
+          "meridian_text": "東經一百二十七度半",
+          "meridian_deg_east": 127.5,
+          "zone_label": "長白區",
+          "derived_offset_seconds": 30600
         },
         {
           "ordinal": "乙",
-          "meridian_text": "東經一百二十七度半",
-          "meridian_deg_east": 127.5,
-          "zone_label": "長白區"
+          "meridian_text": "東經一百二十度",
+          "meridian_deg_east": 120,
+          "zone_label": "中原區",
+          "derived_offset_seconds": 28800
         },
         {
           "ordinal": "丙",
           "meridian_text": "東經一百零五度",
           "meridian_deg_east": 105,
-          "zone_label": "隴蜀區"
+          "zone_label": "隴蜀區",
+          "derived_offset_seconds": 25200
         },
         {
           "ordinal": "丁",
           "meridian_text": "東經九十度",
           "meridian_deg_east": 90,
-          "zone_label": "新疆區"
+          "zone_label": "新藏區",
+          "derived_offset_seconds": 21600
+        },
+        {
+          "ordinal": "戊",
+          "meridian_text": "東經八十二度半",
+          "meridian_deg_east": 82.5,
+          "zone_label": "崑崙區",
+          "derived_offset_seconds": 19800
         }
       ],
-      "map_status": "Original scan visually inspected; national zone-boundary map is present on PDF page 15. Boundaries have not been georeferenced or digitized.",
-      "approval_status": "The 1948-03-03 Interior Ministry letter is cited as reporting Executive Yuan approval of the revised scheme; the exact Executive Yuan approval date and original approval instrument have not been located.",
+      "map_status": "Original scan visually inspected at 220 dpi and rotated upright; map on PDF page 15 titled 中國各地標準時區圖. Boundaries have not been georeferenced or digitized.",
+      "approval_status": "The 1948-03-03 Interior Ministry letter reports Executive Yuan approval of the revised scheme; Article 8 says the method takes effect after approval. Exact approval day and original approval instrument have not been located.",
       "limitations": [
-        "The exact Executive Yuan approval day is not printed in the circular chain; 1948-03-03 is the date of the Interior Ministry letter reporting approval, not necessarily the approval date itself.",
-        "The visible printed meridian list duplicates the 長白區 label for 120.5°E and 127.5°E and does not reconcile cleanly with its stated five-region count. Do not use the anomalous 120.5°E entry as an adopted time standard.",
+        "The exact Executive Yuan approval day is not printed; 1948-03-03 is the date of the Interior Ministry letter reporting approval, not necessarily the approval date itself.",
         "The attached map is visually inspected but has not been georeferenced, digitized or reconciled city by city.",
         "A policy/map revision does not establish when individual local civil clocks, households, railways or birth registers adopted each boundary."
-      ]
+      ],
+      "publication_date": "1948-04-30",
+      "revision_approval_not_later_than": "1948-03-03",
+      "revision_approval_exact_date": null
     },
     "PeopleDaily_1954_06_22_SolarEclipse": {
       "source_type": "contemporary newspaper report reproducing Purple Mountain Observatory eclipse predictions",
@@ -1085,6 +1098,118 @@
       "limitations": [
         "Companion letter confirms authorization by that date, not the separate approval instrument or individual local adoption date."
       ]
+    },
+    "TaiwanPostalTelegraphGazette_1948_V4_No1_p10": {
+      "source_type": "primary postal/telegraph administrative circular reprinting revised national telegraph clock-calibration instructions",
+      "title": "交通部臺灣郵電管理局公報, 第四卷第一期, 修正交通部電信機關校準時刻辦法",
+      "publisher": "交通部臺灣郵電管理局",
+      "date": "1948-06-12 dated circular; issue cover nominally 1948-06-01 (internal date discrepancy, actual printing day unresolved)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NLC404-01J001104-16869_%E4%BA%A4%E9%80%9A%E9%83%A8%E5%8F%B0%E7%81%A3%E9%83%B5%E9%9B%BB%E7%AE%A1%E7%90%86%E5%B1%80%E5%85%AC%E5%A0%B1_1948%E5%B9%B44%E5%8D%B71%E6%9C%9F.pdf#page=11",
+      "source_locator": "PDF p.1 cover; PDF p.11 (printed p.10), circular 電辛字第五六八七號, 1948-06-12, attachment 交通部電信機關校準時刻辦法, sections 1–3 (five zones and relative-time table); PDF p.12 (printed p.11), continuation sections 3–14, especially articles 6–9 and 14.",
+      "issue_cover_nominal_date": "1948-06-01",
+      "circular_date": "1948-06-12",
+      "circular_number": "電辛字第五六八七號",
+      "publication_exact_date": null,
+      "supports": [
+        "The circular addresses Taipei telegraph office, postal/telegraph offices and coastal stations, transmitting revised calibration instructions after the prior regional assignments had changed.",
+        "The attachment expressly uses five national standard-time regions; Zhongyuan is stated to be eight hours ahead of Greenwich GMT, and its table gives corresponding times for all five zones (including Xinzang and Kunlun).",
+        "The instructions explicitly list the provinces or portions assigned to each zone; Shaanxi, Sichuan and Guangxi are in Longshu, Taiwan in Zhongyuan, Xinjiang and Tibet in Xinzang except specified far-western portions in Kunlun. The covering text expressly describes the change from Huizang to Xinzang.",
+        "Article 6 directs offices outside Zhongyuan to convert incoming Zhongyuan signals to regional clock time; radio meeting times remain on Zhongyuan time. Article 7 sets daily calibration and Article 9 distinguishes ordinary clocks from dedicated Zhongyuan reference clocks. Article 14 explicitly specifies the institutional effective date, 1948-07-01."
+      ],
+      "zone_scheme_as_printed": [
+        {
+          "ordinal": "甲",
+          "zone_label": "中原區",
+          "meridian_deg_east": 120,
+          "derived_offset_seconds": 28800,
+          "corresponding_zone_time_at_zhongyuan_noon": "12:00",
+          "territorial_assignment_summary_as_printed": [
+            "Jiangsu",
+            "Zhejiang",
+            "Anhui",
+            "Hubei",
+            "Hunan",
+            "Jiangxi",
+            "Fujian",
+            "Taiwan",
+            "Guangdong",
+            "Shandong",
+            "Shanxi",
+            "Henan",
+            "Hebei",
+            "Rehe",
+            "Chahar",
+            "Xing’an",
+            "Liaobei",
+            "Liaoning"
+          ]
+        },
+        {
+          "ordinal": "乙",
+          "zone_label": "隴蜀區",
+          "meridian_deg_east": 105,
+          "derived_offset_seconds": 25200,
+          "corresponding_zone_time_at_zhongyuan_noon": "11:00",
+          "territorial_assignment_summary_as_printed": [
+            "Suiyuan",
+            "Ningxia",
+            "Gansu",
+            "Shaanxi",
+            "Sichuan",
+            "Guizhou",
+            "Guangxi",
+            "Yunnan",
+            "Xining and environs in Qinghai",
+            "Xikang from Ba’an eastward"
+          ]
+        },
+        {
+          "ordinal": "丙",
+          "zone_label": "新藏區",
+          "meridian_deg_east": 90,
+          "derived_offset_seconds": 21600,
+          "corresponding_zone_time_at_zhongyuan_noon": "10:00",
+          "territorial_assignment_summary_as_printed": [
+            "Xinjiang",
+            "Tibet",
+            "western Xikang",
+            "Yushu and environs in Qinghai"
+          ]
+        },
+        {
+          "ordinal": "丁",
+          "zone_label": "崑崙區",
+          "meridian_deg_east": 82.5,
+          "derived_offset_seconds": 19800,
+          "corresponding_zone_time_at_zhongyuan_noon": "09:30",
+          "territorial_assignment_summary_as_printed": [
+            "Suiding, Ili and Hotan areas in Xinjiang",
+            "western Tibet"
+          ]
+        },
+        {
+          "ordinal": "戊",
+          "zone_label": "長白區",
+          "meridian_deg_east": 127.5,
+          "derived_offset_seconds": 30600,
+          "corresponding_zone_time_at_zhongyuan_noon": "12:30",
+          "territorial_assignment_summary_as_printed": [
+            "Heilongjiang",
+            "Nenjiang",
+            "Jilin",
+            "Andong",
+            "Songjiang",
+            "Hejiang"
+          ]
+        }
+      ],
+      "limitations": [
+        "The issue cover nominally says 1948-06-01 but the circular itself says 1948-06-12; actual printing day unknown. Article 14 prescribes implementation of the telegraph method from 1948-07-01; neither date establishes general household adoption.",
+        "These are administrative telegraph calibration instructions; the provincial assignments do not prove city-specific, household or birth-register compliance.",
+        "Labels for partial provinces are as described in the contemporary text, not digitized modern polygons.",
+        "The source lists a common Zhongyuan signal-clock as well as local regional standards; do not infer which clock an individual recording used or whether seasonal DST applied."
+      ],
+      "policy_effective_date": "1948-07-01"
     }
   },
   "rules": [
@@ -1814,10 +1939,10 @@
         "IANA_TZDB_ASIA",
         "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "1960 is an earliest-evidence lower bound, not a proven adoption date. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly. The 1954-06-22 People’s Daily article explicitly states that Xinjiang uses 90°E standard time for the published eclipse predictions; this is direct evidence for the table’s time basis, not proof of every household or institution’s clock.",
+      "notes": "1954 is the first direct PRC astronomical-table witness in this row, not a proven customary-clock adoption date. The 1948 ROC postal calibration witness is maintained separately as an earlier administrative policy, not evidence of continuous local adoption. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly. The 1954-06-22 People’s Daily article explicitly states that Xinjiang uses 90°E standard time for the published eclipse predictions; this is direct evidence for the table’s time basis, not proof of every household or institution’s clock.",
       "start_date": null,
       "start_date_precision": "year_only",
-      "start_boundary_status": "Earliest direct evidence currently in this registry is the 1954-06-22 eclipse timetable; this is not the adoption date. IANA says pre-1986 Xinjiang records are poor."
+      "start_boundary_status": "The 1954-06-22 eclipse timetable is the first direct PRC astronomical witness in this row, not the local adoption date. An earlier 1948 ROC telegraph policy is separately recorded; IANA says pre-1986 Xinjiang records are poor."
     },
     {
       "rule_id": "hong-kong-local-mean-time-before-1904",
@@ -2919,7 +3044,6 @@
         "zone_zhongyuan",
         "zone_changbai",
         "zone_xinzang",
-        "zone_kashi",
         "taiwan"
       ],
       "start_year_min": 1948,
@@ -2932,15 +3056,220 @@
         "regional-civil-policy",
         "zone-boundary-map"
       ],
-      "adoption_status": "The 1948-03-03 Interior Ministry letter is cited as reporting Executive Yuan approval of revised boundaries after the restoration of Northeast China and Taiwan; the 1948-03-20 Transport Ministry order and 1948-04-13 Highway Bureau circular transmit the amended method and map. Exact approval/effective date and local clock adoption remain unresolved.",
+      "adoption_status": "The 1948-03-03 Interior Ministry letter reports Executive Yuan approval of revised boundaries after restoration of Northeast China and Taiwan; the 1948-03-30 Transport Ministry order and 1948-04-13 Highway Bureau circular transmit the amended method and map. Exact approval/effective date and local adoption remain unresolved.",
       "evidence_grade": "primary_administrative_circular_with_attached_map",
       "default_eligible": false,
       "source_ids": [
+        "RoadBulletin_1948_V11_Issues24_25_p14_15",
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10"
+      ],
+      "notes": "Boundary-policy witness, not a single offset. All five printed meridians are now verified independently in the Road Bulletin and postal attachment; the former duplicate Changbai claim is withdrawn. The map remains undigitized and the postal territorial descriptions do not prove individual clocks.",
+      "start_boundary_status": "Year-level only: approval is reported in an Interior Ministry letter dated 1948-03-03; the actual Executive Yuan approval date and exact effective day are not printed.",
+      "start_date_precision": "year_only",
+      "revision_approval_not_later_than": "1948-03-03",
+      "revision_approval_exact_date": null,
+      "road_bulletin_publication_date": "1948-04-30"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-zhongyuan",
+      "region_scope": [
+        "zone_zhongyuan",
+        "taiwan"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 28800,
+      "time_basis": "revised national regional standard in telegraph calibration instructions",
+      "meridian_deg_east": 120,
+      "zone_name": "Zhongyuan",
+      "clock_context": [
+        "government-policy",
+        "postal",
+        "telecom",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular_and_road_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10",
         "RoadBulletin_1948_V11_Issues24_25_p14_15"
       ],
-      "notes": "This is a boundary-policy witness, not a single offset. The attached map is present and visually inspected but not georeferenced. The printed meridian list anomalously labels both 120.5°E and 127.5°E entries 長白區 and does not reconcile with its five-region count; do not infer an offset or polygon from the anomalous list.",
-      "start_boundary_status": "Year-level only: approval is reported in an Interior Ministry letter dated 1948-03-03; the actual Executive Yuan approval date and exact effective day are not printed.",
-      "start_date_precision": "year_only"
+      "notes": "Article 14 prescribes this effective day for the institutional method only. The regional clock is not necessarily the shared Zhongyuan signal-reference clock or a household clock.",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-longshu",
+      "region_scope": [
+        "zone_longshu",
+        "guangxi",
+        "xian",
+        "chengdu"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 25200,
+      "time_basis": "revised national regional standard in telegraph calibration instructions",
+      "meridian_deg_east": 105,
+      "zone_name": "Longshu",
+      "clock_context": [
+        "government-policy",
+        "postal",
+        "telecom",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular_and_road_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10",
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+      ],
+      "notes": "Article 14 prescribes this effective day for the institutional method only. The regional clock is not necessarily the shared Zhongyuan signal-reference clock or a household clock. Xi’an and Chengdu candidates arise from the explicit Shaanxi/Sichuan province assignments, not from direct city observations.",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-xinzang",
+      "region_scope": [
+        "zone_xinzang",
+        "zone_huizang",
+        "xinjiang",
+        "tibet",
+        "eastern_xinjiang",
+        "eastern_tibet"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 21600,
+      "time_basis": "revised national regional standard in telegraph calibration instructions",
+      "meridian_deg_east": 90,
+      "zone_name": "Xinzang",
+      "clock_context": [
+        "government-policy",
+        "postal",
+        "telecom",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular_and_road_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10",
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+      ],
+      "notes": "Article 14 prescribes this effective day for the institutional method only. The regional clock is not necessarily the shared Zhongyuan signal-reference clock or a household clock. The full province tokens preserve both candidates; partial regional descriptions require separate location/context evidence.",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-kunlun",
+      "region_scope": [
+        "zone_kunlun",
+        "xinjiang",
+        "tibet",
+        "western_xinjiang",
+        "western_tibet"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 19800,
+      "time_basis": "revised national regional standard in telegraph calibration instructions",
+      "meridian_deg_east": 82.5,
+      "zone_name": "Kunlun",
+      "clock_context": [
+        "government-policy",
+        "postal",
+        "telecom",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular_and_road_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10",
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+      ],
+      "notes": "Article 14 prescribes this effective day for the institutional method only. The regional clock is not necessarily the shared Zhongyuan signal-reference clock or a household clock. The full province tokens preserve both candidates; partial regional descriptions require separate location/context evidence.",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-changbai",
+      "region_scope": [
+        "zone_changbai"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 30600,
+      "time_basis": "revised national regional standard in telegraph calibration instructions",
+      "meridian_deg_east": 127.5,
+      "zone_name": "Changbai",
+      "clock_context": [
+        "government-policy",
+        "postal",
+        "telecom",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular_and_road_bulletin",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10",
+        "RoadBulletin_1948_V11_Issues24_25_p14_15"
+      ],
+      "notes": "Article 14 prescribes this effective day for the institutional method only. The regional clock is not necessarily the shared Zhongyuan signal-reference clock or a household clock.",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01"
+    },
+    {
+      "rule_id": "postwar-1948-telegraph-common-zhongyuan-signal-reference",
+      "region_scope": [
+        "mainland_general",
+        "zone_zhongyuan",
+        "zone_longshu",
+        "zone_xinzang",
+        "zone_kunlun",
+        "zone_changbai",
+        "taiwan",
+        "guangxi",
+        "xian",
+        "chengdu",
+        "xinjiang",
+        "tibet"
+      ],
+      "start_year_min": 1948,
+      "end_year_max": 1948,
+      "start_date_precision": "exact_day",
+      "offset_seconds": 28800,
+      "time_basis": "common Zhongyuan reference clock for telegraph time-reporting offices",
+      "meridian_deg_east": 120,
+      "clock_context": [
+        "telecom",
+        "signal-reference",
+        "institutional-calibration"
+      ],
+      "adoption_status": "Article 14 prescribes institutional implementation from 1948-07-01; actual compliance and termination date unverified. Only the source-witness year is represented by this row.",
+      "evidence_grade": "primary_administrative_telegraph_circular",
+      "default_eligible": false,
+      "source_ids": [
+        "TaiwanPostalTelegraphGazette_1948_V4_No1_p10"
+      ],
+      "notes": "Article 6 requires Zhongyuan time for wireless meeting times; article 9 prescribes dedicated reference clocks separately from ordinary clocks. No household or general civil-time implication.",
+      "start_date": "1948-07-01",
+      "policy_effective_date": "1948-07-01",
+      "start_boundary_status": "Exact prescribed institutional start day in article 14; not a proven household, birth-register or local implementation day."
     },
     {
       "rule_id": "postwar-cross-zone-railway-time-1948",
@@ -3391,11 +3720,11 @@
     "1945 Ministry letter confirms Executive Yuan revision approval by 1945-11-26; exact separate approval/effective date and local implementation remain unknown; original gazette published 1945-12-29.",
     "The 1949 國民曆 p.86 appendix prints Changbai at 120°E (duplicating Zhongyuan) and says the method takes effect after Executive Yuan approval; locate the approval instrument and determine whether the duplicate meridian is an error or a distinct proposal.",
     "The original 1942 Guangxi order, 1947–1948 zone revision, and the 1954 astronomical almanac cited in the Xinjiang/Tibet discussion remain outstanding; the 1949 calendar is not a substitute for the 1954 almanac.",
-    "1948 postwar five-zone boundary revision: the original Highway Bureau circular (1948-04-13) and attached national map are now directly inspected. The 1948-03-03 Interior Ministry letter reports Executive Yuan approval; exact approval day is unknown. The map is not digitized, and the visible meridian list anomalously labels both 120.5°E and 127.5°E entries 長白區.",
+    "1948 postwar five-zone boundary revision: high-resolution reinspection resolves the earlier transcription error. The five printed zones are 127.5°E Changbai, 120°E Zhongyuan, 105°E Longshu, 90°E Xinzang and 82.5°E Kunlun. Executive Yuan approval reported 1948-03-03; approval day unknown. The 1948-06-12 Taiwan postal/telegraph circular independently confirms the five offsets and describes provincial assignments, with article 14 requiring institutional implementation from 1948-07-01; actual local observance and map digitization remain outstanding.",
     "1948 cross-zone railway time: Feng Lei 2020 footnote 55 cites 交通公報第11卷第14期 (1948), but the original issue has not been retrieved. Preserve the reported Ping-Sui, Xiang-Gui-Qian and Longhai railway arrangements as a railway-only candidate.",
     "1954 almanac: catalogue identity is improved (1954年天文年历, Purple Mountain Observatory, catalogue record 10253517), but the original opening note/time-zone page remains uninspected. The reported temporary 120°E standard outside Xinjiang/Tibet is still mediated through Guo Qingsheng 2003.",
     "1954-06-22 People’s Daily directly states that the Purple Mountain Observatory eclipse timetable uses 120°E for Gansu and 90°E for Xinjiang and Tibet. This establishes the published astronomical time basis, not every household/institution clock or the exact adoption date.",
-    "Xinjiang UTC+06: earliest direct evidence in the current registry is now the 1954-06-22 People’s Daily eclipse timetable; exact adoption date and institution-specific use before 1986 remain unresolved.",
+    "Xinjiang UTC+06: the 1948 ROC telegraph circular supplies earlier direct administrative-policy evidence; the 1954-06-22 People’s Daily eclipse timetable independently confirms the PRC astronomical time basis. Exact customary-clock adoption and institution-specific use before 1986 remain unresolved.",
     "The original 1945 approval instrument/exact approval day remains unlocated, but the original gazette companion letter confirms approval by 1945-11-26. The 1948 revised boundary scheme remains separate.",
     "Xi’an: identify whether and when the observatory’s 1936-03-26 proposed 105°E city standard clocks were actually installed/adopted, and recover the 1949 signed transition notice. Later broadcast comparisons may indicate Longshu usage but do not prove a universal switch.",
     "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding."

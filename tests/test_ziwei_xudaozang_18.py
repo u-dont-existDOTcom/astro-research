@@ -17,6 +17,7 @@ from ziwei_xudaozang_18 import (
     preferred_place_summary_evidence, longchi_fengge_positions,
     santai_bazuo_position_candidates, xudaozang_sanfang_trine_candidate,
     birth_year_age_palm_residue_candidate, xudaozang_sizheng_house_candidate,
+    xudaozang_zodiac_table_evidence, xudaozang_branch_chart_layout_evidence,
 )
 
 
@@ -178,6 +179,74 @@ class Xudaozang18FlyingStarsTests(unittest.TestCase):
             self.assertEqual(actual["generic_contact_equivalence"], "NOT_ESTABLISHED")
         with self.assertRaises(ValueError):
             xudaozang_sizheng_house_candidate(False)
+
+    def test_internal_zodiac_table_is_one_to_one_and_keeps_competing_heading(self):
+        expected = {
+            "子": ("齊", "寶瓶", "寶瓶", "Aquarius", 26),
+            "丑": ("吳", "磨蝎", "摩羯", "Capricorn", 26),
+            "寅": ("燕", "人馬", "人馬", "Sagittarius", 27),
+            "卯": ("宋", "天堨", "天蠍", "Scorpio", 27),
+            "辰": ("鄭", "天枰", "天秤", "Libra", 27),
+            "巳": ("楚", "双女", "雙女", "Virgo", 27),
+            "午": ("周", "獅子", "獅子", "Leo", 26),
+            "未": ("秦", "巨蟹", "巨蟹", "Cancer", 26),
+            "申": ("晉", "陰陽", "陰陽", "Gemini", 26),
+            "酉": ("趙", "金牛", "金牛", "Taurus", 26),
+            "戌": ("魯", "白羊", "白羊", "Aries", 26),
+            "亥": ("衛", "双魚", "雙魚", "Pisces", 26),
+        }
+        labels = set()
+        for branch, fixture in expected.items():
+            row = xudaozang_zodiac_table_evidence(BRANCH_INDEX[branch])
+            self.assertEqual(row["branch"], branch)
+            self.assertEqual(tuple(row[k] for k in (
+                "printed_region", "printed_zodiac", "normalized_zodiac",
+                "modern_english_correspondence", "pdf_page_1_based")), fixture)
+            self.assertEqual(row["source_id"], "nlc_xudaozang_vol167")
+            self.assertEqual(row["status"], "DIRECT_PRIMARY_SCAN_LABELS_ONLY")
+            self.assertIsNone(row["prediction_default"])
+            self.assertIsNone(row["functional_house_allocation_direction"])
+            self.assertEqual(row["generic_contact_equivalence"], "NOT_ESTABLISHED")
+            labels.add(row["modern_english_correspondence"])
+            if branch in ("丑", "酉"):
+                competing = row["competing_heading"]
+                self.assertEqual(competing["printed_branch"], "丑")
+                self.assertEqual(competing["short_anchor"], "祿到金牛")
+                self.assertEqual(competing["table_taurus_branch"], "酉")
+                self.assertEqual(competing["pdf_page_1_based"], 19)
+                self.assertEqual(competing["raw_wikitext_line_1_based"], 2589)
+                self.assertEqual(competing["status"], "SAME_TEXT_CONTRADICTION_NOT_RESOLVED")
+            else:
+                self.assertIsNone(row["competing_heading"])
+        self.assertEqual(len(labels), 12)
+        self.assertEqual(
+            xudaozang_zodiac_table_evidence(opposite_branch(BRANCH_INDEX["午"]))["printed_zodiac"],
+            "寶瓶")
+        for invalid in (-1, 12, False, 1.0, "子"):
+            with self.assertRaises(ValueError):
+                xudaozang_zodiac_table_evidence(invalid)
+
+    def test_primary_scan_chart_rotation_is_not_functional_house_direction(self):
+        evidence = xudaozang_branch_chart_layout_evidence()
+        self.assertEqual(evidence["status"], "DIRECT_PRIMARY_SCAN_LAYOUT_ONLY")
+        self.assertIsNone(evidence["functional_house_allocation_direction"])
+        self.assertIsNone(evidence["prediction_default"])
+        expected_perimeters = ["巳午未申酉戌亥子丑寅卯辰", "戌亥子丑寅卯辰巳午未申酉"]
+        perim_cells = [(0,0),(0,1),(0,2),(0,3),(1,3),(2,3),(3,3),
+                       (3,2),(3,1),(3,0),(2,0),(1,0)]
+        self.assertEqual([layout["pdf_pages_1_based"] for layout in evidence["layouts"]],
+                         [[26,27],[25]])
+        for layout, expected in zip(evidence["layouts"], expected_perimeters):
+            grid = layout["grid_top_to_bottom"]
+            self.assertEqual("".join(grid[r][c] for r,c in perim_cells), expected)
+            self.assertEqual(layout["increasing_branch_order"], "clockwise")
+            for r,c in ((1,1),(1,2),(2,1),(2,2)):
+                self.assertIsNone(grid[r][c])
+        zodiac_grid = evidence["layouts"][0]["grid_top_to_bottom"]
+        for b in range(12):
+            row = xudaozang_zodiac_table_evidence(b)
+            r,c = row["reconstructed_grid_cell_zero_based"]
+            self.assertEqual(zodiac_grid[r][c], row["branch"])
 
     def test_year_based_sequence_uses_birth_year_branch_not_lunar_day(self):
         for year in range(12):

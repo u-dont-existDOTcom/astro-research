@@ -20,7 +20,7 @@ Vol I pp.110–111, under 運限定論, instead names 小限, an opposed startin
 
 Direct scan Vol I pp.34–35 (raw line 279): the text uses a Leo/Aquarius pair with 對照 and later gives a same-branch 人馬寅 example. The printed sequence 交限之年未便 contains a negation, not a Goat-year marker. The repeated same-branch passage is actually printed. The geometrical content can be recovered independently of the historical mortality narrative; no death timing is implemented.
 
-Contemporary 邢雲路's [古今律厯考 vol.28](https://zh.wikisource.org/zh-hant/古今律厯考_(四庫全書本)/卷28) explicitly associates 午 with Leo, 子 with Aquarius, 寅 with Sagittarius and 酉 with Taurus. Source headings corroborate some mappings: Vol II p47 寅、人馬; p49 酉、金牛; p51 子、寶瓶, p59 未、巨蟹. However Vol III p19 prints 丑、金牛 in a Tian Lu heading: preserve same-text inconsistency. Opposition is six branches, tested mechanically. The separate [張果星宗四 historical comparator](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpfcu3dod6w2) explicitly defines 拱 in terms of 三合. Its trine-partner (±4 branch) geometry is separately callable as an external candidate; it is not automatically imposed on Xudaozang's 拱限 or 照限. Generic 正照, 傍照, 三方, star layers and other contact semantics still need historical definition. No cross-tradition candidate is considered a frozen predictive rule.
+The direct same-edition zodiac table on Vol I pp26–27 now establishes 午/獅子 and 子/寶瓶 (the complete table is recorded below). Contemporary 邢雲路's [古今律厯考 vol.28](https://zh.wikisource.org/zh-hant/古今律厯考_(四庫全書本)/卷28) independently corroborates 午 with Leo, 子 with Aquarius, 寅 with Sagittarius and 酉 with Taurus. Source headings corroborate some mappings: Vol II p47 寅、人馬; p49 酉、金牛; p51 子、寶瓶, p59 未、巨蟹. However Vol III p19 prints 丑、金牛 in a Tian Lu heading: preserve same-text inconsistency. Opposition is six branches, tested mechanically. The separate [張果星宗四 historical comparator](https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpfcu3dod6w2) explicitly defines 拱 in terms of 三合. Its trine-partner (±4 branch) geometry is separately callable as an external candidate; it is not automatically imposed on Xudaozang's 拱限 or 照限. Generic 正照, 傍照, 三方, star layers and other contact semantics still need historical definition. No cross-tradition candidate is considered a frozen predictive rule.
 
 ### Natal branch sections corrected
 
@@ -92,3 +92,43 @@ The day-count direction is not separately stated in either month/day passage. Th
 **Strength witnesses.** The new diagnostics expose each preferred-place group independently for all 16 rows × 12 branches. A positive mention is distinct from absent evidence; no status or adverse interpretation is inferred, and compound headings are not assigned to separate stars. The opening-prose helper additionally exposes 文昌's unallocated 旺/樂 group at 午/戌 without assigning either individual status. The original separate explicit individual lookup is unchanged.
 
 **Remaining:** exact generic 正照/傍照/拱/照 grammar, complete star-layer and time-span assignment, anchor and direction ambiguities, full glyph/clause collation, and independent validation. The new calculations are source-derived candidates only.
+
+
+## 16 December continuation — internal zodiac table and chart-layout evidence
+
+The [1607 Vol I primary scan, NLC PDF pp26–27](https://commons.wikimedia.org/wiki/File:NLC892-411999007380-139580_續道藏_第167冊.pdf) contains the 樂廟旺之圖式 diagram: the label cells are not individually reproduced in the pinned Wikisource transcription. Directly checked the complete perimeter, including high-resolution crops for the uncertain glyphs. The following twelve distinct source label cells are one-to-one; the normalized name and modern English correspondence are separate editorial fields, not additional text in the scan.
+
+| Branch | Printed region | Printed zodiac | Normalized historical label | Modern correspondence | PDF page |
+|---|---|---|---|---|---|
+| 子 | 齊 | 寶瓶 | 寶瓶 | Aquarius | 26 |
+| 丑 | 吳 | 磨蝎 | 摩羯 | Capricorn | 26 |
+| 寅 | 燕 | 人馬 | 人馬 | Sagittarius | 27 |
+| 卯 | 宋 | 天堨 | 天蠍 | Scorpio | 27 |
+| 辰 | 鄭 | 天枰 | 天秤 | Libra | 27 |
+| 巳 | 楚 | 双女 | 雙女 | Virgo | 27 |
+| 午 | 周 | 獅子 | 獅子 | Leo | 26 |
+| 未 | 秦 | 巨蟹 | 巨蟹 | Cancer | 26 |
+| 申 | 晉 | 陰陽 | 陰陽 | Gemini | 26 |
+| 酉 | 趙 | 金牛 | 金牛 | Taurus | 26 |
+| 戌 | 魯 | 白羊 | 白羊 | Aries | 26 |
+| 亥 | 衛 | 双魚 | 雙魚 | Pisces | 26 |
+
+The 丑 glyph is 磨 (stone radical) followed by 蝎 (虫 + 曷), while the 卯 glyph visually has 土 + 曷 (recorded as 堨-shaped); 辰 has 枰 (木 + 平). These readings are retained independently of editorial normalization. The **Vol III p19** natal Tian Lu heading actually prints 丑 and 祿到金牛 (pinned raw line 2589), conflicting with the diagram's 酉趙金牛. This discrepancy remains unresolved, not silently corrected. The Vol I pp34–35 worked opposition example can now be connected directly to its own edition's 午獅子/子寶瓶 chart labels; no external correspondence is needed for that pair.
+
+Orient the following grids as displayed on the scan. The first combines Vol I p27 (left) and p26 (right); the second is the separate 術天機 diagram on p25. Dots indicate the central blank/not-branch cells.
+
+| 樂廟旺之圖式 | | | |
+|----|----|----|----|
+| 巳 | 午 | 未 | 申 |
+| 辰 | · | · | 酉 |
+| 卯 | · | · | 戌 |
+| 寅 | 丑 | 子 | 亥 |
+
+| 術天機 | | | |
+|----|----|----|----|
+| 戌 | 亥 | 子 | 丑 |
+| 酉 | · | · | 寅 |
+| 申 | · | · | 卯 |
+| 未 | 午 | 巳 | 辰 |
+
+Both diagrams show the increasing branch sequence clockwise, but are rotated relative to each other. The p25 cells have birth-branch 生 markers and star-placement text, not functional-house labels. Neither diagram specifies whether the numbered natal houses are assigned clockwise or counterclockwise from 命宮. The named evidence lookups `xudaozang_zodiac_table_evidence` and `xudaozang_branch_chart_layout_evidence` preserve the two grid layouts, the printed versus normalized fields, and the unresolved competing heading, without selecting house-allocation, contact, timing, or prediction defaults.

@@ -291,8 +291,9 @@ def small_fortune_branches(
 def opposite_branch(branch: int) -> int:
     """Six-branch opposition, as exemplified by Leo/Aquarius in Vol I pp.34–35.
 
-    The zodiac-to-branch correspondence is independently supported by the
-    contemporary Gujin Lüli Kao vol.28; no generic 照 or 拱 equivalence inferred.
+    The same-edition zodiac table (Vol I pp.26–27) explicitly labels 午 as
+    獅子 and 子 as 寶瓶; the contemporary Gujin Lüli Kao vol.28 is independent
+    corroboration. No generic 照 or 拱 equivalence is inferred.
     """
     return (_branch(branch, "branch") + 6) % 12
 
@@ -353,7 +354,8 @@ __all__ = [
     "natal_prose_dignity_evidence", "preferred_place_summary_evidence",
     "longchi_fengge_positions", "santai_bazuo_position_candidates",
     "xudaozang_sanfang_trine_candidate", "birth_year_age_palm_residue_candidate",
-    "xudaozang_sizheng_house_candidate",
+    "xudaozang_sizheng_house_candidate", "xudaozang_zodiac_table_evidence",
+    "xudaozang_branch_chart_layout_evidence",
 ]
 
 
@@ -540,3 +542,52 @@ def xudaozang_sizheng_house_candidate(life_branch: int) -> dict[str, object]:
             "common_branch_group": tuple(sorted(variants["forward_consecutive"].values())),
             "status": "SOURCE_HOUSE_GROUP_CONSECUTIVE_BRANCH_CANDIDATE",
             "generic_contact_equivalence": "NOT_ESTABLISHED"}
+
+
+def _zodiac_table_witness() -> dict[str, object]:
+    import json
+    from pathlib import Path
+
+    registry = Path(__file__).with_name("ziwei_xudaozang_18_flying_stars.json")
+    return json.loads(registry.read_text(encoding="utf-8"))[
+        "contact_geometry_evidence"]["internal_zodiac_table_witness"]
+
+
+def xudaozang_zodiac_table_evidence(branch: int) -> dict[str, object]:
+    """Direct Vol I pp26–27 chart labels; not an outcome or contact selector.
+
+    Preserve diplomatic glyphs, normalized names and the modern English
+    correspondence separately. The competing Vol III p19 丑/金牛 heading
+    disagrees with the table, so expose that conflict for both implicated
+    branches without silently choosing which source statement is authoritative.
+    """
+    branch_name = BRANCHES[_branch(branch, "branch")]
+    witness = _zodiac_table_witness()
+    row = next(row for row in witness["rows"] if row["branch"] == branch_name)
+    conflict = witness["competing_heading"] if branch_name in ("丑", "酉") else None
+    return {
+        **row,
+        "status": witness["status"],
+        "source_id": witness["source_id"],
+        "competing_heading": conflict,
+        "functional_house_allocation_direction": None,
+        "generic_contact_equivalence": "NOT_ESTABLISHED",
+        "prediction_default": None,
+    }
+
+
+def xudaozang_branch_chart_layout_evidence() -> dict[str, object]:
+    """Return the two scan-specific grids without selecting house direction.
+
+    The increasing earthly-branch order is clockwise in both diagrams,
+    but the printed branch layouts are rotated relative to each other and
+    contain no functional house labels. No temporal or natal house-allocation
+    direction is inferred from their graphical orientation.
+    """
+    witness = _zodiac_table_witness()
+    return {
+        "status": "DIRECT_PRIMARY_SCAN_LAYOUT_ONLY",
+        "layouts": witness["chart_layouts"],
+        "functional_house_allocation_direction": None,
+        "prediction_default": None,
+    }

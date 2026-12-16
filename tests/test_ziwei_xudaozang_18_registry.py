@@ -40,6 +40,24 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertEqual(square["verse_pdf_page_1_based"], 27)
         self.assertEqual([h["number"] for h in square["source_houses"]], [1,4,7,10])
 
+    def test_internal_zodiac_table_is_distinct_from_transcription_and_external_comparator(self):
+        geometry = self.data["contact_geometry_evidence"]
+        table = geometry["internal_zodiac_table_witness"]
+        self.assertEqual(table["pdf_pages_1_based"], [26,27])
+        self.assertIsNone(table["raw_wikitext_line_1_based"])
+        self.assertEqual(table["heading"], "樂廟旺之圖式")
+        self.assertEqual("".join(row["branch"] for row in table["rows"]),
+                         "子丑寅卯辰巳午未申酉戌亥")
+        self.assertEqual(len({row["printed_zodiac"] for row in table["rows"]}),12)
+        self.assertEqual(table["rows"][1]["printed_zodiac"], "磨蝎")
+        self.assertEqual(table["rows"][3]["printed_zodiac"], "天堨")
+        self.assertEqual(table["rows"][4]["printed_zodiac"], "天枰")
+        self.assertEqual(table["competing_heading"]["short_anchor"], "祿到金牛")
+        self.assertIsNone(table["functional_house_allocation_direction"])
+        self.assertIsNone(table["prediction_default"])
+        self.assertEqual(table["generic_contact_equivalence"], "NOT_ESTABLISHED")
+        self.assertIn("古今律厯考", geometry["historical_comparators"][0]["work"])
+
     def test_natal_prose_dignity_source_anchors(self):
         rows = self.data["natal_prose_dignity_checks"]["rows"]
         self.assertEqual(len(rows), 17)

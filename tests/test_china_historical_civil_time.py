@@ -165,14 +165,56 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         rule = self.rules["postwar-five-zone-boundary-revision-1948"]
         self.assertEqual(source["circular_date"], "1948-04-13")
         self.assertEqual(source["cited_interior_ministry_letter"]["date"], "1948-03-03")
-        self.assertEqual(source["cited_transport_ministry_order"]["date"], "1948-03-20")
+        self.assertEqual(source["cited_transport_ministry_order"]["date"], "1948-03-30")
+        self.assertEqual(source["publication_date"], "1948-04-30")
+        self.assertEqual(source["revision_approval_not_later_than"], "1948-03-03")
+        self.assertIsNone(source["revision_approval_exact_date"])
         self.assertIn("Executive Yuan approval", source["approval_status"])
         self.assertEqual(rule["start_year_min"], 1948)
         self.assertIsNone(rule["offset_seconds"])
         self.assertFalse(rule["default_eligible"])
-        self.assertIn("120.5°E", " ".join(source["limitations"]))
-        self.assertIn("127.5°E", " ".join(source["limitations"]))
-        self.assertIn("has not been georeferenced", source["limitations"][2])
+        self.assertEqual(
+            [(r["ordinal"],r["zone_label"],r["meridian_deg_east"],r["derived_offset_seconds"])
+             for r in source["printed_zone_text_as_seen"]],
+            [("甲","長白區",127.5,30600),("乙","中原區",120,28800),
+             ("丙","隴蜀區",105,25200),("丁","新藏區",90,21600),
+             ("戊","崑崙區",82.5,19800)])
+        self.assertIn("has not been georeferenced", source["limitations"][1])
+        self.assertNotIn("zone_kashi", rule["region_scope"])
+
+    def test_1948_telegraph_method_distinguishes_regional_clocks_and_common_reference(self):
+        postal_id = "TaiwanPostalTelegraphGazette_1948_V4_No1_p10"
+        source = self.registry["sources"][postal_id]
+        road = self.registry["sources"]["RoadBulletin_1948_V11_Issues24_25_p14_15"]
+        self.assertEqual(source["circular_date"],"1948-06-12")
+        self.assertEqual(source["issue_cover_nominal_date"],"1948-06-01")
+        self.assertIsNone(source["publication_exact_date"])
+        self.assertEqual(source["policy_effective_date"],"1948-07-01")
+        self.assertEqual(
+            {(r["zone_label"],r["derived_offset_seconds"]) for r in source["zone_scheme_as_printed"]},
+            {(r["zone_label"],r["derived_offset_seconds"]) for r in road["printed_zone_text_as_seen"]})
+        self.assertEqual(
+            [r["corresponding_zone_time_at_zhongyuan_noon"] for r in source["zone_scheme_as_printed"]],
+            ["12:00","11:00","10:00","09:30","12:30"])
+        for region in ("guangxi","xian","chengdu","xinjiang","tibet","taiwan"):
+            previous = rules_for_date(region,"1948-06-30")
+            self.assertFalse(any(r["rule_id"].startswith("postwar-1948-telegraph-") for r in previous))
+            rows = [r for r in rules_for_date(region,"1948-07-01")
+                    if r["rule_id"].startswith("postwar-1948-telegraph-")]
+            self.assertTrue(rows)
+            self.assertTrue(all(not r["default_eligible"] for r in rows))
+            self.assertTrue(all(r["start_date_resolution"]=="exact_day" for r in rows))
+            self.assertTrue(all(postal_id in r["source_ids"] for r in rows))
+        for region in ("guangxi","xian","chengdu"):
+            self.assertEqual({r["offset_seconds"] for r in rules_for_date(region,"1948-07-01")
+                              if r["rule_id"].startswith("postwar-1948-telegraph-")}, {25200,28800})
+        for region in ("xinjiang","tibet"):
+            self.assertEqual({r["offset_seconds"] for r in rules_for_date(region,"1948-07-01")
+                              if r["rule_id"].startswith("postwar-1948-telegraph-")}, {19800,21600,28800})
+        self.assertEqual(self.rules["postwar-1948-telegraph-common-zhongyuan-signal-reference"]["clock_context"],
+                         ["telecom","signal-reference","institutional-calibration"])
+        self.assertEqual(self.rules["xinjiang-local-time-utc6"]["start_year_min"],1954)
+        self.assertNotIn(postal_id,self.rules["xinjiang-local-time-utc6"]["source_ids"])
 
     def test_1948_cross_zone_railway_time_is_not_a_civil_clock_rule(self) -> None:
         rule = self.rules["postwar-cross-zone-railway-time-1948"]
