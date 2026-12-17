@@ -103,4 +103,39 @@ Neither system is used to resolve the other. Both remain unscored candidates.
 
 The rare-book catalogue's [entry-to-institution index (子部7, PDF p136)](https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=136) explicitly maps entry 4051 to institution code 1881; its [institution table (PDF p20)](https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=20) identifies 1881 as 安徽省博物館 (Anhui Provincial Museum). Both pages visually checked. Paired with the previously verified title/edition entry, this gives an independently verified historical holding, not a current possession guarantee and not the annual table itself.
 
-The [Hong Kong Central Library reference service](https://www.hkpl.gov.hk/en/about-us/HKCL/services/enquiry.html) is a second route for the 2016 facsimile via [book registration holdings](https://www.hkpl.gov.hk/en/about-us/services/book-registration/introduction.html). Whether this particular ISBN is deposited or accessible remains unverified. A nonbinding request is outstanding; no fee authorized. The annual-table identity is still unverified.
+The [Hong Kong Central Library reference service](https://www.hkpl.gov.hk/en/about-us/HKCL/services/enquiry.html) is a second route for the 2016 facsimile via [book registration holdings](https://www.hkpl.gov.hk/en/about-us/services/book-registration/introduction.html). Whether this particular ISBN is deposited or accessible remains unverified. The direct public catalogue metadata and remote reproduction route remain unverified in this research record. No fee authorized; annual-table identity still unverified.
+
+## 17 December — distinct relation terms, palace-element maps, and access leads
+
+The **modern edited Shixingji text**, not a page-verified 1581 witness, provides explicit coordinate terms in Vol. I（一） (lines 164–170) and Vol. II（二） 看命总括 (line 1031):
+
+| Term | Wording's meaning | Coordinate admission |
+|---|---|---|
+| 正 | opposite palace | six explicitly enumerated pairs, distinct peer at +6 branches |
+| 合 | three-combination relation | four explicitly enumerated groups, distinct peers +4/+8 |
+| 拱 | 四正 | no relative contact default; see the two named alternatives below |
+| 夹 | preceding/following | circular-neighbor hypothesis, separately testing one neighbor and both flanks; star layer unbound |
+
+Vol. II（三） 男女四正安命论, lines 1087–1089, expressly calls 寅申巳亥 the four-correct group and reports another reading, 子午卯酉. These are two **absolute** groups, not evidence that 拱 rotates by quarter intervals around a target. The source's qualitative relation comparisons and central-palace-star qualifications do not supply numeric weights. The new [relation and element helper](../../tools/timing_tests/ziwei_jielan_geometry.py) returns named memberships and separate opposition/trine/adjacency tests; 拱 remains unknown as a pair contact. No geometry is imported into another Zi Wei source family.
+
+Vol. I（二）, lines 175–177, and Vol. II（二）, line 1028, also preserve a distinctive palace-element map and a different map reported by the editor from the Lianben Quanji. The latter is not an independently viewed print witness:
+
+| Element | Edited Jielan body (both locations agree) | Editor-reported Lianben Quanji |
+|---|---|---|
+| Wood | 寅卯辰 | 寅卯 |
+| Fire | 午未 | 巳午 |
+| Earth | 巳申 | 辰戌丑未 |
+| Metal | 酉戌 | 申酉 |
+| Water | 亥子丑 | 亥子 |
+
+Six branches disagree, including 丑 and 申. The helper keeps both maps and requires an explicit witness for the elemental calculation. Vol. II 1028 explicitly assigns five primary stars and names three others in examples: Wu Qu metal, Tan Lang wood, Lian Zhen fire, Ju Men earth, Po Jun water; Wen Chang metal, Tian Ji wood, Wen Qu water. These support directional generating/controlling diagnostics, not the full star-element catalogue or a simple favorable/adverse score. Vol. II prose itself makes qualifications that prevent using elemental relation as a sufficient outcome. Applying its relation logic to the editor-reported map is an explicitly cross-witness sensitivity, not direct source wording.
+
+Other separate scope notes: 看命捷法 second item (line 1038) names birth Na Yin explicitly, using Jia-Zi and Yi-Chou (metal) with Wu Qu as a worked star anchor. It does not license replacing a bureau-element rule with natal Na Yin or extrapolating all five star anchors. Item one (1036) states the decade versus annual resolutions and major-limit qualification; item eight (1048) says minor first, major next and permits a favorable year within a weak decade. The editor flags that passage as possibly erroneous. Preserve the two statements, not a universal binary ranking or numerical weight.
+
+### Additional bibliographic leads (not source content)
+
+- [Shanghai Library linked-data work record b5gopekewcrxfgxz](https://data.library.sh.cn/gj/resource/work/b5gopekewcrxfgxz.html) verifies a work-title record for 新刻纂集紫微斗數捷覽, not an edition-specific manifestation, current shelf holding, or annual table.
+- [Retailer record for the Feng Yi/Wu Yanming punctuated edition](https://www.etaoyo.com/Item/5871030) supplies Jilin People's Publishing House, ISBN 9787206081903. This is a separate bibliographic lead, not a library holding, facsimile, or permission to access unauthorized scans. The target pages and edition date remain unverified.
+- Candidate HKPL [upper](https://webcat.hkpl.gov.hk/lib/item?id=chamo:3702459&fromLocationLink=false&theme=WEB&locale=en) and [lower](https://webcat.hkpl.gov.hk/lib/item?id=chamo:3702463&fromLocationLink=false&theme=WEB) public item URLs were tested, but both web retrieval and direct public HTTP access failed during this pass. The item details remain independently unverified.
+
+The historical 1581 annual-table facsimile and linked holdings still need lawful direct access. No personal interpretation, birth chart or scoring was performed.

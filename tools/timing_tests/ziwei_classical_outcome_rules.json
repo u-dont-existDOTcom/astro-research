@@ -84,7 +84,11 @@
       "source_type": "parallel historical-edition transcription; the site identifies the base as 南陽堂刊本（七卷）",
       "relevant_sections": [
         "十二地支 annual Tai Sui/small-limit outcome table",
-        "three source headings for each branch"
+        "three source headings for each branch",
+        "section 49: explicit upper/lower five-ke split, https://www.chenshupaipan.com/books/1/3276.html",
+        "section 50: named clamp fixture, https://www.chenshupaipan.com/books/1/3281.html",
+        "section 51: separate limit assessment and Dipper periods, https://www.chenshupaipan.com/books/1/3282.html",
+        "section 52: birth-branch taboos and only final generic palace-verse warning, https://www.chenshupaipan.com/books/1/3287.html"
       ],
       "edition_status": "A distinct seven-volume edition witness with different chapter numbering from the Wikisource Vol III transcription. Platform punctuation and transcription may contain errors; preserve its literal readings."
     },
@@ -97,9 +101,19 @@
         "annual Tai Sui/minor-limit branch table, lines 109-174",
         "ten-ke Zi-hour split, line 42",
         "named clamp example, lines 52–54",
-        "birth-branch taboos, lines 82–102"
+        "birth-branch taboos, lines 82–102",
+        "palace verse final generic warning alone, lines 104–108"
       ],
       "edition_status": "Third digital witness; use as a transcription cross-check only. It appears textually aligned with the Nanyang witness in the annual table; edition independence is unknown."
+    },
+    "ziwei_ist_element_trigram_commentary": {
+      "title": "Ziwei.ist modern commentary on 論立命行限宮歌",
+      "url": "https://ziwei.ist/ja/learn/classics/lun-liming-xingxian-ge",
+      "source_type": "modern commentary; explicit interpretive comparator only",
+      "relevant_sections": [
+        "line 15: bureau element, six trigram-to-branch mappings, proposed stage rationale"
+      ],
+      "edition_status": "Historical independence and source binding are not established; four mapped stage comparisons fail the proposed three-stage set using Vol. II anchors and either direction."
     },
     "xingge_yangtuo_commentary": {
       "title": "論羊陀迭並, 星格 source comparison and commentary",
@@ -363,8 +377,8 @@
       "temporal_resolution": "year/limit",
       "empirical_status": "not tested",
       "limitations": [
-        "Two transcription witnesses are collated in ziwei_quanshu_birth_branch_taboos.py; individual 歲限, 限 and 年 comparisons are implemented only as coordinate diagnostics.",
-        "The 未 prose differs between editions (酉戌 / 酉亥); the closing 戌亥 verse differs (蛇 / 陀). No selected default or event trigger.",
+        "Three digital transcription witnesses are collated in ziwei_quanshu_birth_branch_taboos.py; Nanyang aligns closely with Shidian and is not established independent; individual 歲限, 限 and 年 comparisons are implemented only as coordinate diagnostics.",
+        "The 未 prose differs between recognizably distinct displayed witnesses (酉戌 / 酉亥); the closing 戌亥 verse differs (蛇 / 陀); Nanyang section 52 also displays the latter readings. No selected default or event trigger.",
         "The referent of 歲限, the major/minor role of 限, star encounters, opposition conjunctions and outcome predicates remain unresolved."
       ]
     },
@@ -620,6 +634,51 @@
       ]
     },
     {
+      "rule_id": "quanshu-v3-element-trigram-palace-verse",
+      "source_id": "quanshu_volume_3",
+      "source_locator": "Vol. III 論立命行限宮歌 lines 311–316",
+      "rule_type": "source_coordinate_diagnostic",
+      "timing_scope": "element_against_life_or_moving_palace_trigram",
+      "conditions": [
+        "Five explicitly named element/trigram groups; independent element origin and period layer not established.",
+        "Shidian Vol V and Nanyang section 52 display only the final generic warning, no element-specific clauses."
+      ],
+      "outcome_domains": [
+        "general_fortune"
+      ],
+      "outcome_summary": "Named adverse palace associations are historical claims, not event predicates.",
+      "polarity": "conditional",
+      "temporal_resolution": "unspecified moving limit",
+      "empirical_status": "not tested",
+      "limitations": [
+        "ziwei_quanshu_element_trigram.py compares literal supplied tokens and an optional modern branch mapping only.",
+        "Birth-year Na Yin and Life-palace bureau differ in 576/720 synthetic coordinate combinations. No selected verse referent.",
+        "The separately attested Vol II twelve-stage geometry contradicts four of sixteen mapped direction comparisons with the modern proposed three-stage set. No stage-based outcome rule."
+      ],
+      "source_alternatives": [
+        {
+          "source_id": "shidian_guji_new_carving_vol5",
+          "source_locator": "Vol V lines 104–108",
+          "edition_note": "Only final generic warning displayed."
+        },
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol V section 52, line 6, https://www.chenshupaipan.com/books/1/3287.html",
+          "edition_note": "Only final generic warning displayed; closely aligns with Shidian."
+        },
+        {
+          "source_id": "ziwei_ist_element_trigram_commentary",
+          "source_locator": "line 15",
+          "edition_note": "Modern element/branch/stage reconstruction proposal, not primary evidence."
+        },
+        {
+          "source_id": "quanshu_volume_2",
+          "source_locator": "lines 137–155, 252–254",
+          "edition_note": "Separate bureau derivation and stage sequence source; no direct verse binding."
+        }
+      ]
+    },
+    {
       "rule_id": "quanshu-v3-zi-hour-ten-ke-split",
       "source_id": "quanshu_volume_3",
       "source_locator": "Vol. III, 論人生時要審的確, lines 241-245",
@@ -641,7 +700,7 @@
       "limitations": [
         "The passage does not give a conversion of the ten-ke division to modern clock minutes.",
         "Do not equate this automatically with the software same-day/next-day policy or with a modern 23:00/00:00 split.",
-        "Shidian explicitly partitions the ordinal positions 1–5 and 6–10; ziwei_quanshu_source_diagnostics.py implements only this supplied-ordinal classification. Wikisource normalization depends on the parallel text.",
+        "Shidian and Nanyang section 49 explicitly partition the ordinal positions 1–5 and 6–10; ziwei_quanshu_source_diagnostics.py implements only this supplied-ordinal classification. Wikisource normalization depends on the parallel text.",
         "A historical clock-unit interpretation is still required before any actual clock-time conversion."
       ],
       "source_alternatives": [
@@ -650,6 +709,11 @@
           "source_locator": "Vol. V, 論人生時要審的確, lines 40–42",
           "source_text": "如子時有十刻，上五刻屬昨夜亥時，下五刻屬今日子時。",
           "edition_note": "This witness explicitly says upper five ke / lower five ke; Wikisource Vol III says 上午刻 / 下午刻. Preserve both wordings."
+        },
+        {
+          "source_id": "nanyang_seven_volume_vol5",
+          "source_locator": "Vol. V, 論（三）, section 49, original line 9, https://www.chenshupaipan.com/books/1/3276.html",
+          "edition_note": "Explicit upper five ke / lower five ke, aligning closely with Shidian. No evidence of independent editorial lineage or modern clock partition."
         }
       ]
     }
@@ -11168,11 +11232,16 @@
           "group_id": "v3-酉-coincident_tai_sui_small_limit_adverse_heading-g1",
           "group_role": "adverse",
           "stars_raw": [
-            "太阳"
+            "太阳",
+            "天同"
           ],
           "stars": [
             {
               "raw": "太阳",
+              "normalization_status": "literal_star_token"
+            },
+            {
+              "raw": "天同",
               "normalization_status": "literal_star_token"
             }
           ],
@@ -11193,7 +11262,9 @@
           "outcome_paraphrase": "不宜",
           "outcome_direction": "adverse",
           "source_locator": "Vol. III, lines 429-431",
-          "source_notes": []
+          "source_notes": [
+            "Vol. III line 431 and Shidian Vol. V line 163 both name Tian Tong immediately after Tai Yang before Jia/Yi; restored the omitted group member. The clause-level tokens already included both."
+          ]
         },
         {
           "group_id": "v3-酉-coincident_tai_sui_small_limit_adverse_heading-g2",
@@ -14267,7 +14338,7 @@
         "nanyang_seven_volume_vol5",
         "shidian_guji_new_carving_vol5"
       ],
-      "relationship": "The inspected annual-table readings align at the clause level. The underlying edition relationship and independence are not established; do not count this as an independent historical recension."
+      "relationship": "The inspected annual-table readings align at the clause level; taboo, ordinal and clamp passages also align, as does the displayed omission of elemental clauses. The underlying edition relationship and independence are not established; do not count this as an independent historical recension."
     },
     {
       "witnesses": [

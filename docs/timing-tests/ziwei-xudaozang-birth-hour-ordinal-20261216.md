@@ -28,6 +28,22 @@ The scan and transcription agree on the substance of several previously under-de
 - 辰 middle and lower, p. 16 (125, 127): child-related clauses (including 子息不孤 and initial uncertainty/later realization) explicitly appear; 辰 lower also mentions marital harmony. These cannot be treated as absent domains.
 - 午 upper, pp. 17–18 (137): source gives sufficient livelihood, proximity to status, literary/martial or artistic ability and a strained-kin image, 六親冰炭. The former claim of harmonious kin and safety in danger is not supported by this passage. Preserve the ambiguous sibling wording instead of guessing. 午 lower, p. 18 (141): mother-first scan anchor and child-related phrase both occur; repeated setbacks and household establishment are distinct clauses.
 
+### Earlier slots (子–午), continued 17 December
+
+The same primary witness (verified file SHA-256 referenced in the registry) was directly reopened on pp. 11–18 and all 21 earlier occurrences were reviewed against the pinned raw lines 93–141. Nine previously reviewed records were rechecked, rather than counted as nine additional occurrences. The following source-content corrections preserve literal expressions and ambiguity boundaries.
+
+| Branch/segment | PDF page / raw line | Selected clause/domain correction |
+|---|---|---|
+| 子 upper/middle/lower | 11 / 93; 12 / 97 | Upper includes one's own plan; middle includes property/livestock and weak sibling reliance. Lower mentions both sibling and extended kin support; 出祖過房 does not settle whether the historical household transfer was adoption. |
+| 丑 upper/middle/lower | 12 / 101; 12–13 / 103; 13 / 103 | Upper retains the registered 子息/於息 difference and ambiguous sibling wording; middle adds self-reliance alongside late improvement; lower mentions proximity to status, not just artistic livelihood. |
+| 寅 upper/middle/lower | 13 / 107; 14 / 109, 111 | Upper explicitly specifies youth labor and later favor. Middle has ambiguous sibling/child boundaries distinct from the existing 輕快 variant; lower's monastic wording and conditional household formation (若出祖成家) are not a deterministic religious vocation. |
+| 卯 upper/middle/lower | 14–15 / 115; 15 / 117, 119 | Upper and middle retain ambiguous sibling/child expressions; lower's early wife/marriage phrase does not determine remarriage or a count of marriages. Intentions being fulfilled are also mentioned. |
+| 辰 upper/middle/lower | 15–16 / 123; 16 / 125, 127 | Upper adds amicability, fair conduct and the danger-reduction expression (not a safety assertion). Middle distinguishes initial failure then household establishment; lower's sibling clause is not a precise headcount. |
+| 巳 upper/middle/lower | 16–17 / 129; 17 / 131, 133 | Upper has explicit sibling and child number-language, temperament and ancestral property, but no distinct parent clause. Middle mentions unclear sibling wording; lower has early marital harmony, with a separate ambiguous child expression rather than verified early childbearing. Parent-domain tags are removed from upper/lower only, without establishing a negative parent outcome. |
+| 午 upper/middle/lower | 17–18 / 137; 18 / 139, 141 | Upper's ancestral-property and sibling boundaries remain uncertain. Middle explicitly has early difficulty then later ease, weak kin, and children initially uncertain then realized. Lower has self-reliance and idiomatic adversity rather than a quantitative failure rate. |
+
+The seven earlier registered scan/transcription differences remain unchanged. Every occurrence now has selected editorial review metadata (37 occurrences, 36 distinct slots, pp. 11–24); this closes the selected clause/domain coverage pass, **not** exhaustive glyph collation, outcome semantics, clock-time conversion or predictive testing. No modern-minute interval, mortality/childbearing age, or calibrated probability is inferred.
+
 ### Later slots (未–亥)
 
 Selected clause/domain review directly compared all 16 later occurrences with Vol. I PDF pp. 18–24. It supplements the opening-anchor and glyph-variant inventory rather than replacing it.

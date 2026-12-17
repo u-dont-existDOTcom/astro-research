@@ -62,7 +62,7 @@ Neither clause should be flattened into “annual Yang or Tuo means injury” or
 
 ### 6. Birth-branch and moving-branch taboos
 
-The two digital transcriptions, Wikisource Vol. III lines 297–310 and Shidian Vol. V lines 82–102, give birth-year-branch-conditioned clauses. Their independence and facsimile agreement are unknown. The new [coordinate diagnostic](../../tools/timing_tests/ziwei_quanshu_birth_branch_taboos.py) requires an explicit witness and a supplied birth-year branch. Its separate optional axes are literal 歲限, generic 限, and annual 年; none substitutes for another.
+Three digital transcriptions—Wikisource Vol. III lines 297–310, Shidian Vol. V lines 82–102, and [Nanyang Hall-labelled Vol. V section 52](https://www.chenshupaipan.com/books/1/3287.html), original line 6—give birth-year-branch-conditioned clauses. The latter two are closely aligned, not established independent witnesses. Their independence and facsimile agreement are unknown. The new [coordinate diagnostic](../../tools/timing_tests/ziwei_quanshu_birth_branch_taboos.py) requires an explicit witness and a supplied birth-year branch. Its separate optional axes are literal 歲限, generic 限, and annual 年; none substitutes for another.
 
 | Birth-year branch | 歲限 branch | Generic 限 branch | Annual 年 branch | Remaining textual conditions |
 |---|---|---|---|---|
@@ -71,15 +71,15 @@ The two digital transcriptions, Wikisource Vol. III lines 297–310 and Shidian 
 | 寅, 卯 | 巳 / 亥 | — | — | opposition; Shidian displays 己 in prose and 已 in verse |
 | 辰 | — | 辰 (Heavenly Net); 戌 (Earthly Net) | 辰 | contextual limit referent |
 | 巳 | — | 巳 | 巳 | Shidian displays 已 for annual branch |
-| 未 | 酉 / 戌 (Wikisource); 酉 / 亥 (Shidian) | — | — | Yang in four tomb palaces |
+| 未 | 酉 / 戌 (Wikisource); 酉 / 亥 (Shidian, Nanyang) | — | — | Yang in four tomb palaces |
 | 申 | — | — | 寅 | Fire/Bell encounter |
 | 酉 | — | 卯 | 卯 | Yang/Tuo encounter |
 | 戌 | 戌 (Earthly Net); 辰 (Heavenly Net) | — | — | Yang/Tuo and closing verse |
 | 亥 | — | — | — | Yang/Tuo and closing verse; no admitted coordinate atom |
 
-The Goat-row mnemonic refers to pig/chicken, agreeing with Shidian's displayed prose rather than Wikisource's dog/chicken prose. The closing dog/pig verse differs between the snake token (Wikisource) and Tuo-star token (Shidian); neither is promoted to a timed predicate. Each atom returns an individual true/false/unknown comparison, not a compound trigger or forecast. The empty 亥 coordinate row is explicitly incomplete, not a negative prediction. The birth-year calendar, 歲限 referent, generic limit role, star layer and cross-clause conjunctions remain unfrozen.
+The Goat-row mnemonic refers to pig/chicken, agreeing with Shidian and Nanyang's displayed prose rather than Wikisource's dog/chicken prose. The closing dog/pig verse differs between the snake token (Wikisource) and Tuo-star token (Shidian, Nanyang); neither is promoted to a timed predicate. Each atom returns an individual true/false/unknown comparison, not a compound trigger or forecast. The empty 亥 coordinate row is explicitly incomplete, not a negative prediction. The birth-year calendar, 歲限 referent, generic limit role, star layer and cross-clause conjunctions remain unfrozen.
 
-The same two witnesses (Vol. III 259–262 and Vol. V 52–54) also explicitly place Tian Shang at 子, Tian Shi at 寅, and the 歲限 coordinate at 丑 as a clamp example. [A separate diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) compares the exact named example, a circular ordered-neighbor hypothesis, and a circular unordered-neighbor hypothesis. Only the exact example is directly attested: the generalized hypotheses are intentionally not source-established rules. Star layer and period role remain unspecified.
+The same three digital witnesses (Vol. III 259–262, Shidian Vol. V 52–54 and [Nanyang section 50](https://www.chenshupaipan.com/books/1/3281.html), line 6) also explicitly place Tian Shang at 子, Tian Shi at 寅, and the 歲限 coordinate at 丑 as a clamp example. [A separate diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) compares the exact named example, a circular ordered-neighbor hypothesis, and a circular unordered-neighbor hypothesis. Only the exact example is directly attested: the generalized hypotheses are intentionally not source-established rules. Star layer and period role remain unspecified.
 
 ### 7. Twelve-branch annual outcome table: 36 source clauses
 
@@ -140,9 +140,13 @@ This source passage is a worked example, not by itself a fully verified ten-stem
 
 Vol. III, “論人生時要審的確” (lines 241–245), states: “如子時有十刻，上午刻屬昨夜亥時，下午刻屬今日子時.”
 
-The passage divides the Zi hour into ten ke, assigning the first/upper five ke to the previous night's Hai side and the latter/lower five ke to the current day's Zi side. A parallel Vol. V witness from the Shidian Guji transcription explicitly reads 上五刻 / 下五刻, while Wikisource Vol. III reads 上午刻 / 下午刻. This is a distinct historical birth-hour classification rule. It has not been converted into modern minutes or equated with the project's same-day/next-day late-Zi options. The [ordinal-only diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) follows the Shidian witness explicitly for ordinals 1–5 versus 6–10 and identifies the Wikisource reading as parallel-witness normalization. It returns the textual previous-night/current-day side but never a civil-day offset, modern minute interval or chart date. Clock-unit interpretation and historical time conversion remain unresolved.
+The passage divides the Zi hour into ten ke, assigning the first/upper five ke to the previous night's Hai side and the latter/lower five ke to the current day's Zi side. A parallel Vol. V witness from the Shidian Guji transcription explicitly reads 上五刻 / 下五刻, while Wikisource Vol. III reads 上午刻 / 下午刻. This is a distinct historical birth-hour classification rule. It has not been converted into modern minutes or equated with the project's same-day/next-day late-Zi options. The [Nanyang Vol. V section 49](https://www.chenshupaipan.com/books/1/3276.html), line 9, displays the same explicit upper/lower five-ke wording as Shidian. The [ordinal-only diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) follows the Shidian witness explicitly for ordinals 1–5 versus 6–10 and identifies the Wikisource reading as parallel-witness normalization. It returns the textual previous-night/current-day side but never a civil-day offset, modern minute interval or chart date. Clock-unit interpretation and historical time conversion remain unresolved.
 
-### 13. Moral mitigation is preserved but not scored
+### 13. Element/trigram palace verse
+
+The [separate element/trigram source comparison](ziwei-quanshu-element-trigram-20261217.md) preserves five Wikisource element clauses versus the omitted element clauses in the two closely aligned Vol. V digital transcriptions. The explicit five-element basis and trigram-to-branch bridge remain competing interpretations; four counterexamples disprove the modern three-stage explanation as an exact reconstruction of the whole verse under the Vol. II source sequence. No scoring.
+
+### 14. Moral mitigation is preserved but not scored
 
 Vol. III, “論陰騭延壽” (lines 281–285), includes a doctrine that moral conduct/beneficence can mitigate adverse fate indications. This is part of the historical text, but it is not a measurable predictive feature and is excluded from scoring.
 
@@ -183,6 +187,10 @@ The cited Quanshu Vol II/III passages do not supply the same day/hour palace pla
 A bibliographic lead surfaced for 命理天机——紫微斗数规则的运用与分析 by Zhou Deyuan, attributed to 圆结出版社. The only full-text copy surfaced in this research pass is hosted by a third party; its authorization and edition provenance have not been verified. In accordance with the repository's source-admission rule, **no method details, outcome clauses or parameters from that copy are admitted here**.
 
 The candidate remains pending until an authorized copy or legitimate publisher/library preview is obtained. It must then be reviewed as a distinct modern method, not merged with the classical Quanshu or the iztro software implementation.
+
+## Modern table-generation hypothesis (textual overlap only)
+
+A separate [bounded reconstruction audit](ziwei-quanshu-table-mechanism-20261217.md) compares the listed birth-stem/star groups with natal transformation and Lu Cun/Yang/Tuo contacts under explicit narrow and broad geometries. Direct Vol III line 431 and Shidian line 163 also support restoring Tian Tong to the 酉 adverse first group. The broad Vol II candidate covers 141/164 listed group–stem atoms but generates 264 additional unlisted atoms; no absence-of-outcome inference, historical derivation proof, or empirical prediction is admitted.
 
 ## Source-located registry
 

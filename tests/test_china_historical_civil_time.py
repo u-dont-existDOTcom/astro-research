@@ -402,6 +402,24 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("IANA_MailingList_2010_ChinaTime", chengdu["conflicting_source_ids"])
         self.assertIn("identified that date as Chengdu’s liberation", chengdu["notes"])
 
+    def test_xian_1949_reel_catalogue_is_acquisition_lead_not_clock_evidence(self) -> None:
+        source_id = "NDL_XianQunzhongDaily1949_Reel4"
+        source = self.registry["sources"][source_id]
+        catalog = source["catalogue_metadata"]
+        self.assertEqual(catalog["catalogue_record_id"], "a0000054201")
+        self.assertEqual(catalog["item_id"], "i25319882")
+        self.assertEqual(catalog["call_number"], "YB-AC28")
+        self.assertEqual(catalog["reel_number"], 4)
+        self.assertEqual((catalog["coverage_start_date"], catalog["coverage_end_date"]),
+                         ("1949-08-09", "1949-12-31"))
+        self.assertEqual(catalog["target_issue_dates"], ["1949-11-01", "1949-11-02", "1949-11-03"])
+        self.assertIn("unverified", source["limitations"][0])
+        for row in [*self.rules.values(), *self.overlays.values()]:
+            self.assertNotIn(source_id, row.get("source_ids", []))
+        for row in self.registry["relative_time_relations"]:
+            self.assertNotEqual(row.get("source_id"), source_id)
+        self.assertFalse(self.rules["xian-beijing-time-from-1949-11-03"]["default_eligible"])
+
     def test_1949_beijing_time_transition_keeps_dispute_visible(self) -> None:
         rows = rules_for_region("beijing", 1949)
         ids = {r["rule_id"] for r in rows}

@@ -1075,6 +1075,38 @@
         "Approximate relative difference for this broadcaster; no absolute local UTC offset or citywide adoption specified."
       ]
     },
+    "NDL_XianQunzhongDaily1949_Reel4": {
+      "title": "群眾日報（通号4）1949.08.09–1949.12.31",
+      "source_type": "official National Diet Library microfilm item catalogue; holdings lead only",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-Ia0000054201-i25319882",
+      "source_locator": "NDL item i25319882; bibliography a0000054201; shelfmark YB-AC28; reel/通号 4.",
+      "catalogue_metadata": {
+        "institution": "National Diet Library (Japan)",
+        "catalogue_record_id": "a0000054201",
+        "item_id": "i25319882",
+        "call_number": "YB-AC28",
+        "reel_number": 4,
+        "format": "35 mm microfilm",
+        "microfilm_producer": "中国国家図書館 (Beijing)",
+        "original_publisher": "群眾日報社",
+        "coverage_start_date": "1949-08-09",
+        "coverage_end_date": "1949-12-31",
+        "target_issue_dates": [
+          "1949-11-01",
+          "1949-11-02",
+          "1949-11-03"
+        ]
+      },
+      "supports": [
+        "Directly retrieved official item catalogue gives reel 4 coverage as 1949-08-09 through 1949-12-31; this brackets the reported Xi’an railway and municipal notices.",
+        "The general catalogue lists an original-paper gap for 1948-07-13, outside reel 4’s date range."
+      ],
+      "limitations": [
+        "Catalogue record only; individual target issue completeness, exact page and original notice contents unverified.",
+        "The general catalogue gap statement does not guarantee all individual issues or pages survive.",
+        "No primary clock evidence, absolute offset, adoption date, or rule default is inferred from this holding."
+      ]
+    },
     "TianjinLibrary_Catalogue_1954Almanac": {
       "title": "天津圖書館中文普通圖書館藏目錄 1949–1975 自然科學分冊（一、二）",
       "source_type": "historical public library catalogue primary scan; visually inspected",
@@ -3867,6 +3899,7 @@
     "Xinjiang UTC+06: the 1948 ROC telegraph circular supplies earlier direct administrative-policy evidence; the 1954-06-22 People’s Daily eclipse timetable independently confirms the PRC astronomical time basis. Exact customary-clock adoption and institution-specific use before 1986 remain unresolved.",
     "The original 1945 approval instrument/exact approval day remains unlocated, but the original gazette companion letter confirms approval by 1945-11-26. The 1948 revised boundary scheme remains separate.",
     "Xi’an: identify whether and when the observatory’s 1936-03-26 proposed 105°E city standard clocks were actually installed/adopted, and recover the 1949 signed transition notice. Later broadcast comparisons may indicate Longshu usage but do not prove a universal switch.",
+    "Xi’an 1949 acquisition lead: NDL exact item i25319882, YB-AC28, reel 4 covers 1949-08-09 to 1949-12-31, including the targeted November 1–3 issues. Current issue/page completeness and copying access remain unverified; original railway and municipal notices have not been inspected.",
     "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding."
   ],
   "relative_time_relations": [
@@ -4120,6 +4153,12 @@
       "service": "Tianjin Library online reference/document delivery",
       "url": "https://www.tjl.tj.cn/ArticleChannel.aspx?ChannelID=299",
       "status": "Historical holding catalogue confirmed; online service exists; current holding and access not confirmed."
+    },
+    {
+      "target": "Xi’an 群眾日報 1949-11-01 through 1949-11-03 notices",
+      "service": "National Diet Library Kansai-kan remote photoduplication",
+      "url": "https://www.ndl.go.jp/en/copy/remote/overseas",
+      "status": "Exact reel catalogue identified (YB-AC28, reel 4); individual issue/page availability, registration requirements and copying terms require confirmation. Original pages not obtained."
     }
   ]
 }

@@ -496,5 +496,44 @@
     },
     "privacy_boundary": "Public historical source records and synthetic coordinates only; no personal birth records, event histories, individual scores or correspondence.",
     "publication_state": "Local verified candidate; remote and hosted receipt follow push."
+  },
+  "quanshu_element_table_jielan_geometry_checkpoint_20261217": {
+    "previous_verified_remote_head": "0ea347ab31d2e4b1d059b7f072676b2b73c1957f",
+    "completed": [
+      "Third explicit Nanyang digital witness sections 49–52; closely aligned with Shidian; missing elemental verse preserved.",
+      "Distinct element/trigram and Chang Sheng geometry diagnostic: 144/720 natal element-origin agreement; 12/16 modern stage fit, four Earth counterexamples.",
+      "Annual star-group correction: 酉 adverse 天同 restored; testing four transformation witnesses, two contact and two alias arms gives broad Vol II 141/164 group-stems, 264 unlisted generated, 23 listed unsupported, 38 simultaneous directional hits; no event predictor.",
+      "Edited Jielan opposition/trine/clamp diagnostics, two absolute 四正 groups, six conflicting palace-element branches, eight named star elements; no primary 1581 attribution.",
+      "All 37 Xudaozang birth-hour occurrences now selected primary-image/editorial review; seven glyph variants preserved.",
+      "NDL Xi’an newspaper reel 4 YB-AC28 1949 Aug–Dec target date coverage only; no actual order or clock default."
+    ],
+    "remaining": [
+      "Original 1581 and clock notices/almanac/1948 Gazette access; full source glyph/condition collation, clock/period/house direction and geometry resolution, freeze and independent validation."
+    ],
+    "verification": {
+      "parent_focused": 18,
+      "lane_focused": {
+        "birth_hour": 24,
+        "china": 39,
+        "jielan": [
+          26,
+          7
+        ],
+        "annual_mechanism": 8
+      },
+      "full_tests": 831,
+      "audit_errors": 0,
+      "audit_warnings_existing": 4,
+      "canonical_preflight": "passed",
+      "telemetry": {
+        "focused_runs": 1,
+        "full_runs": 1,
+        "observed_test_seconds": 13.7,
+        "task_wall_seconds_at_measurement": 545.46,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "privacy_boundary": "Public source metadata and synthetic diagnostics only; no personal records, event history, private individual scores, correspondence or fees published.",
+    "publication_state": "Local verification passed; exact remote and hosted receipt follow publication."
   }
 }

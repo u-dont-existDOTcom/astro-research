@@ -50,6 +50,15 @@ class QuanshuSourceDiagnosticsTests(unittest.TestCase):
             self.assertEqual(r["external_named_neighbor_candidate"],named)
             self.assertFalse(r["exact_named_example"])
 
+    def test_nanyang_distinct_page_locators(self):
+        ordinal=classify_zi_hour_ke(1,witness="nanyang_vol5")
+        clamp=compare_clamp_example(tian_shang_branch=0,tian_shi_branch=2,
+                                    sui_limit_branch=1,witness="nanyang_vol5")
+        self.assertTrue(ordinal["source_url"].endswith("/3276.html"))
+        self.assertTrue(clamp["source_url"].endswith("/3281.html"))
+        self.assertEqual(ordinal["ordinal_status"],"EXPLICIT_FIVE_KE_PARTITION")
+        self.assertTrue(clamp["exact_named_example"])
+
     def test_validation(self):
         for bad in (0,11,True,1.0,"1",None):
             with self.assertRaises(ValueError):

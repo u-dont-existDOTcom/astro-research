@@ -215,3 +215,11 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Direct numbered headings and qualitative groups need not use modern house labels; neither diagram orientation nor a printed sequence alone proves functional spatial orientation. Explicitly test both coordinate hypotheses and refuse weights/defaults. Review clause paraphrases and domains even where glyph anchors agree.
 - Catalogue acquisition identifiers are not shelfmarks or contents; targeted issue-range recovery can advance an archive enquiry without changing clock rules.
 - Focused parent runs 8/239, separate 23/38/5 lane tests, 807 full tests; canonical preflight and audit 0 errors/4 existing warnings. Parent observer 19.27s/245.37s; zero forced redundant-green time. Original archival returns, character-level collation and independently frozen prediction scoring remain open.
+
+## 2026-12-17 — explanation coverage vs selectivity and three digital witnesses
+
+- Find adjacent sections through actual table-of-contents/previous-section links; a third digital transcription may align verbatim and does not establish independent print lineage. A missing paragraph is a displayed-text difference, not a negative rule. Keep natal element bases, trigram mappings, stage-direction policies and limit roles distinct.
+- A modern explanation's high textual overlap is not exact source reconstruction: enumerate all eligible unlisted conditions, conflicts, missing terms and counting units; retain unknowns and avoid treating unlisted source claims as negatives. A separate source-stage sequence can falsify an exact mechanistic explanation without testing astrology on people.
+- Direct scan paraphrase/domain coverage now spans all 37 ordinal birth-hour occurrences; selected review is not exhaustive character collation. Editor-reported competing geometries and elemental maps remain separate from page-verified primary sources.
+- Exact archival reel identification supports acquisition, not contents or clock change. Public source catalogue references only; no correspondence or personal data.
+- 831 full tests, parent focused 18, lane focused 24/39/26+7/8; canonical preflight and audit 0 errors/4 existing warnings. Parent observer 13.70s/545.46s, zero forced redundant greens. No method scoring or new historical default.

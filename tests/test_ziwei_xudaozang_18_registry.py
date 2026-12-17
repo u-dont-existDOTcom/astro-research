@@ -286,6 +286,44 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertEqual(len({x["editorial_paraphrase"] for x in rows}), 2)
         self.assertIn("not a complete character-by-character collation", self.data["source_collation"]["scope_limit"])
 
+    def test_selected_birth_hour_editorial_coverage_all_occurrences_and_earlier_boundaries(self):
+        rows = self.data["birth_hour_segment_outcomes"]
+        coverage = self.data["source_collation"]["selected_editorial_review_coverage"]
+        self.assertEqual(coverage["reviewed_source_occurrences"], len(rows))
+        self.assertEqual(coverage["distinct_slots"], len({r["slot_id"] for r in rows}))
+        self.assertEqual(coverage["reviewed_pages"], list(range(11,25)))
+        self.assertIn("not a complete character-by-character", coverage["scope"])
+        earlier = [r for r in rows if r["branch"] in "子丑寅卯辰巳午"]
+        self.assertEqual(len(earlier), 21)
+        for row in rows:
+            review = row["selected_editorial_review"]
+            self.assertEqual(review["source_id"], row["source_locator"]["primary_scan_id"])
+            self.assertEqual(review["pdf_pages_1_based"], row["source_locator"]["primary_scan_pdf_pages_1_based"])
+            self.assertIn("collation remains incomplete", review["status"])
+            self.assertEqual(row["source_verification"]["glyph_level_collation"], "partial_not_complete")
+            self.assertIn("not scored or empirically validated", row["outcome_status"])
+        for row in earlier:
+            review = row["selected_editorial_review"]
+            self.assertEqual(review.get("rechecked_on", review["date"]), "2026-12-17")
+        by_slot = {r["slot_id"]: r for r in earlier}
+        si_upper, si_middle, si_lower = (by_slot[f"巳-{x}"] for x in ("upper","middle","lower"))
+        self.assertNotIn("parents", si_upper["event_domains"])
+        self.assertNotIn("parents", si_lower["event_domains"])
+        self.assertIn("parents", si_middle["event_domains"])
+        self.assertIn("three or four brothers/siblings", si_upper["editorial_paraphrase"])
+        self.assertIn("early marital harmony", si_lower["editorial_paraphrase"])
+        self.assertIn("does not establish early childbearing", si_lower["selected_editorial_review"]["interpretive_limit"])
+        self.assertIn("兄弟森杖", si_middle["selected_editorial_review"]["interpretive_limit"])
+        self.assertIn("siblings", si_middle["event_domains"])
+        self.assertIn("temperament", by_slot["辰-upper"]["event_domains"])
+        self.assertIn("family", by_slot["辰-middle"]["event_domains"])
+        self.assertIn("career_or_status", by_slot["丑-lower"]["event_domains"])
+        self.assertIn("若出祖成家", by_slot["寅-lower"]["selected_editorial_review"]["interpretive_limit"])
+        self.assertIn("does not specify remarriage", by_slot["卯-lower"]["selected_editorial_review"]["interpretive_limit"])
+        self.assertIn("uncertain and subsequently realized", by_slot["午-middle"]["editorial_paraphrase"])
+        self.assertIn("initial difficulty followed by ease", by_slot["午-middle"]["editorial_paraphrase"])
+        self.assertIn("not a numerical failure probability", by_slot["午-lower"]["selected_editorial_review"]["interpretive_limit"])
+
     def test_later_birth_hour_selected_editorial_review_preserves_attested_domains(self):
         rows = [
             row for row in self.data["birth_hour_segment_outcomes"]

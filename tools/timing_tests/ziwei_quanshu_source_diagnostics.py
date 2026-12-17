@@ -14,8 +14,10 @@ def classify_zi_hour_ke(ordinal: int, *, witness: str) -> dict:
     return {
         "ordinal": ordinal,
         "witness": witness,
-        "source_url": WITNESSES[witness]["url"],
+        "source_url": ("https://www.chenshupaipan.com/books/1/3276.html" if witness == "nanyang_vol5"
+                       else WITNESSES[witness]["url"]),
         "source_locator": ("Vol. III lines 241–245" if witness == "wikisource_vol3"
+                           else "Vol. V section 49, line 9" if witness == "nanyang_vol5"
                            else "Vol. V lines 40–42"),
         "source_portion": (("上午刻" if upper else "下午刻") if witness == "wikisource_vol3"
                            else ("上五刻" if upper else "下五刻")),
@@ -50,8 +52,10 @@ def compare_clamp_example(*, tian_shang_branch: int, tian_shi_branch: int,
     right = (sui_limit_branch + 1) % 12
     return {
         "witness": witness, "supplied_coordinates": labels,
-        "source_url": WITNESSES[witness]["url"],
+        "source_url": ("https://www.chenshupaipan.com/books/1/3281.html" if witness == "nanyang_vol5"
+                       else WITNESSES[witness]["url"]),
         "source_locator": ("Vol. III lines 259–262" if witness == "wikisource_vol3"
+                           else "Vol. V section 50, line 6" if witness == "nanyang_vol5"
                            else "Vol. V lines 52–54"),
         "exact_named_example": (
             tian_shang_branch == 0 and sui_limit_branch == 1 and tian_shi_branch == 2),

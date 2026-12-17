@@ -3218,7 +3218,8 @@
     "The annual-table trigger arms (Tai Sui only, minor-limit only, and combined) remain separate; no single conjunction requirement is imposed on all uses.",
     "Editorially corrected, supplemented or normalized readings remain distinguishable from the claimed Ming-base text.",
     "No personal birth record or private event evidence is used.",
-    "The branch-specific taboo and limit-overturning rules and the 24-star annual family are source-mapped only; no empirical validation or personal scoring."
+    "The branch-specific taboo and limit-overturning rules and the 24-star annual family are source-mapped only; no empirical validation or personal scoring.",
+    "Do not equate the named Jielan absolute 四正 alternatives with a universal 拱 contact; separate exact opposition/trine, candidate clamp and explicit palace-element witness variants. No branch-element default, or star element for unnamed stars."
   ],
   "privacy_boundary": "Public-source research and generic method definitions only; no personal birth records, interviews or private outcome evidence.",
   "secondary_digital_witnesses": [
@@ -3279,6 +3280,131 @@
       "entry_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=136",
       "institution_code_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-13990661_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_7.pdf#page=20",
       "status": "Both primary catalogue pages visually inspected; entry 4051 maps to institution 1881, which the code table identifies as Anhui Provincial Museum. Historical holding, current possession/access unconfirmed; not evidence of table content."
+    },
+    "shanghai_library_linked_work_record": {
+      "url": "https://data.library.sh.cn/gj/resource/work/b5gopekewcrxfgxz.html",
+      "work_id": "b5gopekewcrxfgxz",
+      "status": "public BIBFRAME Work identifier and title verified; no manifestation, edition date, holding or specific page on linked work record"
+    },
+    "feng_wu_print_edition_lead": {
+      "url": "https://www.etaoyo.com/Item/5871030",
+      "isbn": "9787206081903",
+      "publisher": "吉林人民出版社",
+      "editors": "冯一、吴艳明",
+      "status": "retailer bibliographic lead, not a library holding or independently inspected edition; publication day and target-page contents unverified"
+    },
+    "hkpl_public_item_link_leads": {
+      "upper_url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3702459&fromLocationLink=false&theme=WEB&locale=en",
+      "lower_url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3702463&fromLocationLink=false&theme=WEB",
+      "status": "public links provided as candidate item locators; web access and direct public HTTP requests failed in this pass; item metadata and location not independently verified"
     }
+  },
+  "contact_and_element_witnesses": {
+    "source_id": "shixingji_edited_jielan_text",
+    "status": "modern edited-text coordinate evidence only; not independently collated to 1581",
+    "contact_terms": {
+      "source_locator": "Vol. II（二） 看命总括, line 1031",
+      "正": "opposite palace, explicit",
+      "合": "three-combination group; separate distinct-peer calculation",
+      "拱": "四正; exact anchor-relative contact unresolved",
+      "夹": "preceding and following; circular-neighbor hypothesis, star layer and assignment not inferred",
+      "interpretive_limit": "Text presents qualitative comparisons among relations and possible reversal by stars in the central palace; no numeric strength weights or outcome trigger."
+    },
+    "oppositions": {
+      "source_locator": "Vol. I（一） lines 164–166",
+      "groups": [
+        "子午",
+        "丑未",
+        "寅申",
+        "卯酉",
+        "辰戌",
+        "巳亥"
+      ]
+    },
+    "trines": {
+      "source_locator": "Vol. I（一） lines 168–170",
+      "groups": [
+        "寅午戌",
+        "巳酉丑",
+        "申子辰",
+        "亥卯未"
+      ]
+    },
+    "sizheng": {
+      "source_locator": "Vol. II（三） 男女四正安命论, lines 1087–1089",
+      "main_named_group": "寅申巳亥",
+      "reported_other_named_group": "子午卯酉",
+      "binding_status": "two explicit absolute groups; no generic pair-contact or 拱 default"
+    },
+    "palace_elements": {
+      "jielan_edited_body": {
+        "source_locator": "Vol. I（二） line 175; Vol. II（二） line 1028",
+        "groups": {
+          "wood": "寅卯辰",
+          "earth": "巳申",
+          "fire": "午未",
+          "metal": "酉戌",
+          "water": "亥子丑"
+        }
+      },
+      "lianben_quanji_reported_variant": {
+        "source_locator": "Vol. I（二） editorial note line 177",
+        "groups": {
+          "wood": "寅卯",
+          "earth": "辰戌丑未",
+          "fire": "巳午",
+          "metal": "申酉",
+          "water": "亥子"
+        },
+        "status": "editor-reported variant; not independently inspected"
+      },
+      "disagreeing_branches": [
+        "丑",
+        "辰",
+        "巳",
+        "未",
+        "申",
+        "戌"
+      ],
+      "selected_witness": null
+    },
+    "star_elements": {
+      "source_locator": "Vol. II（二） line 1028",
+      "explicit_five": {
+        "武曲": "metal",
+        "贪狼": "wood",
+        "廉贞": "fire",
+        "巨门": "earth",
+        "破军": "water"
+      },
+      "example_assignments": {
+        "文昌": "metal",
+        "天机": "wood",
+        "文曲": "water"
+      },
+      "other_stars": "not inferred"
+    },
+    "nayin_star_example": {
+      "source_locator": "Vol. II（二） 看命捷法第二条, line 1038",
+      "birth_year_nayin_pairs": [
+        "甲子",
+        "乙丑"
+      ],
+      "nayin_element": "metal",
+      "named_star": "武曲",
+      "scope": "explicit worked example; not palace bureau or stem element; other Na Yin-to-star assignments not inferred"
+    },
+    "period_priority_readings": [
+      {
+        "source_locator": "Vol. II（二） 看命捷法第一条, line 1036",
+        "summary": "major limit decade, minor annual; robust major limit may mitigate adverse annual encounters"
+      },
+      {
+        "source_locator": "Vol. II（二） 看命捷法第八条, line 1048",
+        "summary": "minor first, major second in separate context; weak decade may still have favorable year",
+        "editorial_warning": "editor notes passage may be erroneous"
+      }
+    ],
+    "period_priority_default": null
   }
 }

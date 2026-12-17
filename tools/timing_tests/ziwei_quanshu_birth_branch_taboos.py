@@ -1,4 +1,4 @@
-"""Literal birth-year/period branch comparisons from two Quanshu editions.
+"""Literal birth-year/period branch comparisons from three digital Quanshu witnesses.
 
 No period construction, star contact, combination logic, outcome or score.
 The supplied coordinate names intentionally distinguish 歲限, 限 and 年.
@@ -22,6 +22,15 @@ WITNESSES = {
         "wei_mnemonic": "豬雞",
         "closing_avoid": "陀",
         "yin_mao_raw": "己亥",
+    },
+    "nanyang_vol5": {
+        "url": "https://www.chenshupaipan.com/books/1/3287.html",
+        "locator": "Vol. V, 論（五）, section 52, original-text line 6",
+        "wei_targets": "酉亥",
+        "wei_mnemonic": "猪鷄",
+        "closing_avoid": "陀",
+        "yin_mao_raw": "己亥",
+        "witness_relationship": "labelled Nanyang Hall; near-identical displayed prose to Shidian; independence unestablished",
     },
 }
 
@@ -107,9 +116,9 @@ def compare_birth_branch_taboos(
             "match": None if observed is None else observed in targets,
             "normalization": (
                 "己 interpreted contextually as 巳; retain diplomatic form"
-                if birth in "寅卯" and witness == "shidian_vol5" else
+                if birth in "寅卯" and witness in {"shidian_vol5", "nanyang_vol5"} else
                 "contextual branch normalization in 巳/辰 passage; inspect raw glyphs"
-                if birth in "辰巳" and witness == "shidian_vol5" else
+                if birth in "辰巳" and witness in {"shidian_vol5", "nanyang_vol5"} else
                 "literal branch tokens"
             ),
         })

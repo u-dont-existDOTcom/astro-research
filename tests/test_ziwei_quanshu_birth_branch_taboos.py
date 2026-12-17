@@ -31,7 +31,7 @@ class QuanshuBirthBranchTabooTests(unittest.TestCase):
                 for moving in range(12):
                     with self.subTest(witness=witness, birth=birth, moving=moving):
                         axes = expected[birth]
-                        if birth == 7 and witness == "shidian_vol5":
+                        if birth == 7 and witness in {"shidian_vol5", "nanyang_vol5"}:
                             axes = {"sui_limit_branch": ["酉亥"]}
                         result = compare_birth_branch_taboos(
                             birth, witness=witness, sui_limit_branch=moving,
@@ -58,7 +58,7 @@ class QuanshuBirthBranchTabooTests(unittest.TestCase):
         self.assertTrue(wiki["comparisons"][0]["match"])
         self.assertFalse(shidian["comparisons"][0]["match"])
         self.assertEqual(wiki["source"]["wei_mnemonic"],shidian["source"]["wei_mnemonic"])
-        for witness,token in (("wikisource_vol3","蛇"),("shidian_vol5","陀")):
+        for witness,token in (("wikisource_vol3","蛇"),("shidian_vol5","陀"),("nanyang_vol5","陀")):
             hai=compare_birth_branch_taboos(11,witness=witness,sui_limit_branch=5,
                                            limit_branch=5,annual_year_branch=5)
             self.assertEqual(hai["source"]["closing_avoid"],token)
