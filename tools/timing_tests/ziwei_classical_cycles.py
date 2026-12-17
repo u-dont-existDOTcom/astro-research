@@ -18,7 +18,7 @@ from typing import Literal
 
 Gender = Literal["male", "female"]
 Polarity = Literal["yin", "yang"]
-DecadeStartVariant = Literal["classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0"]
+DecadeStartVariant = Literal["classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0", "jielan_edited_life_start"]
 DecadeProgression = Literal["branch_order", "legacy_palace_index"]
 
 # Branch indexes: Rat=0, Ox=1, Tiger=2, Rabbit=3, Dragon=4, Snake=5,
@@ -97,8 +97,9 @@ def decade_start_and_direction(
     if variant == "classical_adjacent_palace":
         # Life=0, Siblings=1, ..., Parents=11.
         start = 11 if forward else 1
-    elif variant == "suanqiu_ziwei_chart_0_1_0":
-        # The inspected modern package starts the first decade in Life.
+    elif variant in {"suanqiu_ziwei_chart_0_1_0", "jielan_edited_life_start"}:
+        # Independent provenance arms with equal start arithmetic: modern package
+        # and edited Jielan Vol I (五), #zwjl-6-45..47 (1581 collation pending).
         start = 0
     else:
         raise ValueError("unknown decade start variant")
@@ -154,11 +155,13 @@ def _validate(data: ZiWeiCycleInput) -> None:
     if data.birth_year_polarity not in {"yin", "yang"}:
         raise ValueError("birth_year_polarity must be yin or yang")
     if data.decade_start_variant not in {
-        "classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0"
+        "classical_adjacent_palace", "suanqiu_ziwei_chart_0_1_0", "jielan_edited_life_start"
     }:
         raise ValueError("unknown decade_start_variant")
     if data.decade_progression not in {"branch_order", "legacy_palace_index"}:
         raise ValueError("unknown decade progression")
+    if data.decade_start_variant == "jielan_edited_life_start" and data.decade_progression != "branch_order":
+        raise ValueError("edited Jielan example specifies branch-order progression")
 
 
 def calculate_cycles(data: ZiWeiCycleInput) -> ZiWeiCycleOutput:

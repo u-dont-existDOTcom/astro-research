@@ -102,7 +102,7 @@
         "The study reports the 1935 almanac as specifying the 120°E standard meridian.",
         "The study reports an August 1936 regulation and a 135°E standard effective 1937-01-01; the 1937 almanac independently confirms the 135°E reference meridian."
       ],
-      "limitation": "The article's citations to the original gazette/almanac pages are identified, but the original 1932 Gazette issue and 1936 regulation image have not yet been directly inspected in this research pass.",
+      "limitation": "Original 1932 Gazette issue remains uninspected; the August 1936 regulation and December precise-change notice are now directly inspected separately (Manchukuo_1936_Aug_Gazette_133, Manchukuo_1936_Dec_Gazette_3). This study remains secondary contextual evidence.",
       "title_status": "Descriptive English label; exact published title, authors and journal metadata still need confirmation.",
       "author": "朱文哲",
       "venue": "抗日战争研究",
@@ -1396,6 +1396,35 @@
       "limitations": [
         "Railway institution and station procedures only; no municipal/residential civil-clock inference, exact transition hour, compliance proof or verified cessation date. Not the underlying original ministry order or the 1948 national railway gazette."
       ]
+    },
+    "Manchukuo_1936_Aug_Gazette_133": {
+      "title": "Manchukuo Government Gazette No. 715, decree 133, standard time",
+      "source_type": "contemporaneous Chinese original text and parallel Japanese translation, native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/719026#71",
+      "archive_ref": "JACAR A06031000700; NAJ ヨ310-0101-0052; viewer item 719026",
+      "page_locator": "PDF p71, right printed p236, upper and lower right panels",
+      "supports": [
+        "Promulgated 1936-08-06 (Kangde 3). Decree number 133, 135°E mean solar standard for general domestic use, effective 1937-01-01 (Kangde 4). Both language panels visually checked."
+      ],
+      "limitations": [
+        "Decree itself gives day but not precise change hour; December notice supplies the old/new clock equation.",
+        "Automated scan transcription misreads decree number/meridian; direct original image confirms 133/135°E.",
+        "Official general standard, not proof every household or institutional clock conformed."
+      ]
+    },
+    "Manchukuo_1936_Dec_Gazette_3": {
+      "title": "Manchukuo Government Gazette No. 813, State Council notice 3, difference between old and new standard time",
+      "source_type": "contemporaneous original text and parallel Japanese translation, native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/718839#58",
+      "archive_ref": "JACAR A06031001100; native NAJ viewer item 718839",
+      "page_locator": "PDF p58, left printed p89, upper and lower left panels",
+      "supports": [
+        "1936-12-05 notice explicitly implementing decree 133: old 1936-12-31 23:00 becomes new 1937-01-01 00:00. Chinese and Japanese panels visually checked."
+      ],
+      "limitations": [
+        "Official clock change; no evidence of particular household clock or local operational compliance.",
+        "UTC instant derived from 120°E/135°E standard offsets."
+      ]
     }
   },
   "rules": [
@@ -1764,15 +1793,17 @@
       "source_ids": [
         "Manchukuo_2018",
         "Harbin_1932_JACAR",
-        "ManchuriaAlmanacs_2019"
+        "ManchuriaAlmanacs_2019",
+        "Manchukuo_1936_Dec_Gazette_3"
       ],
-      "notes": "The 2018 study cites State Council Order No. 4, Manchukuo Government Gazette No. 2 (1932-04-15, p. 7), for the 1932-04-01 decision that administrative office hours must be unified on Xinjing time and identifies the 120°E meridian. JACAR B04011418700 confirms the April 1 announcement, says the Harbin-centered area began implementation on November 15, and the Chinese Eastern Railway changed at midnight on November 17. The 1935 almanac also specifies 120°E. This is a government/administrative standard, not proof that every local railway or household clock changed on April 1.",
+      "notes": "The 2018 study cites State Council Order No. 4, Manchukuo Government Gazette No. 2 (1932-04-15, p. 7), for the 1932-04-01 decision that administrative office hours must be unified on Xinjing time and identifies the 120°E meridian. JACAR B04011418700 confirms the April 1 announcement, says the Harbin-centered area began implementation on November 15, and the Chinese Eastern Railway changed at midnight on November 17. The 1935 almanac also specifies 120°E. This is a government/administrative standard, not proof that every local railway or household clock changed on April 1. State Council notice 3 explicitly ends this general standard at old 1936-12-31 23:00; the date-only end bound includes the transition day but is not a full-day validity assertion.",
       "conflicting_source_ids": [
         "Xinhua_2015",
         "IANA_TZDB_ASIA"
       ],
       "start_date": "1932-04-01",
-      "end_date": "1936-12-31"
+      "end_date": "1936-12-31",
+      "end_local_exclusive": "1936-12-31T23:00:00"
     },
     {
       "rule_id": "manchukuo-135e-1937-1945",
@@ -1791,18 +1822,21 @@
         "almanac"
       ],
       "adoption_status": "official Manchukuo standard from 1937",
-      "evidence_grade": "scholarly_primary-source-based",
+      "evidence_grade": "direct_primary_scan",
       "default_eligible": false,
       "source_ids": [
         "Manchukuo_2018",
-        "ManchuriaAlmanacs_2019"
+        "ManchuriaAlmanacs_2019",
+        "Manchukuo_1936_Aug_Gazette_133",
+        "Manchukuo_1936_Dec_Gazette_3"
       ],
-      "notes": "The 2019 Choi et al. study directly confirms that the Manchukuo almanac reference meridian changed from 120°E to 135°E starting with the 1937 almanac. The 2018 historical study reports an August 1936 regulation effective 1937-01-01 and cites the 1937 almanac, but the original regulation image has not been directly inspected. Keep this as the Manchukuo government/almanac standard; do not assume every local railway or household clock without institutional evidence.",
+      "notes": "Independent direct bilingual scans: decree 133 on 1936-08-06 formally sets 135°E mean solar general domestic standard effective 1937-01-01; State Council notice 3 on 1936-12-05 makes old Dec 31 23:00 new Jan 1 00:00. Choi et al. corroborate the almanac meridian. No inference of universal household/local railway obedience.",
       "conflicting_source_ids": [
         "Xinhua_2015",
         "IANA_TZDB_ASIA"
       ],
-      "start_date": "1937-01-01"
+      "start_date": "1937-01-01",
+      "start_local_inclusive": "1937-01-01T00:00:00"
     },
     {
       "rule_id": "japanese-occupied-shanghai-districts",
@@ -4288,6 +4322,32 @@
       "service": "National Diet Library Kansai-kan remote photoduplication",
       "url": "https://www.ndl.go.jp/en/copy/remote/overseas",
       "status": "Exact reel catalogue identified (YB-AC28, reel 4); individual issue/page availability, registration requirements and copying terms require confirmation. Original pages not obtained."
+    }
+  ],
+  "official_clock_transition_candidates": [
+    {
+      "transition_id": "manchukuo-1936-1937-general-standard",
+      "region_scope": [
+        "manchukuo",
+        "harbin",
+        "changchun"
+      ],
+      "clock_context": "official general Manchukuo standard only",
+      "source_ids": [
+        "Manchukuo_1936_Aug_Gazette_133",
+        "Manchukuo_1936_Dec_Gazette_3"
+      ],
+      "old_offset_seconds": 28800,
+      "new_offset_seconds": 32400,
+      "old_local_at_jump": "1936-12-31T23:00:00",
+      "new_local_at_jump": "1937-01-01T00:00:00",
+      "utc_at_jump_derived": "1936-12-31T15:00:00Z",
+      "default_eligible": false,
+      "gap_local_half_open": [
+        "1936-12-31T23:00:00",
+        "1937-01-01T00:00:00"
+      ],
+      "notes": "Date-level lookup intentionally returns candidates; use conditional clock diagnostic for the specified official standard. Nonexistent standard-clock label is not proof a record was fabricated or impossible under another clock."
     }
   ]
 }

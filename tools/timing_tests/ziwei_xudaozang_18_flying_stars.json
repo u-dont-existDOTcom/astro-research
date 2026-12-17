@@ -5127,5 +5127,92 @@
         "interpretive_limit": "Glyph shape supports raw 未; contextual 中末 candidate retained, not a confirmed correction or numerical age."
       }
     ]
+  },
+  "selected_natal_limit_context_checks": {
+    "status": "Selected original scan and raw wikitext comparison; contextual evidence, not complete outcome binding",
+    "rows": [
+      {
+        "id": "tianku-natal-xing",
+        "section": "天庫",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 61,
+        "raw_wikitext_line_1_based": 2303,
+        "short_scan_anchors": [
+          "喜天刑發財",
+          "加刑杖有權"
+        ],
+        "interpretive_limit": "Natal prose has positive wealth and authority associations; grouping and contact geometry unresolved. Do not universalize.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "tianku-limit-xing-absence",
+        "section": "天庫",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 56,
+        "raw_wikitext_line_1_based": 2985,
+        "short_scan_anchors": [
+          "如無刑星",
+          "奮發"
+        ],
+        "raw_variant": "舊發",
+        "interpretive_limit": "Limit prose favorable wealth after absence of Xing; distinct from natal encounter, not a universal sign reversal. XDL-034.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "tianlu-natal-variants",
+        "section": "天祿",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 17,
+        "raw_wikitext_line_1_based": 2573,
+        "short_scan_anchors": [
+          "天庫天寶",
+          "東北列六星",
+          "刑沖破祿元"
+        ],
+        "raw_variants": [
+          "天庫父寶",
+          "東北暫斤鳥",
+          "刑沖破棣元"
+        ],
+        "interpretive_limit": "Named pattern's geometry/grouping unresolved. Textual alias 三台 must not merge with separately calculated month/day auxiliary.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "tianlu-natal-mixed",
+        "section": "天祿",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_page_1_based": 18,
+        "raw_wikitext_line_1_based": 2573,
+        "short_scan_anchors": [
+          "加刑減福",
+          "加毛文武之才"
+        ],
+        "raw_variant": "加刑喊福",
+        "interpretive_limit": "Natal mixed skill/resource loss plus distinct beneficial and adverse modifiers; do not collapse by universal actor polarity.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "tianyin-weak-limit",
+        "section": "天印",
+        "source_id": "nlc_xudaozang_vol169",
+        "pdf_pages_1_based": [
+          54,
+          55
+        ],
+        "raw_wikitext_line_1_based": 2959,
+        "short_scan_anchors": [
+          "不入局者",
+          "居陷弱",
+          "近貴發財"
+        ],
+        "interpretive_limit": "Favorable contacts/wealth despite weakness/outside the configuration (XDL-023); separate commoner-role wording, no generic dignity scoring.",
+        "event_outcome": null,
+        "score": null
+      }
+    ]
   }
 }

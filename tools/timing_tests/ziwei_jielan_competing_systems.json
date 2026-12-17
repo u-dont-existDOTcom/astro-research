@@ -3406,5 +3406,85 @@
       }
     ],
     "period_priority_default": null
+  },
+  "edited_ordinal_timing_coordinates": {
+    "status": "2025 edited witness and parallel Tianji text; physical 1581 placement unverified; no default or event scoring",
+    "rules": [
+      {
+        "id": "life-start-major",
+        "locator": "#zwjl-6-45..47",
+        "parallel": "https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/51",
+        "rule": "First decade in Life, starts at bureau ordinal age, forward branch progression for yang male/yin female and reverse for yin male/yang female; 10 years per branch.",
+        "worked": "Metal bureau 4, Life Rat: age 4 Rat, age 14 Ox forward or Pig reverse."
+      },
+      {
+        "id": "age-one-minor",
+        "locator": "#zwjl-6-48..50",
+        "parallel": "https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/52",
+        "rule": "Four familiar birth branch group start branches at ordinal age one, male forward female reverse."
+      },
+      {
+        "id": "doujun-flow-ordinals",
+        "locator": "#zwjl-6-55..57",
+        "parallel": "https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/54",
+        "rule": "D=(annual branch-(birth month-1)+birth hour branch) mod 12; month=D+target month-1; day=month+target lunar day-1; hour=day+target hour branch (all mod 12). Preselected month ordinates; no leap or temporal boundary inferred."
+      },
+      {
+        "id": "current-year-wen-chang",
+        "locator": "#zwjl-6-58..60 and #zwjl-19-19",
+        "parallel": "https://tianjihq.com/zh-TW/learn/books/ziwei-jielan/55",
+        "stem_index_to_branch": [
+          5,
+          6,
+          8,
+          9,
+          8,
+          9,
+          11,
+          0,
+          2,
+          3
+        ],
+        "rule": "Current-year ten stems; Wen Qu not supplied."
+      },
+      {
+        "id": "natal-twelve-tai-sui",
+        "locator": "#zwjl-6-35..38",
+        "rule": "Birth-year branch anchors natal Tai Sui, forward one branch per named star, independent of gender. Separate annual 24-star meanings section #zwjl-13-118..120 does not define mobile positions."
+      },
+      {
+        "id": "childhood",
+        "locator": "#zwjl-6-51..54; #zwjl-4-6..8",
+        "parallel": "https://tianjihq.com/zh-CN/learn/books/ziwei-jielan/53",
+        "literal_ages_1_6": [
+          0,
+          4,
+          5,
+          2,
+          10,
+          8
+        ],
+        "age_7_9_forward_branch_candidate": [
+          7,
+          6,
+          5
+        ],
+        "rule": "6 Career then continued 7–9; no explicit named 7–9 houses, age 10 or boundary. Modern source composition only."
+      },
+      {
+        "id": "paired-dipper-only",
+        "locator": "#zwjl-11-11",
+        "rule": "If two natal Life stars belong one each to North and South Dipper, first five North and last five South. Membership and applicability need explicit binding; not global."
+      },
+      {
+        "id": "priority-conflict",
+        "locators": [
+          "#zwjl-10-13",
+          "#zwjl-23-161"
+        ],
+        "rule": "Edited text contains opposite major/minor priority instructions; no selected order."
+      }
+    ],
+    "score": null
   }
 }

@@ -252,13 +252,30 @@ def subperiod_geometry(annual_branch: int, natal: NatalCore, *,
     This is placement only; it does not derive actual civil boundaries or
     day/hour Gan-Zhi. Do not substitute moving Life branch for a Gan-Zhi branch.
     """
+    return ordinal_subperiod_geometry(annual_branch, natal.placement_month,
+                                     natal.hour_branch,
+                                     effective_target_month=effective_target_month,
+                                     lunar_day=lunar_day, hour_branch=hour_branch)
+
+
+def ordinal_subperiod_geometry(annual_branch: int, birth_month: int,
+                               birth_hour_branch: int, *,
+                               effective_target_month: int, lunar_day: int,
+                               hour_branch: int) -> SubperiodGeometry:
+    """Shared numeric kernel: edited Jielan Vol I (五) #zwjl-6-55..57
+    explicitly supplies the same ordinal operations as Iztro. No calendar
+    or leap-month policy is selected here; both month inputs are preselected.
+    """
     index(annual_branch, 12, "annual branch")
+    index(birth_hour_branch, 12, "birth hour branch")
+    if type(birth_month) is not int or not 1 <= birth_month <= 12:
+        raise ValueError("effective birth month must be 1..12")
     if type(effective_target_month) is not int or not 1 <= effective_target_month <= 12:
         raise ValueError("effective target month must be 1..12")
     if type(lunar_day) is not int or not 1 <= lunar_day <= 30:
         raise ValueError("target lunar day must be 1..30")
     index(hour_branch, 12, "target hour branch")
-    dou_jun = (annual_branch - natal.placement_month + 1 + natal.hour_branch) % 12
+    dou_jun = (annual_branch - birth_month + 1 + birth_hour_branch) % 12
     month = (dou_jun + effective_target_month - 1) % 12
     day = (month + lunar_day - 1) % 12
     return SubperiodGeometry(dou_jun, month, day, (day + hour_branch) % 12)

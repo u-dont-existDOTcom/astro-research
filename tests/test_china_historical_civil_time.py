@@ -8,6 +8,7 @@ from tools.timing_tests.china_historical_civil_time import (
     load_registry,
     rules_for_region,
     rules_for_date,
+    manchukuo_official_transition_diagnostic,
 )
 
 
@@ -613,6 +614,28 @@ class HarbinHistoricalIntervalTests(unittest.TestCase):
         self.assertEqual(rule["offset_seconds"], 9 * 3600)
         self.assertIn("ManchuriaAlmanacs_2019", rule["source_ids"])
         self.assertFalse(rule["default_eligible"])
+
+    def test_manchukuo_direct_notice_exact_clock_gap(self):
+        for value,offset,utc in (
+            ("1936-12-31T22:59:59",28800,"1936-12-31T14:59:59+00:00"),
+            ("1936-12-31T23:00:00",None,None),
+            ("1936-12-31T23:59:59",None,None),
+            ("1937-01-01T00:00:00",32400,"1936-12-31T15:00:00+00:00"),
+            ("1937-01-01T00:00:01",32400,"1936-12-31T15:00:01+00:00")):
+            r=manchukuo_official_transition_diagnostic(value)
+            self.assertEqual(r["candidate_offset_seconds"],offset)
+            self.assertEqual(r["official_standard_gap"],offset is None)
+            self.assertEqual(None if r["candidate_utc"] is None else r["candidate_utc"].isoformat(),utc)
+            self.assertFalse(r["default_eligible"])
+            self.assertIsNone(r["actual_record_clock_basis"])
+        for value in ("1937-01-02T00:00:00","1936-12-31T23:30:00+08:00","1937-01-01","1936-12-31T23"):
+            with self.assertRaises(ValueError):manchukuo_official_transition_diagnostic(value)
+        old=self.rules["manchukuo-120e-1932-1936"]
+        new=self.rules["manchukuo-135e-1937-1945"]
+        self.assertEqual(old["end_local_exclusive"],"1936-12-31T23:00:00")
+        self.assertEqual(new["start_local_inclusive"],"1937-01-01T00:00:00")
+        self.assertIn("Manchukuo_1936_Aug_Gazette_133",new["source_ids"])
+        self.assertIn("Manchukuo_1936_Dec_Gazette_3",old["source_ids"])
 
     def test_harbin_clock_candidates_never_select_an_automatic_default(self) -> None:
         for when in ("1917-08-01", "1925-06-01", "1926-06-01", "1930-06-01", "1932-06-01", "1937-01-01"):

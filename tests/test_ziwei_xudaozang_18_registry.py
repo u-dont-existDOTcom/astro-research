@@ -376,6 +376,15 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertNotIn("天空",{r["star"] for r in self.data["natal_prose_dignity_checks"]["rows"]})
         self.assertEqual(len(self.data["selected_birth_hour_condition_checks"]["rows"]),3)
 
+    def test_selected_natal_limit_context_checks(self):
+        rows={r["id"]:r for r in self.data["selected_natal_limit_context_checks"]["rows"]}
+        self.assertEqual(len(rows),5)
+        self.assertEqual(rows["tianku-natal-xing"]["pdf_page_1_based"],61)
+        self.assertEqual(rows["tianku-limit-xing-absence"]["raw_variant"],"舊發")
+        self.assertEqual(rows["tianlu-natal-mixed"]["raw_variant"],"加刑喊福")
+        self.assertEqual(rows["tianyin-weak-limit"]["pdf_pages_1_based"],[54,55])
+        self.assertTrue(all(r["event_outcome"] is None and r["score"] is None for r in rows.values()))
+
     def test_death_rules_are_historical_only(self):
         rule = next(x for x in self.data["outcome_rule_families"] if x["rule_id"] == "xudaozang-limit-death-and-mourning-rule")
         self.assertIn("no personal application", rule["status"])

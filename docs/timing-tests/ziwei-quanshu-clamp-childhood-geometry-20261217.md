@@ -59,3 +59,11 @@ returns the seven specified ordinal placements, unknown for 7–14, and the two
 counterexamples. The bounded modern pre-major childhood routine remains
 separate. No age boundary, chart placement for unlisted ages, event or score
 is inferred.
+
+### Further named-relation and natal placement cross-check
+
+[Vol II](https://zh.wikisource.org/zh-hant/紫微斗數全書/卷二), ll143–145 names reverse natal house allocation. [Vol III](https://zh.wikisource.org/zh-hant/紫微斗數全書/卷三), ll149–154 explicitly names Movement, Wealth and Career as the three-direction set relative to Life, Wealth and Career as the named arch pair, and Fortune opposite Wealth. Thus the relative branch offsets are respectively {6,8,4}, {8,4}, and six. These named sets do not authorize a generic contact definition. Vol II ll216–220 names Tian Shang/Servants and Tian Shi/Health, whose relative branch offsets are +5 and +7; Movement lies between them at +6. This recovers the prior named fixture Shang Rat/Shi Tiger/limit Ox if the natal layer and Life Goat are supplied; the actual Vol III fixture's layer is still unknown.
+
+Vol II ll210–214 explicitly places Jie and Kong together in Pig at Rat hour then advances Jie and reverses Kong, giving Rat/Dog at Ox hour. Across the twelve birth-hour coordinates the literal Vol III l771 Rat/Pig pair is never attained by this same-layer formula. A [modern secondary quotation](https://iztro.com/en_US/learn/pattern) instead gives Rat/Dog, geometrically consistent at Ox hour. Do not emend the historical transcription. Exhaustive 144 target×hour comparison yields four bilateral clamp configurations under the natal formula (targets Pig/Snake; hours Ox/Pig and Snake/Goat respectively).
+
+Vol III l687 explicitly qualifies a paired-star expression that might otherwise be read as same-palace; l810 says the named Wealth pattern may involve either Wu Qu or Tai Yin, not necessarily both in one limit. These narrow textual distinctions are not a universal disjunction rule. See the [new finite diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py), and [parallel named relations](https://www.chenshupaipan.com/books/1/3269.html); parallel edition independence remains unestablished.

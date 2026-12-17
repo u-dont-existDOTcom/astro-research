@@ -7,7 +7,7 @@ railway, port, occupation, or customary local time.
 from __future__ import annotations
 
 import json
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -153,3 +153,33 @@ def dst_overlays_for_date(region: str, local_date: date | str) -> list[dict[str,
 
 
 __all__ = ["load_registry", "rules_for_region", "rules_for_date", "dst_overlays_for_region", "dst_overlays_for_date"]
+
+
+
+def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dict[str, Any]:
+    """Conditional check around the exact 1936–37 official-standard clock jump.
+
+    Only the two transition-adjacent civil dates are supported. This does not
+    select the clock that a particular record used or rule out another basis.
+    """
+    if isinstance(local_clock,str):
+        # datetime.fromisoformat accepts a date-only string as midnight;
+        # refusing that is essential for an exact transition diagnostic.
+        if len(local_clock)<16 or local_clock[10] not in ("T"," ") or local_clock[13]!=":":
+            raise ValueError("explicit local clock hour and minute required")
+        local_clock=datetime.fromisoformat(local_clock)
+    if not isinstance(local_clock,datetime) or local_clock.tzinfo is not None:
+        raise ValueError("supply a naive local date-time")
+    if local_clock.date() not in (date(1936,12,31),date(1937,1,1)):
+        raise ValueError("diagnostic limited to the two adjacent transition dates")
+    rule=next(r for r in load_registry()["official_clock_transition_candidates"]
+              if r["transition_id"]=="manchukuo-1936-1937-general-standard")
+    old=datetime.fromisoformat(rule["old_local_at_jump"])
+    new=datetime.fromisoformat(rule["new_local_at_jump"])
+    offset=(rule["old_offset_seconds"] if local_clock<old else
+            rule["new_offset_seconds"] if local_clock>=new else None)
+    utc=None if offset is None else (local_clock-timedelta(seconds=offset)).replace(tzinfo=timezone.utc)
+    return {"transition_id":rule["transition_id"],"official_standard_gap":offset is None,
+            "candidate_offset_seconds":offset,"candidate_utc":utc,
+            "actual_record_clock_basis":None,"default_eligible":False,
+            "source_ids":tuple(rule["source_ids"])}

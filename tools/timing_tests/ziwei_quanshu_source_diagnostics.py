@@ -129,4 +129,40 @@ def childhood_adjacent_endpoint_diagnostic() -> tuple[dict,dict]:
 
 __all__ = ["classify_zi_hour_ke", "compare_clamp_example", "CLAMP_FIXTURES",
            "paired_flank_candidate","clamp_fixture_comparisons","childhood_literal_placement",
-           "childhood_adjacent_endpoint_diagnostic"]
+           "childhood_adjacent_endpoint_diagnostic", "named_natal_house_geometry",
+           "natal_jie_kong_coordinates","jie_kong_literal_fixture_reachability"]
+
+
+def named_natal_house_geometry(life_branch: int) -> dict:
+    """Vol II reverse allocation + Vol III named relation roles only."""
+    _branch(life_branch, "life")
+    role = {name:(life_branch-ordinal)%12 for name,ordinal in
+            {"life":0,"wealth":4,"health":5,"movement":6,"servants":7,
+             "career":8,"fortune":10}.items()}
+    return {"role_branches":role,
+            "life_named_three":tuple(role[k] for k in ("movement","wealth","career")),
+            "life_named_arch_pair":tuple(role[k] for k in ("wealth","career")),
+            "natal_tian_shang":role["servants"],"natal_tian_shi":role["health"],
+            "midpoint_movement":role["movement"],
+            "generic_contact_rule":None,"score":None}
+
+
+def natal_jie_kong_coordinates(hour_branch: int) -> tuple[int,int]:
+    """Vol II l210–214: both Pig at Rat hour, Jie forward, Kong reverse."""
+    _branch(hour_branch, "birth hour branch")
+    return (11+hour_branch)%12,(11-hour_branch)%12
+
+
+def jie_kong_literal_fixture_reachability() -> dict:
+    """Literal Vol III l771 versus the same-source natal candidate; no silent repair."""
+    literal=(0,11)
+    secondary=(0,10)
+    return {"literal_pair":literal,
+            "literal_natal_hours":tuple(h for h in range(12) if natal_jie_kong_coordinates(h)==literal),
+            "secondary_quotation_pair":secondary,
+            "secondary_natal_hours":tuple(h for h in range(12) if natal_jie_kong_coordinates(h)==secondary),
+            "secondary_is_source_correction":False,
+            "possible_natal_clamps":tuple((target,h) for target in range(12) for h in range(12)
+                if paired_flank_candidate(target_branch=target,
+                   actor_a_branch=natal_jie_kong_coordinates(h)[0],actor_b_branch=natal_jie_kong_coordinates(h)[1])),
+            "actual_source_star_layer":None,"score":None}

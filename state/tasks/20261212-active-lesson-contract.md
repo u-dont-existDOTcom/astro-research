@@ -230,3 +230,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Named source classification and ordinal splits are not date or outcome predictors. Joint/central/unknown roles are distinct. An inconsistent worked example is a literal diagnostic, not authority to silently repair a witness; missing childhood years are unresolved.
 - Selected source-image checks preserve literal readings, nearby qualifications and domain meaning without extrapolating a complete collation.
 - 77 focused, 840 full tests in the established virtualenv. Initial system-Python full run invalid due to missing dependencies; corrected. Observer 22.92s/796.78s, no forced redundant-green time. Use the project interpreter before full verification. No private research evidence published.
+
+## 2026-12-17 — native archive recovery and exact time precision
+
+- When publication search produces contradictory OCR, recover original native viewer IDs through the current collection rather than relying on stale links or OCR. Direct bilingual scan verifies number/meridian and exact separate implementation notice. Distinguish an official clock gap from a person's unknown clock basis; date-only ISO input must not silently become midnight. Use exact date/time boundary tests.
+- Source-level arithmetic agreement can justify reuse of a numeric kernel, not conflation of a modern software witness with an edited historical source. Keep natal/current-year triggers and missing calendar/placement/priority conditions distinct. A same-layer candidate may disprove a literal worked fixture without establishing the fixture's original layer; later quotation is not a source correction.
+- Original-image natal versus limit context may materially differ. Keep favorable and adverse modifiers tied to context and grouping; no generic strength or event scoring. Public acquisition links only, not correspondence.
+- 7 focused + 278 affected + 41/41 focused, final 849 complete; audit 0 errors/4 existing warnings. Two full runs justified by material hour/minute precision change; telemetry 34.41s/760.88s, 0 redundant-green seconds.
