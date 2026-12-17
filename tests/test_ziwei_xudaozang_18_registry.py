@@ -364,6 +364,18 @@ class Xudaozang18RegistryTests(unittest.TestCase):
         self.assertIn("first marriage", occurrence(185, "lower")["editorial_paraphrase"])
         self.assertEqual(len(self.data["source_collation"]["confirmed_transcription_variants"]), 7)
 
+    def test_selected_direct_natal_verse_witnesses_not_opening_dignity(self):
+        rows={r["id"]:r for r in self.data["selected_natal_verse_checks"]["rows"]}
+        self.assertEqual(len(rows),7)
+        self.assertEqual(rows["ziwei-wu-wave-glyph"]["raw_variant"],"風彼險相遇")
+        self.assertEqual(rows["tianxu-chen-exempt-glyph"]["short_scan_anchor"],"未免役征途")
+        self.assertEqual(rows["hongluan-wu-sex-midlife"]["gender_qualifier"],"male")
+        self.assertIsNone(rows["hongluan-wu-sex-midlife"]["numeric_age"])
+        self.assertIsNone(rows["hongluan-shen-negation"]["positive_placement"])
+        self.assertTrue(all(r["event_outcome"] is None and r["score"] is None for r in rows.values()))
+        self.assertNotIn("天空",{r["star"] for r in self.data["natal_prose_dignity_checks"]["rows"]})
+        self.assertEqual(len(self.data["selected_birth_hour_condition_checks"]["rows"]),3)
+
     def test_death_rules_are_historical_only(self):
         rule = next(x for x in self.data["outcome_rule_families"] if x["rule_id"] == "xudaozang-limit-death-and-mourning-rule")
         self.assertIn("no personal application", rule["status"])

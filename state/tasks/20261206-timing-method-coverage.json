@@ -535,5 +535,31 @@
     },
     "privacy_boundary": "Public source metadata and synthetic diagnostics only; no personal records, event history, private individual scores, correspondence or fees published.",
     "publication_state": "Local verification passed; exact remote and hosted receipt follow publication."
+  },
+  "20261217_direct_clock_and_dipper_checkpoint": {
+    "findings": [
+      "Guangxi UTC+07:20 implementation 1933-09-15 directly dated; switch hour and household use unverified.",
+      "1935-07-25 common railway UTC+08 reference excluding northeast; two UTC+07 station-clock exceptions; scoped evidence, not civil defaults.",
+      "Six Quanshu Dipper classifications and major/minor ordinal subdivision diagnostics; joint, central and uncertain memberships distinct.",
+      "Literal clamp geometry and childhood endpoints retained, two simple unit-step continuations rejected; ages 7–14 unknown.",
+      "Seven selected natal verse checks, three birth-hour condition checks, separate Xudaozang temporal-combination line."
+    ],
+    "verification": {
+      "focused_tests": 77,
+      "full_tests": 840,
+      "initial_system_python_run": "invalid environment; missing dependencies; corrected with project virtualenv",
+      "telemetry": {
+        "focused_runs": 2,
+        "full_runs": 2,
+        "observed_test_seconds": 22.92,
+        "task_wall_seconds_at_measurement": 796.78,
+        "forced_redundant_green_seconds": 0
+      }
+    },
+    "remaining": [
+      "Original 1948 national railway order, 1954 almanac, original 1942/1938/1939 notices, original 1581 Jielan annual table, full clause and timing geometry collation, independent validation."
+    ],
+    "privacy_boundary": "Public source metadata and synthetic diagnostics only. No personal records, interview material, private correspondence or scores.",
+    "publication_state": "Local tests passed; exact remote and hosted receipt follow publication."
   }
 }

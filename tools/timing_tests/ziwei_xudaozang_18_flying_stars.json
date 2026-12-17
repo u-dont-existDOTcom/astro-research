@@ -4992,6 +4992,139 @@
         "target": "not explicitly assigned here",
         "temporal_context": "ten-year window",
         "unresolved": "does not establish every generic 照限 as 大限"
+      },
+      {
+        "id": "natal-verse-limit-combination",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_pages_1_based": [
+          35
+        ],
+        "raw_line": 1917,
+        "short_anchor": "運限逢之／會刑殺併限到",
+        "actor_context": "contextual actor and explicit combined 刑殺 wording",
+        "target": "limit encounter",
+        "temporal_context": "運限; separate combined condition",
+        "unresolved": "exact star actors, natal/moving role, spatial relation and punctuation; no timing or outcome binding"
+      }
+    ]
+  },
+  "selected_natal_verse_checks": {
+    "status": "Selected independent direct-image collation, distinct from opening prose dignity; not exhaustive, no outcome binding.",
+    "rows": [
+      {
+        "id": "ziwei-chen-sky-phrase",
+        "section": "紫微",
+        "printed_branch": "辰",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 32,
+        "raw_wikitext_line_1_based": 1871,
+        "short_scan_anchor": "辰上是天空",
+        "interpretive_limit": "Sky phrase within named Zi Wei branch verse; not independent 天空 star heading.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "ziwei-wu-wave-glyph",
+        "section": "紫微",
+        "printed_branch": "午",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 32,
+        "raw_wikitext_line_1_based": 1883,
+        "short_scan_anchor": "風波險相遇",
+        "interpretive_limit": "Scan 波 rather than raw 彼; preserve witnesses.",
+        "event_outcome": null,
+        "score": null,
+        "raw_variant": "風彼險相遇"
+      },
+      {
+        "id": "tianxu-zi-sky-phrase",
+        "section": "天虛",
+        "printed_branch": "子",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 36,
+        "raw_wikitext_line_1_based": 1925,
+        "short_scan_anchor": "子位號天空",
+        "interpretive_limit": "Phrase within Tian Xu verse; no alias identity or independent star heading.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "tianxu-chen-exempt-glyph",
+        "section": "天虛",
+        "printed_branch": "辰",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 37,
+        "raw_wikitext_line_1_based": 1951,
+        "short_scan_anchor": "未免役征途",
+        "interpretive_limit": "Scan 免 rather than raw 兔; no separate timing predicate.",
+        "event_outcome": null,
+        "score": null,
+        "raw_variant": "未兔役征途"
+      },
+      {
+        "id": "tianxu-si-midlife",
+        "section": "天虛",
+        "printed_branch": "巳",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 37,
+        "raw_wikitext_line_1_based": 1957,
+        "short_scan_anchor": "中年方運到",
+        "interpretive_limit": "Stage descriptor only; no elapsed age cutoff.",
+        "event_outcome": null,
+        "score": null
+      },
+      {
+        "id": "hongluan-wu-sex-midlife",
+        "section": "紅鸞",
+        "printed_branch": "午",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 59,
+        "raw_wikitext_line_1_based": 2269,
+        "short_scan_anchor": "男子且循常／中年榮且貴",
+        "interpretive_limit": "Midlife clause follows the male qualification; female wording separately stated, no universal or numeric age.",
+        "event_outcome": null,
+        "score": null,
+        "gender_qualifier": "male",
+        "numeric_age": null
+      },
+      {
+        "id": "hongluan-shen-negation",
+        "section": "紅鸞",
+        "printed_branch": "申",
+        "source_id": "nlc_xudaozang_vol168",
+        "pdf_page_1_based": 59,
+        "raw_wikitext_line_1_based": 2281,
+        "short_scan_anchor": "鸞不入申鄉",
+        "interpretive_limit": "Printed 申 heading and negative clause coexist; cannot generate positive natal placement predicate.",
+        "event_outcome": null,
+        "score": null,
+        "positive_placement": null
+      }
+    ]
+  },
+  "selected_birth_hour_condition_checks": {
+    "status": "Selected further image checks; distinct from parental markers. No new confirmed glyph equivalence or calendar ages.",
+    "rows": [
+      {
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_page_1_based": 16,
+        "raw_line": 129,
+        "anchor": "初運平平／晚運亨通",
+        "interpretive_limit": "Literal early/later 運, not 初限 or an exact age."
+      },
+      {
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_page_1_based": 20,
+        "raw_line": 157,
+        "anchor": "妻宜兩硬／子必先虛",
+        "interpretive_limit": "Obscure terms remain separate; no inferred compatibility or child-event age."
+      },
+      {
+        "source_id": "nlc_xudaozang_vol167",
+        "pdf_page_1_based": 23,
+        "raw_line": 179,
+        "anchor": "中未則吉",
+        "interpretive_limit": "Glyph shape supports raw 未; contextual 中末 candidate retained, not a confirmed correction or numerical age."
       }
     ]
   }

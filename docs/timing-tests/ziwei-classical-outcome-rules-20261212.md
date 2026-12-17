@@ -31,13 +31,13 @@ This is a conditional star-combination rule, not a single-star trigger. The same
 
 ### 2. North/South Dipper five-year and six-month subdivision
 
-Vol. III, the same section (lines 269–273), assigns the North/South Dipper according to sex and year polarity:
+Vol. III, 論行限分南北斗 (lines 269–273), assigns the North/South Dipper according to sex and year polarity:
 - Yang male and Yin female: South Dipper;
 - Yin male and Yang female: North Dipper.
 
 The text assigns the North-Dipper star effects to the upper five years of the major limit and the first half-year of the minor limit. South-Dipper effects belong to the lower five years and second half-year of the minor limit.
 
-The major-limit five-year split and minor-limit six-month split are represented as separate timing coordinates, even though the source explains them together.
+The major-limit five-year split and minor-limit six-month split are represented as separate timing coordinates. The [source-local star classification and period diagnostic](ziwei-quanshu-dipper-periods-20261217.md) recovers the numbered Dipper families and six source-passage classifications, with conflicting assistant-star labels and no assumed minor half-year cutoff.
 
 ### 3. Major limit, minor limit and annual Tai Sui are distinct layers
 
@@ -79,7 +79,7 @@ Three digital transcriptions—Wikisource Vol. III lines 297–310, Shidian Vol.
 
 The Goat-row mnemonic refers to pig/chicken, agreeing with Shidian and Nanyang's displayed prose rather than Wikisource's dog/chicken prose. The closing dog/pig verse differs between the snake token (Wikisource) and Tuo-star token (Shidian, Nanyang); neither is promoted to a timed predicate. Each atom returns an individual true/false/unknown comparison, not a compound trigger or forecast. The empty 亥 coordinate row is explicitly incomplete, not a negative prediction. The birth-year calendar, 歲限 referent, generic limit role, star layer and cross-clause conjunctions remain unfrozen.
 
-The same three digital witnesses (Vol. III 259–262, Shidian Vol. V 52–54 and [Nanyang section 50](https://www.chenshupaipan.com/books/1/3281.html), line 6) also explicitly place Tian Shang at 子, Tian Shi at 寅, and the 歲限 coordinate at 丑 as a clamp example. [A separate diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) compares the exact named example, a circular ordered-neighbor hypothesis, and a circular unordered-neighbor hypothesis. Only the exact example is directly attested: the generalized hypotheses are intentionally not source-established rules. Star layer and period role remain unspecified.
+The same three digital witnesses (Vol. III 259–262, Shidian Vol. V 52–54 and [Nanyang section 50](https://www.chenshupaipan.com/books/1/3281.html), line 6) also explicitly place Tian Shang at 子, Tian Shi at 寅, and the 歲限 coordinate at 丑 as a clamp example. [A separate diagnostic](../../tools/timing_tests/ziwei_quanshu_source_diagnostics.py) compares the exact named example, a circular ordered-neighbor hypothesis, and a circular unordered-neighbor hypothesis. The exact example is directly attested; a [separate multiple-example audit](ziwei-quanshu-clamp-childhood-geometry-20261217.md) finds seven examples consistent with bilateral adjacency and one conflicting example. The generalized hypotheses are intentionally not universal source-established rules. Star layer and period role remain unspecified.
 
 ### 7. Twelve-branch annual outcome table: 36 source clauses
 
@@ -229,3 +229,5 @@ All rules remain **not tested**. The second witness expands the textual-variant 
 - Existing project comparison: [Four Transformations and transit variants](ziwei-transformations-transits-20261210.md).
 
 **Privacy:** this registry contains only public classical text and public software-method documentation. No personal birth records, interviews, or private event evidence were used or published.
+
+The same [geometry audit](ziwei-quanshu-clamp-childhood-geometry-20261217.md) shows the childhood verse ages 1–6 and 15 are directly recoverable but either uninterrupted adjacent progression from age 6 fails the age-15 anchor. Ages 7–14 remain unknown.

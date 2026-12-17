@@ -204,7 +204,7 @@
       "author": "毅之",
       "publisher": "廣西省政府總務處統計室",
       "series": "廣西統計叢書第十五種",
-      "publication_date": "1938-05",
+      "publication_date": "1938-06",
       "foreword_date": "1938-06-01",
       "source_type": "1938 provincial-government monograph with a later handwritten annotation",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
@@ -219,10 +219,10 @@
         "The handwritten annotation is not part of the printed 1938 text and is undated/unsigned; author and provenance are unresolved.",
         "The original 1942 provincial order has not been located.",
         "The final handwritten phrase after the 120°E reference is not securely legible.",
-        "The 1942-11-01 statement in the scanned copy is a separate handwritten annotation, not part of the May 1938 printed text.",
+        "The 1942-11-01 statement in the scanned copy is a separate handwritten annotation, not part of the June 1938 printed text.",
         "The 1942 annotation is not an original 1942 order and does not by itself establish the actual local clock-change date."
       ],
-      "source_locator": "NLC scan PDF page 3 contains an undated handwritten note; the printed text on PDF pages 5–7 documents the 110°E standard and time-signal procedures."
+      "source_locator": "NLC scan, colophon PDF p30 explicitly prints June 1938; preface and foreword are separately dated; p15 / printed p8 gives the retrospective August 1933 directive."
     },
     "Shenbao_1922": {
       "title": "申報, 1922-05-01, article on China’s five standard-time zones",
@@ -493,22 +493,23 @@
       "publication_date": "1933-09",
       "source_type": "primary provincial-government report containing the approval order",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/NLC511-027032013010985-20171_%E5%BB%A3%E8%A5%BF%E7%9C%81%E9%87%87%E5%AE%9A%E6%A8%99%E6%BA%96%E6%99%82%E5%88%BB%E4%B9%8B%E7%B6%93%E9%81%8E.pdf",
-      "source_locator": "NLC scan; PDF page 3 contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01; PDF pages 5–7 describe the 110°E standard and implementation procedures.",
+      "source_locator": "NLC scan; printed p1/PDF p2 signed preface has first implementation date; PDF p3 contains provincial instruction 秘字第五七八四號 dated 1933-09-01; PDF pp5–7 describe the 110°E standard and procedures.",
       "supports": [
         "Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approves the proposed provincial standard-time plan.",
         "The report selects 110°E as the provincial standard meridian, equivalent to UTC+07:20 mean solar time.",
         "The report describes clock coordination for government offices, transport, radio/telegraph and noon time signals.",
         "The original provincial instruction No. 5784 is dated ROC 22-09-01 (1933-09-01) and approves the 110°E provincial standard-time proposal.",
-        "The dossier includes an application dated ROC 22-08-26 (1933-08-26) and separately labels a compact notation, “二二九五一五”, as the first day of implementation; that notation is not safely normalized to a calendar date or time.",
+        "The dossier includes an application dated ROC 22-08-26 (1933-08-26). Direct visual review of the preface, printed p1/PDF p2, reads 二二、九、十五 and identifies it as the first implementation day (1933-09-15); prior OCR was misread.",
         "The 110°E standard is 40 minutes behind the 120°E Zhongyuan meridian; the dossier describes provincial time-signal and clock-synchronization arrangements."
       ],
       "limitations": [
-        "The 1933-09-01 date is the approval-order date; the report does not separately state the first day of implementation.",
+        "The 1933-09-01 approval order and author-reported 1933-09-15 first implementation day are distinct; exact hour and individual compliance are not established.",
         "This report does not establish the later 1938/1939 wartime changes.",
-        "Do not treat the 1933-09-01 approval date as the first-use date: the report separately records “二二九五一五” as the first implementation day, but the compact notation remains undecoded.",
-        "The 1938 provincial compilation reports a province-wide notice in August 1933 and Executive Yuan approval in September 1933; the chronology and the report’s first-use notation are not fully reconciled.",
-        "The exact first-use day/time remains unresolved; the report establishes the approval instrument and year, not a normalized operational timestamp."
-      ]
+        "The 1938 provincial compilation retrospectively describes an August province-wide directive and September Executive Yuan approval; retain directive and implementation dates as distinct source claims.",
+        "The signed preface establishes an author-reported day, not a normalized clock-transition instant or proof of household clock use."
+      ],
+      "reported_implementation_date": "1933-09-15",
+      "implementation_date_scan_locator": "printed p1 / PDF p2, last two columns of signed preface"
     },
     "Guangxi_1942_HandwrittenAnnotation": {
       "title": "Undated handwritten annotation in 廣西標準時 (1938 monograph), PDF page 3",
@@ -516,7 +517,7 @@
       "publication_date": null,
       "source_type": "undated handwritten annotation on a scanned government monograph; not the original order",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC416-08jh009955-8845_%E5%BB%A3%E8%A5%BF%E6%A8%99%E6%BA%96%E6%99%82.pdf",
-      "source_locator": "NLC scan PDF page 3, preliminary page above the printed foreword; the printed monograph is dated 1938-05 and the foreword 1938-06-01.",
+      "source_locator": "NLC scan PDF p3, preliminary page above printed foreword; colophon PDF p30 specifies June 1938, foreword 1938-06-01.",
       "supports": [
         "The annotation reports that, for the South China war situation and military communications, the province had approval to change to the 120°E standard from 1942-11-01.",
         "The date 1942-11-01 and the 120°E meridian are legible in the handwritten note."
@@ -1325,6 +1326,75 @@
       "limitations": [
         "Regional administrative order, not the independently cited national cross-zone railway order in Traffic Gazette v11 issue14; their relation, later changes and timing-station details require the national original.",
         "Train-operation clock differs from office hours; no station-specific civil, household or birth-register clock, actual compliance, DST observation, or end date is proved."
+      ]
+    },
+    "Guangxi_Gazette_NLCPress_2021_91vol": {
+      "title": "广西省政府公报（全九十一册）",
+      "publisher": "国家图书馆出版社",
+      "compiler": "广西壮族自治区图书馆",
+      "url": "https://www.nlcpress.com/ProductView.aspx?Id=11681",
+      "publication_date": "2021-11-30",
+      "source_type": "official publisher catalogue and volume-level table of contents; acquisition lead only",
+      "catalogue_metadata": {
+        "isbn": "978-7-5013-7311-6",
+        "volume_count": 91,
+        "target_volumes": [
+          {
+            "volume": 38,
+            "issue_start": 40,
+            "issue_end": 77,
+            "coverage_start": "1937-12-28",
+            "coverage_end": "1938-02-11"
+          },
+          {
+            "volume": 48,
+            "issue_start": 446,
+            "issue_end": 484,
+            "coverage_start": "1939-04-21",
+            "coverage_end": "1939-06-04"
+          },
+          {
+            "volume": 49,
+            "issue_start": 485,
+            "issue_end": 506,
+            "coverage_start": "1939-06-06",
+            "coverage_end": "1939-06-30"
+          },
+          {
+            "volume": 76,
+            "issue_start": 1496,
+            "issue_end": 1534,
+            "coverage_start": "1942-09-26",
+            "coverage_end": "1942-11-11"
+          },
+          {
+            "volume": 77,
+            "november_index_page": 241,
+            "november_index_issue_start": 1526,
+            "november_index_issue_end": 1549
+          }
+        ]
+      },
+      "supports": [
+        "The 91-volume facsimile series is compiled by the Guangxi Zhuang Autonomous Region Library. Volume 76 brackets the reported 1942-11-01 transition; volume 77 has a November index; volume 38 includes 1938 issue 54 and volumes 48–49 cover the 1939 national-policy period."
+      ],
+      "limitations": [
+        "Catalogue/contents only. Actual orders, local adoption, exact issue pages and copying access are unverified; no clock default or offset follows from this acquisition lead."
+      ]
+    },
+    "RailwayMagazine1935V1No4_MinistryAugustReport": {
+      "title": "鐵路雜誌 1935 vol. 1 no. 4, Railway Ministry August affairs report",
+      "publication_date": "1935",
+      "source_type": "contemporary ministry affairs report reproduced in periodical; directly inspected scan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/NLC404-01J002279-58178_%E9%90%B5%E8%B7%AF%E9%9B%9C%E8%AA%8C_1935%E5%B9%B41%E5%8D%B74%E6%9C%9F.pdf#page=108",
+      "source_locator": "printed p10 / cumulative p100 / PDF p108, heading 甲、規定各路標準時刻 in 八月份鐵道部部務報告",
+      "reported_implementation_date": "1935-07-25",
+      "supports": [
+        "The ministry report says the standardization began on July 25 of that year, excluding Northeast railways using Changbai time; national railways use Zhongyuan standard for synchronized operations and daily broadcast calibration.",
+        "Ping-Sui 平地泉 and Longhai 潼關 station clocks use Longshu; train arrival is calculated on the Zhongyuan reference, with westbound subtraction and eastbound addition of one hour at those points."
+      ],
+      "limitations": [
+        "Railway institution and station procedures only; no municipal/residential civil-clock inference, exact transition hour, compliance proof or verified cessation date. Not the underlying original ministry order or the 1948 national railway gazette."
       ]
     }
   },
@@ -2742,7 +2812,7 @@
       ],
       "start_year_min": 1933,
       "end_year_max": 1938,
-      "start_date": null,
+      "start_date": "1933-09-15",
       "end_date": null,
       "offset_seconds": 26400,
       "time_basis": "Guangxi provincial standard time at 110°E",
@@ -2755,7 +2825,7 @@
         "telegraph",
         "public-time-signal"
       ],
-      "adoption_status": "110°E provincial standard documented in the 1933 report and still printed in the May 1938 monograph; a later 1938 wartime change is reported but exact day is unknown.",
+      "adoption_status": "Author-reported first day of implementation 1933-09-15; 110°E documented in 1933 report and the June 1938 monograph; exact later wartime change day unknown.",
       "evidence_grade": "official_provincial_monograph",
       "default_eligible": false,
       "source_ids": [
@@ -2763,12 +2833,12 @@
         "Guangxi_StandardTime_1933_Report",
         "FengLei_2020_TimeZonePolitics"
       ],
-      "notes": "The 1933 report contains Guangxi Provincial Government instruction 秘字第五七八四號 dated 1933-09-01 approving the proposed 110°E standard; no separate first-use day is stated. The May 1938 monograph still prints 110°E. Feng Lei 2020 reports a later 1938 switch to Zhongyuan time, but the specific local change order/date has not been retrieved. Keep the 1938 110°E and UTC+08 candidates separate. The 1938 booklet also reproduces a 1937-10 operational amendment while retaining 110°E; this is an operating-procedure change, not a new meridian.",
-      "start_boundary_status": "The 1938 provincial booklet reports an August 1933 province-wide notice and September Executive Yuan approval; the 1933 dossier records application 1933-08-26 and provincial directive No. 5784 dated 1933-09-01, then separately labels “二二九五一五” as the first implementation day. The notation is not normalized. August 1 is only a month-level lower bound; no exact first-use date is established.",
-      "start_not_before": "1933-08-01",
+      "notes": "Provincial instruction No. 5784 (1933-09-01) approves 110°E. Signed preface of 1933 report (printed p1/PDF p2) independently reports first implementation September 15. The June 1938 publication still describes 110°E; Feng Lei reports a within-1938 change to Zhongyuan, exact order unverified. Retain 1938 alternatives, and separate 1937-10 operating-procedure amendment. No individual clock compliance or transition hour inferred.",
+      "start_boundary_status": "The August 1933 notice in the 1938 monograph is retrospective; the original dossier records application 1933-08-26, approval 1933-09-01 and its signed preface author-reports first implementation 1933-09-15. Earlier OCR 二二九五一五 withdrawn after visual inspection. Day-level candidate only, no exact time.",
       "policy_approval_date": "1933-09-01",
-      "candidate_first_use_notation": "二二九五一五",
-      "start_date_precision": "not_before_day"
+      "candidate_first_use_notation": "二二、九、十五",
+      "start_date_precision": "exact_day",
+      "reported_implementation_date": "1933-09-15"
     },
     {
       "rule_id": "guangxi-local-standard-120e-from-1942-11-01",
@@ -3590,6 +3660,65 @@
         "government-policy"
       ],
       "notes": "Local regional office hours may follow the corresponding administrative clock; no actual office-specific offset is attested. The train-operation offset must not be substituted."
+    },
+    {
+      "start_year_min": 1935,
+      "end_year_max": 1935,
+      "start_date": "1935-07-25",
+      "end_date": null,
+      "evidence_grade": "contemporary_ministry_report_direct_scan",
+      "default_eligible": false,
+      "source_ids": [
+        "RailwayMagazine1935V1No4_MinistryAugustReport"
+      ],
+      "adoption_status": "Contemporary August ministry report states implementation from 1935-07-25.",
+      "start_date_precision": "exact_day",
+      "end_boundary_status": "1935 is the direct evidence research window; no actual cessation date is asserted.",
+      "rule_id": "railway-1935-common-zhongyuan-reference",
+      "region_scope": [
+        "national_railways_non_northeast",
+        "ping_sui_railway",
+        "longhai_railway",
+        "pingdiquan_station",
+        "tongguan_station"
+      ],
+      "offset_seconds": 28800,
+      "meridian_deg_east": 120,
+      "time_basis": "common Zhongyuan railway operations and radio calibration reference",
+      "clock_context": [
+        "railway",
+        "train-operations",
+        "signal-reference"
+      ],
+      "notes": "Excludes Northeast railways from the common-clock prescription. The two explicitly named Longshu station clocks are separate from train arrival reference; no civil default."
+    },
+    {
+      "start_year_min": 1935,
+      "end_year_max": 1935,
+      "start_date": "1935-07-25",
+      "end_date": null,
+      "evidence_grade": "contemporary_ministry_report_direct_scan",
+      "default_eligible": false,
+      "source_ids": [
+        "RailwayMagazine1935V1No4_MinistryAugustReport"
+      ],
+      "adoption_status": "Contemporary August ministry report states implementation from 1935-07-25.",
+      "start_date_precision": "exact_day",
+      "end_boundary_status": "1935 is the direct evidence research window; no actual cessation date is asserted.",
+      "rule_id": "railway-1935-pingdiquan-tongguan-longshu-station-clock",
+      "region_scope": [
+        "pingdiquan_station",
+        "tongguan_station"
+      ],
+      "offset_seconds": 25200,
+      "meridian_deg_east": 105,
+      "time_basis": "Longshu station clock, distinct from Zhongyuan train arrival reference",
+      "clock_context": [
+        "railway",
+        "station-clock",
+        "inter-zone"
+      ],
+      "notes": "Ping-Sui Pingdiquan and Longhai Tongguan are the named points. Subtract one hour westbound, add one eastbound; operation time remains Zhongyuan reference. No application to neighboring city or other stations."
     }
   ],
   "dst_overlays": [
@@ -3886,7 +4015,7 @@
     "Harbin 1932: Manchukuo government time was based on Xinjing from 1932-04-01; Harbin-centered-area implementation began 1932-11-15 and the CER changed at 1932-11-17 midnight. The actual non-railway household/birth-register clock used during the overlap remains unknown.",
     "Manchukuo 1937: the 1937 almanac confirms the 135°E meridian. The 2018 study reports an August 1936 regulation effective 1937-01-01, but the original regulation image has not been directly inspected.",
     "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
-    "Guangxi 1933 first-use notation “二二九五一五” remains undecoded; approval on 1933-09-01 is established, but the exact first-use day/time is not.",
+    "Guangxi 1933 signed preface author-reports first implementation 1933-09-15 (approval 1933-09-01); precise transition hour and actual local clock compliance remain unknown.",
     "Guangxi 1942-11-01 change to 120°E remains a claim from an undated handwritten annotation; original 1942 order not found. A 1946 newspaper places Guangxi in Longshu, but the exact wartime change and postwar return dates remain unknown.",
     "Guangxi archive acquisition lead: NCCU project item A0154 lists Gazette issues 1500–1576 (1942 October–December); NII AA12806367 lists the separate 1937–1949 microfilm run at the National Museum of Ethnology. Neither catalogue verifies the clock order or the local change; exact issue/page and access remain outstanding.",
     "1945 Ministry letter confirms Executive Yuan revision approval by 1945-11-26; exact separate approval/effective date and local implementation remain unknown; original gazette published 1945-12-29.",

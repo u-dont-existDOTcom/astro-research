@@ -69,4 +69,64 @@ def compare_clamp_example(*, tian_shang_branch: int, tian_shi_branch: int,
     }
 
 
-__all__ = ["classify_zi_hour_ke", "compare_clamp_example"]
+
+# Eight individually located worked examples, not a universal geometry rule.
+# Branch indices are Rat=0; preserve the anomalous last example's target overlap.
+CLAMP_FIXTURES = (
+    ("tian_shang_tian_shi", "歲限", 1, "天傷", 0, "天使", 2, 262),
+    ("chang_qu", "命", 1, "文昌", 2, "文曲", 0, 584),
+    ("yang_tuo", "命/忌", 8, "擎羊", 9, "陀羅", 7, 701),
+    ("kui_yue", "命", 4, "天魁", 3, "天鉞", 5, 723),
+    ("zuo_you", "命", 1, "左輔", 0, "右弼", 2, 733),
+    ("lu_quan", "命", 0, "祿", 11, "權", 1, 763),
+    ("sun_moon", "財帛", 7, "太陽", 6, "太陰", 8, 804),
+    ("jie_kong_anomaly", "命", 11, "劫", 0, "空", 11, 771),
+)
+
+
+def paired_flank_candidate(*, target_branch: int, actor_a_branch: int,
+                           actor_b_branch: int) -> bool:
+    """Compare supplied placements to the unordered bilateral-neighbor candidate."""
+    for n,v in (("target",target_branch),("actor_a",actor_a_branch),("actor_b",actor_b_branch)):
+        _branch(v,n)
+    return {actor_a_branch,actor_b_branch}=={(target_branch-1)%12,(target_branch+1)%12}
+
+
+def clamp_fixture_comparisons() -> list[dict]:
+    """Return eight textual fixtures and geometry results; no outcomes."""
+    rows=[]
+    for key,role,target,a,ab,b,bb,line in CLAMP_FIXTURES:
+        rows.append(dict(fixture_id=key,target_role=role,target_branch=target,
+                         actor_a=a,actor_a_branch=ab,actor_b=b,actor_b_branch=bb,
+                         source_url=WITNESSES["wikisource_vol3"]["url"],source_line=line,
+                         reported_as_clamp=True,
+                         paired_flank_candidate_match=paired_flank_candidate(target_branch=target,
+                             actor_a_branch=ab,actor_b_branch=bb),
+                         star_layer=None,event_outcome=None,score=None))
+    return rows
+
+
+# Source Vol II headings lines 58–69 supply this zero-indexed order; actual
+# childhood verse (l304) supplies 1–6 and 15 only.
+CHILDHOOD_LITERAL_PALACES = {1:0, 2:4, 3:5, 4:2, 5:10, 6:8, 15:0}
+
+
+def childhood_literal_placement(age_ordinal: int) -> dict:
+    """Recover only attested mnemonic slots, no actual age convention or interpolation."""
+    if type(age_ordinal) is not int or not 1<=age_ordinal<=15:
+        raise ValueError("age ordinal must be 1..15")
+    return {"ordinal":age_ordinal,"named_house_index":CHILDHOOD_LITERAL_PALACES.get(age_ordinal),
+            "age_convention":None,"event_outcome":None,"score":None}
+
+
+def childhood_adjacent_endpoint_diagnostic() -> tuple[dict,dict]:
+    """Both uninterrupted one-house continuations fail the age-15 anchor."""
+    return tuple({"direction":d,"age6_house_index":8,"steps":9,
+                  "candidate_age15_house_index":(8+9*d)%12,
+                  "source_age15_house_index":0,"match":(8+9*d)%12==0}
+                 for d in (1,-1))
+
+
+__all__ = ["classify_zi_hour_ke", "compare_clamp_example", "CLAMP_FIXTURES",
+           "paired_flank_candidate","clamp_fixture_comparisons","childhood_literal_placement",
+           "childhood_adjacent_endpoint_diagnostic"]

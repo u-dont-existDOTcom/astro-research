@@ -59,3 +59,24 @@ Selected clause/domain review directly compared all 16 later occurrences with Vo
 The unpunctuated 申 lower and 亥 middle phrases and the 戌 lower 出家 wording explicitly retain interpretive limits; no exact ages, childbearing ages, marriage events or clock-minute cutoffs are derived from these terms. The seven existing confirmed character variants remain unchanged; the 戌 middle variant note's raw-line pointer is corrected to 173. The selected editorial tags and event domains are evidence-coverage aids, not outcome rules or a scoring rubric.
 
 Full character-level collation and the operational mapping from clock time to ordinal slots are incomplete. These are historical source diagnostics only; no person, record or empirical outcome entered this analysis.
+
+
+## 17 December — selected condition and natal verse check
+
+A further independent direct scan review kept the birth-hour p16/raw129
+initial/later 運 distinction, p20/raw157 obscure spouse/child qualifiers, and
+p23/raw179 未-shaped glyph versus contextual 末 candidate. These are not new
+confirmed glyph substitutions or numeric ages and do not alter the parental
+opening-marker counts.
+
+The same review added separate natal verse evidence (NLC Vol168 pp32, 36, 37,
+59; raw lines 1871, 1883, 1925, 1951, 1957, 2269, 2281). The Sky phrase occurs
+under two different named star/branch verses, not a new independent natal
+opening heading; scan reads 波 instead of 彼, and 免 instead of 兔 in the
+respective separate verses. A Red Luan 午 clause explicitly distinguishes male
+midlife wording from female wording, without numerical age; under the 申
+heading there is a negative placement phrase, not a positive branch rule.
+Vol168 p35/raw1917 preserves a temporal encounter and a separate combined
+condition without assigning the spatial geometry or layer. All remain in the
+registry as selected image-attested evidence, not predictive predicates or
+a rewrite of the opening-prose dignity table.

@@ -12,7 +12,8 @@
         "安流年斗君訣",
         "安童限訣",
         "安流禄流羊流陀訣",
-        "十二宮太歲殺祿訣"
+        "十二宮太歲殺祿訣",
+        "論諸星分屬南北斗, lines 345–371 and individual star openings lines 680–1158"
       ],
       "edition_status": "Transcription witness; edition lineage and variant readings not yet critically established."
     },
@@ -190,6 +191,33 @@
         "Some timing phrases and stem polarity readings are ambiguous."
       ],
       "transcription_url": "https://zh.wikisource.org/zh-hans/紫微斗数"
+    },
+    "quanshu_volume_1": {
+      "title": "紫微斗數全書, 卷一",
+      "url": "https://zh.wikisource.org/zh-hant/紫微斗數全書/卷一",
+      "source_type": "digital transcription",
+      "relevant_sections": [
+        "諸星問答論, lines 392–645"
+      ],
+      "edition_status": "Not independently established physical edition."
+    },
+    "shidian_guji_new_carving_vol3": {
+      "title": "新锓希夷陳先生紫微斗數全書 卷三",
+      "url": "https://www.shidianguji.com/book/SDZJ0170/chapter/1jvzooy7dkbhh",
+      "source_type": "digital transcription",
+      "relevant_sections": [
+        "論諸星分屬南北斗, lines 192–238"
+      ],
+      "edition_status": "Closely aligned with Nanyang digital text; independent print lineage not verified."
+    },
+    "nanyang_seven_volume_vol3": {
+      "title": "南陽堂刊本 紫微斗數全書 卷之三・論（一）",
+      "url": "https://www.chenshupaipan.com/books/1/3238.html",
+      "source_type": "digital transcription",
+      "relevant_sections": [
+        "section 23, original line 8"
+      ],
+      "edition_status": "Closely aligned with Shidian digital text; independent print lineage not verified."
     }
   },
   "rules": [
@@ -227,7 +255,7 @@
     {
       "rule_id": "quanshu-v3-north-south-dipper-five-year-split",
       "source_id": "quanshu_volume_3",
-      "source_locator": "Vol. III, 論大限十年禍福何如, lines 269-273",
+      "source_locator": "Vol. III, 論行限分南北斗, lines 269–273",
       "rule_type": "timing_coordinate",
       "timing_scope": "major_limit_subperiod",
       "conditions": [
@@ -244,8 +272,10 @@
       "empirical_status": "not tested",
       "limitations": [
         "The source explicitly binds the five-year and six-month subdivisions to the sex/polarity and North/South Dipper rule.",
-        "Preserve the source convention as a parameter; do not silently modernize it."
-      ]
+        "Preserve the source convention as a parameter; do not silently modernize it.",
+        "Favorable family and chronological halves are separate; cannot reverse halves by gender or infer favorable outcome. Six source-local star classification witnesses differ, and joint/central/omitted labels do not establish a chronological half."
+      ],
+      "implementation": "ziwei_quanshu_dipper_periods.compare_dipper_periods; supplied ordinals only"
     },
     {
       "rule_id": "quanshu-v3-major-minor-tai-sui-interaction",
@@ -606,8 +636,9 @@
       "temporal_resolution": "childhood age sequence",
       "empirical_status": "source_mapped_not_tested",
       "limitations": [
-        "Exact age boundaries and the sequence should be checked against a second edition before implementation."
-      ]
+        "Ages 1–6 and 15 explicitly named; 7–14 unknown. Both uninterrupted signed adjacent-house continuations from Career at age 6 fail Life at age 15 under own numbered Vol II house order. No age/time convention admitted."
+      ],
+      "implementation": "ziwei_quanshu_source_diagnostics.childhood_literal_placement and childhood_adjacent_endpoint_diagnostic; no interpolation"
     },
     {
       "rule_id": "iztro-v2-6-5-flow-day-hour-palaces",
@@ -15137,6 +15168,28 @@
       "status": "LOOKUP_RECOVERED_BUT_APPLICATION_UNRESOLVED",
       "rule": "The same Vol III transcription gives per-star dignity categories. Preserve exact categories and compare them to annual headings diagnostically only.",
       "non_substitute": "Do not equate 入庙 with 庙旺, do not treat every non-庙 category as a single adverse state, and do not impose an all-stars/any-star aggregation rule."
+    },
+    "dipper_period_halves": {
+      "status": "ordinal diagnostics only",
+      "classification_witnesses": [
+        "quanshu_volume_1",
+        "quanshu_volume_2",
+        "shidian_guji_new_carving_vol3",
+        "nanyang_seven_volume_vol3"
+      ],
+      "timing_witnesses": [
+        "quanshu_volume_3",
+        "shidian_guji_new_carving_vol5",
+        "nanyang_seven_volume_vol5"
+      ],
+      "conflict": "Wikisource Vol II summary assigns Zuo Fu and You Bi North; its individual openings, Shidian and Nanyang assign joint. 19 named principal stars vs stated 18.",
+      "calendar_half_year_boundary": null,
+      "score": null
+    },
+    "paired_clamp_geometry": {
+      "status": "Seven of eight explicit Vol III examples fit an unordered adjacent flank; line 771 puts actor Kong on Life target. No emendation or universal geometry claim.",
+      "module": "ziwei_quanshu_source_diagnostics",
+      "score": null
     }
   }
 }

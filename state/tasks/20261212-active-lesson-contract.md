@@ -223,3 +223,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Direct scan paraphrase/domain coverage now spans all 37 ordinal birth-hour occurrences; selected review is not exhaustive character collation. Editor-reported competing geometries and elemental maps remain separate from page-verified primary sources.
 - Exact archival reel identification supports acquisition, not contents or clock change. Public source catalogue references only; no correspondence or personal data.
 - 831 full tests, parent focused 18, lane focused 24/39/26+7/8; canonical preflight and audit 0 errors/4 existing warnings. Parent observer 13.70s/545.46s, zero forced redundant greens. No method scoring or new historical default.
+
+## 2026-12-17 — institutional clocks and Dipper/childhood periods
+
+- Separate application, approval, explicit implementation date, exact switch hour and demonstrated compliance. Railway reference, station-local clocks and ordinary civil clocks are distinct. A catalogue issue range allows acquisition, not a factual clock claim.
+- Named source classification and ordinal splits are not date or outcome predictors. Joint/central/unknown roles are distinct. An inconsistent worked example is a literal diagnostic, not authority to silently repair a witness; missing childhood years are unresolved.
+- Selected source-image checks preserve literal readings, nearby qualifications and domain meaning without extrapolating a complete collation.
+- 77 focused, 840 full tests in the established virtualenv. Initial system-Python full run invalid due to missing dependencies; corrected. Observer 22.92s/796.78s, no forced redundant-green time. Use the project interpreter before full verification. No private research evidence published.
