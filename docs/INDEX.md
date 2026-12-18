@@ -2,6 +2,10 @@
 
 ## Timing-method source research
 
+- [Lilly six-key comparison pilot](timing-tests/lilly-key-comparison-20261218.md)
+- [Lilly position-circle geometry](timing-tests/lilly-position-circle-20261218.md)
+- [Quanshu bounded annual financial candidate](timing-tests/ziwei-quanshu-annual-financial-candidate-20261218.md)
+
 - [Timing-test overview and synthetic controls](timing-tests/README.md)
 - [Source-method coverage matrix](timing-tests/source-method-coverage-20261206.md)
 - [Range-aware controls](timing-tests/range-controls.md)

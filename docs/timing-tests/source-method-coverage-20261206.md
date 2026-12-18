@@ -181,3 +181,9 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Lilly printed calendar](lilly-printed-calendar-revolution-20261218.md): 355/366 numeric cells read; 353 agree with common-year reconstruction, extra February 29 and +200 May 20; 191 are one below leap reconstruction. Eleven incomplete glyphs remain unknown.
 - [Independent Three-Day Palace lunar comparators](xingxue-three-day-lunar-comparators-20261218.md): direct Qing Yuheng witness and Xingxue juan 6 verse/prose, inclusive ±2 lodge-index comparator matches printed Tail example, physical three-day astronomical motion and symbolic Xudaozang Body-backed locus distinct.
 - [Harbin timeline](china-harbin-time-timeline-20261212.md): 1919 relative +20m; 1928–1932 JTB publications support +08:26 railway candidates and two SMR guides corroborate +26-minute difference. Publication-date windows only; still no universal offset or body of independent annual observations.
+
+### Bounded comparison adapters and source geometry (2026-12-18)
+
+- [Lilly six-key pilot](lilly-key-comparison-20261218.md) — same 40 modern angular arcs with six distinct keys; exact numerical baseline parity, unrankable constant exposure and separately defined raw-excess comparison; 17 invented fixture/decoy charts. This is outside the original 90-column registry and not a full-search validation.
+- [Lilly position circle](lilly-position-circle-20261218.md) — 44 literal term-boundary OD coordinates, 42 within five arcminutes under an explicit assumed obliquity; no exact Argolus reconstruction.
+- [Quanshu annual financial arm](ziwei-quanshu-annual-financial-candidate-20261218.md) — 12 branch rows, 23 explicit financial arms with individual principal-star same-palace encounter as named hypothesis and exact annual interval binding. Contradictory directions coexist, unsupported clauses abstain, no combined judgment or scoring.

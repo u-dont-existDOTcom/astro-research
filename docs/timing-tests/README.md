@@ -147,3 +147,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Quanshu Emperor antecedent context](ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
 - [Xudaozang period actor bindings](ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
 - [Three-Day Palace independent lunar comparators](xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.
+
+- [Six-clock primary-direction pilot](lilly-key-comparison-20261218.md) — common modern arcs, legacy parity, missing-cell and constant-exposure handling, invented decoy run and frozen independent runner.
+- [Lilly position-circle geometry](lilly-position-circle-20261218.md) — fixed signed poles and separate modern Regiomontanus-plane comparator; 44 source term-boundary checks.
+- [Quanshu annual financial candidate](ziwei-quanshu-annual-financial-candidate-20261218.md) — 23 source-explicit financial arms with one-encounter hypothesis, interval bindings and abstentions; no event score.
