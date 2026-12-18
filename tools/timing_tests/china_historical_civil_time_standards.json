@@ -637,8 +637,10 @@
       ],
       "limitations": [
         "The decree does not name the month for “o próximo dia 17”. The original text alone does not settle 1942-10-17 versus 1942-11-17.",
-        "The two published interpretations are preserved separately: Project Armillary reads 17 October; the 2018 IANA mailing-list chronology reads 17 November."
-      ]
+        "The two published interpretations are preserved separately: Project Armillary reads 17 October; the 2018 IANA mailing-list chronology reads 17 November.",
+        "Direct bilingual issue summary also gives no rollback day/month and does not resolve the competing readings."
+      ],
+      "issue_summary_url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1942_10/MO_AH_PUB_BO_1942_10_00001_Grey.JPG"
     },
     "Macau_IANA_2018_TimeInMacau": {
       "title": "tz mailing-list discussion: Time in Macau",
@@ -1698,7 +1700,7 @@
         "Reports that at midnight June 1 Shanghai clocks were turned back by one hour; cites Xinmin Bao evening edition, June 1, 1949, p2, item on unifying time."
       ],
       "limitations": [
-        "Cited original Xinmin Bao page not inspected. Do not attribute rollback amount or exact fold to the municipal notice. No numeric old clock directly from cited secondary source."
+        "Original cited Xinmin Bao page now inspected separately and confirms relative rollback. Exact fold or numerical old clock still not stated; do not attribute magnitude to municipal notice."
       ]
     },
     "ROC_1949_Dst_April23_Provincial_Telegram": {
@@ -1723,6 +1725,159 @@
       ],
       "limitations": [
         "Original legacy image link not accessible. Transcription evidence only, no proof of mainland city implementation or precise transition clock-label convention during the civil war."
+      ]
+    },
+    "Macau_Portaria3434_1943_Gazette": {
+      "title": "Portaria n.º 3434, Boletim Oficial de Macau, Supplement to n.º 8, 1943-04-17, p.247",
+      "publication_date": "1943-04-17",
+      "signature_date": "1943-04-17",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1943_04/MO_AH_PUB_BO_1943_04_00014_Grey.JPG",
+      "source_locator": "Printed p.247, right column, order 3434, items 1 and 2; cites Article 1 of DIL 781 of 1942-10-10.",
+      "supports": [
+        "Orders colony clocks advanced one hour at 23:00 on 1943-04-30.",
+        "Public offices have a summer work schedule from May 1 to September 30, with special schedules allowed."
+      ],
+      "limitations": [
+        "No absolute meridian, numeric base offset or observed compliance. Interpreting 23:00 as the pre-change label is a separate convention."
+      ]
+    },
+    "Macau_Portaria3504_1943_Gazette": {
+      "title": "Portaria n.º 3504, Boletim Oficial de Macau, n.º 20, 1943-09-25, p.495",
+      "publication_date": "1943-09-25",
+      "signature_date": "1943-09-25",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1943_09/MO_AH_PUB_BO_1943_09_00022_Grey.JPG",
+      "source_locator": "Printed p.495, left column, order 3504, items 1 and 2; cites Article 1 of DIL 781 of 1942-10-10.",
+      "supports": [
+        "Orders the clocks set back one hour at 23:00 on 1943-09-30.",
+        "Public office winter work schedule from October 1 to April 30."
+      ],
+      "limitations": [
+        "No absolute meridian, numeric base offset or observed compliance. Interpreting 23:00 as the pre-change label is a separate convention."
+      ]
+    },
+    "Macau_DIL732_1941_Gazette": {
+      "title": "Diploma Legislativo n.º 732, Boletim Oficial de Macau, n.º 51, 1941-12-20, p.874",
+      "publication_date": "1941-12-20",
+      "signature_date": "1941-12-20",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1941_12/MO_AH_PUB_BO_1941_12_00014_Grey.JPG",
+      "source_locator": "Printed p.874, lower-left, Article 1; Article 3 office schedule separate; Article 10 immediate legal entry into force.",
+      "supports": [
+        "Prescribes one-hour advance of the colony clocks at 23:00 on 1941-12-21, after publication on December 20."
+      ],
+      "limitations": [
+        "Relative change only; no numerical meridian or old/new offsets. Effective law and clock change times differ. Clock label convention and actual compliance are not established by Article 1 alone."
+      ]
+    },
+    "Macau_Portaria204_1904_Gazette": {
+      "title": "Portaria n.º 204, Boletim Official de Macau, n.º 44, 1904, p.360",
+      "signature_date": "1904-10-21",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1904_10/MO_AH_PUB_BO_1904_10_00025_Grey.JPG",
+      "source_locator": "Printed p.360 leftmost column, order 204.",
+      "supports": [
+        "Adopts common time zone referenced to 120 degrees east of Greenwich for Macau peninsula and adjacent dependent islands from October 30 inclusive.",
+        "Advances clocks 25 minutes 50 seconds over mean time at S. Paulo do Monte fortress meridian."
+      ],
+      "limitations": [
+        "No hour of transition or observed prior household clock. Fortress mean-time offset +07:34:10 is arithmetic from specified difference, not a surveyed birth-record correction. Scope excludes broader China."
+      ]
+    },
+    "Macau_Portaria3843_1945_Gazette": {
+      "title": "Portaria n.º 3843, Boletim Oficial de Macau, n.º 39, 1945-09-29, p.332",
+      "publication_date": "1945-09-29",
+      "signature_date": "1945-09-29",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1945_09/MO_AH_PUB_BO_1945_09_00017_Grey.JPG",
+      "source_locator": "Printed p.332, lower right column, order 3843 item 2 and Portuguese issue summary; refers to DIL 781 of 1942-10-10.",
+      "supports": [
+        "Orders one-hour rollback at 24:00 on 1945-09-30, distinct from 23:00 in the 1943 order.",
+        "Public-office winter schedule begins October 1."
+      ],
+      "limitations": [
+        "No numeric meridian or absolute offset in the order. The pre-change label interpretation and continuous wartime offset ledger remain conditional; observed compliance not established."
+      ]
+    },
+    "Shanghai_1949_06_01_Xinmin_Bao_p2": {
+      "title": "Xinmin Bao evening edition (新民報晚刊), Shanghai, 1949-06-01, p2",
+      "source_type": "directly inspected contemporary newspaper scan in official public viewer",
+      "url": "https://www.modernhistory.org.cn/#/Detailedreading?title=%E6%96%B0%E6%B0%91%E6%8A%A5%E6%99%9A%E5%88%8A&id=86764172&fileCode=1905_bz_00000090&docType=bz&treeId=107240561&bzId=1949-06-01&dirCode=1949-06-01&uniqTag=1949-06-01&contUrl=https%3A%2F%2Fiiif-json.modernhistory.org.cn%2F1905_bz_00000090%2F19481201%2F1948-12-01.json",
+      "manifest_url": "https://iiif-json.modernhistory.org.cn/1905_bz_00000090/19490601/1949-06-01.json",
+      "image_service": "https://iiif.modernhistory.org.cn/iiif/2/1905_bz_00000090%2F19490601%2F00154695.jpg",
+      "page_locator": "p2 image 00154695, canvas 107240562, upper-right boxed item 統一時間 / 撥回一點鐘, right of 火車站售票不再收偽幣 and above 處理人民糾紛; Fudan University History Department attribution in issue manifest.",
+      "supports": [
+        "Reports citywide Beiping reference starting that day and a one-hour rollback to unify standard time."
+      ],
+      "limitations": [
+        "No named numerical offsets, precise switch hour or old/new label convention in newspaper item; read via public viewer, standalone image service access restricted. Municipal order supplies effective zero-hour label separately."
+      ]
+    },
+    "Macau_Portaria3595_1944_Gazette": {
+      "title": "Portaria n.º 3595, Boletim Oficial de Macau, n.º 17, 1944-04-22, p.158",
+      "publication_date": "1944-04-22",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1944_04/MO_AH_PUB_BO_1944_04_00014_Grey.JPG",
+      "source_locator": "Printed p.158, lower-right of left page, complete two-clause order.",
+      "supports": [
+        "Cites Article 1 of DIL 781; prescribes May 1–September 30 public-office hours, 09:00–13:30 weekdays, special schedules separately set.",
+        "Unlike 1943 order, no explicit clock adjustment clause in this document."
+      ],
+      "limitations": [
+        "Not proof of no seasonal change in other notices, or absolute offset or household clock use. Do not add DST overlay from office-hour schedule."
+      ]
+    },
+    "Macau_Portaria3777_1945_Gazette": {
+      "title": "Portaria n.º 3777, Boletim Oficial de Macau, n.º 16, 1945-04-21, p.140",
+      "publication_date": "1945-04-21",
+      "source_type": "primary official gazette scan",
+      "url": "https://igallery.icm.gov.mo/Images/Archives/BO/MO_AH_PUB_BO_1945_04/MO_AH_PUB_BO_1945_04_00014_Grey.JPG",
+      "source_locator": "Printed p.140, lower-right of left page, complete two-clause order.",
+      "supports": [
+        "Cites Article 1 of DIL 781; prescribes May 1–September 30 public-office hours, 09:00–13:30 weekdays, special schedules separately set.",
+        "Unlike 1943 order, no explicit clock adjustment clause in this document."
+      ],
+      "limitations": [
+        "Not proof of no seasonal change in other notices, or absolute offset or household clock use. Do not add DST overlay from office-hour schedule."
+      ]
+    },
+    "ModernHistory_XianQunzhongDaily1949_Nov01_03": {
+      "title": "群众日报, Xi’an, 1949-11-01 through 1949-11-03 issue manifests",
+      "source_type": "official public newspaper archive issue manifests and partial visual review",
+      "url": "https://iiif-json.modernhistory.org.cn/0001_bz_10000216/19491103/1949-11-03.json",
+      "issue_manifests": [
+        {
+          "date": "1949-11-01",
+          "url": "https://iiif-json.modernhistory.org.cn/0001_bz_10000216/19491101/1949-11-01.json",
+          "canvases": [
+            227179456,
+            227179457
+          ]
+        },
+        {
+          "date": "1949-11-02",
+          "url": "https://iiif-json.modernhistory.org.cn/0001_bz_10000216/19491102/1949-11-02.json",
+          "canvases": [
+            227179458,
+            227179459
+          ]
+        },
+        {
+          "date": "1949-11-03",
+          "url": "https://iiif-json.modernhistory.org.cn/0001_bz_10000216/19491103/1949-11-03.json",
+          "canvases": [
+            227179460,
+            227179461
+          ]
+        }
+      ],
+      "source_locator": "Official modern-history portal fileCode 0001_bz_10000216; two image spreads per dated issue, 00000001 and 00000002; source attribution Chinese Academy of Social Sciences Institute of Modern History.",
+      "supports": [
+        "Exact three issue manifests retrieved; November 1 and 3 both spreads visually loaded and November 2 first spread loaded. The source issues can be inspected via public reader."
+      ],
+      "limitations": [
+        "No targeted local time-change article identified in bounded review; not complete reading or negative evidence. No new offset or change date verified."
       ]
     }
   },
@@ -2533,13 +2688,15 @@
         "observatory"
       ],
       "adoption_status": "official standard with wartime overlays",
-      "evidence_grade": "archival_compilation_with_gazette_references",
+      "evidence_grade": "direct_primary_120e_adoption_with_archival_compilation",
       "default_eligible": true,
       "source_ids": [
         "Macau_DSMG",
-        "ProjectArmillary_China"
+        "ProjectArmillary_China",
+        "Macau_Portaria204_1904_Gazette",
+        "Macau_DIL732_1941_Gazette"
       ],
-      "notes": "The pre-1904 local-time offset and the precise 1942 DST start remain separate archival questions.",
+      "notes": "Order 204 directly gives 120°E from October 30 inclusive and advance 25m50s over fortress mean time; prior reference +07:34:10 derived, no switch hour. DIL 732 confirms later relative advance; individual record clock not selected.",
       "end_date": "1941-12-21"
     },
     {
@@ -3010,13 +3167,15 @@
         "occupation"
       ],
       "adoption_status": "wartime standard; +10 summer-time overlay in selected years",
-      "evidence_grade": "archival_compilation_with_gazette_references",
+      "evidence_grade": "direct_primary_relative_advance_with_separate_absolute_offset_compilation",
       "default_eligible": false,
       "source_ids": [
         "Macau_DSMG",
-        "ProjectArmillary_China"
+        "ProjectArmillary_China",
+        "Macau_DIL732_1941_Gazette",
+        "Macau_Portaria3843_1945_Gazette"
       ],
-      "notes": "Returned to +08:00 on 1945-10-01."
+      "notes": "Returned to +08:00 on 1945-10-01. DIL 732 directly establishes the relative one-hour advance at 23:00 on December 21, 1941. Numeric +09 remains independently anchored in the compilation; day resolution assumes pre-change label. The decree itself does not label the clock Japanese or establish actual individual compliance."
     },
     {
       "rule_id": "macau-gmt8-after-1945",
@@ -3035,13 +3194,14 @@
         "observatory"
       ],
       "adoption_status": "official postwar standard with selected DST years",
-      "evidence_grade": "archival_compilation_with_gazette_references",
+      "evidence_grade": "primary_relative_restoration_with_separate_absolute_offset_compilation",
       "default_eligible": true,
       "source_ids": [
         "Macau_DSMG",
-        "ProjectArmillary_China"
+        "ProjectArmillary_China",
+        "Macau_Portaria3843_1945_Gazette"
       ],
-      "notes": "The exact 1942 summer-time start remains disputed (17 October vs 17 November)."
+      "notes": "Portaria 3843 directly orders one-hour rollback September 30 at 24:00; +08 from October 1 is separately compiled, not numerical wording of the order. 1942 rollback month still disputed."
     },
     {
       "rule_id": "shanghai-local-mean-time-pre-1901",
@@ -4186,9 +4346,10 @@
       "source_ids": [
         "Shanghai_1949_05_31_Municipal_Notice_1",
         "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast",
-        "Shanghai_1949_Radio_History_Rollback"
+        "Shanghai_1949_Radio_History_Rollback",
+        "Shanghai_1949_06_01_Xinmin_Bao_p2"
       ],
-      "notes": "The city order gives June 1 zero hour but no old/new labels or meridian. Approximate July Beiping/GMT comparison supports nominal UTC+08 if the reference remained unchanged. One-hour rollback is secondary (Xinmin Bao page uninspected). No exact fold, previous offset or individual clock is selected; end-year is bounded research scope."
+      "notes": "City order specifies June 1 zero hour; direct Xinmin Bao p2 confirms one-hour rollback, without explicit old/new labels. Approximate July Beiping/GMT correspondence gives nominal +08 only if continuous, and +09 previous nominal candidate follows by relative difference. Neither midnight-label convention nor individual clock basis selected."
     },
     {
       "rule_id": "beiping-1949-07-08-xinhua-broadcast-anchor",
@@ -4375,17 +4536,24 @@
       "start_year_min": 1942,
       "end_year_max": 1943,
       "offset_delta_seconds": 3600,
-      "dates_by_year": {},
-      "adoption_status": "1942 start confirmed by DIL 764; DIL 781 orders a rollback on the next 17th but omits the month, so the overlay end is not automatically resolved.",
-      "evidence_grade": "primary_gazette_start_primary_ambiguous_end_with_conflicting_interpretations",
+      "dates_by_year": {
+        "1943": {
+          "start": "1943-04-30",
+          "end": "1943-09-30"
+        }
+      },
+      "adoption_status": "1942 start confirmed by DIL 764; DIL 781 orders a rollback on the next 17th but omits the month, so the overlay end is not automatically resolved. Both 1943 seasonal clock-change dates and nominal hours now directly verified by Portarias 3434/3504.",
+      "evidence_grade": "primary_gazette_1942_ambiguous_end_and_1943_both_transitions",
       "source_ids": [
         "Macau_DSMG",
         "ProjectArmillary_China",
         "Macau_DIL764_1942_Gazette",
         "Macau_DIL781_1942_Gazette",
-        "Macau_IANA_2018_TimeInMacau"
+        "Macau_IANA_2018_TimeInMacau",
+        "Macau_Portaria3434_1943_Gazette",
+        "Macau_Portaria3504_1943_Gazette"
       ],
-      "notes": "DIL 764, Boletim Oficial n.º 9 (1942-04-30), Article 1, confirms clocks advanced one hour at 23:00 on 30 April. DIL 781, Boletim Oficial n.º 21 (1942-10-10), revokes DIL 764 and says clocks are to be set back at 23:00 on “o próximo dia 17”, without naming a month. Project Armillary interprets 17 October; Paul Chan’s 2018 IANA chronology interprets 17 November. The original gazette scans are now inspected; preserve both end-date candidates until an independent Portuguese/Chinese notice or contemporary report resolves the month. The 1943 dates are quoted in the 2018 IANA correspondence; original 1943 decree scans remain to be checked.",
+      "notes": "DIL 764, Boletim Oficial n.º 9 (1942-04-30), Article 1, confirms clocks advanced one hour at 23:00 on 30 April. DIL 781, Boletim Oficial n.º 21 (1942-10-10), revokes DIL 764 and says clocks are to be set back at 23:00 on “o próximo dia 17”, without naming a month. Project Armillary interprets 17 October; Paul Chan’s 2018 IANA chronology interprets 17 November. The original gazette scans are now inspected; preserve both end-date candidates until an independent Portuguese/Chinese notice or contemporary report resolves the month. The 1943 Portarias 3434/3504 are directly inspected: April 30 23:00 advance and September 30 23:00 rollback, one hour each. No absolute offset is given. The date lookup reports transition days separately; no actual clock basis is selected.",
       "candidate_dates_by_year": {
         "1942": {
           "start": "1942-04-30T23:00",
@@ -4408,7 +4576,10 @@
         "1943": {
           "start": "1943-04-30T23:00",
           "end": "1943-09-30T23:00",
-          "status": "quoted_decree_dates_in_2018_IANA_correspondence; original 1943 scans not yet inspected"
+          "status": "both_primary_gazette_confirmed",
+          "start_source_id": "Macau_Portaria3434_1943_Gazette",
+          "end_source_id": "Macau_Portaria3504_1943_Gazette",
+          "clock_label_status": "pre-change label interpretation conditional; no explicit label pair in orders"
         }
       }
     },
@@ -4575,8 +4746,8 @@
     "Exact Tibet transition date from UTC+06 to Beijing UTC+08 during 1959.",
     "The disputed 1949–1950 Beijing apparent-solar-time calls versus fixed UTC+08 claims: a direct July 10 Xinhua report gives nominal +08 via an approximate GMT correspondence for the July 8 broadcast schedule; no individual civil-clock conversion or exact nationwide change established.",
     "Original 1945 Yan'an Huaxi-time notice and exact end date.",
-    "Original Macau 1942 DST decree image to resolve the 17 October vs 17 November discrepancy.",
-    "Shanghai 1940–1949 district and institution histories: original May 31 1949 notice now establishes Beiping reference from June 1 zero hour; separate July broadcaster anchor is approximately +08 and one-hour rollback secondary. Retrieve original June 1 Xinmin Bao p2, May 1 China Press p5 and June 1 North-China Daily News p1 and resolve earlier local clocks and shift-label convention.",
+    "Macau 1942 original DIL 781 is inspected, but an independent contemporary report or notice is needed to resolve its unqualified next 17th (October vs November). 1943 dates/hours are independently confirmed; wartime absolute offset and actual clock compliance remain separately qualified.",
+    "Shanghai 1940–1949 district and institution histories: original May 31 1949 notice now establishes Beiping reference from June 1 zero hour; separate July broadcaster anchor is approximately +08 and one-hour rollback now directly verified in June 1 Xinmin Bao p2. Retrieve original May 1 China Press p5 and June 1 North-China Daily News p1 and resolve earlier local clocks and shift-label convention.",
     "Harbin 1903–1932: the CER Harbin Time period is confirmed, but absolute numeric offsets are only source-anchored for the 1924/1925 guide/timetable editions. The 1917/1918 JACAR records establish a one-hour advance and restoration, not the base UTC offset.",
     "Harbin 1919: a primary August timetable establishes Harbin time 90 minutes ahead of Irkutsk time. A secondary chronology's separate 1919 Harbin summer-time claim has not been corroborated by a primary record and is not implemented as a confirmed DST overlay.",
     "Harbin 1924: the guide gives +26 minutes relative to China time; the exact day on which this replaced the earlier Harbin standard is unknown.",
@@ -4599,7 +4770,10 @@
     "The original 1945 approval instrument/exact approval day remains unlocated, but the original gazette companion letter confirms approval by 1945-11-26. The 1948 revised boundary scheme remains separate.",
     "Xi’an: identify whether and when the observatory’s 1936-03-26 proposed 105°E city standard clocks were actually installed/adopted, and recover the 1949 signed transition notice. Later broadcast comparisons may indicate Longshu usage but do not prove a universal switch.",
     "Xi’an 1949 acquisition lead: NDL exact item i25319882, YB-AC28, reel 4 covers 1949-08-09 to 1949-12-31, including the targeted November 1–3 issues. Current issue/page completeness and copying access remain unverified; original railway and municipal notices have not been inspected.",
-    "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding."
+    "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding.",
+    "Macau 1944 spring Portaria 3595 gives office hours but no clock adjustment; separate intervening clock notices and actual use remain unresolved.",
+    "Macau 1945 spring Portaria 3777 gives office hours but no clock adjustment; separate intervening clock notices and actual use remain unresolved.",
+    "Xi’an 1949 November 1–3 exact public issue manifests are now retrieved; partial visual review did not identify local notices. Continue full reading of issue spreads and other contemporary newspapers."
   ],
   "relative_time_relations": [
     {
@@ -4840,17 +5014,36 @@
     {
       "relation_id": "shanghai-1949-06-01-reported-rollback",
       "date": "1949-06-01",
-      "source_id": "Shanghai_1949_Radio_History_Rollback",
+      "source_id": "Shanghai_1949_06_01_Xinmin_Bao_p2",
       "clock_a": "Shanghai civil clock after reported change",
       "clock_b": "previous Shanghai clock",
       "relative_offset_seconds": -3600,
       "direction": "clock_a_behind_clock_b",
       "absolute_utc_offsets": null,
-      "source_locator": "secondary radio history study footnote 22, citing Xinmin Bao June 1 p2",
-      "source_statement": "Radio-history study reports a one-hour rollback at June 1 zero hour.",
-      "status": "secondary report, distinct primary city notice names reference and effective hour only",
+      "source_locator": "Xinmin Bao evening 1949-06-01 p2 article 統一時間 / 撥回一點鐘",
+      "source_statement": "Contemporary newspaper reports citywide adoption of Beiping time from that day and one-hour rollback.",
+      "status": "direct contemporary newspaper report; separate primary notice gives zero-hour effective label",
       "limitations": [
-        "Underlying newspaper not inspected. No exact old/new clock labels or UTC transition confirmed; don't automatically extend to elsewhere."
+        "Old/new midnight label convention, absolute UTC pair and actual compliance not directly established; no extrapolation elsewhere."
+      ]
+    },
+    {
+      "relation_id": "macau-1904-10-30-fortress-mean-to-zone",
+      "date": "1904-10-30",
+      "source_id": "Macau_Portaria204_1904_Gazette",
+      "clock_a": "adopted 120°E zone mean time",
+      "clock_b": "S. Paulo do Monte fortress meridian mean time reference",
+      "relative_offset_seconds": 1550,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": {
+        "clock_a": 28800,
+        "clock_b": 27250
+      },
+      "source_locator": "Portaria 204 p360",
+      "source_statement": "25 minutes 50 seconds advance over fortress mean time, new reference 120°E.",
+      "status": "primary numeric reference and exact effective day; fortress offset derived arithmetic",
+      "limitations": [
+        "No switch hour; no historical start date or individual actual clock inferred."
       ]
     }
   ],
@@ -5025,6 +5218,150 @@
       ],
       "old_local_correspondence": "1947-11-07T12:00:00",
       "new_local_correspondence": "1947-11-07T11:00:00"
+    },
+    {
+      "transition_id": "macau-1943-summer-old-label-hypothesis",
+      "region_scope": [
+        "macau"
+      ],
+      "clock_context": "official colony seasonal clock only",
+      "source_ids": [
+        "Macau_Portaria3434_1943_Gazette",
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "old_local_correspondence": "1943-04-30T23:00:00",
+      "new_local_correspondence": "1943-05-01T00:00:00",
+      "conditional_old_offset_seconds": 32400,
+      "conditional_new_offset_seconds": 36000,
+      "conditional_utc_at_jump_derived": "1943-04-30T14:00:00Z",
+      "absolute_offset_status": "conditional on separate wartime +09:00 base compilation and pre-change interpretation of stated 23:00",
+      "default_eligible": false,
+      "conditional_gap_local_half_open": [
+        "1943-04-30T23:00:00",
+        "1943-05-01T00:00:00"
+      ],
+      "notes": "Relative clock adjustment, date and stated hour are direct; pre/post label pair and numeric UTC conversion are derived. Office hours alone do not prove local clock compliance."
+    },
+    {
+      "transition_id": "macau-1943-winter-old-label-hypothesis",
+      "region_scope": [
+        "macau"
+      ],
+      "clock_context": "official colony seasonal clock only",
+      "source_ids": [
+        "Macau_Portaria3504_1943_Gazette",
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "old_local_correspondence": "1943-09-30T23:00:00",
+      "new_local_correspondence": "1943-09-30T22:00:00",
+      "conditional_old_offset_seconds": 36000,
+      "conditional_new_offset_seconds": 32400,
+      "conditional_utc_at_jump_derived": "1943-09-30T13:00:00Z",
+      "absolute_offset_status": "conditional on separate wartime +09:00 base compilation and pre-change interpretation of stated 23:00",
+      "default_eligible": false,
+      "conditional_fold_local_half_open": [
+        "1943-09-30T22:00:00",
+        "1943-09-30T23:00:00"
+      ],
+      "notes": "Relative clock adjustment, date and stated hour are direct; pre/post label pair and numeric UTC conversion are derived. Office hours alone do not prove local clock compliance."
+    },
+    {
+      "transition_id": "macau-1941-wartime-advance-old-label-hypothesis",
+      "region_scope": [
+        "macau"
+      ],
+      "clock_context": "official colony clock only",
+      "source_ids": [
+        "Macau_DIL732_1941_Gazette",
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "old_local_correspondence": "1941-12-21T23:00:00",
+      "new_local_correspondence": "1941-12-22T00:00:00",
+      "conditional_old_offset_seconds": 28800,
+      "conditional_new_offset_seconds": 32400,
+      "conditional_utc_at_jump_derived": "1941-12-21T15:00:00Z",
+      "absolute_offset_status": "conditional on compiled +08:00 prewar and +09:00 wartime standards and interpreting stated 23:00 as the pre-change clock label",
+      "default_eligible": false,
+      "conditional_gap_local_half_open": [
+        "1941-12-21T23:00:00",
+        "1941-12-22T00:00:00"
+      ],
+      "notes": "Article 1 specifies relative advance, date and hour; pre/post label pair and absolute UTC are conditional."
+    },
+    {
+      "transition_id": "macau-1945-winter-restoration-old-label-hypothesis",
+      "region_scope": [
+        "macau"
+      ],
+      "clock_context": "official colony clock only",
+      "source_ids": [
+        "Macau_Portaria3843_1945_Gazette",
+        "Macau_DSMG",
+        "ProjectArmillary_China"
+      ],
+      "old_local_correspondence": "1945-10-01T00:00:00",
+      "new_local_correspondence": "1945-09-30T23:00:00",
+      "conditional_old_offset_seconds": 32400,
+      "conditional_new_offset_seconds": 28800,
+      "conditional_utc_at_jump_derived": "1945-09-30T15:00:00Z",
+      "absolute_offset_status": "conditional on separately compiled +09:00 wartime and +08:00 postwar clocks and interpreting September 30 24:00 as pre-change label",
+      "default_eligible": false,
+      "conditional_fold_local_half_open": [
+        "1945-09-30T23:00:00",
+        "1945-10-01T00:00:00"
+      ],
+      "notes": "24:00 September 30 normalized to 00:00 October 1; one-hour relative rollback explicit, numeric labels derived under stated assumptions."
+    },
+    {
+      "transition_id": "shanghai-1949-06-01-old_midnight-hypothesis",
+      "region_scope": [
+        "shanghai"
+      ],
+      "clock_context": "municipally specified city clock only",
+      "source_ids": [
+        "Shanghai_1949_05_31_Municipal_Notice_1",
+        "Shanghai_1949_06_01_Xinmin_Bao_p2",
+        "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast"
+      ],
+      "old_local_correspondence": "1949-06-01T00:00:00",
+      "new_local_correspondence": "1949-05-31T23:00:00",
+      "conditional_old_offset_seconds": 32400,
+      "conditional_new_offset_seconds": 28800,
+      "conditional_utc_at_jump_derived": "1949-05-31T15:00:00Z",
+      "absolute_offset_status": "conditional on continuous Beiping reference with nominal July broadcaster UTC+08 anchor and selected midnight-label convention",
+      "default_eligible": false,
+      "conditional_fold_local_half_open": [
+        "1949-05-31T23:00:00",
+        "1949-06-01T00:00:00"
+      ],
+      "notes": "One-hour rollback directly reported, zero hour independently prescribed. Old versus new zero-hour label unresolved; nominal numerical offsets derived, not measured."
+    },
+    {
+      "transition_id": "shanghai-1949-06-01-new_midnight-hypothesis",
+      "region_scope": [
+        "shanghai"
+      ],
+      "clock_context": "municipally specified city clock only",
+      "source_ids": [
+        "Shanghai_1949_05_31_Municipal_Notice_1",
+        "Shanghai_1949_06_01_Xinmin_Bao_p2",
+        "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast"
+      ],
+      "old_local_correspondence": "1949-06-01T01:00:00",
+      "new_local_correspondence": "1949-06-01T00:00:00",
+      "conditional_old_offset_seconds": 32400,
+      "conditional_new_offset_seconds": 28800,
+      "conditional_utc_at_jump_derived": "1949-05-31T16:00:00Z",
+      "absolute_offset_status": "conditional on continuous Beiping reference with nominal July broadcaster UTC+08 anchor and selected midnight-label convention",
+      "default_eligible": false,
+      "conditional_fold_local_half_open": [
+        "1949-06-01T00:00:00",
+        "1949-06-01T01:00:00"
+      ],
+      "notes": "One-hour rollback directly reported, zero hour independently prescribed. Old versus new zero-hour label unresolved; nominal numerical offsets derived, not measured."
     }
   ]
 }

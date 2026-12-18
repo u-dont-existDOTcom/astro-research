@@ -379,7 +379,7 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
 
     def test_macau_1942_gazette_start_is_confirmed_but_end_month_is_ambiguous(self) -> None:
         overlay = self.overlays["macau-summer-time-1942-1943"]
-        self.assertEqual(overlay["dates_by_year"], {})
+        self.assertNotIn("1942", overlay["dates_by_year"])
         dates = overlay["candidate_dates_by_year"]["1942"]
         self.assertEqual(dates["start"], "1942-04-30T23:00")
         self.assertEqual(dates["end_status"], "month_not_stated_in_primary_text")
@@ -391,6 +391,109 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertIn("does not name the month", end_source["limitations"][0])
         result = dst_overlays_for_date("macau", "1942-05-01")
         self.assertEqual(result[0]["date_status"], "possible_overlay_but_exact_dates_not_in_registry")
+
+    def test_macau_1943_original_portarias_and_date_lookup(self):
+        overlay = self.overlays["macau-summer-time-1942-1943"]
+        dates = overlay["candidate_dates_by_year"]["1943"]
+        self.assertEqual(dates["status"], "both_primary_gazette_confirmed")
+        self.assertEqual((dates["start"], dates["end"]),
+                         ("1943-04-30T23:00", "1943-09-30T23:00"))
+        for day, expected in (("1943-04-30", "transition_date_requires_time_of_day"),
+                              ("1943-06-01", "within_published_dst_interval"),
+                              ("1943-09-30", "transition_date_requires_time_of_day")):
+            row = dst_overlays_for_date("macau", day)[0]
+            self.assertEqual(row["date_status"], expected)
+        self.assertFalse(dst_overlays_for_date("macau", "1943-04-29"))
+        self.assertFalse(dst_overlays_for_date("macau", "1943-10-01"))
+        for key in ("start_source_id", "end_source_id"):
+            self.assertIn(dates[key], overlay["source_ids"])
+            self.assertEqual(self.registry["sources"][dates[key]]["source_type"],
+                             "primary official gazette scan")
+
+    def test_macau_1943_relative_gap_fold_and_optional_absolute_basis(self):
+        from tools.timing_tests.china_historical_civil_time import macau_wartime_transition_hypothesis as diagnose
+        opts = dict(assume_prechange_label=True, assume_compiled_offsets=True)
+        for local, labels, offsets in (
+            ("1943-04-30T22:59:59", ("prechange",), (32400,)),
+            ("1943-04-30T23:00", (), ()),
+            ("1943-04-30T23:59:59", (), ()),
+            ("1943-05-01T00:00", ("postchange",), (36000,)),
+            ("1943-09-30T21:59:59", ("prechange",), (36000,)),
+            ("1943-09-30T22:00", ("prechange", "postchange"), (36000, 32400)),
+            ("1943-09-30T22:59:59", ("prechange", "postchange"), (36000, 32400)),
+            ("1943-09-30T23:00", ("postchange",), (32400,)),
+        ):
+            r = diagnose(local, **opts)
+            self.assertEqual(r["relative_clock_labels"], labels)
+            self.assertEqual(r["conditional_gap"], not labels)
+            self.assertEqual(r["conditional_fold"], len(labels) == 2)
+            self.assertEqual(tuple(c["offset_seconds"] for c in r["conditional_utc_candidates"]), offsets)
+            self.assertIsNone(r["actual_record_clock_basis"])
+            self.assertFalse(r["default_eligible"])
+        r = diagnose("1943-09-30T22:00", **opts)
+        self.assertEqual([x["utc"].isoformat() for x in r["conditional_utc_candidates"]],
+                         ["1943-09-30T12:00:00+00:00", "1943-09-30T13:00:00+00:00"])
+        r = diagnose("1943-09-30T22:00", assume_prechange_label=True, assume_compiled_offsets=False)
+        self.assertTrue(r["conditional_fold"])
+        self.assertIsNone(r["conditional_utc_candidates"])
+        r = diagnose("1943-09-30T22:00", assume_prechange_label=False, assume_compiled_offsets=True)
+        self.assertIsNone(r["conditional_fold"])
+        self.assertIsNone(r["relative_clock_labels"])
+        self.assertIsNone(r["conditional_utc_candidates"])
+        for invalid in ("1943-09-30", "1943-09-30T22:00+08:00", "1943-06-01T12:00"):
+            with self.assertRaises(ValueError):
+                diagnose(invalid, **opts)
+
+    def test_macau_1941_relative_primary_order_and_conditional_gap(self):
+        from tools.timing_tests.china_historical_civil_time import macau_wartime_transition_hypothesis as diagnose
+        opts = dict(assume_prechange_label=True, assume_compiled_offsets=True)
+        rule = self.rules["macau-japanese-time-1941-1945"]
+        self.assertIn("Macau_DIL732_1941_Gazette", rule["source_ids"])
+        self.assertFalse(rule["default_eligible"])
+        self.assertEqual(diagnose("1941-12-21T22:59", **opts)["conditional_utc_candidates"][0]["offset_seconds"], 28800)
+        self.assertTrue(diagnose("1941-12-21T23:00", **opts)["conditional_gap"])
+        result = diagnose("1941-12-22T00:00", **opts)
+        self.assertEqual(result["conditional_utc_candidates"][0]["utc"].isoformat(), "1941-12-21T15:00:00+00:00")
+        self.assertEqual(result["conditional_utc_candidates"][0]["offset_seconds"], 32400)
+        self.assertIsNone(result["actual_record_clock_basis"])
+
+    def test_macau_1904_numeric_reference_and_1945_conditional_midnight(self):
+        from tools.timing_tests.china_historical_civil_time import macau_wartime_transition_hypothesis as diagnose
+        relation = next(r for r in self.registry["relative_time_relations"]
+                        if r["relation_id"] == "macau-1904-10-30-fortress-mean-to-zone")
+        self.assertEqual(relation["relative_offset_seconds"], 25*60+50)
+        self.assertEqual(relation["absolute_utc_offsets"], {"clock_a": 28800, "clock_b": 27250})
+        self.assertIn("Macau_Portaria204_1904_Gazette", self.rules["macau-gmt8-from-1904"]["source_ids"])
+        self.assertIn("Macau_Portaria3843_1945_Gazette", self.rules["macau-gmt8-after-1945"]["source_ids"])
+        opts = dict(assume_prechange_label=True, assume_compiled_offsets=True)
+        for time, offsets in (("1945-09-30T22:59:59", (32400,)),
+                              ("1945-09-30T23:00", (32400, 28800)),
+                              ("1945-09-30T23:59:59", (32400, 28800)),
+                              ("1945-10-01T00:00", (28800,))):
+            r = diagnose(time, **opts)
+            self.assertEqual(tuple(x["offset_seconds"] for x in r["conditional_utc_candidates"]), offsets)
+            self.assertEqual(r["conditional_fold"], len(offsets) == 2)
+        r = diagnose("1945-09-30T23:00", **opts)
+        self.assertEqual(tuple(x["utc"].isoformat() for x in r["conditional_utc_candidates"]),
+                         ("1945-09-30T14:00:00+00:00", "1945-09-30T15:00:00+00:00"))
+
+    def test_macau_spring_office_hour_orders_are_not_clock_adjustments(self):
+        for year, order in ((1944, 3595), (1945, 3777)):
+            sid = f"Macau_Portaria{order}_{year}_Gazette"
+            source = self.registry["sources"][sid]
+            self.assertIn("no explicit clock adjustment", source["supports"][1])
+            self.assertTrue(all(sid not in overlay["source_ids"] for overlay in self.overlays.values()))
+            self.assertTrue(all(sid not in row["source_ids"] for row in
+                                self.registry["conditional_clock_transition_candidates"]))
+        self.assertIn("issue_summary_url", self.registry["sources"]["Macau_DIL781_1942_Gazette"])
+
+    def test_xian_1949_exact_issue_manifests_not_clock_evidence(self):
+        sid = "ModernHistory_XianQunzhongDaily1949_Nov01_03"
+        source = self.registry["sources"][sid]
+        self.assertEqual([m["canvases"] for m in source["issue_manifests"]],
+                         [[227179456, 227179457], [227179458, 227179459], [227179460, 227179461]])
+        self.assertIn("No targeted", source["limitations"][0])
+        self.assertTrue(all(sid not in r["source_ids"] for r in self.rules.values()))
 
     def test_tibet_1960_conditional_continuation_is_not_a_default(self):
         candidate = self.rules["tibet-utc6-1960-later-transition-candidate"]
@@ -657,6 +760,33 @@ class ShanghaiBeiping1949SourceTests(unittest.TestCase):
         self.assertNotIn("start_local_inclusive",r)
         self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("mainland_general","1949-06-01")})
 
+    def test_direct_xinmin_rollback_and_two_unselected_midnight_labels(self):
+        from tools.timing_tests.china_historical_civil_time import shanghai_1949_midnight_rollback_hypotheses as diagnose
+        row = next(r for r in load_registry()["relative_time_relations"]
+                   if r["relation_id"] == "shanghai-1949-06-01-reported-rollback")
+        self.assertEqual(row["source_id"], "Shanghai_1949_06_01_Xinmin_Bao_p2")
+        self.assertEqual(row["relative_offset_seconds"], -3600)
+        self.assertIsNone(row["absolute_utc_offsets"])
+        for t, folds in (("1949-05-31T22:59:59", (False, False)),
+                         ("1949-05-31T23:00", (True, False)),
+                         ("1949-06-01T00:00", (False, True)),
+                         ("1949-06-01T00:59:59", (False, True)),
+                         ("1949-06-01T01:00", (False, False))):
+            result = diagnose(t, assume_nominal_beiping_continuity=True)
+            self.assertEqual(tuple(a["conditional_fold"] for a in result["candidates"].values()), folds)
+            self.assertIsNone(result["selected_arm"])
+            self.assertFalse(result["default_eligible"])
+            self.assertIsNone(result["actual_record_clock_basis"])
+        r = diagnose("1949-05-31T23:00", assume_nominal_beiping_continuity=True)
+        old = r["candidates"]["shanghai-1949-06-01-old_midnight-hypothesis"]
+        self.assertEqual(tuple(x["utc"].isoformat() for x in old["conditional_utc_candidates"]),
+                         ("1949-05-31T14:00:00+00:00", "1949-05-31T15:00:00+00:00"))
+        r = diagnose("1949-06-01T00:00", assume_nominal_beiping_continuity=False)
+        self.assertTrue(r["candidates"]["shanghai-1949-06-01-new_midnight-hypothesis"]["conditional_fold"])
+        self.assertTrue(all(a["conditional_utc_candidates"] is None for a in r["candidates"].values()))
+        with self.assertRaises(ValueError):
+            diagnose("1949-06-01", assume_nominal_beiping_continuity=True)
+
     def test_roc_nominal_policy_not_city_specific_actual_observance(self):
         for when,status in (("1949-05-01","transition_date_requires_time_of_day"),
                             ("1949-06-01","within_published_dst_interval"),
@@ -684,7 +814,7 @@ class ShanghaiBeiping1949SourceTests(unittest.TestCase):
         self.assertIn("approximate",rel["relative_offset_precision"])
         self.assertIsNone(rel["absolute_utc_offsets"])
         roll=next(r for r in registry["relative_time_relations"] if r["relation_id"]=="shanghai-1949-06-01-reported-rollback")
-        self.assertIn("secondary",roll["status"])
+        self.assertIn("direct contemporary newspaper",roll["status"])
         self.assertIsNone(roll["absolute_utc_offsets"])
         self.assertNotIn("utc_at_jump_derived",roll)
 

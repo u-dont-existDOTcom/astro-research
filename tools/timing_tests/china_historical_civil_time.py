@@ -227,3 +227,95 @@ def northeast_liberated_1947_winter_noon_hypothesis(local_clock: datetime | str)
             "absolute_offset_status":rule["absolute_offset_status"],
             "actual_record_clock_basis":None,"default_eligible":False,
             "source_ids":tuple(rule["source_ids"])}
+
+
+def macau_wartime_transition_hypothesis(
+        local_clock: datetime | str, *, assume_prechange_label: bool,
+        assume_compiled_offsets: bool) -> dict[str, Any]:
+    """Interpret directly dated Macau wartime clock-change orders.
+
+    A relative gap/fold depends on the pre-change label convention. Numerical
+    UTC candidates additionally require the separate offset compilation.
+    No claim about a person's actual clock follows even if both are chosen.
+    """
+    if type(assume_prechange_label) is not bool or type(assume_compiled_offsets) is not bool:
+        raise ValueError("explicit boolean assumptions required")
+    if isinstance(local_clock, str):
+        if len(local_clock) < 16 or local_clock[10] not in ("T", " ") or local_clock[13] != ":":
+            raise ValueError("explicit local clock hour and minute required")
+        local_clock = datetime.fromisoformat(local_clock)
+    if not isinstance(local_clock, datetime) or local_clock.tzinfo is not None:
+        raise ValueError("supply a naive local date-time")
+    matches = [
+        r for r in load_registry()["conditional_clock_transition_candidates"]
+        if r["transition_id"].startswith("macau-") and local_clock.date() in
+        (datetime.fromisoformat(r["old_local_correspondence"]).date(),
+         datetime.fromisoformat(r["new_local_correspondence"]).date())
+    ]
+    if len(matches) != 1:
+        raise ValueError("diagnostic limited to a unique local transition-adjacent date")
+    rule = matches[0]
+    old = datetime.fromisoformat(rule["old_local_correspondence"])
+    new = datetime.fromisoformat(rule["new_local_correspondence"])
+    labels = None
+    gap = fold = None
+    utc_candidates = None
+    if assume_prechange_label:
+        labels = tuple(label for label, condition in
+                       (("prechange", local_clock < old), ("postchange", local_clock >= new))
+                       if condition)
+        gap, fold = len(labels) == 0, len(labels) == 2
+        if assume_compiled_offsets:
+            utc_candidates = tuple(
+                {"side": label, "offset_seconds": offset,
+                 "utc": (local_clock - timedelta(seconds=offset)).replace(tzinfo=timezone.utc)}
+                for label, offset in (("prechange", rule["conditional_old_offset_seconds"]),
+                                      ("postchange", rule["conditional_new_offset_seconds"]))
+                if label in labels)
+    return {"transition_id": rule["transition_id"], "conditional_gap": gap,
+            "conditional_fold": fold, "relative_clock_labels": labels,
+            "conditional_utc_candidates": utc_candidates,
+            "assume_prechange_label": assume_prechange_label,
+            "assume_compiled_offsets": assume_compiled_offsets,
+            "actual_record_clock_basis": None, "default_eligible": False,
+            "source_ids": tuple(rule["source_ids"])}
+
+
+def shanghai_1949_midnight_rollback_hypotheses(
+        local_clock: datetime | str, *, assume_nominal_beiping_continuity: bool) -> dict[str, Any]:
+    """Both midnight-label conventions, conditional on the reported city clock.
+
+    The original newspaper establishes the one-hour rollback, and the city
+    notice establishes a zero-hour reference, not the old/new label pair.
+    Absolute UTC requires the separate approximate July reference anchor.
+    """
+    if type(assume_nominal_beiping_continuity) is not bool:
+        raise ValueError("explicit boolean offset assumption required")
+    if isinstance(local_clock, str):
+        if len(local_clock) < 16 or local_clock[10] not in ("T", " ") or local_clock[13] != ":":
+            raise ValueError("explicit local clock hour and minute required")
+        local_clock = datetime.fromisoformat(local_clock)
+    if not isinstance(local_clock, datetime) or local_clock.tzinfo is not None:
+        raise ValueError("supply a naive local date-time")
+    if local_clock.date() not in (date(1949, 5, 31), date(1949, 6, 1)):
+        raise ValueError("diagnostic limited to the two candidate transition dates")
+    arms = {}
+    for rule in load_registry()["conditional_clock_transition_candidates"]:
+        if not rule["transition_id"].startswith("shanghai-1949-06-01-"):
+            continue
+        old = datetime.fromisoformat(rule["old_local_correspondence"])
+        new = datetime.fromisoformat(rule["new_local_correspondence"])
+        options = tuple((side, offset) for side, offset, condition in (
+            ("prechange", rule["conditional_old_offset_seconds"], local_clock < old),
+            ("postchange", rule["conditional_new_offset_seconds"], local_clock >= new))
+            if condition)
+        arms[rule["transition_id"]] = {
+            "relative_clock_labels": tuple(side for side, _ in options),
+            "conditional_fold": len(options) == 2,
+            "conditional_utc_candidates": tuple(
+                {"side": side, "offset_seconds": offset,
+                 "utc": (local_clock - timedelta(seconds=offset)).replace(tzinfo=timezone.utc)}
+                for side, offset in options) if assume_nominal_beiping_continuity else None,
+            "source_ids": tuple(rule["source_ids"])}
+    return {"candidates": arms, "selected_arm": None,
+            "actual_record_clock_basis": None, "default_eligible": False}

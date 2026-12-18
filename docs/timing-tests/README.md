@@ -125,3 +125,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [Wang Caisan primary preview pages](ziwei-wang-primary-preview-20261218.md): natal Life/Body intercalary alternatives, direct metal-four table verification, bounded auxiliary coordinates and annual Tian Ma.
 - [Quanshu decade/annual condition atoms](ziwei-quanshu-decade-atomic-conditions-20261218.md): branch-group predicates, six/seven actor lists and annual position counts, explicit scopes and unselected any/all readings.
+
+- [Quanshu and edited Jielan recurrence comparison](ziwei-quanshu-jielan-recurrence-20261218.md) — distinct annual Yang/Tuo versus Qi Sha contact, literal Geng/Jia examples, separate editor reversal and any/all geometry sensitivities.

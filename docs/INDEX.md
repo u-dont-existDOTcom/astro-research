@@ -85,3 +85,5 @@ This repository publishes public-source research, generic methods, reusable code
 
 - [Wang Caisan original preview pages and natal/annual coordinate candidates](timing-tests/ziwei-wang-primary-preview-20261218.md) — natal leap policies, primary metal-four 30-row agreement, partial auxiliary placements and moving-year horse; Q21 print leaf still unavailable.
 - [Quanshu branch-conditioned moving-limit and decade/annual atoms](timing-tests/ziwei-quanshu-decade-atomic-conditions-20261218.md) — three digital witnesses, explicit encounter/count hypotheses and lexical differences, no forecast.
+
+- [Quanshu and edited Jielan recurrence comparison](timing-tests/ziwei-quanshu-jielan-recurrence-20261218.md) — distinct annual Yang/Tuo versus Qi Sha contact, literal Geng/Jia examples, separate editor reversal and any/all geometry sensitivities.
