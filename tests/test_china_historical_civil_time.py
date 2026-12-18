@@ -294,6 +294,24 @@ class ChinaHistoricalCivilTimeTests(unittest.TestCase):
         self.assertTrue(any("Xinjiang and Tibet use 90°E" in item for item in newspaper["supports"]))
         self.assertTrue(any("does not prove that every household" in item for item in newspaper["limitations"]))
 
+    def test_tibet_xinjiang_1962_exception_is_observation_not_conversion(self):
+        from tools.timing_tests.china_historical_civil_time import clock_adoption_observations_for_region
+        sid = "XinHunanBao_1962_08_18_TimeService"
+        rows = clock_adoption_observations_for_region("tibet")
+        self.assertEqual(rows, clock_adoption_observations_for_region("xinjiang"))
+        self.assertEqual({r["publication_date"] for r in rows}, {"1957-12-29", "1962-08-18"})
+        direct = next(r for r in rows if r["source_id"] == sid)
+        self.assertEqual(direct["evidence_status"], "direct_original_print_scan_of_reprint")
+        self.assertEqual(direct["reference_offset_seconds"], 28800)
+        self.assertIsNone(direct["local_offset_seconds"])
+        self.assertFalse(direct["reported_general_reference_adoption"])
+        self.assertFalse(direct["default_eligible"])
+        self.assertIn(sid, self.rules["tibet-beijing-time-after-1959"]["conflicting_source_ids"])
+        self.assertEqual(clock_adoption_observations_for_region("guangxi"), [])
+        for region in ("tibet", "xinjiang"):
+            self.assertFalse(any(r.get("source_id") == sid or sid in r["source_ids"]
+                                 for r in rules_for_date(region, "1962-08-18")))
+
     def test_1954_regional_time_table_confirms_xinjiang_and_tibet_utc6(self) -> None:
         xinjiang = rules_for_date("xinjiang", "1954-06-22")
         tibet = rules_for_date("tibet", "1954-06-22")
@@ -930,6 +948,8 @@ class KwantungPrimaryClockTests(unittest.TestCase):
         r=next(r for r in rules_for_date("manchukuo","1932-04-01") if r["rule_id"]=="manchukuo-120e-1932-1936")
         self.assertIn("Manchukuo_1932_Apr_Gazette_4",r["source_ids"])
         self.assertIn("Manchukuo_1932_May_Gazette_473",r["source_ids"])
+
+
 
 
 if __name__ == "__main__":

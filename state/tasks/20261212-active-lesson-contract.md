@@ -280,3 +280,11 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Inspect full historical diagram(s), column layout, source-local elements and polarity; exact actor-order match counts are structural, not empirical. A missing/duplicate glyph or short row must not be repaired by a neat rotation.
 - Source acquisition routes and reporting/institutional time convention are not civil-clock rules. Public source/holdings links only.
 - 19 final focused Lilly, 7 trajectory, 6 Xudaozang final focused, 939 full tests; audit 0 errors/4 existing warnings; parent observer 17.00s/775.13s, no forced redundant greens. Keep unresolved two glyphs and missing primary pages explicit.
+
+## 2026-12-18 — directed contact identity and dated exception evidence
+
+- Absence of a returning actor in a complete source chapter is meaningful: do not fill a symmetric 7×7 matrix when the print contains six directional sections. Annual snapshot contacts differ from daily passage; honor explicit named targets, retain node/fortune aspect uncertainty and qualify signed rays, stationary equality and half-open crossing bounds separately.
+- A later-year trigger that names the same responsible planet must bind identity across stages, not join independent existential conditions. Repeated cusp signs are not unique house assignments; condition clauses can coexist, and literal all-planet pattern examples do not imply majority or symmetric inverse rules.
+- Competing rosters can collapse under one coordinate kernel and geometry yet diverge under broader distributed scope; enumerate structural equivalences before counting candidates. Local source clauses permit events outside natal configurations, so a universal natal veto is unsupported.
+- A dated printed exception from general time-reference adoption is not a conversion offset, transition day, or claim of exclusive local practice. Retain later contradictory evidence with the competing reported transition years and avoid extending a known earlier offset by assumed continuity.
+- 35 Lilly and 59 China final focused tests, eight per Zi Wei lane, 972 full tests passed. One test-placement error corrected. Observer parent 17.86s/560.98s through full run, no forced redundant greens. Audit 0 errors/4 existing warnings. No private data or empirical score.

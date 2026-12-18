@@ -71,5 +71,55 @@ class LillyRevolutionConditionsTests(unittest.TestCase):
             lp.ascendant_geometry(True, 0)
 
 
+
+    def test_house_sign_identity_repeated_and_missing(self):
+        r = lp.annual_house_sign_atoms(natal_cusp_signs={6: 3, 7: 3, 12: 9},
+            return_asc_sign=3, natal_house_unfortunate={6: False, 7: True})
+        self.assertTrue(r["matches"][6])
+        self.assertTrue(r["matches"][7])
+        self.assertIsNone(r["matches"][8])
+        self.assertTrue(r["named_house_unfortunate_emphasis"])
+        self.assertTrue(r["seventh_marriage_clause"])
+        self.assertTrue(r["seventh_conflict_clause"])
+        self.assertIsNone(r["score"])
+
+    def test_wealth_routes_do_not_collapse_duplicates_or_scope(self):
+        r = lp.annual_wealth_house_routes(natal_second_lord_return_house=5,
+            return_second_lord_return_house_candidate=8, fortune_return_house=5,
+            jupiter_return_house=None)
+        self.assertEqual(r["source_routes"]["fortune_return_house"], 5)
+        self.assertEqual(r["source_routes"]["natal_second_lord_return_house"], 5)
+        self.assertIsNone(r["selected_second_lord_scope"])
+        with self.assertRaises(ValueError):
+            lp.annual_wealth_house_routes(natal_second_lord_return_house=0,
+                return_second_lord_return_house_candidate=8, fortune_return_house=5,
+                jupiter_return_house=None)
+
+    def test_adverse_actor_binding_no_cross_planet_leak(self):
+        no = dict.fromkeys(lp._CLASSICAL, False)
+        a = lp.annual_adverse_contact_atoms(natal_asc_hostile=dict(no, saturn=True),
+            revolution_asc_hostile=no, year_lord_body_contact=dict(no, mars=True))
+        self.assertFalse(a["any_same_actor"])
+        b = lp.annual_adverse_contact_atoms(natal_asc_hostile=dict(no, saturn=True),
+            revolution_asc_hostile=dict(no, mars=True),
+            year_lord_body_contact=dict(no, mars=True))
+        self.assertTrue(b["any_same_actor"])
+        self.assertTrue(b["rows"]["mars"]["return_layer"])
+        self.assertFalse(b["rows"]["mars"]["natal_layer"])
+        self.assertIsNone(b["selected_timing_method"])
+
+    def test_pattern_all_not_majority_and_unknown(self):
+        yes = dict.fromkeys(lp._CLASSICAL, True)
+        r = lp.annual_pattern_reversal_atoms(natal_below_horizon=yes,
+            revolution_above_horizon=dict(yes, moon=False),
+            natal_cadent_from_own_house=yes, revolution_in_own_proper_house={})
+        self.assertFalse(r["all_below_to_all_above"])
+        self.assertIsNone(r["all_cadent_to_all_own_house"])
+        r = lp.annual_pattern_reversal_atoms(natal_below_horizon=yes,
+            revolution_above_horizon=yes, natal_cadent_from_own_house=yes,
+            revolution_in_own_proper_house=yes)
+        self.assertTrue(r["all_below_to_all_above"])
+        self.assertTrue(r["all_cadent_to_all_own_house"])
+
 if __name__ == "__main__":
     unittest.main()

@@ -319,3 +319,16 @@ def shanghai_1949_midnight_rollback_hypotheses(
             "source_ids": tuple(rule["source_ids"])}
     return {"candidates": arms, "selected_arm": None,
             "actual_record_clock_basis": None, "default_eligible": False}
+
+
+def clock_adoption_observations_for_region(region: str) -> list[dict[str, Any]]:
+    """Dated reporting snapshots, NOT conversion-date bounds or clock rules.
+
+    An exception to general adoption does not specify a particular local
+    offset or rule out use by some institutions. Publication date is not
+    an effective date. A local offset must remain unknown unless printed.
+    """
+    if not isinstance(region, str) or not region.strip():
+        raise ValueError("region must be a non-empty canonical region token")
+    return [dict(row) for row in load_registry().get("clock_adoption_observations", [])
+            if region in row["region_scope"]]

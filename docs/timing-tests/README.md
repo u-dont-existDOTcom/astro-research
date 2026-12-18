@@ -134,3 +134,6 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Lilly original printed calendar and annual revolution](lilly-printed-calendar-revolution-20261218.md) — 88/90 verified cells, literal calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
 - [Quanshu and Jielan trajectory/half witnesses](ziwei-trajectory-half-witnesses-20261218.md) — early/later reversal conditions and abundance-based editor-added fifth-volume split.
 - [Xudaozang hour-order diagrams](ziwei-xudaozang-hour-order-diagrams-20261218.md) — 24 original rows, separate rotation phases and literal mismatches.
+- [Lilly directional return contacts and transits](lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
+- [Quanshu/Jielan bamboo-limit rosters](ziwei-bamboo-limit-rosters-20261218.md) — two vs three named actors and structural degeneracy across 1,728 synthetic anchor pairs.
+- [1607 Xudaozang three-configuration conditions](ziwei-xudaozang-three-ju-conditions-20261218.md) — direct pp12/18–24, same-actor vs independent binding and period-local exceptions.

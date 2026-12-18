@@ -1879,6 +1879,34 @@
       "limitations": [
         "No targeted local time-change article identified in bounded review; not complete reading or negative evidence. No new offset or change date verified."
       ]
+    },
+    "XinHunanBao_1962_08_18_TimeService": {
+      "title": "新湖南报, 1962-08-18, 第四版, 张风 (新华社): 在全国“时间服务”中心",
+      "source_type": "contemporaneous printed Xinhua report; NLC newspaper scan visually inspected",
+      "publication_date": "1962-08-18",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NLC511-012031312030011-52393_新湖南報_第157卷.pdf#page=69",
+      "source_locator": "PDF p69 (1-based), printed p4 bottom article; final column, last paragraph",
+      "other_printing_transcription": "https://zh.wikisource.org/wiki/人民日報/1962/08/14",
+      "other_printing_date": "1962-08-14",
+      "supports": [
+        "Shanghai Observatory broadcasts Beijing Time, defined as 120°E (UTC+08); the report explicitly excepts Xinjiang and Tibet from the claimed nationwide adoption."
+      ],
+      "limitations": [
+        "Contemporary journalistic description, not a legal time decree or comprehensive survey. Does not state the alternative offset(s) of the exempt regions, set a change date or exclude Beijing Time in particular institutions. Earlier People’s Daily printing was read in electronic transcription only; it is the same Xinhua report, not independent corroboration."
+      ]
+    },
+    "PeopleDaily_1957_12_29_NewYearTime": {
+      "title": "人民日报 1957-12-29 p8, 黎江: 当北京进入一九五八年的时候",
+      "publication_date": "1957-12-29",
+      "source_type": "contemporaneous explanatory newspaper article; electronic transcription only",
+      "url": "https://zh.wikisource.org/wiki/人民日報/1957/12/29",
+      "source_locator": "p8, paragraph defining 120°E Beijing Time and geographic exceptions",
+      "supports": [
+        "Defines 120°E Beijing Time as generally used in China but exempts Xinjiang and Tibet."
+      ],
+      "limitations": [
+        "Original printed scan not inspected; not a legal order or institutional survey; does not specify exact local offset in either region."
+      ]
     }
   },
   "rules": [
@@ -2564,9 +2592,12 @@
         "FengLei_2020_TimeZonePolitics",
         "TubtenKhetsun_2008_AkesterIntro"
       ],
-      "notes": "A 2010 IANA discussion quotes Jonathan Hassid’s translation of Guo 2003 as saying Tibet started using Beijing Time in the latter half of 1960. IANA tzdb’s maintainer note cites a memoir introduction for withdrawal in 1959; Feng Lei 2020 says “after 1959”; a 2014 correspondent’s second-half-1959 date is conjectural. The exact transition date is not established; this candidate is not default-eligible. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive.",
+      "notes": "A 2010 IANA discussion quotes Jonathan Hassid’s translation of Guo 2003 as saying Tibet started using Beijing Time in the latter half of 1960. IANA tzdb’s maintainer note cites a memoir introduction for withdrawal in 1959; Feng Lei 2020 says “after 1959”; a 2014 correspondent’s second-half-1959 date is conjectural. The exact transition date is not established; this candidate is not default-eligible. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive. A directly inspected 1962-08-18 Xinhua printed report still excepts Tibet from general Beijing-Time adoption. This challenges an unconditional region-wide 1959/1960 conversion but does not exclude earlier administrative use or specify the local offset. Keep this candidate, not a default.",
       "start_boundary_status": "earliest possible date is in the latter half of 1960; exact transition day unknown",
-      "start_not_before": "1960-07-01"
+      "start_not_before": "1960-07-01",
+      "conflicting_source_ids": [
+        "XinHunanBao_1962_08_18_TimeService"
+      ]
     },
     {
       "rule_id": "xinjiang-beijing-time",
@@ -2618,7 +2649,7 @@
         "IANA_TZDB_ASIA",
         "PeopleDaily_1954_06_22_SolarEclipse"
       ],
-      "notes": "1954 is the first direct PRC astronomical-table witness in this row, not a proven customary-clock adoption date. The 1948 ROC postal calibration witness is maintained separately as an earlier administrative policy, not evidence of continuous local adoption. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly. The 1954-06-22 People’s Daily article explicitly states that Xinjiang uses 90°E standard time for the published eclipse predictions; this is direct evidence for the table’s time basis, not proof of every household or institution’s clock.",
+      "notes": "1954 is the first direct PRC astronomical-table witness in this row, not a proven customary-clock adoption date. The 1948 ROC postal calibration witness is maintained separately as an earlier administrative policy, not evidence of continuous local adoption. IANA explicitly says it has no good records for Xinjiang before 1986 and that the 1928 transition in older zone data is a guess. Additional policy milestones: Urumqi Time was prescribed for most work schedules from 1975-05-01 (with military/rail/aviation/postal/telecom exceptions), reiterated in 1977 after poor implementation, and made the province-wide default from 1986-02-01; Beijing Time was to be stated explicitly. The 1954-06-22 People’s Daily article explicitly states that Xinjiang uses 90°E standard time for the published eclipse predictions; this is direct evidence for the table’s time basis, not proof of every household or institution’s clock. A 1962-08-18 report directly inspected still excepts Xinjiang from general Beijing-Time adoption, without identifying its alternative offset. This is separate observation evidence, not an independent numerical 90°E anchor.",
       "start_date": null,
       "start_date_precision": "year_only",
       "start_boundary_status": "The 1954-06-22 eclipse timetable is the first direct PRC astronomical witness in this row, not the local adoption date. An earlier 1948 ROC telegraph policy is separately recorded; IANA says pre-1986 Xinjiang records are poor."
@@ -3715,8 +3746,11 @@
         "TubtenKhetsun_2008_AkesterIntro",
         "IANA_MailingList_2014"
       ],
-      "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive.",
-      "start_boundary_status": "year-level candidate; the source reports a 1959 withdrawal but no exact day"
+      "notes": "This is a year-level candidate for Beijing Time during some part of 1959, not proof that +08 applied from 1 January. It intentionally overlaps the UTC+06 candidate for 1959 because the transition date is not known. The 2014 correspondent’s second-half-1959 date is explicitly conjectural. The translator’s actual page (printed x, PDF 10) has now been directly inspected: it states a two-hour lag behind Beijing and a 1959 withdrawal; this remains retrospective, not a contemporaneous directive. A directly inspected 1962-08-18 Xinhua printed report still excepts Tibet from general Beijing-Time adoption. This challenges an unconditional region-wide 1959/1960 conversion but does not exclude earlier administrative use or specify the local offset. Keep this candidate, not a default.",
+      "start_boundary_status": "year-level candidate; the source reports a 1959 withdrawal but no exact day",
+      "conflicting_source_ids": [
+        "XinHunanBao_1962_08_18_TimeService"
+      ]
     },
     {
       "rule_id": "postwar-five-zone-boundary-revision-1948",
@@ -4029,7 +4063,10 @@
         "TubtenKhetsun_2008_AkesterIntro",
         "IANA_TZDB_ASIA"
       ],
-      "notes": "The 1959 withdrawal interpretation implies Beijing time in 1960, including the first half when the competing latter-half-1960 transition account still implies UTC+06. No exact historical transition day is chosen."
+      "notes": "The 1959 withdrawal interpretation implies Beijing time in 1960, including the first half when the competing latter-half-1960 transition account still implies UTC+06. No exact historical transition day is chosen. A directly inspected 1962-08-18 Xinhua printed report still excepts Tibet from general Beijing-Time adoption. This challenges an unconditional region-wide 1959/1960 conversion but does not exclude earlier administrative use or specify the local offset. Keep this candidate, not a default.",
+      "conflicting_source_ids": [
+        "XinHunanBao_1962_08_18_TimeService"
+      ]
     },
     {
       "rule_id": "xian-1936-local-apparent-solar",
@@ -4743,7 +4780,7 @@
     "Exact civil-clock adoption and boundary maps for each 1918/1939/1945 five-zone region.",
     "Exact Xinjiang local-time adoption date before the 1986 regional recognition; IANA says pre-1986 records are poor.",
     "Which Xinjiang institutions used Beijing vs Xinjiang time and which advanced clocks in each 1986-1991 DST season.",
-    "Exact Tibet transition date from UTC+06 to Beijing UTC+08 during 1959.",
+    "Exact Tibet transition date and scope: 1959 and 1960 retrospective accounts conflict with the directly inspected 1962-08-18 reported exception to general Beijing-Time adoption; actual local offsets, specific institutions and original directive are unresolved.",
     "The disputed 1949–1950 Beijing apparent-solar-time calls versus fixed UTC+08 claims: a direct July 10 Xinhua report gives nominal +08 via an approximate GMT correspondence for the July 8 broadcast schedule; no individual civil-clock conversion or exact nationwide change established.",
     "Original 1945 Yan'an Huaxi-time notice and exact end date.",
     "Macau 1942 original DIL 781 is inspected, but an independent contemporary report or notice is needed to resolve its unqualified next 17th (October vs November). 1943 dates/hours are independently confirmed; wartime absolute offset and actual clock compliance remain separately qualified.",
@@ -4773,7 +4810,8 @@
     "1948 Traffic Gazette v11 no14: verified bibliographic holding at Peking University Library (old periodical catalogue p195, PDF p200), original issue still unavailable in searches. Request the relevant scan; do not infer original map content from holding.",
     "Macau 1944 spring Portaria 3595 gives office hours but no clock adjustment; separate intervening clock notices and actual use remain unresolved.",
     "Macau 1945 spring Portaria 3777 gives office hours but no clock adjustment; separate intervening clock notices and actual use remain unresolved.",
-    "Xi’an 1949 November 1–3 exact public issue manifests are now retrieved; partial visual review did not identify local notices. Continue full reading of issue spreads and other contemporary newspapers."
+    "Xi’an 1949 November 1–3 exact public issue manifests are now retrieved; partial visual review did not identify local notices. Continue full reading of issue spreads and other contemporary newspapers.",
+    "1957-12-29 explanatory time article and 1962-08-18 Xinhua reprint describe Xinjiang/Tibet exceptions to 120°E general use; 1962 is directly verified in scan, 1957 electronic transcription only. Neither establishes a new local numeric offset or definitive transition."
   ],
   "relative_time_relations": [
     {
@@ -5362,6 +5400,38 @@
         "1949-06-01T01:00:00"
       ],
       "notes": "One-hour rollback directly reported, zero hour independently prescribed. Old versus new zero-hour label unresolved; nominal numerical offsets derived, not measured."
+    }
+  ],
+  "clock_adoption_observations": [
+    {
+      "observation_id": "regional-beijing-time-exception-1957-report",
+      "publication_date": "1957-12-29",
+      "region_scope": [
+        "xinjiang",
+        "tibet"
+      ],
+      "reference_meridian_deg_east": 120,
+      "reference_offset_seconds": 28800,
+      "reported_general_reference_adoption": false,
+      "local_offset_seconds": null,
+      "source_id": "PeopleDaily_1957_12_29_NewYearTime",
+      "evidence_status": "electronic_transcription_not_facsimile",
+      "default_eligible": false
+    },
+    {
+      "observation_id": "regional-beijing-time-exception-1962-report",
+      "publication_date": "1962-08-18",
+      "region_scope": [
+        "xinjiang",
+        "tibet"
+      ],
+      "reference_meridian_deg_east": 120,
+      "reference_offset_seconds": 28800,
+      "reported_general_reference_adoption": false,
+      "local_offset_seconds": null,
+      "source_id": "XinHunanBao_1962_08_18_TimeService",
+      "evidence_status": "direct_original_print_scan_of_reprint",
+      "default_eligible": false
     }
   ]
 }
