@@ -73,6 +73,9 @@ def arc_elapsed(arcminutes, start, end, *, clock):
         return Fraction(normalized_table_minutes(arcminutes), 1440)
     if clock == "verified-printed-cells":
         return Fraction(verified_table_minutes(arcminutes), 1440)
+    if clock == "collated-printed-table":
+        from .lilly_printed_profection_calendar import collated_table_minutes
+        return Fraction(collated_table_minutes(arcminutes), 1440)
     raise ValueError("explicit supported clock required")
 
 
