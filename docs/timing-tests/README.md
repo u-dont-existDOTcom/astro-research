@@ -151,3 +151,6 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Six-clock primary-direction pilot](lilly-key-comparison-20261218.md) — common modern arcs, legacy parity, missing-cell and constant-exposure handling, invented decoy run and frozen independent runner.
 - [Lilly position-circle geometry](lilly-position-circle-20261218.md) — fixed signed poles and separate modern Regiomontanus-plane comparator; 44 source term-boundary checks.
 - [Quanshu annual financial candidate](ziwei-quanshu-annual-financial-candidate-20261218.md) — 23 source-explicit financial arms with one-encounter hypothesis, interval bindings and abstentions; no event score.
+
+- [Crossed direction geometry and six keys](lilly-geometry-key-experiment-20261218.md) — ten distinct geometric rosters/variants, per-declared-contact activation scale, strict abstention, streaming 60-arm comparison with invented fixture and frozen discovery runner.
+- [Quanshu financial exposure](ziwei-quanshu-financial-exposure-20261218.md) — separate directional event support, fractional-day bounds and confirmed quiet-window burden with explicit conditional-shift diagnostics; synthetic only.

@@ -2,6 +2,9 @@
 
 ## Timing-method source research
 
+- [Crossed primary-direction geometry and time-key experiment](timing-tests/lilly-geometry-key-experiment-20261218.md)
+- [Quanshu financial exposure and quiet-window pilot](timing-tests/ziwei-quanshu-financial-exposure-20261218.md)
+
 - [Lilly six-key comparison pilot](timing-tests/lilly-key-comparison-20261218.md)
 - [Lilly position-circle geometry](timing-tests/lilly-position-circle-20261218.md)
 - [Quanshu bounded annual financial candidate](timing-tests/ziwei-quanshu-annual-financial-candidate-20261218.md)

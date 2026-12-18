@@ -187,3 +187,8 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Lilly six-key pilot](lilly-key-comparison-20261218.md) — same 40 modern angular arcs with six distinct keys; exact numerical baseline parity, unrankable constant exposure and separately defined raw-excess comparison; 17 invented fixture/decoy charts. This is outside the original 90-column registry and not a full-search validation.
 - [Lilly position circle](lilly-position-circle-20261218.md) — 44 literal term-boundary OD coordinates, 42 within five arcminutes under an explicit assumed obliquity; no exact Argolus reconstruction.
 - [Quanshu annual financial arm](ziwei-quanshu-annual-financial-candidate-20261218.md) — 12 branch rows, 23 explicit financial arms with individual principal-star same-palace encounter as named hypothesis and exact annual interval binding. Contradictory directions coexist, unsupported clauses abstain, no combined judgment or scoring.
+
+### Crossed geometry and endpoint exposure (2026-12-18)
+
+- [Lilly-inspired geometry by key](lilly-geometry-key-experiment-20261218.md) crosses legacy angular, strict classical angular, and eight same-roster equatorial/Regiomontanus × latitude × direction variants with six keys (60 arms); fixed denominators, exact legacy parity, source and geometry abstention. No claim of recovering the full historical procedure or calibrated inference.
+- [Quanshu annual financial exposure](ziwei-quanshu-financial-exposure-20261218.md) binds separate favor/adversity to event windows and quiet duration with unknown coverage bounds and common shifts on complete support. Synthetic arithmetic and real-calendar invented fixture only; independent endpoint classification and comparable support still needed.
