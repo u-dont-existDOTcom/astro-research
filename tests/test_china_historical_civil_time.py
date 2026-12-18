@@ -743,6 +743,45 @@ class HarbinHistoricalIntervalTests(unittest.TestCase):
         self.assertEqual(japan_relation["relative_offset_seconds"], -34 * 60)
         self.assertEqual(japan_relation["derived_absolute_offset_candidate_seconds"], 8 * 3600 + 26 * 60)
 
+    def test_late_harbin_guide_editions_are_narrow_nondefault_candidates(self) -> None:
+        for year in range(1928, 1933):
+            key = f"harbin-cer-0826-{year}-jtb-guide-derived-candidate"
+            start = f"{year}-01-01" if year != 1932 else "1932-08-20"
+            end = f"{year}-12-31" if year != 1932 else "1932-08-20"
+            for when in (start, end):
+                row = next(r for r in rules_for_date("harbin", when) if r["rule_id"] == key)
+                self.assertEqual(row["offset_seconds"], 8 * 3600 + 26 * 60)
+                self.assertFalse(row["default_eligible"])
+                self.assertIn("not effective", row["start_date_precision"])
+                self.assertIn("not cessation", row["end_date_precision"])
+                self.assertIn("Japan_1886_Standard_Time_Ordinance51", row["source_ids"])
+                self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("mainland_general", when)})
+            relation = self.relations[f"harbin-cer-vs-japan-{year}-jtb-minus-34m"]
+            self.assertEqual(relation["relative_offset_seconds"], -34 * 60)
+            self.assertEqual(relation["derived_absolute_offset_candidate_seconds"], 9 * 3600 - 34 * 60)
+            self.assertIsNone(relation["absolute_utc_offsets"])
+            for when in ("1927-06-01", "1932-11-17", "1933-01-01"):
+                self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("harbin", when)})
+        last = "harbin-cer-0826-1932-jtb-guide-derived-candidate"
+        for when in ("1932-08-19", "1932-08-21"):
+            self.assertNotIn(last, {r["rule_id"] for r in rules_for_date("harbin", when)})
+        self.assertIn("Harbin_1929_SMR_Guide", self.rules["harbin-cer-0826-1929-jtb-guide-derived-candidate"]["source_ids"])
+        self.assertIn("Harbin_1930_SMR_Guide", self.rules["harbin-cer-0826-1930-jtb-guide-derived-candidate"]["source_ids"])
+        self.assertIn("Harbin_1932_JTB_Guide", self.rules[last]["source_ids"])
+        legacy = self.rules["harbin-legacy-database-0830-candidate"]
+        self.assertEqual(legacy["offset_seconds"], 8 * 3600 + 30 * 60)
+        self.assertFalse(legacy["default_eligible"])
+        self.assertIn("legacy_database_low_confidence", legacy["evidence_grade"])
+
+    def test_1919_and_1929_railway_passenger_instructions_remain_relative(self) -> None:
+        for year, minutes in [(1919, 20), (1929, 26)]:
+            relation = self.relations[f"harbin-cer-vs-smr-{year}-guide-plus-{minutes}m"]
+            self.assertEqual(relation["relative_offset_seconds"], minutes * 60)
+            self.assertIsNone(relation["absolute_utc_offsets"])
+            self.assertNotIn("derived_absolute_offset_candidate_seconds", relation)
+        self.assertEqual(dst_overlays_for_date("harbin", "1919-07-01"), [])
+        self.assertIsNone(self.rules["harbin-chinese-eastern-railway-time"]["offset_seconds"])
+
     def test_1926_bradshaw_is_a_conditional_candidate_not_an_outlier_or_default(self) -> None:
         relation = self.relations["harbin-cer-vs-south-manchuria-railway-1926"]
         self.assertEqual(relation["relative_offset_seconds"], 83 * 60)

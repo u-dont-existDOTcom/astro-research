@@ -3,7 +3,8 @@ from collections import Counter
 from fractions import Fraction
 
 from tools.timing_tests.lilly_primary_direction_keys import (
-    DEGREE_YDH, MINUTE_DH, MAGINUS_CELLS,
+    DEGREE_YDH, MINUTE_DH, MAGINUS_CELLS, MAGINUS_UNRESOLVED,
+    maginus_table_second_differences,
     directional_arc, ptolemy_nominal_age, key_age_years, maginus_annual_key,
     maginus_table_key, printed_minute_cell, printed_naibod_age,
     degree_construction_residuals, minute_construction_residuals,
@@ -35,9 +36,44 @@ class LillyPrimaryDirectionKeyTests(unittest.TestCase):
         for sign in range(12):
             self.assertEqual(maginus_table_key(sign,1799,omit_seconds=False),
                              maginus_table_key((sign+1)%12,0,omit_seconds=False))
-        self.assertEqual(len(MAGINUS_CELLS),26)
+        self.assertEqual(len(MAGINUS_CELLS),361)
+        self.assertEqual(maginus_table_key(1,7*60,omit_seconds=False),56*60+32)
         with self.assertRaises(ValueError):
-            maginus_table_key(1,7*60,omit_seconds=False)
+            maginus_table_key(7,60,omit_seconds=False)
+
+    def test_full_maginus_grid_and_unknown_boundaries(self):
+        self.assertEqual(MAGINUS_UNRESOLVED, {
+            (7,1), (9,9), (9,15), (9,17), (10,3), (10,4),
+            (10,5), (10,6), (10,7), (11,5), (11,22),
+        })
+        self.assertEqual(set(MAGINUS_CELLS) | MAGINUS_UNRESOLVED,
+                         {(s,d) for s in range(12) for d in range(31)})
+        self.assertFalse(set(MAGINUS_CELLS) & MAGINUS_UNRESOLVED)
+        for sign in range(12):
+            for degree in range(30):
+                for minute in (0, 30, 31, 59):
+                    key=(sign,degree+(minute>30))
+                    if key in MAGINUS_UNRESOLVED:
+                        with self.assertRaises(ValueError):
+                            maginus_table_key(sign,degree*60+minute,omit_seconds=False)
+                    else:
+                        value=MAGINUS_CELLS[key]
+                        self.assertEqual(maginus_table_key(sign,degree*60+minute,omit_seconds=False),value)
+                        self.assertEqual(maginus_table_key(sign,degree*60+minute,omit_seconds=True),value//60*60)
+
+    def test_maginus_literal_anomalies_not_smoothed(self):
+        fixture={(1,27):(59,48),(6,22):(56,32),(6,24):(56,2),
+                 (8,6):(64,27),(8,22):(66,30),(11,23):(53,36),(11,24):(53,43)}
+        for key,(minutes,seconds) in fixture.items():
+            self.assertEqual(MAGINUS_CELLS[key],minutes*60+seconds)
+        residual=maginus_table_second_differences()
+        self.assertEqual(residual[1,27],-41)
+        self.assertEqual(residual[6,22],-58)
+        self.assertEqual(residual[11,25],-60)
+        self.assertEqual(sum(abs(v)>5 for v in residual.values()),16)
+        self.assertNotIn((7,2),residual)  # unresolved neighbor
+        self.assertEqual(min(MAGINUS_CELLS.values()),3216)
+        self.assertEqual(max(MAGINUS_CELLS.values()),4013)
 
     def test_printed_maginus_example_arithmetic_conflicts(self):
         for arc,full,actual,printed in ((715,13,13,42),(1192,22,4,48)):

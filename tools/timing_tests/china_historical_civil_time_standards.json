@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "China historical birthplace civil-time standards",
-  "status": "Harbin/CER chronology expanded with primary 1917/1918 and 1932 JACAR records, a 1918 restoration-day clock comparison, 1922 and 1924 guide and 1925 timetable clock anchors, and a conditional 1926 Bradshaw candidate. Relative and derived absolute evidence remain separate; no universal Harbin offset is selected.",
+  "status": "Harbin/CER chronology includes dated JACAR, guide and timetable comparisons, 1919 relative 20-minute instruction, separate 1922/1927 relative 23-minute witnesses, and 1928–1932 edition-specific +08:26 witnesses alongside 1924/1925. Conditional 1926 and legacy +08:30 remain unselected; no universal offset.",
   "governing_distinction": {
     "civil_clock": "The clock actually used for the recorded birth time: civil, railway, port, occupation, or customary local time.",
     "calendar_meridian": "The meridian used to label or calculate calendar/ephemeris dates. It is not automatically the birthplace civil-clock offset.",
@@ -1973,6 +1973,145 @@
       "limitations": [
         "The exact issue date within the bound volume is not established. The passage supplies a relative relation, not its absolute anchor; no new absolute candidate is selected. The possibility of an intervening change, distinct labels, or stale publication remains open."
       ]
+    },
+    "Harbin_1919_Railway_Agency_Guide": {
+      "title": "朝鮮満洲支那案内 (Railway Agency guide)",
+      "source_date": "1919",
+      "url": "https://dl.ndl.go.jp/pid/962217/114",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/962217/R0000114/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/962217/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 114, printed p.147, Changchun arrival instructions",
+      "content_sha256": "765736b630c7671946f907de1b0b72269d1d237c9646f246f71967242256af51",
+      "supports": [
+        "Passengers from the Chinese Eastern Railway proceeding south set their clocks back 20 minutes; passengers proceeding north from South Manchuria advance clocks by the same amount."
+      ],
+      "limitations": [
+        "The comparison at the interchange is relative only; no absolute anchor or effective date in this passage. The displayed difference is 20 minutes, distinct from 23 and 26 minute sources."
+      ]
+    },
+    "Harbin_1929_SMR_Guide": {
+      "title": "南満洲鉄道旅行案内 (South Manchuria Railway travel guide)",
+      "source_date": "1929",
+      "url": "https://dl.ndl.go.jp/pid/1915520/210",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1915520/R0000210/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1915520/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 210, printed p.254, CER southern line Changchun",
+      "content_sha256": "649e85e8a6454da54faaa2d74ba1a7780da3900e6b820982d687ce27c3106cbb",
+      "supports": [
+        "The CER guide passage says the switch at Changchun is to North Manchuria time; passengers advance clocks 26 minutes following the platform clock."
+      ],
+      "limitations": [
+        "Relative-clock instruction only; absolute anchor not printed in this clause."
+      ]
+    },
+    "Harbin_1930_SMR_Guide": {
+      "title": "鮮満支旅行手引. 昭和5年版 (South Manchuria Railway Tokyo Branch guide)",
+      "source_date": "1930",
+      "url": "https://dl.ndl.go.jp/pid/1097898/24",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1097898/R0000024/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1097898/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 24, printed pp.42–43, standard time section",
+      "content_sha256": "e04a738aa012b0f43b320d4c11ae6d10327d5c40ce1569fa18dffee3207acbf3",
+      "supports": [
+        "Three labeled clock illustrations show Japan/Korea noon, South Manchuria/China 11:00, Harbin 11:26. Text instructs adding 26 minutes for the CER from South Manchuria time. With Japan central GMT+09:00, the derived railway candidate is +08:26."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock."
+      ]
+    },
+    "Harbin_1928_JTB_Guide": {
+      "title": "旅程と費用概算. 昭和3年度版 (Japan Tourist Bureau)",
+      "source_date": "1928",
+      "url": "https://dl.ndl.go.jp/pid/1194575/277",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1194575/R0000277/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1194575/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 277, printed pp.506–507, standard time section",
+      "content_sha256": "98d6b78c6bc85ccc91f3ac7a9172b0e11801200c3e8292f65d6df296db0ce9f5",
+      "supports": [
+        "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. With Japan central GMT+09:00 this yields the derived CER +08:26 candidate.",
+        "The traveler instructions specify a 26-minute advance from Changchun to Harbin or a 26-minute retreat in reverse."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock."
+      ]
+    },
+    "Harbin_1929_JTB_Guide": {
+      "title": "旅程と費用概算. 昭和3年版 改訂増補 (Japan Tourist Bureau)",
+      "source_date": "1929",
+      "url": "https://dl.ndl.go.jp/pid/1186567/276",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1186567/R0000276/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1186567/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 276, printed pp.506–507, standard time section",
+      "content_sha256": "f40b3287f1e8d4f479670c7c66664fd919496463559d8f2901275e5c5b2f4a9a",
+      "supports": [
+        "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. With Japan central GMT+09:00 this yields the derived CER +08:26 candidate.",
+        "The traveler instructions specify a 26-minute advance from Changchun to Harbin or a 26-minute retreat in reverse."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock.",
+        "The title calls it the Showa 3 revised/enlarged edition, but the NDL catalogue records publication in Showa 4 (1929); paired corroboration in independent 1929 SMR guide."
+      ]
+    },
+    "Harbin_1930_JTB_Guide": {
+      "title": "旅程と費用概算. 昭和5年版 (Japan Tourist Bureau)",
+      "source_date": "1930",
+      "url": "https://dl.ndl.go.jp/pid/1027860/345",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1027860/R0000345/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1027860/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 345, printed pp.574–575, standard time section",
+      "content_sha256": "60bdd8e997e3e14171cefb4e7fdc83b57a1063c534d6e5b9e6c1444c4a159c15",
+      "supports": [
+        "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. With Japan central GMT+09:00 this yields the derived CER +08:26 candidate.",
+        "The traveler instructions specify a 26-minute advance from Changchun to Harbin or a 26-minute retreat in reverse."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock."
+      ]
+    },
+    "Harbin_1931_JTB_Guide": {
+      "title": "旅程と費用概算. 昭和6年版 (Japan Tourist Bureau)",
+      "source_date": "1931",
+      "url": "https://dl.ndl.go.jp/pid/1179677/314",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1179677/R0000314/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1179677/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 314, printed p.548, standard time section",
+      "content_sha256": "305fd663b95b80707b7a652c8efc576739925b241085048dcf6fc9956bf96493",
+      "supports": [
+        "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26. With Japan central GMT+09:00 this yields the derived CER +08:26 candidate.",
+        "The traveler instructions specify a 26-minute advance from Changchun to Harbin or a 26-minute retreat in reverse."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock."
+      ]
+    },
+    "Harbin_1932_JTB_Guide": {
+      "title": "旅程と費用概算. 昭和7年版 (Japan Tourist Bureau)",
+      "source_date": "1932-08-20",
+      "url": "https://dl.ndl.go.jp/pid/1179695/382",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1179695/R0000382/full/1800,/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1179695/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 382, printed p.628, standard time section",
+      "content_sha256": "18e04868aebd2a89b82ba884426f659e33eea3581e5c6be4c599c51fc934b1c6",
+      "supports": [
+        "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26. With Japan central GMT+09:00 this yields the derived CER +08:26 candidate.",
+        "The traveler instructions specify a 26-minute advance from Changchun to Harbin or a 26-minute retreat in reverse."
+      ],
+      "limitations": [
+        "Printed edition-specific railway/travel guidance, not a transition order or proof of continuity, institutional compliance or birth-record clock.",
+        "The August 20 corrected edition postdates the April government Xinjing standard but precedes the November CER clock change. The printed table may have been carried over; no general city-clock practice inferred."
+      ],
+      "colophon_url": "https://dl.ndl.go.jp/pid/1179695/474",
+      "colophon_content_url": "https://dl.ndl.go.jp/api/iiif/1179695/R0000474/full/2200,/0/default.jpg",
+      "colophon_content_sha256": "5e3fbbd8e7feb956108343dd1e0cdf73c9e3044546f2dc34e094db94392e0f5c",
+      "colophon_note": "Sixth corrected edition issued Showa 7 August 20 (1932-08-20)."
     }
   },
   "rules": [
@@ -2468,7 +2607,7 @@
         "Legacy_tzdb_Harbin_FreeBSD_2017",
         "HarbinWu_2026"
       ],
-      "notes": "Older database snapshots suggest +08:30 for part of this period, but current IANA historical notes warn against trusting several older pre-1970 entries. Keep this as a test candidate, not an adopted fact. The +08:30 figure appears in older tzdb snapshots as HART/Changbai Time from 1928 to March 1932. Current IANA maintainers warn that the older China zone data were apparently unreliable; retain this as a low-confidence candidate only."
+      "notes": "Older database snapshots suggest +08:30 for part of this period, but current IANA historical notes warn against trusting several older pre-1970 entries. Keep this as a test candidate, not an adopted fact. The +08:30 figure appears in older tzdb snapshots as HART/Changbai Time from 1928 to March 1932. Current IANA maintainers warn that the older China zone data were apparently unreliable; retain this as a low-confidence candidate only. Primary JTB 1928–1932 editions instead yield +08:26 with the Japanese anchor, corroborated by SMR 1929/1930 guides; they weaken the legacy candidate as a universal railway standard without proving it impossible in some other context."
     },
     {
       "rule_id": "postwar-five-zone-restoration",
@@ -3739,7 +3878,7 @@
         "Japan1925GTFS_2026"
       ],
       "start_date_precision": "year-level earliest direct guide evidence; the effective date of the earlier offset change is not known",
-      "notes": "The 1924 guide states that Harbin-time places were 26 minutes ahead of China time, which it describes as one hour behind Japan/Korea time. The 1925 timetable transcription independently gives Harbin time as 34 minutes behind Japan/Korea UTC+09:00 and 26 minutes ahead of South Manchuria/China-coast time. These dated sources support UTC+08:26 for 1924/1925. Do not extend this offset into 1926–1932 without additional evidence."
+      "notes": "The 1924 guide states that Harbin-time places were 26 minutes ahead of China time, which it describes as one hour behind Japan/Korea time. The 1925 timetable transcription independently gives Harbin time as 34 minutes behind Japan/Korea UTC+09:00 and 26 minutes ahead of South Manchuria/China-coast time. These dated sources support UTC+08:26 for 1924/1925. Keep later 1928–1932 edition-specific +08:26 candidates separately sourced; no continuity across 1926/1927 inferred."
     },
     {
       "rule_id": "harbin-cer-bradshaw-0923-derived-candidate-1926",
@@ -4540,6 +4679,158 @@
         "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast"
       ],
       "notes": "Beiping 01:00 approximately equals GMT 17:00 previous day; +08 is the nominal hour difference, not an exact second-level calibration or general civil-clock rule."
+    },
+    {
+      "rule_id": "harbin-cer-0826-1928-jtb-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1928,
+      "end_year_max": 1928,
+      "start_date": "1928-01-01",
+      "end_date": "1928-12-31",
+      "offset_seconds": 30360,
+      "offset_label": "UTC+08:26 (1928 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese central standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate; no change date or actual record-clock selection",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1928_JTB_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "edition-year lookup window, not effective date",
+      "end_date_precision": "edition-year lookup window, not cessation date",
+      "notes": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. The explicit central-standard anchor yields +08:26. Date limits are evidence lookup bounds only, not duration of practice. The JTB series may reuse text; not five independent observations."
+    },
+    {
+      "rule_id": "harbin-cer-0826-1929-jtb-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1929,
+      "end_year_max": 1929,
+      "start_date": "1929-01-01",
+      "end_date": "1929-12-31",
+      "offset_seconds": 30360,
+      "offset_label": "UTC+08:26 (1929 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese central standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate; no change date or actual record-clock selection",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1929_JTB_Guide",
+        "Harbin_1929_SMR_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "edition-year lookup window, not effective date",
+      "end_date_precision": "edition-year lookup window, not cessation date",
+      "notes": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. The explicit central-standard anchor yields +08:26. Date limits are evidence lookup bounds only, not duration of practice. The JTB series may reuse text; not five independent observations."
+    },
+    {
+      "rule_id": "harbin-cer-0826-1930-jtb-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1930,
+      "end_year_max": 1930,
+      "start_date": "1930-01-01",
+      "end_date": "1930-12-31",
+      "offset_seconds": 30360,
+      "offset_label": "UTC+08:26 (1930 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese central standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate; no change date or actual record-clock selection",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1930_JTB_Guide",
+        "Harbin_1930_SMR_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "edition-year lookup window, not effective date",
+      "end_date_precision": "edition-year lookup window, not cessation date",
+      "notes": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26. The explicit central-standard anchor yields +08:26. Date limits are evidence lookup bounds only, not duration of practice. The JTB series may reuse text; not five independent observations."
+    },
+    {
+      "rule_id": "harbin-cer-0826-1931-jtb-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1931,
+      "end_year_max": 1931,
+      "start_date": "1931-01-01",
+      "end_date": "1931-12-31",
+      "offset_seconds": 30360,
+      "offset_label": "UTC+08:26 (1931 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese central standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate; no change date or actual record-clock selection",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1931_JTB_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "edition-year lookup window, not effective date",
+      "end_date_precision": "edition-year lookup window, not cessation date",
+      "notes": "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26. The explicit central-standard anchor yields +08:26. Date limits are evidence lookup bounds only, not duration of practice. The JTB series may reuse text; not five independent observations."
+    },
+    {
+      "rule_id": "harbin-cer-0826-1932-jtb-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1932,
+      "end_year_max": 1932,
+      "start_date": "1932-08-20",
+      "end_date": "1932-08-20",
+      "offset_seconds": 30360,
+      "offset_label": "UTC+08:26 (1932 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese central standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate; no change date or actual record-clock selection",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1932_JTB_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "publication-day lookup window, not effective date",
+      "end_date_precision": "publication-day lookup window, not cessation date",
+      "notes": "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26. The explicit central-standard anchor yields +08:26. Date limits are evidence lookup bounds only, not duration of practice. The JTB series may reuse text; not five independent observations."
     }
   ],
   "dst_overlays": [
@@ -4913,11 +5204,11 @@
     "Original 1945 Yan'an Huaxi-time notice and exact end date.",
     "Macau 1942 original DIL 781 is inspected, but an independent contemporary report or notice is needed to resolve its unqualified next 17th (October vs November). 1943 dates/hours are independently confirmed; wartime absolute offset and actual clock compliance remain separately qualified.",
     "Shanghai 1940–1949 district and institution histories: original May 31 1949 notice now establishes Beiping reference from June 1 zero hour; separate July broadcaster anchor is approximately +08 and one-hour rollback now directly verified in June 1 Xinmin Bao p2. Retrieve original May 1 China Press p5 and June 1 North-China Daily News p1 and resolve earlier local clocks and shift-label convention.",
-    "Harbin 1903–1932: the CER Harbin Time period is confirmed. A Jan 1918 restoration comparison yields +08:23 (preceding clock +09:23) using Japanese central standard; March 1922 guide independently yields +08:23; 1924/1925 editions yield +08:26. A 1927 pamphlet volume again supplies a +23-minute relative relation. Continuous absolute offsets, exact transition hours and intervening changes remain unresolved; the 1919 timetable supplies only a relative Harbin/Irkutsk comparison.",
+    "Harbin 1903–1932: the CER Harbin Time period is confirmed. A Jan 1918 restoration comparison yields +08:23 (preceding clock +09:23) using Japanese central standard; March 1922 guide independently yields +08:23; 1924/1925 editions yield +08:26. A 1927 pamphlet volume again supplies a +23-minute relative relation. Continuous absolute offsets, exact transition hours and intervening changes remain unresolved; the 1919 timetable supplies only a relative Harbin/Irkutsk comparison. The 1919 Railway Agency guide separately gives a +20-minute relative passenger-clock instruction. New 1928 through 1932 guide editions derive +08:26; repeated series text may not be independent.",
     "Harbin 1919: a primary August timetable establishes Harbin time 90 minutes ahead of Irkutsk time. A secondary chronology's separate 1919 Harbin summer-time claim has not been corroborated by a primary record and is not implemented as a confirmed DST overlay.",
     "Harbin 1924: the guide gives +26 minutes relative to China time; the exact day on which this replaced the earlier Harbin standard is unknown.",
     "Harbin 1926: Bradshaw gives a +1h23 relative difference. A +09:23 absolute candidate follows only if South Manchuria Railway Time is the same as the guide's Manchurian/Chinese Time label; this equivalence is not explicit.",
-    "Harbin 1928–1932: the legacy +08:30 tzdb candidate remains low confidence and is not corroborated by an inspected local decree.",
+    "Harbin 1928–1932: the legacy +08:30 tzdb candidate remains low confidence and is not corroborated by an inspected local decree. Direct Japan Tourist Bureau editions 1928, 1929, 1930, 1931 and 1932-08-20 show +08:26 with a Japanese anchor; 1929 and 1930 SMR guides corroborate. This is counterevidence to treating the legacy candidate as the CER standard throughout, not proof of continuous +08:26 or its household use.",
     "Harbin 1932: Manchukuo government time was based on Xinjing from 1932-04-01; Harbin-centered-area implementation began 1932-11-15 and the CER changed at 1932-11-17 midnight. The actual non-railway household/birth-register clock used during the overlap remains unknown.",
     "Manchukuo 1937: direct bilingual decree 133 and notice 3 are now inspected; original 1907 Kwantung Notice 35 is now inspected (effective May 16, hour unknown); 1945 successor/cessation orders remain unverified.",
     "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
@@ -5281,6 +5572,128 @@
       "limitations": [
         "Exact issue date unknown; no independently established clock anchor in same passage or continuity from earlier editions. The +23m relation differs from 1924/1925 +26m and April 1926 Bradshaw +83m."
       ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1928-jtb-minus-34m",
+      "date": "1928 guide edition",
+      "source_id": "Harbin_1928_JTB_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese central standard / Korea railway",
+      "relative_offset_seconds": -2040,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30360,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 34 minutes = +08:26.",
+      "source_locator": "NDL pid 1194575 viewer 277, printed pp.506–507",
+      "source_statement": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26.",
+      "status": "primary guide comparison; edition-specific derivation using official standard anchor",
+      "limitations": [
+        "Edition-specific publication evidence only; no conversion default, transition, continuity or birth-record clock established."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1929-jtb-minus-34m",
+      "date": "1929 guide edition",
+      "source_id": "Harbin_1929_JTB_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese central standard / Korea railway",
+      "relative_offset_seconds": -2040,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30360,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 34 minutes = +08:26.",
+      "source_locator": "NDL pid 1186567 viewer 276, printed pp.506–507",
+      "source_statement": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26.",
+      "status": "primary guide comparison; edition-specific derivation using official standard anchor",
+      "limitations": [
+        "Edition-specific publication evidence only; no conversion default, transition, continuity or birth-record clock established."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1930-jtb-minus-34m",
+      "date": "1930 guide edition",
+      "source_id": "Harbin_1930_JTB_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese central standard / Korea railway",
+      "relative_offset_seconds": -2040,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30360,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 34 minutes = +08:26.",
+      "source_locator": "NDL pid 1027860 viewer 345, printed pp.574–575",
+      "source_statement": "Japan/Korea 13:00, South Manchuria/China noon, CER 12:26.",
+      "status": "primary guide comparison; edition-specific derivation using official standard anchor",
+      "limitations": [
+        "Edition-specific publication evidence only; no conversion default, transition, continuity or birth-record clock established."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1931-jtb-minus-34m",
+      "date": "1931 guide edition",
+      "source_id": "Harbin_1931_JTB_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese central standard / Korea railway",
+      "relative_offset_seconds": -2040,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30360,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 34 minutes = +08:26.",
+      "source_locator": "NDL pid 1179677 viewer 314, printed p.548",
+      "source_statement": "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26.",
+      "status": "primary guide comparison; edition-specific derivation using official standard anchor",
+      "limitations": [
+        "Edition-specific publication evidence only; no conversion default, transition, continuity or birth-record clock established."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1932-jtb-minus-34m",
+      "date": "1932-08-20 guide edition",
+      "source_id": "Harbin_1932_JTB_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese central standard / Korea railway",
+      "relative_offset_seconds": -2040,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30360,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 34 minutes = +08:26.",
+      "source_locator": "NDL pid 1179695 viewer 382, printed p.628",
+      "source_statement": "Japan/Korea noon, South Manchuria/China 11:00, CER 11:26.",
+      "status": "primary guide comparison; edition-specific derivation using official standard anchor",
+      "limitations": [
+        "Edition-specific publication evidence only; no conversion default, transition, continuity or birth-record clock established."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-smr-1919-guide-plus-20m",
+      "date": "1919 guide edition",
+      "source_id": "Harbin_1919_Railway_Agency_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "South Manchuria Railway Time",
+      "relative_offset_seconds": 1200,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "NDL pid 962217 viewer 114 printed p.147",
+      "source_statement": "Passengers proceeding south from CER set watches back 20 minutes; northbound passengers do the reverse.",
+      "status": "contemporaneous relative-clock instruction only",
+      "limitations": [
+        "No absolute anchor in this passage and no effective date or individual record-clock evidence."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-smr-1929-guide-plus-26m",
+      "date": "1929 guide edition",
+      "source_id": "Harbin_1929_SMR_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "South Manchuria Railway Time",
+      "relative_offset_seconds": 1560,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "NDL pid 1915520 viewer 210 printed p.254",
+      "source_statement": "Passengers switch to North Manchuria time at Changchun and advance their clocks 26 minutes.",
+      "status": "contemporaneous relative-clock instruction only",
+      "limitations": [
+        "No absolute anchor in this passage and no effective date or individual record-clock evidence."
+      ]
     }
   ],
   "harbin_timeline": [
@@ -5309,6 +5722,12 @@
       "relative_offset_seconds": 5400,
       "context": "Harbin Time relative to Irkutsk Time",
       "status": "Primary JACAR timetable; this is not evidence of a DST shift."
+    },
+    {
+      "period": "1919 guide edition",
+      "relative_offset_seconds": 1200,
+      "context": "CER relative to South Manchuria Railway, Changchun interchange",
+      "status": "Primary printed guide, distinct 20-minute passenger-clock instruction; no absolute offset derived."
     },
     {
       "period": "March 1922 guide edition",
@@ -5349,6 +5768,41 @@
       "offset_seconds": 30600,
       "context": "Legacy +08:30 HART/Changbai candidate",
       "status": "Low-confidence legacy time-zone database candidate only; not adopted as a fact."
+    },
+    {
+      "period": "1928 JTB guide edition",
+      "relative_offset_seconds": 1560,
+      "derived_offset_seconds": 30360,
+      "context": "CER clock relative to South Manchuria and Japanese central standards",
+      "status": "Primary printed table; edition-specific +08:26 derived. Text may have been reused, not an assertion of continuous use."
+    },
+    {
+      "period": "1929 JTB guide edition",
+      "relative_offset_seconds": 1560,
+      "derived_offset_seconds": 30360,
+      "context": "CER clock relative to South Manchuria and Japanese central standards",
+      "status": "Primary printed table; edition-specific +08:26 derived. Text may have been reused, not an assertion of continuous use."
+    },
+    {
+      "period": "1930 JTB guide edition",
+      "relative_offset_seconds": 1560,
+      "derived_offset_seconds": 30360,
+      "context": "CER clock relative to South Manchuria and Japanese central standards",
+      "status": "Primary printed table; edition-specific +08:26 derived. Text may have been reused, not an assertion of continuous use."
+    },
+    {
+      "period": "1931 JTB guide edition",
+      "relative_offset_seconds": 1560,
+      "derived_offset_seconds": 30360,
+      "context": "CER clock relative to South Manchuria and Japanese central standards",
+      "status": "Primary printed table; edition-specific +08:26 derived. Text may have been reused, not an assertion of continuous use."
+    },
+    {
+      "period": "1932-08-20 JTB guide edition",
+      "relative_offset_seconds": 1560,
+      "derived_offset_seconds": 30360,
+      "context": "CER clock relative to South Manchuria and Japanese central standards",
+      "status": "Primary printed table; edition-specific +08:26 derived. Text may have been reused, not an assertion of continuous use."
     },
     {
       "period": "1932-04-01 onward",

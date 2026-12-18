@@ -43,3 +43,5 @@ No candidate has been scored.
 [Book III pp718–720, 785–791 direction concurrence](lilly-direction-concurrence-20261218.md) adds both-actor conditions and explicit conditional attenuation/deferment; distinct weak direction without revolution confirmation. No default numerical weighting, execution calendar, force decay or empirical predictor.
 
 [Book III primary-direction keys](lilly-primary-direction-keys-20261218.md) separates Ptolemy, Maginus and Naibod, and verifies literal table arithmetic against source examples. Explicit supplied direction geometry only: no complete direction chart solver, date prediction or score.
+
+Later [p711](lilly-primary-direction-keys-20261218.md) and [p722](lilly-printed-calendar-revolution-20261218.md) original table expansions now expose 361/372 and 355/366 numeric cells, respectively, with eleven unresolved cells in each. The literal key/calendar candidates remain distinct from computed normalization.

@@ -113,7 +113,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 ## 2026-12-12–13 additions
 
 - [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md): evidence-indexed regional civil-clock rules. The query helper returns all candidates and never selects one offset automatically.
-- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative changes, 1918 and March 1922 derived +08:23, distinct edition-bound +08:26, relative 1927 witness and separate 1932 transitions.
+- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative changes, 1918 and March 1922 derived +08:23, distinct edition-bound +08:26 (1924/25 and 1928–1932), relative 1919 and 1927 witnesses and separate 1932 transitions.
 - [Zi Wei classical event-outcome rules and timing variants](ziwei-classical-outcome-rules-20261212.md): source-backed outcome clauses and separate timing-coordinate variants; no new candidate has been scored.
 - [Quanshu Vol. III natal-star binding and Miao-status comparison](ziwei-quanshu-miao-and-group-binding-20261212.md): natal-star layer and group-specific birth-year filters, with unresolved dignity-heading application kept diagnostic-only.
 - [Jielan/Jingxiang Ji annual rules and competing method](ziwei-jielan-competing-method-20261212.md): editorial provenance, competing annual trigger arms and brightness/outcome variants.
@@ -131,7 +131,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Lilly 1647 degree-retaining annual profections](lilly-profections-1647-20261218.md) — two sequential lords, exact-return and printed-scale clocks, selected direct table cells, thirteen monthly parts; no scoring.
 - [Quanshu independent period adjudication and Jielan priority readings](ziwei-period-adjudication-20261218.md) — six independent judgments, exact oppositions, unresolved scope/priority and non-transitive contact geometry.
 
-- [Lilly original printed calendar and annual revolution](lilly-printed-calendar-revolution-20261218.md) — 88/90 verified cells, literal calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
+- [Lilly original printed calendar and annual revolution](lilly-printed-calendar-revolution-20261218.md) — 88/90 conversion cells and 355/366 literal calendar cells, calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
 - [Quanshu and Jielan trajectory/half witnesses](ziwei-trajectory-half-witnesses-20261218.md) — early/later reversal conditions and abundance-based editor-added fifth-volume split.
 - [Xudaozang hour-order diagrams](ziwei-xudaozang-hour-order-diagrams-20261218.md) — 24 original rows, separate rotation phases and literal mismatches.
 - [Lilly directional return contacts and transits](lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
@@ -143,6 +143,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [Seven-planet Bamboo reverse periods and Quanshu cross-reference](xingxue-bamboo-reverse-periods-20261218.md) — original Xingxue Dacheng numeric example, pauses, actor-specific steps, conflicting roster and Saturn witnesses; distinct from Zi Wei.
 
-- [Lilly primary-direction keys](lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, bounded table cells and printed direction-age discrepancies; no direction solver or score.
+- [Lilly primary-direction keys](lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, 361/372 Maginus cells and printed direction-age discrepancies; no direction solver or score.
 - [Quanshu Emperor antecedent context](ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
 - [Xudaozang period actor bindings](ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
+- [Three-Day Palace independent lunar comparators](xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.

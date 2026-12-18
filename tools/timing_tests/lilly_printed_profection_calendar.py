@@ -118,6 +118,27 @@ SEPTEMBER_TABLE_ANCHORS = {
     (6, 9): 264, (6, 28): 283, (6, 29): 284,
     (7, 10): 295, (7, 21): 306, (8, 12): 328, (9, 18): 365,
 }
+# Full p722 literal label inventory, distinct from generic cyclic arithmetic.
+# Month columns read in original print order; ? denotes unresolved glyphs.
+_P722_COLUMNS = {
+    9: "348 349 ? 351 352 353 ? 355 356 357 358 359 360 361 362 363 364 365 1 2 3 4 5 6 7 8 9 10 11 12",  # September
+    10: "13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43",  # October
+    11: "44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73",  # November
+    12: "74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104",  # December
+    1: "105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 ? 125 126 127 128 129 130 131 132 133 134 135",  # January
+    2: "136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164",  # February
+    3: "164 165 166 167 168 169 170 171 172 173 174 ? ? 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194",  # March
+    4: "195 196 197 198 199 200 201 ? 203 204 ? 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224",  # April
+    5: "225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 444 245 246 247 248 249 250 251 252 253 254 255",  # May
+    6: "256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285",  # June
+    7: "286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 ? 306 307 308 309 310 311 312 313 314 315 316",  # July
+    8: "317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 ? ? 337 338 339 340 341 342 ? 344 345 346 347",  # August
+}
+P722_LITERAL_CELLS = {
+    (month, day): None if token == "?" else int(token)
+    for month, column in _P722_COLUMNS.items()
+    for day, token in enumerate(column.split(), 1)
+}
 # p.723 ten visible contacts, represented only by relative target degrees
 # (the next sign begins at 30), target minutes and printed date ordinal.
 CONTACT_ROWS = ((8, 5, 18), (9, 2, 29), (13, 0, 80), (20, 0, 151),
@@ -181,6 +202,25 @@ def literal_selected_dates(ordinal):
     """Return all matches in the selected raw p.722 anchors, not full table."""
     _integer(ordinal, 1, 444)
     return tuple(date for date, raw in SEPTEMBER_TABLE_ANCHORS.items() if raw == ordinal)
+
+
+def literal_calendar_dates(ordinal):
+    """Collated p722 positive ordinal matches; unresolved labels remain unknown.
+
+    Return all known matching labels in ordinary month/day order, not a
+    normalized date, and no certainty that unresolved labels cannot match.
+    """
+    _integer(ordinal, 1, 444)
+    return tuple(sorted(date for date, value in P722_LITERAL_CELLS.items()
+                        if value == ordinal))
+
+
+def literal_calendar_comparison(*, february_days):
+    """All 366 raw labels versus a named one-based cyclic comparator."""
+    labels = calendar_labels(9, 19, february_days=february_days)
+    reconstructed = {date: i for i, date in enumerate(labels, 1)}
+    return tuple((date, raw, reconstructed.get(date))
+                 for date, raw in sorted(P722_LITERAL_CELLS.items()))
 
 
 def rounding_candidates(elapsed_minutes):

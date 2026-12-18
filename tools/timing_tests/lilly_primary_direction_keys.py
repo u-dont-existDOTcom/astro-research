@@ -215,15 +215,54 @@ P780_ARC_YDH = (
     (70, 9, 71, 65, 1),  # 17
     (70, 15, 71, 102, 3),  # 18
 )
-# p711 selected original cells: sign index 0=Aries; degree 0 or 30,
-# retaining the latter as its own printed row. Adjacent boundaries agree.
-_SIGN_START = (3266, 3340, 3592, 3738, 3574, 3316,
-               3244, 3444, 3812, 4013, 3813, 3455)
-_SIGN_END = (3340, 3592, 3738, 3574, 3316, 3244,
-             3444, 3812, 4013, 3813, 3455, 3266)
-MAGINUS_CELLS = ({(s, 0): v for s, v in enumerate(_SIGN_START)}
-                 | {(s, 30): v for s, v in enumerate(_SIGN_END)}
-                 | {(6, 6): 3261, (6, 7): 3265})
+# p711 Wellcome literal minutes/seconds as four digits per cell, rows 0–30
+# (NOT decimal minutes). Question mark = unresolved visual reading. Independent
+# EEBO leaf 742 aids selected collation; no model-fitted replacements.
+_MAGINUS_PRINTED_COLUMNS = (
+    "5426 5424 5422 5420 5419 5418 5418 5419 5420 5421 5422 5423 5425 5427 5429 5431 5434 5437 5441 5445 5449 5453 5457 5501 5506 5511 5516 5522 5528 5534 5540",  # Aries
+    "5540 5547 5554 5601 5608 5616 5624 5632 5641 5650 5659 5707 5716 5724 5733 5742 5750 5759 5808 5816 5825 5834 5843 5852 5901 5910 5919 5948 5936 5944 5952",  # Taurus
+    "5952 6000 6008 6016 6023 6032 6040 6048 6056 6104 6111 6118 6124 6130 6135 6140 6145 6150 6154 6158 6202 6205 6208 6211 6213 6215 6216 6217 6218 6218 6218",  # Gemini
+    "6218 6217 6216 6214 6212 6209 6206 6203 6200 6156 6152 6148 6143 6138 6133 6128 6122 6116 6110 6103 6056 6049 6041 6033 6025 6017 6009 6001 5952 5943 5934",  # Cancer
+    "5934 5926 5917 5908 5859 5850 5840 5830 5820 5810 5801 5752 5742 5732 5722 5713 5704 5655 5646 5638 5630 5622 5614 5606 5558 5550 5543 5536 5529 5522 5516",  # Leo
+    "5516 5510 5504 5458 5452 5446 5441 5436 5431 5426 5422 5418 5415 5411 5408 5405 5402 5400 5358 5356 5355 5354 5354 5354 5355 5356 5357 5358 5400 5402 5404",  # Virgo
+    "5404 5406 5408 5411 5414 5417 5421 5425 5429 5434 5439 5445 5451 5457 5504 5511 5518 5525 5532 5539 5547 5555 5632 5611 5602 5631 5641 5651 5702 5713 5724",  # Libra
+    "5724 ? 5746 5757 5808 5820 5832 5844 5856 5909 5921 5933 5946 5958 6011 6024 6037 6049 6102 6114 6126 6139 6152 6205 6218 6231 6243 6256 6308 6320 6332",  # Scorpio
+    "6332 6344 6355 6406 6417 6427 6427 6447 6456 6507 6516 6525 6534 6542 6550 6558 6605 6611 6617 6622 6627 6632 6630 6640 6644 6647 6649 6651 6652 6652 6653",  # Sagittarius
+    "6653 6653 6652 6651 6649 6647 6644 6641 6637 ? 6627 6622 6616 6610 6604 ? 6551 ? 6536 6528 6519 6510 6501 6451 6441 6430 6419 6408 6357 6345 6333",  # Capricorn
+    "6333 6321 6309 ? ? ? ? ? 6158 6145 6134 6121 6109 6056 6043 6031 6018 6006 5953 5941 5929 5917 5905 5854 5842 5831 5820 5808 5757 5746 5735",  # Aquarius
+    "5735 5725 5715 5705 5655 ? 5637 5629 5621 5613 5605 5557 5549 5542 5535 5528 5522 5516 5510 5504 5459 5454 ? 5336 5343 5440 5437 5434 5431 5428 5426",  # Pisces
+)
+
+MAGINUS_CELLS = {
+    (sign, degree): 60 * int(token[:2]) + int(token[2:])
+    for sign, column in enumerate(_MAGINUS_PRINTED_COLUMNS)
+    for degree, token in enumerate(column.split())
+    if token != "?"
+}
+MAGINUS_UNRESOLVED = frozenset(
+    (sign, degree)
+    for sign, column in enumerate(_MAGINUS_PRINTED_COLUMNS)
+    for degree, token in enumerate(column.split())
+    if token == "?"
+)
+
+
+def maginus_table_second_differences():
+    """Local numerical irregularities (not source emendations or an orbit fit).
+
+    Each result is the change between adjacent one-degree increments in
+    arcseconds. Missing neighbors are not bridged or interpolated.
+    """
+    return {
+        (sign, degree): (
+            MAGINUS_CELLS[sign, degree + 1]
+            - 2 * MAGINUS_CELLS[sign, degree]
+            + MAGINUS_CELLS[sign, degree - 1]
+        )
+        for sign in range(12)
+        for degree in range(1, 30)
+        if all((sign, i) in MAGINUS_CELLS for i in (degree - 1, degree, degree + 1))
+    }
 
 
 def _int(value, lower, upper):
@@ -288,7 +327,7 @@ def maginus_table_key(sign, longitude_arcminutes_in_sign, *, omit_seconds):
     degrees, minutes = divmod(longitude_arcminutes_in_sign, 60)
     row = degrees + (minutes > 30)
     if (sign, row) not in MAGINUS_CELLS:
-        raise ValueError("uncollated p711 cell")
+        raise ValueError("unresolved p711 cell")
     result = MAGINUS_CELLS[(sign, row)]
     return (result // 60) * 60 if omit_seconds else result
 

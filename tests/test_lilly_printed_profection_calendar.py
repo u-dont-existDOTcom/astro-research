@@ -1,4 +1,5 @@
 import unittest
+from collections import Counter
 from fractions import Fraction
 
 from tools.timing_tests import lilly_printed_profection_calendar as lp
@@ -61,6 +62,27 @@ class LillyPrintedCalendarTests(unittest.TestCase):
         self.assertEqual(lp.literal_selected_dates(284), ((6, 29),))
         with self.assertRaises(ValueError):
             lp.ordinal_date(0, 9, 19, february_days=28)
+
+    def test_literal_p722_inventory_and_comparators(self):
+        self.assertEqual(len(lp.P722_LITERAL_CELLS), 366)
+        self.assertEqual(set(lp.P722_LITERAL_CELLS), set(
+            lp.calendar_labels(9, 19, february_days=29)))
+        self.assertEqual({d for d, n in lp.P722_LITERAL_CELLS.items() if n is None},
+                         {(9,3),(9,7),(1,20),(3,12),(3,13),(4,8),(4,11),
+                          (7,20),(8,19),(8,20),(8,27)})
+        self.assertTrue(all(lp.P722_LITERAL_CELLS[d] == n
+                            for d, n in lp.SEPTEMBER_TABLE_ANCHORS.items()))
+        self.assertEqual(lp.literal_calendar_dates(164), ((2,29),(3,1)))
+        self.assertEqual(lp.literal_calendar_dates(244), ())
+        self.assertEqual(lp.literal_calendar_dates(444), ((5,20),))
+        self.assertEqual(lp.literal_calendar_dates(365), ((9,18),))
+        self.assertEqual(lp.literal_calendar_dates(366), ())
+        def counts(feb):
+            return Counter("unknown" if raw is None else "extra" if normal is None
+                           else raw-normal for _,raw,normal in
+                           lp.literal_calendar_comparison(february_days=feb))
+        self.assertEqual(counts(28), {0:353,"unknown":11,"extra":1,200:1})
+        self.assertEqual(counts(29), {0:163,-1:191,"unknown":11,199:1})
 
     def test_return_interpolation(self):
         # 25 arcminutes = 1500 arcseconds; daily motion 59'10" printed.

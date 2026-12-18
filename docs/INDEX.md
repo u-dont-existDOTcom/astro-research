@@ -63,7 +63,7 @@ This repository publishes public-source research, generic methods, reusable code
 ## New timing research (2026-12-12–14)
 
 - [China historical birthplace civil-time standards](timing-tests/china-historical-civil-time-standards-20261212.md) — region- and institution-specific clock candidates, wartime changes, original 1945 national gazette, corrected 1948 five-zone map, postal/telegraph standards and directly inspected Pingjin railway order, DST, Xinjiang/Tibet exceptions, and targeted Guangxi microfilm/reprint holdings and exact Xi’an 1949 newspaper reel (orders not verified); directly checked 1933 Guangxi implementation date and 1935 institutional railway calibration/station clocks, and original 1936 Manchukuo decree plus exact 1936–37 official clock jump.
-- [Harbin / Chinese Eastern Railway historical clock timeline](timing-tests/china-harbin-time-timeline-20261212.md) — source-separated railway, government and almanac clocks; 1918 and March 1922 UTC+08:23 derived candidates, distinct 1924/25 UTC+08:26, and no continuous offset assumption.
+- [Harbin / Chinese Eastern Railway historical clock timeline](timing-tests/china-harbin-time-timeline-20261212.md) — source-separated railway, government and almanac clocks; 1918 and March 1922 UTC+08:23 derived candidates, distinct 1924/25 and 1928–1932 edition-bound UTC+08:26, no continuous offset assumption.
 - [Zi Wei classical event-outcome rules and timing variants](timing-tests/ziwei-classical-outcome-rules-20261212.md) — source-located Vol. II/III outcome clauses, twelve-branch table coverage, competing modern timing constructions, and three-digital-witness birth-branch, ordinal and clamp diagnostics.
 - [Quanshu element/trigram verse and stage reconstruction](timing-tests/ziwei-quanshu-element-trigram-20261217.md) — separate element origins, partial modern compass bridge, direct Vol II stage sequence and explicit counterexamples.
 - [Quanshu Dipper families and period halves](timing-tests/ziwei-quanshu-dipper-periods-20261217.md) — six passage-specific family classifications and explicit ordinal half comparisons, no calendar cutoff or forecast.
@@ -91,7 +91,7 @@ This repository publishes public-source research, generic methods, reusable code
 - [Lilly 1647 degree-retaining annual profections](timing-tests/lilly-profections-1647-20261218.md) — two sequential lords, exact-return and printed-scale clocks, selected direct table cells, thirteen monthly parts; no scoring.
 - [Quanshu independent period adjudication and Jielan priority readings](timing-tests/ziwei-period-adjudication-20261218.md) — six independent judgments, exact oppositions, unresolved scope/priority and non-transitive contact geometry.
 
-- [Lilly original printed calendar and annual revolution](timing-tests/lilly-printed-calendar-revolution-20261218.md) — 88/90 verified cells, literal calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
+- [Lilly original printed calendar and annual revolution](timing-tests/lilly-printed-calendar-revolution-20261218.md) — 88/90 conversion cells and 355/366 literal calendar cells, calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
 - [Quanshu and Jielan trajectory/half witnesses](timing-tests/ziwei-trajectory-half-witnesses-20261218.md) — early/later reversal conditions and abundance-based editor-added fifth-volume split.
 - [Xudaozang hour-order diagrams](timing-tests/ziwei-xudaozang-hour-order-diagrams-20261218.md) — 24 original rows, separate rotation phases and literal mismatches.
 - [Lilly directional return contacts and transits](timing-tests/lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
@@ -103,6 +103,7 @@ This repository publishes public-source research, generic methods, reusable code
 
 - [Seven-planet Bamboo reverse periods and Quanshu cross-reference](timing-tests/xingxue-bamboo-reverse-periods-20261218.md) — primary seven-planet worked coordinates and genuine internal variants, not Zi Wei equivalence.
 
-- [Lilly primary-direction keys](timing-tests/lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, bounded table cells and printed direction-age discrepancies; no direction solver or score.
+- [Lilly primary-direction keys](timing-tests/lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, 361/372 Maginus cells and printed direction-age discrepancies; no direction solver or score.
 - [Quanshu Emperor antecedent context](timing-tests/ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
 - [Xudaozang period actor bindings](timing-tests/ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
+- [Three-Day Palace independent lunar comparators](timing-tests/xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.
