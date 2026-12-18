@@ -120,3 +120,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [1607 Xudaozang 18-Flying-Stars Zi Wei method](ziwei-xudaozang-18-flying-stars-20261212.md): a separate historical system with its own placement and timing rules; 36 birth-hour slots have 37 transcribed occurrences due to a duplicated 亥 upper entry, located on NLC Volume I pages 11–24.
 
 - [Quanshu individual limit and Dou Jun palace outcomes](ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.
+
+- [Wang Caisan attributed continuous daily Dou Jun cursor](ziwei-wang-continuous-day-cursor-20261218.md): explicit regular lunar-month lengths, competing reset and continuous day cursor; no calendar or outcome policy selected.

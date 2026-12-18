@@ -80,3 +80,5 @@ This repository publishes public-source research, generic methods, reusable code
 - Machine-readable registries: `tools/timing_tests/china_historical_civil_time_standards.json`, `tools/timing_tests/ziwei_classical_outcome_rules.json`, `tools/timing_tests/ziwei_jielan_competing_systems.json`, `tools/timing_tests/ziwei_xudaozang_18_flying_stars.json`.
 
 - [Quanshu individual limit and Dou Jun palace outcomes](timing-tests/ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.
+
+- [Wang Caisan attributed continuous daily Dou Jun cursor](timing-tests/ziwei-wang-continuous-day-cursor-20261218.md) — competing continuous versus monthly-reset day geometries; modern transcriptions, unresolved leap and hour policies.

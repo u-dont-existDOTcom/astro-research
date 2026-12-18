@@ -16,10 +16,26 @@ from ziwei_natal_core import (
     palace_stem, principal_star_branches,
 )
 from ziwei_transit_stars import (
-    KUI_YUE_TABLES, TRANSFORMATION_TABLES, annual_jie_shen,
+    KUI_YUE_TABLES, TRANSFORMATION_TABLES, annual_jie_shen, annual_chang_qu_contact_geometry,
     bind_transformations, mobile_branches, monthly_transformation_stem,
     period_overlay, subperiod_geometry, transformation_row, transit_snapshot,
 )
+
+
+class AnnualChangQuContactGeometryTests(unittest.TestCase):
+    def test_no_double_same_palace_or_opposition_on_modern_map(self):
+        for stem in range(10):
+            rows=[annual_chang_qu_contact_geometry(stem, anchor) for anchor in range(12)]
+            self.assertTrue(all(not r["pair_same_palace"] and not r["pair_opposite"] for r in rows))
+            self.assertEqual(sum(r["either_at_anchor"] for r in rows),2)
+            self.assertTrue(all(not r["both_at_anchor"] for r in rows))
+            self.assertEqual(rows[0]["pair_trine"], stem in (0,3,5,6,9))
+            self.assertTrue(all(r["selected_encounter_predicate"] is None and r["score"] is None
+                                and r["historical_qu_placement"] is None for r in rows))
+            for r in rows:
+                expected=all((b-r["anchor_branch"])%12 in (0,4,6,8)
+                             for b in (r["chang_branch"],r["qu_branch"]))
+                self.assertEqual(r["both_in_anchor_trine_opposition"],expected)
 
 
 class NatalCoreTests(unittest.TestCase):

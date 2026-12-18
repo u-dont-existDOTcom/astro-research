@@ -663,6 +663,88 @@ class KwantungPrimaryClockTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 kwantung_official_transition_diagnostic(v)
 
+    def test_1907_exact_day_but_not_switch_hour(self):
+        for region in ("kwantung_leased_territory","south_manchuria_railway_attached_territory","dalian"):
+            key="kwantung-120e-1907-1936"
+            self.assertNotIn(key,{r["rule_id"] for r in rules_for_date(region,"1907-05-15")})
+            row=next(r for r in rules_for_date(region,"1907-05-16") if r["rule_id"]==key)
+            self.assertEqual(row["start_date_resolution"],"exact_day")
+            self.assertEqual(row["offset_seconds"],28800)
+            self.assertNotIn("start_local_inclusive",row)
+            self.assertFalse(row["default_eligible"])
+            self.assertIn("Kwantung_1907_Notice_35",row["source_ids"])
+            self.assertIn("Japan_1895_Imperial_Decree_167",row["source_ids"])
+
+    def test_northeast_liberated_scope_and_relative_summer_shift(self):
+        key="northeast-liberated-1947-shanghai-standard"
+        self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("northeast_liberated_areas","1947-03-31")})
+        row=next(r for r in rules_for_date("northeast_liberated_areas","1947-04-01") if r["rule_id"]==key)
+        self.assertEqual(row["offset_seconds"],28800)
+        self.assertFalse(row["default_eligible"])
+        for region in ("mainland_northeast","harbin","dalian","manchukuo"):
+            self.assertNotIn(key,{r["rule_id"] for r in rules_for_date(region,"1947-05-11")})
+        registry=load_registry()
+        summer=next(r for r in registry["relative_time_relations"] if r["relation_id"]=="northeast-liberated-1947-05-11-summer-plus-hour")
+        self.assertEqual(summer["date"],"1947-05-11")
+        self.assertEqual(summer["relative_offset_seconds"],3600)
+        self.assertIsNone(summer["absolute_utc_offsets"])
+        self.assertEqual(summer["conditional_absolute_offset_candidate_seconds"],32400)
+        self.assertEqual(dst_overlays_for_date("northeast_liberated_areas","1947-05-10"),[])
+        self.assertEqual(dst_overlays_for_date("northeast_liberated_areas","1947-05-11")[0]["date_status"],
+                         "transition_date_requires_time_of_day")
+        self.assertEqual(dst_overlays_for_date("northeast_liberated_areas","1947-06-01")[0]["date_status"],
+                         "within_published_dst_interval")
+        self.assertEqual(dst_overlays_for_date("northeast_liberated_areas","1947-11-07")[0]["date_status"],
+                         "transition_date_requires_time_of_day")
+        self.assertEqual(dst_overlays_for_date("northeast_liberated_areas","1947-11-08"),[])
+        self.assertEqual(dst_overlays_for_date("harbin","1947-06-01"),[])
+        for when,status in (("1948-06-15","transition_date_requires_time_of_day"),
+                            ("1948-07-01","within_published_dst_interval"),
+                            ("1948-10-01","transition_date_requires_time_of_day")):
+            row=dst_overlays_for_date("northeast_liberated_areas",when)[0]
+            self.assertEqual(row["date_status"],status)
+            self.assertIsNone(row["clock_change_local_time"])
+            self.assertFalse(row["default_eligible"])
+        for when in ("1948-06-14","1948-10-02"):
+            self.assertEqual(dst_overlays_for_date("northeast_liberated_areas",when),[])
+
+    def test_northeast_winter_fold_has_two_conditional_candidates(self):
+        from tools.timing_tests.china_historical_civil_time import northeast_liberated_1947_winter_noon_hypothesis
+        for tm, offsets in (("10:59:59",(32400,)),("11:00:00",(32400,28800)),
+                            ("11:59:59",(32400,28800)),("12:00:00",(28800,))):
+            r=northeast_liberated_1947_winter_noon_hypothesis("1947-11-07T"+tm)
+            self.assertEqual(tuple(x["offset_seconds"] for x in r["conditional_utc_candidates"]),offsets)
+            self.assertEqual(r["conditional_fold_if_change_at_noon"],len(offsets)==2)
+            self.assertIsNone(r["actual_record_clock_basis"])
+            self.assertFalse(r["default_eligible"])
+            self.assertIn("conditional",r["absolute_offset_status"])
+        r=northeast_liberated_1947_winter_noon_hypothesis("1947-11-07T11:00:00")
+        self.assertEqual(tuple(x["utc"].isoformat() for x in r["conditional_utc_candidates"]),
+                         ("1947-11-07T02:00:00+00:00","1947-11-07T03:00:00+00:00"))
+        for bad in ("1947-11-07","1947-11-06T11:00","1947-11-07T11:00+09:00"):
+            with self.assertRaises(ValueError):
+                northeast_liberated_1947_winter_noon_hypothesis(bad)
+
+    def test_smr_company_hour_is_distinct_from_territory_and_anshan(self):
+        registry=load_registry()
+        smr=next(r for r in registry["relative_time_relations"] if r["relation_id"]=="smr-company-1907-05-16-minus-hour")
+        self.assertEqual(smr["relative_offset_seconds"],-3600)
+        self.assertIsNone(smr["absolute_utc_offsets"])
+        self.assertNotIn("utc_at_jump_derived",smr)
+        key="anshan-1945-09-30-observed-chinese-clock-change"
+        row=next(r for r in rules_for_date("anshan","1945-09-30") if r["rule_id"]==key)
+        self.assertIsNone(row["offset_seconds"])
+        self.assertFalse(row["default_eligible"])
+        self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("dalian","1945-09-30")})
+        self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("anshan","1945-10-01")})
+
+    def test_yanan_catalogues_are_not_clock_evidence(self):
+        registry=load_registry()
+        leads={"Yanan_Liberation_Daily_NDL_Holdings","Yanan_Liberation_Daily_East_View"}
+        self.assertTrue(leads <= registry["sources"].keys())
+        for row in registry["rules"]+registry["dst_overlays"]:
+            self.assertTrue(leads.isdisjoint(row["source_ids"]))
+
     def test_rules_not_extrapolated_to_harbin(self):
         for region in ("kwantung_leased_territory","south_manchuria_railway_attached_territory","dalian"):
             pre=rules_for_date(region,"1936-12-31")

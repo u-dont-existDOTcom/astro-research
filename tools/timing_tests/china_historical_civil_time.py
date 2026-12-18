@@ -192,3 +192,38 @@ def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dic
 def kwantung_official_transition_diagnostic(local_clock: datetime | str) -> dict[str, Any]:
     """Check only the Kwantung leased/SMR attached territory standard."""
     return _official_transition_diagnostic(local_clock, "kwantung-1936-1937-territorial-standard")
+
+
+def northeast_liberated_1947_winter_noon_hypothesis(local_clock: datetime | str) -> dict[str, Any]:
+    """Conditional noon-switch interpretation with conditional absolute UTC candidates.
+
+    November 7 winter notice gives old noon = new 11:00 on that date, but does
+    not literally state the switching instant. The offsets depend on a separate
+    retrospective 120°E base-standard report. No actual
+    clock basis is selected and the railway fixed-clock exception is excluded.
+    """
+    if isinstance(local_clock,str):
+        if len(local_clock)<16 or local_clock[10] not in ("T"," ") or local_clock[13]!=":":
+            raise ValueError("explicit local clock hour and minute required")
+        local_clock=datetime.fromisoformat(local_clock)
+    if not isinstance(local_clock,datetime) or local_clock.tzinfo is not None:
+        raise ValueError("supply a naive local date-time")
+    if local_clock.date()!=date(1947,11,7):
+        raise ValueError("diagnostic limited to the documented winter transition date")
+    rule=next(r for r in load_registry()["conditional_clock_transition_candidates"]
+              if r["transition_id"]=="northeast-liberated-1947-winter-noon-hypothesis")
+    old=datetime.fromisoformat(rule["old_local_correspondence"])
+    new=datetime.fromisoformat(rule["new_local_correspondence"])
+    candidates=[]
+    if local_clock<old:
+        candidates.append(("summer",rule["conditional_old_offset_seconds"]))
+    if local_clock>=new:
+        candidates.append(("winter",rule["conditional_new_offset_seconds"]))
+    return {"transition_id":rule["transition_id"],"conditional_fold_if_change_at_noon":new<=local_clock<old,
+            "conditional_utc_candidates":tuple(
+                {"season":season,"offset_seconds":offset,
+                 "utc":(local_clock-timedelta(seconds=offset)).replace(tzinfo=timezone.utc)}
+                for season,offset in candidates),
+            "absolute_offset_status":rule["absolute_offset_status"],
+            "actual_record_clock_basis":None,"default_eligible":False,
+            "source_ids":tuple(rule["source_ids"])}

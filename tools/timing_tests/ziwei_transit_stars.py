@@ -68,6 +68,38 @@ FLOW_CHANG = (5, 6, 8, 9, 8, 9, 11, 0, 2, 3)
 FLOW_QU = (9, 8, 6, 5, 6, 5, 3, 2, 0, 11)
 HORSE = (2, 11, 8, 5, 2, 11, 8, 5, 2, 11, 8, 5)
 
+def annual_chang_qu_contact_geometry(current_year_stem: int, anchor_branch: int) -> dict:
+    """Modern Zhongzhou pair geometry; not a historical Quanshu outcome binding.
+
+    The named Zhongzhou convention is explicit in Wang Tingzhi's attributed
+    lecture transcription. Return distinct geometric sensitivities, without
+    automatically interpreting the classical text's encounter predicate.
+    """
+    index(current_year_stem, 10, "current year stem")
+    index(anchor_branch, 12, "explicit anchor")
+    chang, qu = FLOW_CHANG[current_year_stem], FLOW_QU[current_year_stem]
+    separation = min((chang-qu)%12, (qu-chang)%12)
+    trine_opposition = {(anchor_branch+d)%12 for d in (0,4,6,8)}
+    return {
+        "source_arm": "modern_zhongzhou_flow_chang_qu",
+        "current_year_stem": current_year_stem,
+        "anchor_branch": anchor_branch,
+        "chang_branch": chang,
+        "qu_branch": qu,
+        "pair_separation": separation,
+        "pair_same_palace": separation == 0,
+        "pair_opposite": separation == 6,
+        "pair_trine": separation == 4,
+        "either_at_anchor": anchor_branch in (chang,qu),
+        "both_at_anchor": chang == qu == anchor_branch,
+        "both_in_anchor_trine_opposition": chang in trine_opposition and qu in trine_opposition,
+        "historical_qu_placement": None,
+        "selected_encounter_predicate": None,
+        "event_outcome": None,
+        "score": None,
+    }
+
+
 Scope = Literal["decade", "annual", "month", "day", "hour"]
 
 
