@@ -645,6 +645,50 @@ class HarbinHistoricalIntervalTests(unittest.TestCase):
 
 
 
+class ShanghaiBeiping1949SourceTests(unittest.TestCase):
+    def test_city_order_exact_label_but_no_selected_fold(self):
+        key="shanghai-1949-06-01-beiping-reference"
+        self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("shanghai","1949-05-31")})
+        r=next(r for r in rules_for_date("shanghai","1949-06-01") if r["rule_id"]==key)
+        self.assertEqual(r["effective_local_label"],"1949-06-01T00:00:00")
+        self.assertEqual(r["offset_seconds"],28800)
+        self.assertFalse(r["default_eligible"])
+        self.assertIn("conditional",r["evidence_grade"])
+        self.assertNotIn("start_local_inclusive",r)
+        self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("mainland_general","1949-06-01")})
+
+    def test_roc_nominal_policy_not_city_specific_actual_observance(self):
+        for when,status in (("1949-05-01","transition_date_requires_time_of_day"),
+                            ("1949-06-01","within_published_dst_interval"),
+                            ("1949-10-01","transition_date_requires_time_of_day")):
+            r=dst_overlays_for_date("roc_1949_national_policy",when)[0]
+            self.assertEqual(r["date_status"],status)
+            self.assertEqual(r["offset_delta_seconds"],3600)
+            self.assertFalse(r["default_eligible"])
+            self.assertIsNone(r["clock_change_local_time"])
+        self.assertEqual(dst_overlays_for_date("roc_1949_national_policy","1949-10-02"),[])
+        for region in ("shanghai","mainland_general","beijing","taiwan"):
+            self.assertNotIn("roc-nominal-1949-summer-policy",
+                             {r["overlay_id"] for r in dst_overlays_for_date(region,"1949-06-01")})
+
+    def test_broadcast_anchor_bounded_not_national(self):
+        key="beiping-1949-07-08-xinhua-broadcast-anchor"
+        for date in ("1949-07-08","1949-07-10"):
+            r=next(r for r in rules_for_date("beijing",date) if r["rule_id"]==key)
+            self.assertFalse(r["default_eligible"])
+            self.assertEqual(r["clock_context"],["radio","broadcast-schedule"])
+        for date in ("1949-07-07","1949-07-11"):
+            self.assertNotIn(key,{r["rule_id"] for r in rules_for_date("beijing",date)})
+        registry=load_registry()
+        rel=next(r for r in registry["relative_time_relations"] if r["relation_id"]=="beiping-xinhua-schedule-vs-gmt-1949-07")
+        self.assertIn("approximate",rel["relative_offset_precision"])
+        self.assertIsNone(rel["absolute_utc_offsets"])
+        roll=next(r for r in registry["relative_time_relations"] if r["relation_id"]=="shanghai-1949-06-01-reported-rollback")
+        self.assertIn("secondary",roll["status"])
+        self.assertIsNone(roll["absolute_utc_offsets"])
+        self.assertNotIn("utc_at_jump_derived",roll)
+
+
 class KwantungPrimaryClockTests(unittest.TestCase):
     def test_distinct_jurisdiction_and_gap(self):
         from tools.timing_tests.china_historical_civil_time import kwantung_official_transition_diagnostic

@@ -82,3 +82,6 @@ This repository publishes public-source research, generic methods, reusable code
 - [Quanshu individual limit and Dou Jun palace outcomes](timing-tests/ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.
 
 - [Wang Caisan attributed continuous daily Dou Jun cursor](timing-tests/ziwei-wang-continuous-day-cursor-20261218.md) — competing continuous versus monthly-reset day geometries; modern transcriptions, unresolved leap and hour policies.
+
+- [Wang Caisan original preview pages and natal/annual coordinate candidates](timing-tests/ziwei-wang-primary-preview-20261218.md) — natal leap policies, primary metal-four 30-row agreement, partial auxiliary placements and moving-year horse; Q21 print leaf still unavailable.
+- [Quanshu branch-conditioned moving-limit and decade/annual atoms](timing-tests/ziwei-quanshu-decade-atomic-conditions-20261218.md) — three digital witnesses, explicit encounter/count hypotheses and lexical differences, no forecast.

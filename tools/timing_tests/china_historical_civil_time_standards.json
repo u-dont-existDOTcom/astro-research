@@ -1664,6 +1664,66 @@
       "limitations": [
         "No explicit dated transition hour, no numerical meridian; example is offset correspondence, not a mandated change at 13:00."
       ]
+    },
+    "Shanghai_1949_05_31_Municipal_Notice_1": {
+      "title": "Shanghai Municipal People's Government, notice on unified standard time, 1949-05-31",
+      "source_type": "directly inspected contemporaneous government compilation scan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/SSID-13163573_%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%BB%8D%E7%AE%A1%E6%9C%83%E6%94%BF%E7%AD%96%E6%B3%95%E4%BB%A4%E5%8C%AF%E7%B7%A8.pdf#page=14",
+      "page_locator": "Shanghai Military Control Commission policy/decree compilation, printed p4/PDF p14, right-hand notice 用字第一號",
+      "supports": [
+        "Shanghai municipal notice signed by mayor Chen Yi and deputies orders citywide Beiping time effective June 1 at zero hour and calibration of standard clocks."
+      ],
+      "limitations": [
+        "No numerical meridian, old clock, magnitude of change or old/new local-label correspondence in notice. Effective hour is an administrative label; exact UTC instant and fold not determined. Scope is Shanghai. Faded issue-date glyphs corroborated by another collection's table of contents."
+      ]
+    },
+    "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast": {
+      "title": "People's Daily, 1949-07-10, Xinhua international Chinese telegraph broadcast notice",
+      "source_type": "directly inspected contemporaneous newspaper scan",
+      "url": "https://archive.org/details/renminribao-1949.07.10/page/n0/mode/1up",
+      "page_locator": "page 1, upper right; July 9 Xinhua wire date; direct frame https://archive.org/download/renminribao-1949.07.10/page/n0.jpg",
+      "supports": [
+        "Reports that from July 8 the scheduled daily broadcast at Beiping time 01:00 corresponds to approximately 17:00 Greenwich standard time. Nominal difference is eight hours, previous GMT calendar day."
+      ],
+      "limitations": [
+        "The Greenwich time is approximate; this anchors the broadcaster schedule over the reported July dates, not an exact dated clock change or every Beiping record. It does not establish nationwide civil adoption or uninterrupted continuity back to June 1."
+      ]
+    },
+    "Shanghai_1949_Radio_History_Rollback": {
+      "title": "Shanghai radio history study, 转型中的延续：沪语广播（1949—1963）",
+      "source_type": "secondary research citing contemporary newspaper",
+      "url": "https://guangdianyanjiu.smgtech.net/e/action/ShowInfo.php?classid=14&id=705",
+      "page_locator": "standard-time transition discussion and footnote 22",
+      "supports": [
+        "Reports that at midnight June 1 Shanghai clocks were turned back by one hour; cites Xinmin Bao evening edition, June 1, 1949, p2, item on unifying time."
+      ],
+      "limitations": [
+        "Cited original Xinmin Bao page not inspected. Do not attribute rollback amount or exact fold to the municipal notice. No numeric old clock directly from cited secondary source."
+      ]
+    },
+    "ROC_1949_Dst_April23_Provincial_Telegram": {
+      "title": "Taiwan Provincial Government telegram 22883, April 23, 1949",
+      "source_type": "government catalogue and primary-text digital transcription; original scan unavailable",
+      "url": "https://gaz.ncl.edu.tw/detail.jsp?sysid=E1068952",
+      "page_locator": "summer issue 19, p296; Wikisource transcription of Taiwan Provincial Government telegram",
+      "supports": [
+        "Transmits instruction to advance clocks one hour during the 1949 summer season, from May 1 to September 30."
+      ],
+      "limitations": [
+        "Original scan unavailable; text transcription only. Nominal instructions, not observation of every mainland clock."
+      ]
+    },
+    "ROC_1949_Dst_April28_Provincial_Telegram": {
+      "title": "Taiwan Provincial Government telegram 24214, April 28, 1949",
+      "source_type": "government catalogue and primary-text digital transcription; original scan unavailable",
+      "url": "https://gaz.ncl.edu.tw/detail.jsp?sysid=E1061042",
+      "page_locator": "summer issue 23, p342; cites Executive Yuan telegram 京機145",
+      "supports": [
+        "Transmits the nationwide ROC nominal one-hour advance effective May 1 zero hour to September 30 at 24:00."
+      ],
+      "limitations": [
+        "Original legacy image link not accessible. Transcription evidence only, no proof of mainland city implementation or precise transition clock-label convention during the civil war."
+      ]
     }
   },
   "rules": [
@@ -4102,6 +4162,58 @@
         "Matsumoto_1996_Anshan_1945"
       ],
       "notes": "Date-only observed-change candidate, not a continuing interval claim, official order or end date for Kwantung. Original diary selection not inspected."
+    },
+    {
+      "rule_id": "shanghai-1949-06-01-beiping-reference",
+      "region_scope": [
+        "shanghai"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1949,
+      "start_date": "1949-06-01",
+      "effective_local_label": "1949-06-01T00:00:00",
+      "offset_seconds": 28800,
+      "meridian_deg_east": 120,
+      "time_basis": "Beiping time named by Shanghai order; nominal 120°E offset conditional on continuity with July broadcaster anchor",
+      "clock_context": [
+        "municipal",
+        "civil-transition",
+        "standard-clock"
+      ],
+      "adoption_status": "direct municipal standard-time order; actual local and numerical basis conditional",
+      "evidence_grade": "direct_primary_order_with_conditional_later_broadcast_offset",
+      "default_eligible": false,
+      "source_ids": [
+        "Shanghai_1949_05_31_Municipal_Notice_1",
+        "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast",
+        "Shanghai_1949_Radio_History_Rollback"
+      ],
+      "notes": "The city order gives June 1 zero hour but no old/new labels or meridian. Approximate July Beiping/GMT comparison supports nominal UTC+08 if the reference remained unchanged. One-hour rollback is secondary (Xinmin Bao page uninspected). No exact fold, previous offset or individual clock is selected; end-year is bounded research scope."
+    },
+    {
+      "rule_id": "beiping-1949-07-08-xinhua-broadcast-anchor",
+      "region_scope": [
+        "beijing",
+        "beiping_xinhua_broadcast"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1949,
+      "start_date": "1949-07-08",
+      "end_date": "1949-07-10",
+      "offset_seconds": 28800,
+      "meridian_deg_east": 120,
+      "time_basis": "nominal eight-hour difference derived from approximate GMT broadcast correspondence",
+      "clock_context": [
+        "radio",
+        "broadcast-schedule"
+      ],
+      "adoption_status": "reported schedule, July 8 through publication July 10; exact civil offset/first adoption not given",
+      "default_eligible": false,
+      "evidence_grade": "direct_primary_approximate_clock_correspondence",
+      "source_ids": [
+        "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast"
+      ],
+      "notes": "Beiping 01:00 approximately equals GMT 17:00 previous day; +08 is the nominal hour difference, not an exact second-level calibration or general civil-clock rule."
     }
   ],
   "dst_overlays": [
@@ -4429,6 +4541,31 @@
         "Northeast_1948_Winter_Order"
       ],
       "notes": "Old noon to new 13:00 and old 13:00 to new noon are offset examples only, not precisely timed switches. Railways keep fixed clock. Absolute base standard must be established separately."
+    },
+    {
+      "overlay_id": "roc-nominal-1949-summer-policy",
+      "region_scope": [
+        "roc_1949_national_policy",
+        "taiwan_roc_admin"
+      ],
+      "start_year_min": 1949,
+      "end_year_max": 1949,
+      "offset_delta_seconds": 3600,
+      "dates_by_year": {
+        "1949": {
+          "start": "1949-05-01",
+          "end": "1949-10-01"
+        }
+      },
+      "clock_change_local_time": null,
+      "default_eligible": false,
+      "adoption_status": "nominal ROC Executive Yuan instruction transmitted by Taiwan government, not measured implementation",
+      "evidence_grade": "primary_text_transcriptions_and_government_catalogue_original_image_unavailable",
+      "source_ids": [
+        "ROC_1949_Dst_April23_Provincial_Telegram",
+        "ROC_1949_Dst_April28_Provincial_Telegram"
+      ],
+      "notes": "May 1 00:00 to Sep 30 24:00; normalized end date Oct 1 for date lookup only, no absolute offset or local label mapping. Explicit policy scope; not automatically applied in Shanghai, Taiwan household clocks, PRC or all mainland areas."
     }
   ],
   "unresolved_items": [
@@ -4436,10 +4573,10 @@
     "Exact Xinjiang local-time adoption date before the 1986 regional recognition; IANA says pre-1986 records are poor.",
     "Which Xinjiang institutions used Beijing vs Xinjiang time and which advanced clocks in each 1986-1991 DST season.",
     "Exact Tibet transition date from UTC+06 to Beijing UTC+08 during 1959.",
-    "The 1949-1950 switch from the reported Beijing apparent-solar-time calls to the fixed UTC+08 standard.",
+    "The disputed 1949–1950 Beijing apparent-solar-time calls versus fixed UTC+08 claims: a direct July 10 Xinhua report gives nominal +08 via an approximate GMT correspondence for the July 8 broadcast schedule; no individual civil-clock conversion or exact nationwide change established.",
     "Original 1945 Yan'an Huaxi-time notice and exact end date.",
     "Original Macau 1942 DST decree image to resolve the 17 October vs 17 November discrepancy.",
-    "Shanghai 1940-1949 district- and institution-specific clock histories.",
+    "Shanghai 1940–1949 district and institution histories: original May 31 1949 notice now establishes Beiping reference from June 1 zero hour; separate July broadcaster anchor is approximately +08 and one-hour rollback secondary. Retrieve original June 1 Xinmin Bao p2, May 1 China Press p5 and June 1 North-China Daily News p1 and resolve earlier local clocks and shift-label convention.",
     "Harbin 1903–1932: the CER Harbin Time period is confirmed, but absolute numeric offsets are only source-anchored for the 1924/1925 guide/timetable editions. The 1917/1918 JACAR records establish a one-hour advance and restoration, not the base UTC offset.",
     "Harbin 1919: a primary August timetable establishes Harbin time 90 minutes ahead of Irkutsk time. A secondary chronology's separate 1919 Harbin summer-time claim has not been corroborated by a primary record and is not implemented as a confirmed DST overlay.",
     "Harbin 1924: the guide gives +26 minutes relative to China time; the exact day on which this replaced the earlier Harbin standard is unknown.",
@@ -4681,6 +4818,39 @@
       "limitations": [
         "No absolute meridian or hour; noon example illustrates relation rather than prescribing transition.",
         "No generalization to all Northeast or railway clocks."
+      ]
+    },
+    {
+      "relation_id": "beiping-xinhua-schedule-vs-gmt-1949-07",
+      "date": "1949-07-08",
+      "source_id": "PeopleDaily_1949_07_10_Beiping_GMT_Broadcast",
+      "clock_a": "Beiping broadcaster schedule",
+      "clock_b": "Greenwich standard time",
+      "relative_offset_seconds": 28800,
+      "relative_offset_precision": "approximate nominal hour difference",
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "People's Daily July 10 p1 upper right, Xinhua July 9 wire",
+      "source_statement": "Daily 01:00 Beiping from July 8 corresponds to about 17:00 Greenwich standard time.",
+      "status": "direct contemporary approximate broadcast comparison",
+      "limitations": [
+        "Not exact seconds, no first adoption or statewide civil scope."
+      ]
+    },
+    {
+      "relation_id": "shanghai-1949-06-01-reported-rollback",
+      "date": "1949-06-01",
+      "source_id": "Shanghai_1949_Radio_History_Rollback",
+      "clock_a": "Shanghai civil clock after reported change",
+      "clock_b": "previous Shanghai clock",
+      "relative_offset_seconds": -3600,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "secondary radio history study footnote 22, citing Xinmin Bao June 1 p2",
+      "source_statement": "Radio-history study reports a one-hour rollback at June 1 zero hour.",
+      "status": "secondary report, distinct primary city notice names reference and effective hour only",
+      "limitations": [
+        "Underlying newspaper not inspected. No exact old/new clock labels or UTC transition confirmed; don't automatically extend to elsewhere."
       ]
     }
   ],

@@ -122,3 +122,6 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Quanshu individual limit and Dou Jun palace outcomes](ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.
 
 - [Wang Caisan attributed continuous daily Dou Jun cursor](ziwei-wang-continuous-day-cursor-20261218.md): explicit regular lunar-month lengths, competing reset and continuous day cursor; no calendar or outcome policy selected.
+
+- [Wang Caisan primary preview pages](ziwei-wang-primary-preview-20261218.md): natal Life/Body intercalary alternatives, direct metal-four table verification, bounded auxiliary coordinates and annual Tian Ma.
+- [Quanshu decade/annual condition atoms](ziwei-quanshu-decade-atomic-conditions-20261218.md): branch-group predicates, six/seven actor lists and annual position counts, explicit scopes and unselected any/all readings.
