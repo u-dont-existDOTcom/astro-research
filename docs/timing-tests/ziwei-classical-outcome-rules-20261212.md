@@ -231,3 +231,5 @@ All rules remain **not tested**. The second witness expands the textual-variant 
 **Privacy:** this registry contains only public classical text and public software-method documentation. No personal birth records, interviews, or private event evidence were used or published.
 
 The same [geometry audit](ziwei-quanshu-clamp-childhood-geometry-20261217.md) shows the childhood verse ages 1–6 and 15 are directly recoverable but either uninterrupted adjacent progression from age 6 fails the age-15 anchor. Ages 7–14 remain unknown.
+
+- [Quanshu individual limit and Dou Jun palace outcomes](ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.

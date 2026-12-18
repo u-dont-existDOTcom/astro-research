@@ -118,3 +118,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Quanshu Vol. III natal-star binding and Miao-status comparison](ziwei-quanshu-miao-and-group-binding-20261212.md): natal-star layer and group-specific birth-year filters, with unresolved dignity-heading application kept diagnostic-only.
 - [Jielan/Jingxiang Ji annual rules and competing method](ziwei-jielan-competing-method-20261212.md): editorial provenance, competing annual trigger arms and brightness/outcome variants.
 - [1607 Xudaozang 18-Flying-Stars Zi Wei method](ziwei-xudaozang-18-flying-stars-20261212.md): a separate historical system with its own placement and timing rules; 36 birth-hour slots have 37 transcribed occurrences due to a duplicated 亥 upper entry, located on NLC Volume I pages 11–24.
+
+- [Quanshu individual limit and Dou Jun palace outcomes](ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.

@@ -102,7 +102,7 @@
         "The study reports the 1935 almanac as specifying the 120°E standard meridian.",
         "The study reports an August 1936 regulation and a 135°E standard effective 1937-01-01; the 1937 almanac independently confirms the 135°E reference meridian."
       ],
-      "limitation": "Original 1932 Gazette issue remains uninspected; the August 1936 regulation and December precise-change notice are now directly inspected separately (Manchukuo_1936_Aug_Gazette_133, Manchukuo_1936_Dec_Gazette_3). This study remains secondary contextual evidence.",
+      "limitation": "Chinese-edition 1932 Gazette p7 remains uninspected; Japanese-translation Order 4 and Instructions 10/473 are directly inspected separately. The August 1936 regulation and December precise-change notice are also directly inspected. This study remains secondary contextual evidence.",
       "title_status": "Descriptive English label; exact published title, authors and journal metadata still need confirmation.",
       "author": "朱文哲",
       "venue": "抗日战争研究",
@@ -1425,6 +1425,96 @@
         "Official clock change; no evidence of particular household clock or local operational compliance.",
         "UTC instant derived from 120°E/135°E standard offsets."
       ]
+    },
+    "Manchukuo_1932_Apr_Gazette_4": {
+      "title": "Manchukuo Government Gazette Japanese translation No. 2, State Council Order 4",
+      "source_type": "contemporaneous official native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/718738#43",
+      "page_locator": "1932-04-15 issue, printed p6, PDF p43 right lower panel",
+      "supports": [
+        "Dated 1932-04-01; unifies government office execution times in provinces and open ports on Xinjing time, with enforcement instructions to provincial heads, Xing’an Bureau and Eastern Provinces Special District."
+      ],
+      "limitations": [
+        "Source is Japanese translation; Chinese edition p7 is cited by Zhu, not inspected. No numeric meridian, exact hour, or evidence of individual compliance."
+      ],
+      "archive_ref": "NAJ item 718738"
+    },
+    "Manchukuo_1932_Apr_Gazette_10": {
+      "title": "Manchukuo Government Gazette Japanese translation No. 2, State Council Instruction 10",
+      "source_type": "contemporaneous official native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/718738#44",
+      "page_locator": "1932-04-15, printed pp9–10/PDF pp44–45",
+      "supports": [
+        "Civil Affairs, department heads and Chinese Eastern Railway supervisor directed to communicate uniform Xinjing administrative time; provincial notices to inform general population."
+      ],
+      "limitations": [
+        "No numeric meridian or actual railway transition; instruction to communicate and enforce is not verified compliance."
+      ],
+      "archive_ref": "NAJ item 718738"
+    },
+    "Manchukuo_1932_May_Gazette_473": {
+      "title": "Manchukuo Government Gazette Japanese translation No. 6, Eastern Provinces Special District Instruction 473",
+      "source_type": "contemporaneous official native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/718738#72",
+      "page_locator": "1932-05-10 issue, printed p6, PDF p72 right upper/lower panels",
+      "supports": [
+        "Dated 1932-04-08; orders subordinate institutions to use uniform Xinjing time for official work."
+      ],
+      "limitations": [
+        "Regional administrative instruction, not a numerical meridian or record-specific clock."
+      ],
+      "archive_ref": "NAJ item 718738"
+    },
+    "Kwantung_1936_Notice_84": {
+      "title": "Kwantung Bureau Gazette extra, Notice 84, 1936-08-06",
+      "source_type": "contemporaneous official native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/1688461#5",
+      "page_locator": "NAJ image 5, left newspaper clipping",
+      "supports": [
+        "Sets 135°E meridian time for Kwantung leased territory and South Manchuria Railway attached territory effective 1937-01-01; abolishes 1907 Kwantung Governor-General Notice 35."
+      ],
+      "limitations": [
+        "Jurisdiction expressly limited to named territory; not all Manchuria or railway services outside attached territory. No old meridian in clipping; covering letter supplies it."
+      ],
+      "archive_ref": "JACAR A01200730900; NAJ item 1688461"
+    },
+    "Kwantung_1936_Sept_Notification": {
+      "title": "Kwantung Bureau standard-time change notification, 1936-09-11",
+      "source_type": "contemporaneous official native archive scan",
+      "url": "https://www.digital.archives.go.jp/img/1688461#3",
+      "page_locator": "NAJ images 3–4, diplomatic letter, lower implementation paragraph image 4",
+      "supports": [
+        "Reports the prior 120°E standard set by 1907 Notice 35, change to 135°E under Notice 84, effective 1937-01-01. Old 1936-12-31 23:00 to new 1937-01-01 00:00; Manchukuo also adopting same change."
+      ],
+      "limitations": [
+        "Earlier Notice 35 original and exact starting date remain unread; no particular household, birth-record clock or later termination date established."
+      ],
+      "archive_ref": "JACAR A01200730900; NAJ item 1688461"
+    },
+    "Manchukuo_1932_Journal_Geography": {
+      "title": "Manchukuo standard time, Journal of Geography 44(5), 1932",
+      "source_type": "contemporary published report, directly viewed scan",
+      "url": "https://www.jstage.jst.go.jp/article/jgeography1889/44/5/44_5_298/_pdf/-char/ja",
+      "page_locator": "printed p298, upper half",
+      "supports": [
+        "Reports three prior standard times in Harbin, March 31 State Council decision for Xinjing time equal to Dalian time, expected one-hour difference to Japan."
+      ],
+      "limitations": [
+        "Expectation, not proof of actual implementation everywhere; the numerical offset is derived from Japan standard."
+      ]
+    },
+    "Manchukuo_1934_Official_Almanac": {
+      "title": "Manchukuo Datong third year (1934) official Shixianshu",
+      "source_type": "official contemporary almanac, directly viewed scan",
+      "url": "https://dl.ndl.go.jp/pid/1146622/1/7",
+      "archive_ref": "NDL DOI 10.11501/1146622, frame 7",
+      "page_locator": "printed p6, lower-right explanatory notes",
+      "supports": [
+        "Official almanac explicitly identifies 120°E meridian as the basis of mean time."
+      ],
+      "limitations": [
+        "Almanac calculation basis for this edition, not proof of a particular institutional or household clock."
+      ]
     }
   },
   "rules": [
@@ -1788,15 +1878,20 @@
         "almanac"
       ],
       "adoption_status": "official Manchukuo standard",
-      "evidence_grade": "scholarly_primary-source-based",
+      "evidence_grade": "direct_primary_administrative_scan_with_separate_meridian_evidence",
       "default_eligible": false,
       "source_ids": [
         "Manchukuo_2018",
         "Harbin_1932_JACAR",
         "ManchuriaAlmanacs_2019",
-        "Manchukuo_1936_Dec_Gazette_3"
+        "Manchukuo_1936_Dec_Gazette_3",
+        "Manchukuo_1932_Apr_Gazette_4",
+        "Manchukuo_1932_Apr_Gazette_10",
+        "Manchukuo_1932_May_Gazette_473",
+        "Manchukuo_1932_Journal_Geography",
+        "Manchukuo_1934_Official_Almanac"
       ],
-      "notes": "The 2018 study cites State Council Order No. 4, Manchukuo Government Gazette No. 2 (1932-04-15, p. 7), for the 1932-04-01 decision that administrative office hours must be unified on Xinjing time and identifies the 120°E meridian. JACAR B04011418700 confirms the April 1 announcement, says the Harbin-centered area began implementation on November 15, and the Chinese Eastern Railway changed at midnight on November 17. The 1935 almanac also specifies 120°E. This is a government/administrative standard, not proof that every local railway or household clock changed on April 1. State Council notice 3 explicitly ends this general standard at old 1936-12-31 23:00; the date-only end bound includes the transition day but is not a full-day validity assertion.",
+      "notes": "The 2018 study cites State Council Order No. 4, Manchukuo Government Gazette No. 2 (1932-04-15, p. 7), for the 1932-04-01 decision that administrative office hours must be unified on Xinjing time and identifies the 120°E meridian. JACAR B04011418700 confirms the April 1 announcement, says the Harbin-centered area began implementation on November 15, and the Chinese Eastern Railway changed at midnight on November 17. The 1935 almanac also specifies 120°E. This is a government/administrative standard, not proof that every local railway or household clock changed on April 1. State Council notice 3 explicitly ends this general standard at old 1936-12-31 23:00; the date-only end bound includes the transition day but is not a full-day validity assertion. Direct Japanese-translation Gazette witnesses: Order 4 (Apr 1, no.2 Apr15 printed p6), Instruction 10 (Apr15 pp9–10), and Eastern Provinces Special District Instruction 473 (Apr8, no.6 May10 p6). None prints a numeric meridian; 120°E remains separately anchored. Notification to the public and actual clock implementation are distinct. Direct 1934 government-issued almanac p6 independently prints 120°E; contemporary Journal of Geography 1932 p298 reports March 31 decision for Xinjing (= Dalian) time, with expected one-hour difference to Japan. This does not turn the administrative order into a literal meridian specification.",
       "conflicting_source_ids": [
         "Xinhua_2015",
         "IANA_TZDB_ASIA"
@@ -3753,6 +3848,60 @@
         "inter-zone"
       ],
       "notes": "Ping-Sui Pingdiquan and Longhai Tongguan are the named points. Subtract one hour westbound, add one eastbound; operation time remains Zhongyuan reference. No application to neighboring city or other stations."
+    },
+    {
+      "rule_id": "kwantung-120e-1907-1936",
+      "start_year_min": 1907,
+      "end_year_max": 1936,
+      "offset_seconds": 28800,
+      "meridian_deg_east": 120,
+      "evidence_grade": "direct_primary_1936_retrospective_notice",
+      "adoption_status": "prior official standard, 1907 notice cited but exact adoption date unverified",
+      "end_date": "1936-12-31",
+      "end_local_exclusive": "1936-12-31T23:00:00",
+      "notes": "1936 covering letter identifies 1907 Notice 35 and 120°E; not a direct inspection of 1907 order or entire interval compliance. Year-only start; territorial boundaries require record-specific evidence.",
+      "region_scope": [
+        "kwantung_leased_territory",
+        "south_manchuria_railway_attached_territory",
+        "dalian"
+      ],
+      "time_basis": "official territorial meridian standard",
+      "clock_context": [
+        "territorial_administration",
+        "railway_attached_territory"
+      ],
+      "default_eligible": false,
+      "source_ids": [
+        "Kwantung_1936_Notice_84",
+        "Kwantung_1936_Sept_Notification"
+      ]
+    },
+    {
+      "rule_id": "kwantung-135e-1937-1945",
+      "start_year_min": 1937,
+      "end_year_max": 1945,
+      "offset_seconds": 32400,
+      "meridian_deg_east": 135,
+      "evidence_grade": "direct_primary_scan",
+      "adoption_status": "official territory standard from 1937; cessation unverified in 1945",
+      "start_date": "1937-01-01",
+      "start_local_inclusive": "1937-01-01T00:00:00",
+      "notes": "Notice 84 sets 135°E from 1937-01-01; covering letter gives precise clock jump. 1945 terminal year is a broad historical jurisdiction boundary, not an exact cessation date or all-year assertion. No automatic civil clock selection.",
+      "region_scope": [
+        "kwantung_leased_territory",
+        "south_manchuria_railway_attached_territory",
+        "dalian"
+      ],
+      "time_basis": "official territorial meridian standard",
+      "clock_context": [
+        "territorial_administration",
+        "railway_attached_territory"
+      ],
+      "default_eligible": false,
+      "source_ids": [
+        "Kwantung_1936_Notice_84",
+        "Kwantung_1936_Sept_Notification"
+      ]
     }
   ],
   "dst_overlays": [
@@ -4047,7 +4196,7 @@
     "Harbin 1926: Bradshaw gives a +1h23 relative difference. A +09:23 absolute candidate follows only if South Manchuria Railway Time is the same as the guide's Manchurian/Chinese Time label; this equivalence is not explicit.",
     "Harbin 1928–1932: the legacy +08:30 tzdb candidate remains low confidence and is not corroborated by an inspected local decree.",
     "Harbin 1932: Manchukuo government time was based on Xinjing from 1932-04-01; Harbin-centered-area implementation began 1932-11-15 and the CER changed at 1932-11-17 midnight. The actual non-railway household/birth-register clock used during the overlap remains unknown.",
-    "Manchukuo 1937: the 1937 almanac confirms the 135°E meridian. The 2018 study reports an August 1936 regulation effective 1937-01-01, but the original regulation image has not been directly inspected.",
+    "Manchukuo 1937: direct bilingual decree 133 and notice 3 are now inspected; original 1907 Kwantung Notice 35 and 1945 successor/cessation orders remain unverified.",
     "1947–1948 postwar zone-boundary revision: official National Library of China Gazette catalog records E1038541 and E1068912 refer to redrawing the five-zone map after the Northeast provinces and Taiwan returned; the 1948 almanac scan NLC416-08jh009384-8358 is located but its map has not been transcribed. Do not use the secondary 1947-08-05 / 1948-03 dates as verified effective dates until the original Gazette and map are inspected.",
     "Guangxi 1933 signed preface author-reports first implementation 1933-09-15 (approval 1933-09-01); precise transition hour and actual local clock compliance remain unknown.",
     "Guangxi 1942-11-01 change to 120°E remains a claim from an undated handwritten annotation; original 1942 order not found. A 1946 newspaper places Guangxi in Longshu, but the exact wartime change and postwar return dates remain unknown.",
@@ -4348,6 +4497,30 @@
         "1937-01-01T00:00:00"
       ],
       "notes": "Date-level lookup intentionally returns candidates; use conditional clock diagnostic for the specified official standard. Nonexistent standard-clock label is not proof a record was fabricated or impossible under another clock."
+    },
+    {
+      "transition_id": "kwantung-1936-1937-territorial-standard",
+      "region_scope": [
+        "kwantung_leased_territory",
+        "south_manchuria_railway_attached_territory",
+        "dalian"
+      ],
+      "clock_context": "official Kwantung Bureau leased territory and South Manchuria Railway attached territory standard only",
+      "source_ids": [
+        "Kwantung_1936_Notice_84",
+        "Kwantung_1936_Sept_Notification"
+      ],
+      "old_offset_seconds": 28800,
+      "new_offset_seconds": 32400,
+      "old_local_at_jump": "1936-12-31T23:00:00",
+      "new_local_at_jump": "1937-01-01T00:00:00",
+      "utc_at_jump_derived": "1936-12-31T15:00:00Z",
+      "default_eligible": false,
+      "gap_local_half_open": [
+        "1936-12-31T23:00:00",
+        "1937-01-01T00:00:00"
+      ],
+      "notes": "Territorial standard only; old 120°E and new 135°E confirmed by covering letter. The gap is conditional on that recorded clock basis."
     }
   ]
 }

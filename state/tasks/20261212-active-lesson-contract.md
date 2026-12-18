@@ -237,3 +237,10 @@ The project AGENTS.md refers to a privacy/portability manifest, but no such file
 - Source-level arithmetic agreement can justify reuse of a numeric kernel, not conflation of a modern software witness with an edited historical source. Keep natal/current-year triggers and missing calendar/placement/priority conditions distinct. A same-layer candidate may disprove a literal worked fixture without establishing the fixture's original layer; later quotation is not a source correction.
 - Original-image natal versus limit context may materially differ. Keep favorable and adverse modifiers tied to context and grouping; no generic strength or event scoring. Public acquisition links only, not correspondence.
 - 7 focused + 278 affected + 41/41 focused, final 849 complete; audit 0 errors/4 existing warnings. Two full runs justified by material hour/minute precision change; telemetry 34.41s/760.88s, 0 redundant-green seconds.
+
+## 2026-12-18 — independently corroborate institutional meridians and outcome granularity
+
+- A directly read legal order can name a clock without specifying its meridian. Separate the order from a contemporary report, almanac numerical anchor and actual regional/railway implementation. Later legal correspondence can independently establish an adjacent jurisdiction's same clock jump without conflating jurisdictions.
+- Source chapter labels vary; a passage-specific financial claim can differ from another passage within the same witness while agreeing with the parallel witness. Explicit month/year/decade outcome duration is not a unique temporal-coordinate formula. Preserve both favorable and adverse atoms, missing values and conflicting source claims without scores. Test the precise in-palace arm separately from expanded contact hypotheses.
+- Retain the existing public/private separation and draft PR. Next source gaps and diagnostics recorded in current state.
+- 7 focused, 43 affected, 858 full tests passed. Audit 0 errors/4 existing warnings. Observer 17.01s/509.53s, zero redundant-green time. No private birth records, interviews, private evidence or scores read or published.

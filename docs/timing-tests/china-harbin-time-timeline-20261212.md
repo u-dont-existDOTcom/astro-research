@@ -1,6 +1,6 @@
 # Harbin / Chinese Eastern Railway historical clock timeline
 
-**Updated:** 2026-12-13
+**Updated:** 2026-12-18
 
 **Status:** source-separated chronology; no universal Harbin UTC offset selected.
 
@@ -21,7 +21,7 @@ Harbin Time was a distinct Chinese Eastern Railway (CER) standard from 1903 to 1
 | 1932-04-01 | Manchukuo announced Xinjing-based time as the general government/administrative standard; the historical study identifies the 120°E meridian. | UTC+08:00 for the government/almanac standard. |
 | 1932-11-15 | Xinjing time implementation began in the Harbin-centered area. | Primary JACAR diplomatic report. |
 | 1932-11-17, 00:00 | The CER changed to Xinjing time after coordinating with the Ussuri and Zabaikal lines. | Primary JACAR diplomatic report; UTC+08:00 when anchored to the 120°E standard. |
-| From the 1937 almanac | Manchukuo almanacs use the 135°E reference meridian. | UTC+09:00 government/almanac standard; the 2019 almanac study confirms the meridian change. The original 1936 regulation image remains uninspected. |
+| From the 1937 almanac | Manchukuo almanacs use the 135°E reference meridian. | UTC+09:00 government/almanac standard; the 2019 almanac study confirms the meridian change. The original August decree and December implementing notice are now directly inspected. |
 
 ## Source and interpretation rules
 
@@ -46,3 +46,10 @@ Harbin Time was a distinct Chinese Eastern Railway (CER) standard from 1903 to 1
 - [Choi et al., Analysis of Manchuria astronomical almanacs of 1933–1945 (2019)](https://doi.org/10.1007/s12036-019-9612-3) — independent confirmation of the 120°E to 135°E almanac-meridian change.
 
 **Privacy:** this file contains public historical timekeeping research only. No personal birth records, interviews, event histories or private forecasts are included.
+
+
+## Primary administrative corroboration, 2026-12-18
+
+The [April 1 Order 4 in the Japanese translation of Gazette No. 2, printed p6](https://www.digital.archives.go.jp/img/718738#43), [April 15 Instruction 10, printed pp9–10](https://www.digital.archives.go.jp/img/718738#44) and [April 8 Eastern Provinces Special District Instruction 473, printed p6](https://www.digital.archives.go.jp/img/718738#72) are now directly inspected. They establish administrative standardization on Xinjing time, including instructions to notify the public and relay the rule through the CER administration. No numeric meridian, exact April clock jump or record-specific compliance shown. Independent [contemporary report, Journal of Geography p298](https://www.jstage.jst.go.jp/article/jgeography1889/44/5/44_5_298/_pdf/-char/ja) equates Xinjing to Dalian time and expects the one-hour Japan difference; [1934 official almanac p6](https://dl.ndl.go.jp/pid/1146622/1/7) prints the 120°E mean-time basis. These supplement rather than replace November Harbin/CER evidence.
+
+The August 1936 [decree 133](https://www.digital.archives.go.jp/img/719026#71) and December [notice 3](https://www.digital.archives.go.jp/img/718839#58) give the 135°E standard and exact old Dec 31 23:00 → new Jan 1 midnight change. Separate [Kwantung Notice 84 and supporting letter](https://www.digital.archives.go.jp/img/1688461#5) document the same change in the leased and SMR attached territory rather than establishing a general Harbin clock.

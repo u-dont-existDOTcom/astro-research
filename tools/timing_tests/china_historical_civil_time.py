@@ -156,7 +156,7 @@ __all__ = ["load_registry", "rules_for_region", "rules_for_date", "dst_overlays_
 
 
 
-def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dict[str, Any]:
+def _official_transition_diagnostic(local_clock: datetime | str, transition_id: str) -> dict[str, Any]:
     """Conditional check around the exact 1936–37 official-standard clock jump.
 
     Only the two transition-adjacent civil dates are supported. This does not
@@ -173,7 +173,7 @@ def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dic
     if local_clock.date() not in (date(1936,12,31),date(1937,1,1)):
         raise ValueError("diagnostic limited to the two adjacent transition dates")
     rule=next(r for r in load_registry()["official_clock_transition_candidates"]
-              if r["transition_id"]=="manchukuo-1936-1937-general-standard")
+              if r["transition_id"]==transition_id)
     old=datetime.fromisoformat(rule["old_local_at_jump"])
     new=datetime.fromisoformat(rule["new_local_at_jump"])
     offset=(rule["old_offset_seconds"] if local_clock<old else
@@ -183,3 +183,12 @@ def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dic
             "candidate_offset_seconds":offset,"candidate_utc":utc,
             "actual_record_clock_basis":None,"default_eligible":False,
             "source_ids":tuple(rule["source_ids"])}
+
+def manchukuo_official_transition_diagnostic(local_clock: datetime | str) -> dict[str, Any]:
+    """Check the separately documented Manchukuo general standard."""
+    return _official_transition_diagnostic(local_clock, "manchukuo-1936-1937-general-standard")
+
+
+def kwantung_official_transition_diagnostic(local_clock: datetime | str) -> dict[str, Any]:
+    """Check only the Kwantung leased/SMR attached territory standard."""
+    return _official_transition_diagnostic(local_clock, "kwantung-1936-1937-territorial-standard")

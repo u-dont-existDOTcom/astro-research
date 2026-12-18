@@ -643,5 +643,38 @@ class HarbinHistoricalIntervalTests(unittest.TestCase):
                 self.assertFalse(row["default_eligible"], (when, row["rule_id"]))
 
 
+
+
+class KwantungPrimaryClockTests(unittest.TestCase):
+    def test_distinct_jurisdiction_and_gap(self):
+        from tools.timing_tests.china_historical_civil_time import kwantung_official_transition_diagnostic
+        from datetime import datetime, timezone
+        before=kwantung_official_transition_diagnostic("1936-12-31T22:59:00")
+        missing=kwantung_official_transition_diagnostic("1936-12-31T23:59:59")
+        after=kwantung_official_transition_diagnostic("1937-01-01T00:00:00")
+        self.assertEqual(before["candidate_offset_seconds"],28800)
+        self.assertTrue(missing["official_standard_gap"])
+        self.assertIsNone(missing["candidate_utc"])
+        self.assertEqual(after["candidate_utc"],datetime(1936,12,31,15,tzinfo=timezone.utc))
+        self.assertIn("Kwantung_1936_Notice_84",after["source_ids"])
+        self.assertFalse(after["default_eligible"])
+        self.assertNotEqual(after["transition_id"],manchukuo_official_transition_diagnostic("1937-01-01T00:00:00")["transition_id"])
+        for v in ("1937-01-01","1937-01-02T00:00"):
+            with self.assertRaises(ValueError):
+                kwantung_official_transition_diagnostic(v)
+
+    def test_rules_not_extrapolated_to_harbin(self):
+        for region in ("kwantung_leased_territory","south_manchuria_railway_attached_territory","dalian"):
+            pre=rules_for_date(region,"1936-12-31")
+            post=rules_for_date(region,"1937-01-01")
+            self.assertIn("kwantung-120e-1907-1936",{r["rule_id"] for r in pre})
+            self.assertIn("kwantung-135e-1937-1945",{r["rule_id"] for r in post})
+            self.assertTrue(all(not r["default_eligible"] for r in pre+post if r["rule_id"].startswith("kwantung-")))
+        self.assertFalse(any(r["rule_id"].startswith("kwantung-") for r in rules_for_date("harbin","1937-01-01")))
+        r=next(r for r in rules_for_date("manchukuo","1932-04-01") if r["rule_id"]=="manchukuo-120e-1932-1936")
+        self.assertIn("Manchukuo_1932_Apr_Gazette_4",r["source_ids"])
+        self.assertIn("Manchukuo_1932_May_Gazette_473",r["source_ids"])
+
+
 if __name__ == "__main__":
     unittest.main()
