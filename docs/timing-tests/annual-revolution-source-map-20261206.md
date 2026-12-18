@@ -41,3 +41,5 @@ No candidate has been scored.
 [Book III pp737–741](lilly-return-transit-contacts-20261218.md) now adds sign-based annual house contacts, actor-specific delayed-contact condition and 42 directional revolution planet contacts, plus chapter 174 daily transit scope. Exact/sign/orb alternatives and signed monotonic half-open linear crossing bracket remain explicit, unselected; no complete historical judgment or empirical validation. Abu Ma'shar remains a separate source family.
 
 [Book III pp718–720, 785–791 direction concurrence](lilly-direction-concurrence-20261218.md) adds both-actor conditions and explicit conditional attenuation/deferment; distinct weak direction without revolution confirmation. No default numerical weighting, execution calendar, force decay or empirical predictor.
+
+[Book III primary-direction keys](lilly-primary-direction-keys-20261218.md) separates Ptolemy, Maginus and Naibod, and verifies literal table arithmetic against source examples. Explicit supplied direction geometry only: no complete direction chart solver, date prediction or score.

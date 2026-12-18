@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "China historical birthplace civil-time standards",
-  "status": "Harbin/CER chronology expanded with primary 1917/1918 and 1932 JACAR records, 1924 guide and 1925 timetable clock anchors, and a conditional 1926 Bradshaw candidate. Relative and absolute evidence remain separate; no universal Harbin offset is selected.",
+  "status": "Harbin/CER chronology expanded with primary 1917/1918 and 1932 JACAR records, a 1918 restoration-day clock comparison, 1922 and 1924 guide and 1925 timetable clock anchors, and a conditional 1926 Bradshaw candidate. Relative and derived absolute evidence remain separate; no universal Harbin offset is selected.",
   "governing_distinction": {
     "civil_clock": "The clock actually used for the recorded birth time: civil, railway, port, occupation, or customary local time.",
     "calendar_meridian": "The meridian used to label or calculate calendar/ephemeris dates. It is not automatically the birthplace civil-clock offset.",
@@ -380,12 +380,15 @@
       "source_type": "primary Japanese diplomatic record; three-page facsimile inspected",
       "supports": [
         "The record reports that the Chinese Eastern Railway would use a time one hour slower than the preceding clock from 1918-01-11, restoring the original Harbin local standard.",
-        "Read together with the 1917 record, this bounds the one-hour advance interval to the 1917-07-16 change and the 1918-01-11 restoration."
+        "Read together with the 1917 record, this bounds the one-hour advance interval to the 1917-07-16 change and the 1918-01-11 restoration.",
+        "PDF page 3, archival frame 0328: a small handwritten marginal comparison beside the restoration report reads 午前十一時二十三分＝日本時刻正午 (11:23 a.m. = Japan time noon). With contemporary Japanese central standard time GMT+09:00, the restored Harbin standard is derived as +08:23, and the clock immediately preceding the one-hour restoration as +09:23."
       ],
       "limitations": [
-        "The record does not state the absolute UTC offset of the restored Harbin local standard.",
-        "It does not support a specific UTC+08:23 claim; that number must remain unproven unless another source supplies an absolute anchor."
-      ]
+        "The original gives a relative clock comparison, not a printed absolute UTC offset. The numeric derivation assumes the ordinary Japanese central standard (135°E/GMT+09:00), rather than a regional western Japanese standard. UTC is the modern representation of this historical GMT relation.",
+        "The 1918 comparison anchors the clock restoration and immediately preceding clock only; it supplies no exact transition hour, no continuous absolute offset across either side of the change, and no independent household or birth-register clock evidence."
+      ],
+      "source_locator": "PDF page 3, archival frame 0328, handwritten vertical marginal comparison adjoining original restoration text; re-inspected enlarged on 2026-12-18",
+      "content_sha256": "76b6b3cf30d993f10c06752cb2ac9f958513e517627b2736d5680d4ed97a5733"
     },
     "Harbin_1919_JACAR": {
       "title": "44. Zabaikal railway passenger and freight mixed-train timetable between Manzhouli and Chita, August 1919",
@@ -1907,6 +1910,69 @@
       "limitations": [
         "Original printed scan not inspected; not a legal order or institutional survey; does not specify exact local offset in either region."
       ]
+    },
+    "Japan_1886_Standard_Time_Ordinance51": {
+      "title": "Imperial Ordinance No. 51 (1886-07-13), Greenwich and the standard meridian of Japan",
+      "source_date": "1886-07-13 (effective 1888-01-01)",
+      "url": "https://laws.e-gov.go.jp/law/119IO0000000051",
+      "context_url": "https://www.archives.go.jp/naj_news/10/anohi.html",
+      "source_type": "official Japanese legislation and national archives historical context",
+      "supports": [
+        "The ordinance defines Greenwich as zero and establishes the 135°E meridian as Japanese standard from 1888-01-01 (GMT+09:00).",
+        "The National Archives describes central and restricted western standard time after 1895; ordinary central Japan time provides the comparison anchor for the Harbin consular record."
+      ],
+      "limitations": [
+        "The 1918 marginal note does not explicitly specify the central-standard label. The ordinary Japan-time reference is an explicit assumption, not a clock observation independently establishing all Japanese regional clocks."
+      ]
+    },
+    "Harbin_1922_SMR_Guide": {
+      "title": "鮮満支観光旅程. 大正11年3月改訂 (South Manchuria Railway Korea–Manchuria Guide Office, March 1922 revision)",
+      "source_date": "1922-03",
+      "url": "https://dl.ndl.go.jp/pid/965084/19",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/965084/R0000019/full/full/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/965084/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 19, printed p. 20, 標準時",
+      "content_sha256": "e45bbc63819b71b6915dc12d74259aea891ccf3719961b17411c91f4b7fdc590",
+      "supports": [
+        "The guide says to advance clocks 23 minutes traveling from Changchun to Harbin. Its clock table equates South Manchuria Railway Manchurian line noon and Chinese Railway noon with Korea line and Japanese Railway Ministry line 13:00, and Chinese Eastern Railway 12:23.",
+        "With ordinary Japanese central GMT+09:00, this yields Harbin/CER +08:23 for the March 1922 guide edition."
+      ],
+      "limitations": [
+        "The publication is an edition-specific railway/travel witness, not a decree identifying the effective change date, or proof of continuous use or birth-register practice."
+      ]
+    },
+    "Harbin_1922_National_Rail_Guide": {
+      "title": "内地・鮮満・支那・西利・台湾・樺太全国鉄道旅行案内 (National Railway Travel Guide Office)",
+      "source_date": "1922",
+      "url": "https://dl.ndl.go.jp/pid/964410/306",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/964410/R0000306/full/full/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/964410/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 306, printed p. 568, 東清鐵道南部線",
+      "content_sha256": "3805000657da4855431d74ce99f53c42898a8ff78f4f4953ff488b80c59c8985",
+      "supports": [
+        "The guide independently states a 23-minute difference between the South Manchuria and Chinese Eastern lines, with South Manchuria noon equaling CER 12:23."
+      ],
+      "limitations": [
+        "The passage supplies a relative clock relation; no exact date of adoption or absolute offset is printed there."
+      ]
+    },
+    "Harbin_1927_Exhibition_Pamphlet": {
+      "title": "哈爾濱商品陳列館パンフレツト. 第61號-第70號 (Harbin Commercial Exhibition Hall pamphlets)",
+      "source_date": "1927-04 through 1927-08 (NDL bound-volume catalogue date)",
+      "url": "https://dl.ndl.go.jp/pid/1886278/65",
+      "content_url": "https://dl.ndl.go.jp/api/iiif/1886278/R0000065/full/full/0/default.jpg",
+      "manifest_url": "https://dl.ndl.go.jp/api/iiif/1886278/manifest.json",
+      "source_type": "contemporaneous primary printed publication; original NDL page scan visually inspected",
+      "source_locator": "NDL viewer page 65, printed p. 45",
+      "content_sha256": "06a2bcd21e9632553132e005039389781c61fa52c0c353b51a67ae2116e5850c",
+      "supports": [
+        "The pamphlet says the CER and South Manchuria Railway have different standards, with South Manchuria noon corresponding to CER 12:23."
+      ],
+      "limitations": [
+        "The exact issue date within the bound volume is not established. The passage supplies a relative relation, not its absolute anchor; no new absolute candidate is selected. The possibility of an intervening change, distinct labels, or stale publication remains open."
+      ]
     }
   },
   "rules": [
@@ -2373,9 +2439,10 @@
         "HarbinWu_2026",
         "Harbin_1917_JACAR",
         "Harbin_1918_JACAR",
-        "Harbin_1919_JACAR"
+        "Harbin_1919_JACAR",
+        "Japan_1886_Standard_Time_Ordinance51"
       ],
-      "notes": "Wu Pengyu's 2026 abstract establishes Harbin Time as a CER standard from 1903 to 1932 and reports multiple adjustments. JACAR records B12081037400 and B12081039400 establish a one-hour advance from 1917-07-16 and restoration of the original Harbin local standard from 1918-01-11, but neither supplies an absolute UTC offset. The 1919 JACAR timetable gives Harbin time relative to Irkutsk time only. Do not assign one continuous numeric offset to 1903–1932.",
+      "notes": "Wu Pengyu's 2026 abstract establishes Harbin Time as a CER standard from 1903 to 1932 and reports multiple adjustments. JACAR records B12081037400 and B12081039400 establish a one-hour advance from 1917-07-16 and restoration of the original Harbin local standard from 1918-01-11. Frame 0328 of the latter contains a 11:23 a.m. = Japan time noon comparison; with Japanese central standard GMT+09:00 it implies restored +08:23 and immediately preceding +09:23, not continuity across either interval. The 1919 JACAR timetable gives Harbin time relative to Irkutsk time only. Do not assign one continuous numeric offset to 1903–1932.",
       "end_date": "1932-11-16"
     },
     {
@@ -3586,6 +3653,67 @@
       "notes": "125°E × 4 minutes per degree = UTC+08:20. This is not the offset printed by the source; keep it separate from the +08:30 printed arm."
     },
     {
+      "rule_id": "harbin-cer-restored-0823-derived-candidate-1918-01",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1918,
+      "end_year_max": 1918,
+      "start_date": "1918-01-11",
+      "end_date": "1918-01-12",
+      "offset_seconds": 30180,
+      "offset_label": "UTC+08:23 (derived candidate)",
+      "time_basis": "CER original Harbin local standard restored on 1918-01-11",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "source-backed clock comparison at restoration; derived using ordinary Japanese central standard; transition hour and continuity unknown",
+      "evidence_grade": "primary_diplomatic_clock_comparison_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1918_JACAR",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "reported restoration date, hour unknown",
+      "end_date_precision": "conservative evidence lookup bound (report date), not cessation or subsequent change",
+      "notes": "Frame 0328 (PDF p. 3) records 11:23 a.m. = Japan time noon. Taking Japanese central GMT+09:00 as the comparison anchor, the restored standard is 37 minutes behind, yielding +08:23. The Jan 11–12 query window covers the reported restoration and the dated report; it is not an assertion of exact start/end instants or subsequent cessation. The earlier clock implies +09:23 at restoration only and is represented in the relative relation, not as a second base rule or automatic DST conversion. Neither record selects the clock actually used by a birth register."
+    },
+    {
+      "rule_id": "harbin-cer-0823-march-1922-guide-derived-candidate",
+      "region_scope": [
+        "harbin",
+        "harbin_cer",
+        "north_manchuria"
+      ],
+      "start_year_min": 1922,
+      "end_year_max": 1922,
+      "start_date": "1922-03-01",
+      "end_date": "1922-03-31",
+      "offset_seconds": 30180,
+      "offset_label": "UTC+08:23 (March 1922 guide edition)",
+      "time_basis": "CER travel/railway clock comparison to Japanese/Korean standard",
+      "clock_context": [
+        "railway",
+        "local_standard",
+        "derived_candidate"
+      ],
+      "adoption_status": "edition-specific derived numeric candidate, month-level witness; no change date or institution-specific recorded clock selected",
+      "evidence_grade": "primary_railway_travel_guide_with_official_standard_anchor",
+      "default_eligible": false,
+      "source_ids": [
+        "Harbin_1922_SMR_Guide",
+        "Harbin_1922_National_Rail_Guide",
+        "Japan_1886_Standard_Time_Ordinance51"
+      ],
+      "start_date_precision": "first day of March 1922 edition lookup window, not effective date",
+      "end_date_precision": "last day of March 1922 edition lookup window, not cessation date",
+      "notes": "NDL p.20 March 1922 revision compares CER 12:23 to Japan and Korea line 13:00 and mainland South Manchuria/China lines noon. With Japan central GMT+09:00 the derived CER offset is +08:23; a separate 1922 guide p.568 confirms the relative +23 minutes. March bounds are an edition-window lookup convention, not historical limits; the witness does not establish continuity from the January 1918 anchor, change date before the 1924 +08:26 edition, or actual birth record clock."
+    },
+    {
       "rule_id": "harbin-cer-local-standard-0826-1924-1925",
       "region_scope": [
         "harbin",
@@ -4692,13 +4820,13 @@
         }
       },
       "clock_change_local_time": null,
-      "adoption_status": "primary JACAR records document a one-hour advance and subsequent one-hour restoration; base UTC offset and exact transition hours are unknown",
+      "adoption_status": "primary JACAR records document a one-hour advance and subsequent one-hour restoration; exact transition hours and continuous absolute base offset across the interval remain unknown",
       "evidence_grade": "primary_diplomatic_records",
       "source_ids": [
         "Harbin_1917_JACAR",
         "Harbin_1918_JACAR"
       ],
-      "notes": "JACAR B12081037400 reports a one-hour advance from 1917-07-16 under a Russian Provisional Government order. JACAR B12081039400 reports that from 1918-01-11 the CER used a time one hour slower than the preceding clock, restoring original Harbin local standard. Neither record supplies an absolute UTC offset. Transition days require time-of-day evidence."
+      "notes": "JACAR B12081037400 reports a one-hour advance from 1917-07-16 under a Russian Provisional Government order. JACAR B12081039400 reports that from 1918-01-11 the CER used a time one hour slower than the preceding clock, restoring original Harbin local standard. The latter frame 0328 anchors the restoration only via Japan-time comparison. Do not extrapolate the derived +08:23 base across the full overlay interval or apply the overlay automatically on the restoration date; transition days require time-of-day evidence."
     },
     {
       "overlay_id": "northeast-liberated-1947-summer",
@@ -4785,7 +4913,7 @@
     "Original 1945 Yan'an Huaxi-time notice and exact end date.",
     "Macau 1942 original DIL 781 is inspected, but an independent contemporary report or notice is needed to resolve its unqualified next 17th (October vs November). 1943 dates/hours are independently confirmed; wartime absolute offset and actual clock compliance remain separately qualified.",
     "Shanghai 1940–1949 district and institution histories: original May 31 1949 notice now establishes Beiping reference from June 1 zero hour; separate July broadcaster anchor is approximately +08 and one-hour rollback now directly verified in June 1 Xinmin Bao p2. Retrieve original May 1 China Press p5 and June 1 North-China Daily News p1 and resolve earlier local clocks and shift-label convention.",
-    "Harbin 1903–1932: the CER Harbin Time period is confirmed, but absolute numeric offsets are only source-anchored for the 1924/1925 guide/timetable editions. The 1917/1918 JACAR records establish a one-hour advance and restoration, not the base UTC offset.",
+    "Harbin 1903–1932: the CER Harbin Time period is confirmed. A Jan 1918 restoration comparison yields +08:23 (preceding clock +09:23) using Japanese central standard; March 1922 guide independently yields +08:23; 1924/1925 editions yield +08:26. A 1927 pamphlet volume again supplies a +23-minute relative relation. Continuous absolute offsets, exact transition hours and intervening changes remain unresolved; the 1919 timetable supplies only a relative Harbin/Irkutsk comparison.",
     "Harbin 1919: a primary August timetable establishes Harbin time 90 minutes ahead of Irkutsk time. A secondary chronology's separate 1919 Harbin summer-time claim has not been corroborated by a primary record and is not implemented as a confirmed DST overlay.",
     "Harbin 1924: the guide gives +26 minutes relative to China time; the exact day on which this replaced the earlier Harbin standard is unknown.",
     "Harbin 1926: Bradshaw gives a +1h23 relative difference. A +09:23 absolute candidate follows only if South Manchuria Railway Time is the same as the guide's Manchurian/Chinese Time label; this equivalence is not explicit.",
@@ -5083,6 +5211,76 @@
       "limitations": [
         "No switch hour; no historical start date or individual actual clock inferred."
       ]
+    },
+    {
+      "relation_id": "harbin-cer-restoration-vs-japan-1918-minus-37m",
+      "date": "1918-01-11 restoration; 1918-01-12 report",
+      "source_id": "Harbin_1918_JACAR",
+      "clock_a": "Restored Harbin local standard / Chinese Eastern Railway clock",
+      "clock_b": "Japan time (ordinary central standard assumed)",
+      "relative_offset_seconds": -2220,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30180,
+      "derived_prior_clock_offset_candidate_seconds": 33780,
+      "derived_absolute_offset_note": "Japan central GMT+09:00 (Imperial Ordinance 51, 135°E) minus 37 minutes yields +08:23; the preceding clock was one hour faster, +09:23. Modern UTC notation represents the historical GMT relation.",
+      "source_locator": "JACAR B12081039400, PDF p. 3, archival frame 0328, small vertical handwritten marginal note",
+      "source_statement": "午前十一時二十三分＝日本時刻正午",
+      "status": "primary clock comparison with independently anchored Japan-time derivation, no selected birth-record clock",
+      "limitations": [
+        "The Japan-time reference is interpreted as central standard, not restricted western standard.",
+        "The exact transition hour and continuity on either side of the restoration are not stated."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-japan-1922-guide-minus-37m",
+      "date": "March 1922 guide revision",
+      "source_id": "Harbin_1922_SMR_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "Japanese Railway Ministry line / South Manchuria Railway Korea line",
+      "relative_offset_seconds": -2220,
+      "direction": "clock_a_behind_clock_b",
+      "absolute_utc_offsets": null,
+      "derived_absolute_offset_candidate_seconds": 30180,
+      "derived_absolute_offset_note": "Japanese central GMT+09:00 minus 37 minutes = +08:23; both Japanese and Korea-line 13:00 correspond to CER 12:23.",
+      "source_locator": "NDL pid 965084 viewer page 19, printed p.20 table 標準時",
+      "source_statement": "The guide compares mainland South Manchuria/China lines 12:00, Korea/Japan lines 13:00, and CER 12:23.",
+      "status": "primary guide comparison; candidate derived using official Japanese standard",
+      "limitations": [
+        "Edition-specific evidence; no exact adoption or cessation date or household clock."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-smr-1922-national-guide-plus-23m",
+      "date": "1922 guide edition",
+      "source_id": "Harbin_1922_National_Rail_Guide",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "South Manchuria Railway Time",
+      "relative_offset_seconds": 1380,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "NDL pid 964410 viewer page 306 printed p.568",
+      "source_statement": "South Manchuria noon corresponds to Chinese Eastern Railway 12:23.",
+      "status": "independent printed relative relation corroborates March 1922 table",
+      "limitations": [
+        "No absolute anchor or exact effective date printed in this passage."
+      ]
+    },
+    {
+      "relation_id": "harbin-cer-vs-smr-1927-pamphlet-plus-23m",
+      "date": "1927 April–August bound volume",
+      "source_id": "Harbin_1927_Exhibition_Pamphlet",
+      "clock_a": "Chinese Eastern Railway Time",
+      "clock_b": "South Manchuria Railway Time",
+      "relative_offset_seconds": 1380,
+      "direction": "clock_a_ahead_of_clock_b",
+      "absolute_utc_offsets": null,
+      "source_locator": "NDL pid 1886278 viewer page 65 printed p.45",
+      "source_statement": "South Manchuria noon corresponds to Chinese Eastern Railway 12:23.",
+      "status": "primary relative relation only; no absolute offset selected",
+      "limitations": [
+        "Exact issue date unknown; no independently established clock anchor in same passage or continuity from earlier editions. The +23m relation differs from 1924/1925 +26m and April 1926 Bradshaw +83m."
+      ]
     }
   ],
   "harbin_timeline": [
@@ -5090,19 +5288,34 @@
       "period": "1903–1932-11-16",
       "offset_seconds": null,
       "context": "Harbin Time / Chinese Eastern Railway standard",
-      "status": "The 2026 scholarly abstract confirms the period and multiple adjustments; absolute offsets vary and are not fully recovered."
+      "status": "The 2026 scholarly abstract confirms the period and multiple adjustments; numeric anchors at the January 1918 restoration, March 1922 guide, and 1924/1925 editions do not establish continuity."
     },
     {
       "period": "1917-07-16 through the 1918-01-11 transition",
       "offset_delta_seconds": 3600,
       "context": "One-hour advance of the original Harbin/CER clock",
-      "status": "Primary JACAR records B12081037400 and B12081039400; base absolute offset unknown; transition hours not stated."
+      "status": "Primary JACAR records B12081037400 and B12081039400; absolute clock relation recovered at restoration only, not continuity across the advance; transition hours not stated."
+    },
+    {
+      "period": "1918-01-11 restoration (report dated 1918-01-12)",
+      "relative_offset_seconds": -2220,
+      "derived_offset_seconds": 30180,
+      "derived_prior_clock_offset_seconds": 33780,
+      "context": "Restored Harbin/CER local standard compared with Japanese central standard",
+      "status": "Frame 0328 marginal clock comparison explicitly gives 11:23 a.m. = Japan noon. GMT+09:00 central-standard anchor yields +08:23 restored and +09:23 immediately preceding; no continuity claim and no known transition hour."
     },
     {
       "period": "1919-08",
       "relative_offset_seconds": 5400,
       "context": "Harbin Time relative to Irkutsk Time",
       "status": "Primary JACAR timetable; this is not evidence of a DST shift."
+    },
+    {
+      "period": "March 1922 guide edition",
+      "relative_offset_seconds": 1380,
+      "derived_offset_seconds": 30180,
+      "context": "CER clock relative to mainland South Manchuria and Japanese/Korean railway clocks",
+      "status": "Primary March guide comparison; +08:23 derived with Japanese central standard, independently corroborated by another 1922 guide relative +23m; no continuity."
     },
     {
       "period": "1924 guide edition",
@@ -5124,6 +5337,12 @@
       "conditional_derived_offset_seconds": 33780,
       "context": "Chinese Eastern Railway Time relative to South Manchuria Railway Time",
       "status": "Primary printed relative relation; UTC+09:23 is conditional on an unproven equivalence of two clock labels."
+    },
+    {
+      "period": "1927 April–August pamphlet volume",
+      "relative_offset_seconds": 1380,
+      "context": "CER relative to South Manchuria Railway",
+      "status": "Primary pamphlet supplies +23m relative relation only; no absolute offset derived or explanation selected."
     },
     {
       "period": "1928–1932",

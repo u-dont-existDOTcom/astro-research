@@ -113,7 +113,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 ## 2026-12-12–13 additions
 
 - [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md): evidence-indexed regional civil-clock rules. The query helper returns all candidates and never selects one offset automatically.
-- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative clock changes, edition-bound +08:26 evidence, conditional 1926 relation and separate 1932 government/railway implementation dates.
+- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative changes, 1918 and March 1922 derived +08:23, distinct edition-bound +08:26, relative 1927 witness and separate 1932 transitions.
 - [Zi Wei classical event-outcome rules and timing variants](ziwei-classical-outcome-rules-20261212.md): source-backed outcome clauses and separate timing-coordinate variants; no new candidate has been scored.
 - [Quanshu Vol. III natal-star binding and Miao-status comparison](ziwei-quanshu-miao-and-group-binding-20261212.md): natal-star layer and group-specific birth-year filters, with unresolved dignity-heading application kept diagnostic-only.
 - [Jielan/Jingxiang Ji annual rules and competing method](ziwei-jielan-competing-method-20261212.md): editorial provenance, competing annual trigger arms and brightness/outcome variants.
@@ -142,3 +142,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [1607 Xudaozang neighboring-period clauses](ziwei-xudaozang-period-neighbors-20261218.md) — alternative relative directions; 11 distinct month labels, independent polarity relationships.
 
 - [Seven-planet Bamboo reverse periods and Quanshu cross-reference](xingxue-bamboo-reverse-periods-20261218.md) — original Xingxue Dacheng numeric example, pauses, actor-specific steps, conflicting roster and Saturn witnesses; distinct from Zi Wei.
+
+- [Lilly primary-direction keys](lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, bounded table cells and printed direction-age discrepancies; no direction solver or score.
+- [Quanshu Emperor antecedent context](ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
+- [Xudaozang period actor bindings](ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.

@@ -667,12 +667,60 @@ class HarbinHistoricalIntervalTests(unittest.TestCase):
         self.assertEqual(restoration[0]["date_status"], "transition_date_requires_time_of_day")
         self.assertIsNone(base["offset_seconds"])
 
+    def test_1918_restoration_marginal_comparison_is_a_narrow_derived_candidate(self) -> None:
+        key = "harbin-cer-restored-0823-derived-candidate-1918-01"
+        relation = self.relations["harbin-cer-restoration-vs-japan-1918-minus-37m"]
+        self.assertEqual(relation["relative_offset_seconds"], -37 * 60)
+        self.assertEqual(relation["derived_absolute_offset_candidate_seconds"],
+                         9 * 3600 + relation["relative_offset_seconds"])
+        self.assertEqual(relation["derived_prior_clock_offset_candidate_seconds"],
+                         relation["derived_absolute_offset_candidate_seconds"] + 3600)
+        self.assertIsNone(relation["absolute_utc_offsets"])
+        self.assertIn("0328", relation["source_locator"])
+        self.assertEqual(relation["source_statement"], "午前十一時二十三分＝日本時刻正午")
+        for when in ("1918-01-11", "1918-01-12"):
+            row = next(r for r in rules_for_date("harbin", when) if r["rule_id"] == key)
+            self.assertEqual(row["offset_seconds"], 8 * 3600 + 23 * 60)
+            self.assertFalse(row["default_eligible"])
+            self.assertIn("Japan_1886_Standard_Time_Ordinance51", row["source_ids"])
+            self.assertIn("Harbin_1918_JACAR", row["source_ids"])
+            self.assertIn("not cessation", row["end_date_precision"])
+        for when in ("1917-08-01", "1918-01-10", "1918-01-13", "1918-12-31"):
+            self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("harbin", when)})
+        self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("mainland_general", "1918-01-11")})
+        overlay = dst_overlays_for_date("harbin", "1918-01-11")[0]
+        self.assertIsNone(overlay["clock_change_local_time"])
+        self.assertEqual(overlay["date_status"], "transition_date_requires_time_of_day")
+        self.assertEqual(dst_overlays_for_date("harbin", "1918-01-12"), [])
+        self.assertIsNone(self.rules["harbin-chinese-eastern-railway-time"]["offset_seconds"])
+
     def test_1919_harbin_irkutsk_relation_is_not_misclassified_as_dst(self) -> None:
         relation = self.relations["harbin-cer-vs-irkutsk-1919-plus-90m"]
         self.assertEqual(relation["relative_offset_seconds"], 90 * 60)
         self.assertIsNone(relation["absolute_utc_offsets"])
         self.assertEqual(relation["source_id"], "Harbin_1919_JACAR")
         self.assertEqual(dst_overlays_for_date("harbin", "1919-07-01"), [])
+
+    def test_1922_march_guide_candidate_is_edition_bounded_and_1927_relation_is_relative(self) -> None:
+        key = "harbin-cer-0823-march-1922-guide-derived-candidate"
+        for when in ("1922-03-01", "1922-03-31"):
+            row = next(r for r in rules_for_date("harbin", when) if r["rule_id"] == key)
+            self.assertEqual(row["offset_seconds"], 8 * 3600 + 23 * 60)
+            self.assertFalse(row["default_eligible"])
+            self.assertIn("not cessation", row["end_date_precision"])
+            self.assertIn("Harbin_1922_National_Rail_Guide", row["source_ids"])
+        for when in ("1922-02-28", "1922-04-01", "1924-03-01", "1927-06-01"):
+            self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("harbin", when)})
+        self.assertNotIn(key, {r["rule_id"] for r in rules_for_date("mainland_general", "1922-03-01")})
+        relation = self.relations["harbin-cer-vs-japan-1922-guide-minus-37m"]
+        self.assertEqual(relation["derived_absolute_offset_candidate_seconds"],
+                         9 * 3600 + relation["relative_offset_seconds"])
+        for rel_id in ("harbin-cer-vs-smr-1922-national-guide-plus-23m",
+                       "harbin-cer-vs-smr-1927-pamphlet-plus-23m"):
+            relation = self.relations[rel_id]
+            self.assertEqual(relation["relative_offset_seconds"], 23 * 60)
+            self.assertIsNone(relation["absolute_utc_offsets"])
+            self.assertNotIn("derived_absolute_offset_candidate_seconds", relation)
 
     def test_1924_guide_and_1925_timetable_support_0826_for_those_editions(self) -> None:
         rule_1924 = next(
