@@ -87,3 +87,6 @@ This repository publishes public-source research, generic methods, reusable code
 - [Quanshu branch-conditioned moving-limit and decade/annual atoms](timing-tests/ziwei-quanshu-decade-atomic-conditions-20261218.md) — three digital witnesses, explicit encounter/count hypotheses and lexical differences, no forecast.
 
 - [Quanshu and edited Jielan recurrence comparison](timing-tests/ziwei-quanshu-jielan-recurrence-20261218.md) — distinct annual Yang/Tuo versus Qi Sha contact, literal Geng/Jia examples, separate editor reversal and any/all geometry sensitivities.
+
+- [Lilly 1647 degree-retaining annual profections](timing-tests/lilly-profections-1647-20261218.md) — two sequential lords, exact-return and printed-scale clocks, selected direct table cells, thirteen monthly parts; no scoring.
+- [Quanshu independent period adjudication and Jielan priority readings](timing-tests/ziwei-period-adjudication-20261218.md) — six independent judgments, exact oppositions, unresolved scope/priority and non-transitive contact geometry.

@@ -127,3 +127,6 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Quanshu decade/annual condition atoms](ziwei-quanshu-decade-atomic-conditions-20261218.md): branch-group predicates, six/seven actor lists and annual position counts, explicit scopes and unselected any/all readings.
 
 - [Quanshu and edited Jielan recurrence comparison](ziwei-quanshu-jielan-recurrence-20261218.md) — distinct annual Yang/Tuo versus Qi Sha contact, literal Geng/Jia examples, separate editor reversal and any/all geometry sensitivities.
+
+- [Lilly 1647 degree-retaining annual profections](lilly-profections-1647-20261218.md) — two sequential lords, exact-return and printed-scale clocks, selected direct table cells, thirteen monthly parts; no scoring.
+- [Quanshu independent period adjudication and Jielan priority readings](ziwei-period-adjudication-20261218.md) — six independent judgments, exact oppositions, unresolved scope/priority and non-transitive contact geometry.

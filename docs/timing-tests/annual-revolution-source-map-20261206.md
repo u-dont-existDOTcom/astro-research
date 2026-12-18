@@ -31,3 +31,7 @@ A separate public transcription of the copyrighted PN4 text is not treated as an
 - Official sample of the earlier partial Latin translation, PN3: https://bendykes.com/wp-content/uploads/2016/04/PN3-sample.pdf
 
 No candidate has been scored.
+
+## Separate Western witness: Lilly 1647 (2026-12-18)
+
+[Lilly Book III profections](lilly-profections-1647-20261218.md) explicitly retain natal internal degrees and split the year between the initial and following sign lord if the Ascendant crosses a boundary. The printed table and exact-return variants are separate coordinates, not the complete annual revolution judgment. Do not attribute Lilly's procedure to Abu Ma'shar or overwrite the existing one-lord benchmark. Lilly additionally compares natal and revolution condition; exact rules remain to be bound.

@@ -142,3 +142,9 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - Xi'an: Xinhua 2015 reproduces the municipal notice dated 1949-11-02, effective 1949-11-03. The original signed notice has not been retrieved.
 - Chengdu: the 2010 IANA discussion reproducing Hassid’s translation of Guo 2003 reports a 1949-12-27 announcement but also identifies that date as liberation and says the change was announced about ten days later. The 2014 correspondence quotes the more specific Garrison Command instruction dated 1950-01-06 and daily-noon-siren synchronization. The original notices remain missing.
 - Tibet: the 1954 almanac is reported to exempt Tibet from the 120°E national standard. IANA's tzdb note cites the translator's introduction to Tubten Khétsun's 2008 memoir for a 1959 withdrawal of UTC+06. A 2010 IANA discussion quoting Guo 2003 reports a 1960 transition; the 2014 correspondent's second-half-1959 date is explicitly conjectural. Preserve 1959 and 1960 as competing transition-year candidates; no exact day or primary Tibetan/PRC directive is located.
+
+### Distinct Lilly annual method and independent Zi Wei adjudication (2026-12-18)
+
+[Lilly 1647](lilly-profections-1647-20261218.md) directly specifies degree-retaining annual signs, two lord periods if crossing a sign boundary, and thirteen equal monthly parts. The printed example and selected conversion cells are separated from normalized reconstruction and exact-return interpolation. Existing single annual lord benchmark is unchanged; no completed source judge or predictive score.
+
+[Quanshu/Jielan period adjudication](ziwei-period-adjudication-20261218.md) separates three individual from three paired judgments, literal witness axes, five exact annual oppositions and context-specific Jielan priority claims. Broad pair contact is non-transitive; no unique combining rule or event score selected.
