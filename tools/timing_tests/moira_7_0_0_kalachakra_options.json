@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "software": "moira-astro",
+  "version": "7.0.0",
+  "repository": "TheDaniel166/moira",
+  "verified_ref": "57cc7e50602d109314f30d52abbfabef8d0c996e",
+  "verified_default_branch": "main",
+  "supported_kalachakra_ayanamsa_count": 17,
+  "base_system_count": 12,
+  "apparent_star_anchor_variant_count": 5,
+  "base_systems": [
+    "Lahiri",
+    "Fagan-Bradley",
+    "Krishnamurti",
+    "Raman",
+    "Yukteshwar",
+    "Djwhal Khul",
+    "True Chitrapaksha",
+    "De Luce",
+    "Aldebaran (15 Tau)",
+    "True Revati",
+    "True Pushya",
+    "True Mula"
+  ],
+  "apparent_star_anchor_variants": [
+    "True Chitrapaksha (apparent)",
+    "Aldebaran (15 Tau, apparent)",
+    "True Revati (apparent)",
+    "True Pushya (apparent)",
+    "True Mula (apparent)"
+  ],
+  "ordered_supported_named_options": [
+    "Lahiri",
+    "Fagan-Bradley",
+    "Krishnamurti",
+    "Raman",
+    "Yukteshwar",
+    "Djwhal Khul",
+    "True Chitrapaksha",
+    "De Luce",
+    "Aldebaran (15 Tau)",
+    "True Revati",
+    "True Pushya",
+    "True Mula",
+    "True Chitrapaksha (apparent)",
+    "Aldebaran (15 Tau, apparent)",
+    "True Revati (apparent)",
+    "True Pushya (apparent)",
+    "True Mula (apparent)"
+  ],
+  "ayanamsa_mode_for_kalachakra": "true",
+  "star_anchor_product": {
+    "base_star_anchored_systems": "astrometric",
+    "apparent_variants": "apparent"
+  },
+  "custom_ayanamsa_offsets_supported": false,
+  "user_defined_ayanamsa_supported": false,
+  "doctrinal_ayanamsa_objects_supported": false,
+  "catalogue_contract": "kalachakra_profiles().ayanamsa_systems == tuple(Ayanamsa.ALL)",
+  "discovery_and_openapi_contract": "GET /v1/dasha/kalachakra/profiles and KalachakraChartRequest.ayanamsa_system enum both equal list(Ayanamsa.ALL)",
+  "source_refs": {
+    "version": "pyproject.toml [project].version",
+    "named_options": "moira/sidereal.py Ayanamsa.ALL",
+    "j2000_registry": "moira/sidereal.py _AYANAMSA_AT_J2000 and list_ayanamsa_systems",
+    "apparent_anchor_products": "moira/sidereal.py _APPARENT_VARIANTS and _anchor_product",
+    "kalachakra_allowlist": "moira/_kalachakra_types.py named_ayanamsa",
+    "kalachakra_catalogue": "moira/kalachakra_policy.py kalachakra_profiles",
+    "astronomical_reduction": "moira/_kalachakra_astronomy.py derive",
+    "transport_test": "tests/server/test_server_kalachakra_openapi.py test_openapi_bounds_and_discovery",
+    "default_ephemeris_provider": "README.md Planetary ephemeris; moira/_facade_kernel.py KernelFacadeMixin._try_initialize_reader",
+    "facade_reader_binding": "moira/_facade_kernel.py KernelFacadeMixin.__getattribute__ and moira/spk_reader.py get_reader"
+  },
+  "limits": {
+    "software_profile_count": 2,
+    "admitted_profiles": [
+      "bphs_santhanam_longitude_row_cycle_v1",
+      "rao_2000_longitude_continuous_v1"
+    ],
+    "santhanam_balance_method": "longitude_fraction (BPHS 46.93)",
+    "not_implemented_as_santhanam_balance_arms": [
+      "fixed_15_ghatika_divisor (46.90-91)",
+      "actual_quarter_duration (46.92)"
+    ],
+    "projection_clocks": [
+      "savana_360",
+      "julian_365.25"
+    ],
+    "projection_clock_default": null,
+    "eligibility": "not_evaluated",
+    "event_prediction_or_outcome_scoring": "not exposed by the inspected public Kalachakra API contract"
+  },
+  "disposition": "Use as an astronomical input provider and an external comparator for the BPHS 46.93 longitude-balance/Santhanam row-cycle arm; do not substitute it for the broader source candidate, its three balance formulas, or the separate Chapter 64/Goud Chapter 65/VedicPupil Chapter 65 outcome families.",
+  "input_basis_scope": {
+    "derived_moon": "The engine derives one geocentric apparent Moon at the aware birth instant and applies the selected named ayanamsa in true mode.",
+    "supplied_tropical": "A caller-supplied tropical Moon longitude is converted using the selected named ayanamsa in true mode.",
+    "supplied_sidereal": "A caller-supplied sidereal Moon longitude is already sidereal; no ayanamsa is computed, so this is a distinct input-basis arm rather than one of the 17 ayanamsa options."
+  },
+  "default_ephemeris_provider": {
+    "provider": "VSOP87+DE441",
+    "reader": "BuiltinEphemerisReader selected by a fresh Moira() when no explicit SPK kernel path is supplied",
+    "coverage_jd_tdb": [
+      2287184.5,
+      2688976.5
+    ],
+    "override": "An explicitly configured SPK reader/kernel takes precedence; record the actual reader identity in each astronomical provenance receipt."
+  },
+  "time_scale_policy": {
+    "utc_to_ut1": "EOP-first: use the bundled IERS-style EOP registry when it covers the instant; otherwise use the documented post-1972 atomic-UTC/Delta-T fallback or the pre-1972 historical civil-JD proxy.",
+    "ut1_to_tt": "Use direct EOP-derived Delta-T when covered; otherwise the default hybrid Delta-T resolver. Preserve the exact source product and any ephemeris-basis correction.",
+    "tt_to_tdb": "Pinned NAIF LSK naif0012.tls fixed-point conversion.",
+    "runtime_receipts_required": [
+      "utc_to_ut1_with_truth: source_mode, DUT1, and whether admitted EOP data were applied",
+      "delta_t_from_jd_with_truth: exact Delta-T source product and basis/retarget terms",
+      "KalachakraAstronomy receipt: JD(UTC), JD(UT1), JD(TT), JD(TDB), Delta-T, correction, TDB-TT, ephemeris identity and lunar tidal acceleration"
+    ],
+    "receipt_gap": "The Kalachakra astronomy result includes UT1 numerically but does not itself expose the UTC-to-UT1 source_mode; capture utc_to_ut1_with_truth separately."
+  }
+}

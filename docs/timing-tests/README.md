@@ -9,7 +9,9 @@ notes, synthetic fixtures and invented-data tests only.
 Personal birth records, event dates/ranges, narratives, event-theme mappings,
 per-person scores and private forecast outputs remain in the private
 `astro-private` repository. They are not stored in this repository, its
-fixtures or its CI artifacts. The code is in [`tools/timing_tests`](../../tools/timing_tests);
+fixtures or its CI artifacts. **Coverage clarification (9 December):** the ninety columns are the original executable benchmark, not an exhaustive library of historical methods. Later source-defined calculations, topic mappings, and transit conditions are tracked in the [source-method coverage matrix](source-method-coverage-20261206.md). Calculator correctness, source-rule coverage, runnable event binding and independent predictive validation are separate milestones. Not every newly added module is wired into the original benchmark.
+
+The code is in [`tools/timing_tests`](../../tools/timing_tests);
 `example_person.json` is an invented person with made-up dates for testing.
 The calculation engine is in [`engine`](../../engine).
 
@@ -93,6 +95,69 @@ Personal curves, theme mappings and evaluation results remain private.
 
 See [range-controls.md](range-controls.md) for the input format, equal-event weighting, shared circular-shift null, decoy-chart statistics, alert thresholds, and the strict requirement for owner-confirmed quiet intervals. See [coverage-audit-20261206.md](coverage-audit-20261206.md) for the executable method-family inventory and gaps not yet tested.
 
+
+## BPHS Kalachakra source maps
+
+- [Chapter 46/64 calculation and source map](bphs-kalachakra-source-map-20261207.md)
+- [Chapter 64 Antardasha outcome map](bphs-ch64-antardasha-outcome-map-20261208.md)
+- [Goud Chapter 65 Rasi-Dasha outcomes in Amsa](bphs-ch65-rasi-dasha-outcomes-source-map-20261208.md)
+- [Machine-readable Kalachakra outcome registry](../../tools/timing_tests/bphs_kalachakra_outcomes.json)
+
 ## Adding a technique
 
 Write a function that takes a chart (the dictionary built by `chart_of` in `techniques.py`) and returns one number for each day of the table, higher when the technique says the day matters more. Add it to `TECHS` with a name, a family and a flag for birth-time sensitivity. Fix its parameters before running it on anyone's dates.
+
+- [BPHS Kalachakra candidate specification and scoring boundary](bphs-kalachakra-candidate-spec-20261208.md)
+- [Moira 7.0.0 Kalachakra ayanamsa compatibility](moira-7.0.0-kalachakra-ayanamsa-compatibility-20261208.md)
+
+## 2026-12-12–13 additions
+
+- [China historical birthplace civil-time standards](china-historical-civil-time-standards-20261212.md): evidence-indexed regional civil-clock rules. The query helper returns all candidates and never selects one offset automatically.
+- [Harbin / Chinese Eastern Railway historical clock timeline](china-harbin-time-timeline-20261212.md): primary-source relative changes, 1918 and March 1922 derived +08:23, distinct edition-bound +08:26 (1924/25 and 1928–1932), relative 1919 and 1927 witnesses and separate 1932 transitions.
+- [Zi Wei classical event-outcome rules and timing variants](ziwei-classical-outcome-rules-20261212.md): source-backed outcome clauses and separate timing-coordinate variants; no new candidate has been scored.
+- [Quanshu Vol. III natal-star binding and Miao-status comparison](ziwei-quanshu-miao-and-group-binding-20261212.md): natal-star layer and group-specific birth-year filters, with unresolved dignity-heading application kept diagnostic-only.
+- [Jielan/Jingxiang Ji annual rules and competing method](ziwei-jielan-competing-method-20261212.md): editorial provenance, competing annual trigger arms and brightness/outcome variants.
+- [1607 Xudaozang 18-Flying-Stars Zi Wei method](ziwei-xudaozang-18-flying-stars-20261212.md): a separate historical system with its own placement and timing rules; 36 birth-hour slots have 37 transcribed occurrences due to a duplicated 亥 upper entry, located on NLC Volume I pages 11–24.
+
+- [Quanshu individual limit and Dou Jun palace outcomes](ziwei-quanshu-specific-limit-doujun-20261218.md) — two digital witnesses, distinct month/year/decade scope, six transformation condition diagnostics and three bounded palace arms, no default or score.
+
+- [Wang Caisan attributed continuous daily Dou Jun cursor](ziwei-wang-continuous-day-cursor-20261218.md): explicit regular lunar-month lengths, competing reset and continuous day cursor; no calendar or outcome policy selected.
+
+- [Wang Caisan primary preview pages](ziwei-wang-primary-preview-20261218.md): natal Life/Body intercalary alternatives, direct metal-four table verification, bounded auxiliary coordinates and annual Tian Ma.
+- [Quanshu decade/annual condition atoms](ziwei-quanshu-decade-atomic-conditions-20261218.md): branch-group predicates, six/seven actor lists and annual position counts, explicit scopes and unselected any/all readings.
+
+- [Quanshu and edited Jielan recurrence comparison](ziwei-quanshu-jielan-recurrence-20261218.md) — distinct annual Yang/Tuo versus Qi Sha contact, literal Geng/Jia examples, separate editor reversal and any/all geometry sensitivities.
+
+- [Lilly 1647 degree-retaining annual profections](lilly-profections-1647-20261218.md) — two sequential lords, exact-return and printed-scale clocks, selected direct table cells, thirteen monthly parts; no scoring.
+- [Quanshu independent period adjudication and Jielan priority readings](ziwei-period-adjudication-20261218.md) — six independent judgments, exact oppositions, unresolved scope/priority and non-transitive contact geometry.
+
+- [Lilly original printed calendar and annual revolution](lilly-printed-calendar-revolution-20261218.md) — 88/90 conversion cells and 355/366 literal calendar cells, calendar anomalies, ten contact fixtures, return interpolation/fortune and unselected condition scopes.
+- [Quanshu and Jielan trajectory/half witnesses](ziwei-trajectory-half-witnesses-20261218.md) — early/later reversal conditions and abundance-based editor-added fifth-volume split.
+- [Xudaozang hour-order diagrams](ziwei-xudaozang-hour-order-diagrams-20261218.md) — 24 original rows, separate rotation phases and literal mismatches.
+- [Lilly directional return contacts and transits](lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
+- [Quanshu/Jielan bamboo-limit rosters](ziwei-bamboo-limit-rosters-20261218.md) — two vs three named actors and structural degeneracy across 1,728 synthetic anchor pairs.
+- [1607 Xudaozang three-configuration conditions](ziwei-xudaozang-three-ju-conditions-20261218.md) — direct pp12/18–24, same-actor vs independent binding and period-local exceptions.
+
+- [Lilly direction–profection–revolution concurrence](lilly-direction-concurrence-20261218.md) — both actor bindings, disagreement and deferred-effects alternatives, same-significator duration candidate, three source date-label checks.
+- [1607 Xudaozang neighboring-period clauses](ziwei-xudaozang-period-neighbors-20261218.md) — alternative relative directions; 11 distinct month labels, independent polarity relationships.
+
+- [Seven-planet Bamboo reverse periods and Quanshu cross-reference](xingxue-bamboo-reverse-periods-20261218.md) — original Xingxue Dacheng numeric example, pauses, actor-specific steps, conflicting roster and Saturn witnesses; distinct from Zi Wei.
+
+- [Lilly primary-direction keys](lilly-primary-direction-keys-20261218.md) — Ptolemy, Maginus and Naibod separated; literal arithmetic, 361/372 Maginus cells and printed direction-age discrepancies; no direction solver or score.
+- [Quanshu Emperor antecedent context](ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
+- [Xudaozang period actor bindings](ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
+- [Three-Day Palace independent lunar comparators](xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.
+
+- [Six-clock primary-direction pilot](lilly-key-comparison-20261218.md) — common modern arcs, legacy parity, missing-cell and constant-exposure handling, invented decoy run and frozen independent runner.
+- [Lilly position-circle geometry](lilly-position-circle-20261218.md) — fixed signed poles and separate modern Regiomontanus-plane comparator; 44 source term-boundary checks.
+- [Quanshu annual financial candidate](ziwei-quanshu-annual-financial-candidate-20261218.md) — 23 source-explicit financial arms with one-encounter hypothesis, interval bindings and abstentions; no event score.
+
+- [Crossed direction geometry and six keys](lilly-geometry-key-experiment-20261218.md) — ten distinct geometric rosters/variants, per-declared-contact activation scale, strict abstention, streaming 60-arm comparison with invented fixture and frozen discovery runner.
+- [Quanshu financial exposure](ziwei-quanshu-financial-exposure-20261218.md) — separate directional event support, fractional-day bounds and confirmed quiet-window burden with explicit conditional-shift diagnostics; synthetic only.
+
+- [Nominal direction-age realization](lilly-nominal-date-realization-20261218.md) — seven explicit modern calendar/unit alternatives and exhaustive 5,369/5,460 literal source table cells; no private scoring.
+
+- [Printed-age table support](lilly-printed-age-support-20261218.md) — fourteen quantized age arms, same contact mask for matched sensitivity, conservative full-roster bounds, separate exact analytic controls and external runner.
+- [Direction curve quiet exposure](lilly-curve-quiet-exposure-20261218.md) — 60-arm event vs confirmed quiet comparison, fixed quantile diagnostics, uncertainty and unrecorded abstentions; external only.
+
+- [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md) — empirically ranked event-window activation across the legacy 90 columns and 60 direction variants, with common-source max, explicit ties, and separate sky/calendar controls.

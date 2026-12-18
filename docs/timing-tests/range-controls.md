@@ -10,9 +10,19 @@ tools/timing_tests/intervals.py provides the common scoring rules.
 2. The daily activation is averaged within each event window.
 3. Event-window means are averaged with equal weight per event. A long process does not automatically count more than a short event merely because its date range is wider.
 4. The null moves every event window by the same circular offset. This preserves each window's width and the relative spacing/clustering among events.
-5. The standardized score and raw shifted-window p-value are computed from that common null distribution.
+5. The score and empirical shifted-window exceedance fraction are computed from that common sensitivity distribution.
 
 A range must fall wholly inside the daily table. Reversed or out-of-table ranges fail closed.
+
+### Inference limit of common circular shifts
+
+A common circular shift is useful because it preserves the event windows' widths and relative clustering. It does **not**, by itself, establish exchangeability, stationarity, or a valid randomization test. Circular wrapping also joins the end of the observation table to its beginning, which is not a natural property of a life chronology.
+
+Therefore the shifted-window exceedance fraction must be described as an **empirical sensitivity fraction**, not a calibrated p-value, unless the relevant shift-invariance/stationarity assumptions have been independently justified. Adjacent shifts can produce highly overlapping surrogate configurations. Do not infer validity from the number of shifts or from a stable-looking histogram.
+
+For a search over correlated candidate variants, use the same shift for every variant within each resample and calculate the maximum statistic across the joint null row. Independent shifts per variant destroy the dependence structure needed by a joint maximum. Even with a valid joint null, a single-step maximum test addresses the complete/global no-signal null; it does not automatically give strong family-wise error control under partial alternatives.
+
+The exact truncated time-shift test of Yuan and Shou (2024) is a different procedure from ordinary circular shifting. Its finite-sample validity requires at least one of the two time series to be strictly stationary. A life-event process or a source-defined period-activation series must not be assumed stationary without a defensible argument. See [selection adjustment and shift-null validity](selection-adjustment-and-shift-null-validity-20261209.md).
 
 ## Chart-specificity: range_decoys.py
 
@@ -31,7 +41,7 @@ The output compares the reference chart with the decoy distribution for:
 - the count of methods above z = 1.645;
 - family means and per-method ranks.
 
-Comparing the best-of-82 statistic with each decoy's best-of-82 statistic accounts for the advantage gained by searching many methods. A reference chart that does not beat the decoys has no demonstrated chart-specific advantage in this test. Even a result that beats the decoys remains retrospective and requires independent validation.
+Comparing the best-of-82 statistic with each decoy's best-of-82 statistic accounts for the advantage gained by searching many methods. This is a chart-specificity comparison, not a substitute for a valid event-time null. A reference chart that does not beat the decoys has no demonstrated chart-specific advantage in this test. Even a result that beats the decoys remains retrospective and requires independent validation.
 
 The script writes only to the output path supplied by the caller. Private person files and per-person output must remain in private storage; do not add them to this repository, its fixtures or CI artifacts.
 
@@ -40,6 +50,8 @@ The script writes only to the output path supplied by the caller. Private person
 A method can appear to match known events while flagging a large fraction of ordinary life. range_alerts.py therefore computes alert episodes for all 90 columns, including the eight sky-only/calendar controls.
 
 Two thresholds are fixed in the code before looking at any person's event outcomes: the 95th and 99th percentiles of each method's own daily activation curve. Days tied at the threshold remain flagged, and the realized fraction of alert days is reported. A constant activation curve produces no alerts. Consecutive flagged days form one episode.
+
+These percentile thresholds are intended for graded daily activation curves. A source-defined Dasha clause is different: it is active over a specific period interval. For such period-based candidates, use direct interval membership and report active exposure, episode count/duration and quiet-period overlap. Do not apply a percentile threshold to a binary period indicator; ties can make the resulting alert burden meaningless.
 
 The output separates:
 - alert days and their fraction of the full period;
