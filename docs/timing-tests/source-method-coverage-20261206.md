@@ -199,3 +199,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 
 - [Printed age support](lilly-printed-age-support-20261218.md): seven realizations × two rounding arms; strict seven-planet angular roster, intersection of readable contact identities, fixed denominator and partial identification of unknown full-roster contribution. Analytic full-roster maximum and unquantized Ptolemy comparator separate.
 - [Quiet curve exposure](lilly-curve-quiet-exposure-20261218.md): preserve the 60 geometry/key roster for equal-event activation minus duration-weighted explicitly confirmed quiet activation; additional exposure/quantile burden without unrecorded-day negatives. Invented fixture correctly abstains absent quiet confirmation.
+
+- [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md): generic comparison layer covering both registries, with source completeness, strict empirical rank and shared shifted maxima; partial and domain-specific outcomes remain distinct.

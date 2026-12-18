@@ -159,3 +159,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [Printed-age table support](lilly-printed-age-support-20261218.md) — fourteen quantized age arms, same contact mask for matched sensitivity, conservative full-roster bounds, separate exact analytic controls and external runner.
 - [Direction curve quiet exposure](lilly-curve-quiet-exposure-20261218.md) — 60-arm event vs confirmed quiet comparison, fixed quantile diagnostics, uncertainty and unrecorded abstentions; external only.
+
+- [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md) — empirically ranked event-window activation across the legacy 90 columns and 60 direction variants, with common-source max, explicit ties, and separate sky/calendar controls.
