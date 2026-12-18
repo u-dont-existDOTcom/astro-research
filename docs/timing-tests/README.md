@@ -156,3 +156,6 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Quanshu financial exposure](ziwei-quanshu-financial-exposure-20261218.md) — separate directional event support, fractional-day bounds and confirmed quiet-window burden with explicit conditional-shift diagnostics; synthetic only.
 
 - [Nominal direction-age realization](lilly-nominal-date-realization-20261218.md) — seven explicit modern calendar/unit alternatives and exhaustive 5,369/5,460 literal source table cells; no private scoring.
+
+- [Printed-age table support](lilly-printed-age-support-20261218.md) — fourteen quantized age arms, same contact mask for matched sensitivity, conservative full-roster bounds, separate exact analytic controls and external runner.
+- [Direction curve quiet exposure](lilly-curve-quiet-exposure-20261218.md) — 60-arm event vs confirmed quiet comparison, fixed quantile diagnostics, uncertainty and unrecorded abstentions; external only.

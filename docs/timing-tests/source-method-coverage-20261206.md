@@ -194,3 +194,8 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Quanshu annual financial exposure](ziwei-quanshu-financial-exposure-20261218.md) binds separate favor/adversity to event windows and quiet duration with unknown coverage bounds and common shifts on complete support. Synthetic arithmetic and real-calendar invented fixture only; independent endpoint classification and comparable support still needed.
 
 - [Literal direction age realization](lilly-nominal-date-realization-20261218.md): seven exact day-offset alternatives, 5,369 supported arcminute combinations and 91 unknowns, nondecreasing source sequence confirmed (strict on known rows). Calendar reconstruction not implied. No empirical scoring.
+
+### Partial source coverage and confirmed quiet sensitivity (2026-12-18)
+
+- [Printed age support](lilly-printed-age-support-20261218.md): seven realizations × two rounding arms; strict seven-planet angular roster, intersection of readable contact identities, fixed denominator and partial identification of unknown full-roster contribution. Analytic full-roster maximum and unquantized Ptolemy comparator separate.
+- [Quiet curve exposure](lilly-curve-quiet-exposure-20261218.md): preserve the 60 geometry/key roster for equal-event activation minus duration-weighted explicitly confirmed quiet activation; additional exposure/quantile burden without unrecorded-day negatives. Invented fixture correctly abstains absent quiet confirmation.

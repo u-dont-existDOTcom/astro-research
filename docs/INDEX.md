@@ -2,6 +2,9 @@
 
 ## Timing-method source research
 
+- [Printed direction ages: matched support and conservative bounds](timing-tests/lilly-printed-age-support-20261218.md)
+- [Normalized direction curve and confirmed quiet exposure](timing-tests/lilly-curve-quiet-exposure-20261218.md)
+
 - [Literal direction ages and date-realization alternatives](timing-tests/lilly-nominal-date-realization-20261218.md)
 
 - [Crossed primary-direction geometry and time-key experiment](timing-tests/lilly-geometry-key-experiment-20261218.md)
