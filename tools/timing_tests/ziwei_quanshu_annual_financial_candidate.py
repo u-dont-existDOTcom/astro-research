@@ -199,4 +199,3 @@ def evaluate_window(
         birthplace_longitude=birthplace_longitude, fixed_offset_minutes=fixed_offset_minutes)
     return evaluate_partition(start, end, natal, segments, witness=witness,
                               contact_hypothesis=contact_hypothesis)
-

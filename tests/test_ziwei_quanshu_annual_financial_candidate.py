@@ -119,4 +119,3 @@ class AnnualFinancialCandidateTests(unittest.TestCase):
         for p in bad:
             with self.assertRaises(ValueError):
                 evaluate_partition(start,end,self.natal,p,**ARM)
-
