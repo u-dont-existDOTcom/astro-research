@@ -2,6 +2,8 @@
 
 ## Timing-method source research
 
+- [Literal direction ages and date-realization alternatives](timing-tests/lilly-nominal-date-realization-20261218.md)
+
 - [Crossed primary-direction geometry and time-key experiment](timing-tests/lilly-geometry-key-experiment-20261218.md)
 - [Quanshu financial exposure and quiet-window pilot](timing-tests/ziwei-quanshu-financial-exposure-20261218.md)
 

@@ -154,3 +154,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [Crossed direction geometry and six keys](lilly-geometry-key-experiment-20261218.md) — ten distinct geometric rosters/variants, per-declared-contact activation scale, strict abstention, streaming 60-arm comparison with invented fixture and frozen discovery runner.
 - [Quanshu financial exposure](ziwei-quanshu-financial-exposure-20261218.md) — separate directional event support, fractional-day bounds and confirmed quiet-window burden with explicit conditional-shift diagnostics; synthetic only.
+
+- [Nominal direction-age realization](lilly-nominal-date-realization-20261218.md) — seven explicit modern calendar/unit alternatives and exhaustive 5,369/5,460 literal source table cells; no private scoring.

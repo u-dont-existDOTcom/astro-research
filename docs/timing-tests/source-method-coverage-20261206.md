@@ -192,3 +192,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 
 - [Lilly-inspired geometry by key](lilly-geometry-key-experiment-20261218.md) crosses legacy angular, strict classical angular, and eight same-roster equatorial/Regiomontanus × latitude × direction variants with six keys (60 arms); fixed denominators, exact legacy parity, source and geometry abstention. No claim of recovering the full historical procedure or calibrated inference.
 - [Quanshu annual financial exposure](ziwei-quanshu-financial-exposure-20261218.md) binds separate favor/adversity to event windows and quiet duration with unknown coverage bounds and common shifts on complete support. Synthetic arithmetic and real-calendar invented fixture only; independent endpoint classification and comparable support still needed.
+
+- [Literal direction age realization](lilly-nominal-date-realization-20261218.md): seven exact day-offset alternatives, 5,369 supported arcminute combinations and 91 unknowns, nondecreasing source sequence confirmed (strict on known rows). Calendar reconstruction not implied. No empirical scoring.
