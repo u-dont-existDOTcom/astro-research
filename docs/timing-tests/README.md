@@ -137,3 +137,8 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Lilly directional return contacts and transits](lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
 - [Quanshu/Jielan bamboo-limit rosters](ziwei-bamboo-limit-rosters-20261218.md) — two vs three named actors and structural degeneracy across 1,728 synthetic anchor pairs.
 - [1607 Xudaozang three-configuration conditions](ziwei-xudaozang-three-ju-conditions-20261218.md) — direct pp12/18–24, same-actor vs independent binding and period-local exceptions.
+
+- [Lilly direction–profection–revolution concurrence](lilly-direction-concurrence-20261218.md) — both actor bindings, disagreement and deferred-effects alternatives, same-significator duration candidate, three source date-label checks.
+- [1607 Xudaozang neighboring-period clauses](ziwei-xudaozang-period-neighbors-20261218.md) — alternative relative directions; 11 distinct month labels, independent polarity relationships.
+
+- [Seven-planet Bamboo reverse periods and Quanshu cross-reference](xingxue-bamboo-reverse-periods-20261218.md) — original Xingxue Dacheng numeric example, pauses, actor-specific steps, conflicting roster and Saturn witnesses; distinct from Zi Wei.

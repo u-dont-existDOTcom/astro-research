@@ -97,3 +97,8 @@ This repository publishes public-source research, generic methods, reusable code
 - [Lilly directional return contacts and transits](timing-tests/lilly-return-transit-contacts-20261218.md) — 42 annual pairs, actor-bound p737 conditions, distinct daily rays and signed bracket candidate.
 - [Quanshu/Jielan bamboo-limit rosters](timing-tests/ziwei-bamboo-limit-rosters-20261218.md) — two vs three named actors and structural degeneracy across 1,728 synthetic anchor pairs.
 - [1607 Xudaozang three-configuration conditions](timing-tests/ziwei-xudaozang-three-ju-conditions-20261218.md) — direct pp12/18–24, same-actor vs independent binding and period-local exceptions.
+
+- [Lilly direction–profection–revolution concurrence](timing-tests/lilly-direction-concurrence-20261218.md) — source-bound cross-method conditions and old-style year-label candidate.
+- [1607 Xudaozang adjacent palace and polarity witnesses](timing-tests/ziwei-xudaozang-period-neighbors-20261218.md) — source-local neighboring coordinates, nonpermutation month list and independent polarity relations.
+
+- [Seven-planet Bamboo reverse periods and Quanshu cross-reference](timing-tests/xingxue-bamboo-reverse-periods-20261218.md) — primary seven-planet worked coordinates and genuine internal variants, not Zi Wei equivalence.
