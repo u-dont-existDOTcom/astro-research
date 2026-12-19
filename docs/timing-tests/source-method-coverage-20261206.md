@@ -218,3 +218,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Seuthos IV.27–29 and IV.30 annual distribution](valens-seuthos-annual-grid-20261219.md): explicit chart geometry sensitivity, 318 sampled sign paths plus two lunar phase markers, 956 signals in separate executable rank runner; distinct IV.30 exact annual schedule, 18 curves tested. Unknown calendar/phase/hour/term conventions remain visible.
 
 [Valens III.2 operative degree geometry and IV transmission context](valens-chart-context-20261219.md): two source sector readings, whole-sign testimony sensitivity, named pair/layer scopes; partial local context only.
+
+[Persian Firdaria competing clocks](persian-firdaria-20261219.md): al-Biruni §§395,438–439 plus authorized handbook; node placement and numerical extraction uncertainty, 84 executable diagnostic curves. Legacy Firdaria untouched; full natal outcome rules and original Bonatti/Schoener text not yet recovered.

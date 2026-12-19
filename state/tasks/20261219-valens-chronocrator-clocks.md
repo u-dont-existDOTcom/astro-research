@@ -102,3 +102,13 @@ result and exact control parity, then compare the joint roster on each
 common-support grid. Continue source recovery beyond Valens, preserving
 unfinished temporal-hour, Dog-Star and term-count interpretations and
 the topic-specific event exposure protocol.
+
+### Continuation — Firdaria
+
+The separate Seuthos/IV.30 computations completed and were verified privately against the frozen inputs and shared controls. No private experimental details are published here.
+
+[Persian Firdaria](../../docs/timing-tests/persian-firdaria-20261219.md) expands the legacy timing method with exact competing node-placement rules, three explicit clock sensitivities, 84 diagnostic curves and a separate shared-shift runner. Invented ephemeris smoke: 285 ranked cells; all complete, eight sky/calendar controls invariant.
+
+Next: freeze and execute Firdaria comparison privately on the existing common-support grids, verify exact shared controls, then recover further source-defined methods and topical rules. Parent goal OPEN.
+
+Verification: 1,141 repository unit tests passed, including six focused Firdaria tests.
