@@ -68,3 +68,5 @@ These are source-aware executable coordinate functions and tests; **not yet
 a complete chart/time-series candidate or historical outcome judge**. Next:
 bind historical calendar and angular/phase anchor alternatives, and recover
 the original context-specific transmission judgment tables in IV.17–25.
+
+The [subsequent grid extension](valens-seuthos-annual-grid-20261219.md) binds named geometry/calendar variants and phase markers and provides a separate sampled-rank runner. Earlier counts and exact scalar assumptions are retained.

@@ -214,3 +214,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Valens IV.20–24 ordered planetary outcomes](valens-planetary-transmission-outcomes-20261219.md): adds 35 source-located pairs to cover all 49 ordered classical-planet pairs, 229 selected local clauses total, 84 conditional and 39 external predicates. Ascendant/Lots and chart judgment remain separate gaps.
 
 [Valens IV.19 and IV.25 Ascendant and Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC rows, four role-specific Lot query families, 47 selected clauses and explicit condition logic. No invented ASC/Lot time-lord lengths.
+
+[Seuthos IV.27–29 and IV.30 annual distribution](valens-seuthos-annual-grid-20261219.md): explicit chart geometry sensitivity, 318 sampled sign paths plus two lunar phase markers, 956 signals in separate executable rank runner; distinct IV.30 exact annual schedule, 18 curves tested. Unknown calendar/phase/hour/term conventions remain visible.

@@ -59,3 +59,11 @@ Verification: 1,112 repository unit tests passed; repository audit had no errors
 [IV.19/25 source registry](../../docs/timing-tests/valens-ascendant-lot-transmissions-20261219.md) implemented: seven ASC pair readings in both explicit directions; four role-specific Lot clause sets, 47 clauses, 13 context predicates; separate sect-reversed marginal-note arc calculation. Five focused tests. Frozen comparison roster unchanged.
 
 Next: executable Seuthos calendar and phase alternatives, explicit chart context and period-layer binding. Corrected common postbirth comparison frozen and launched under separate private protocol.
+
+### Continuation — Seuthos chart grid and IV.30
+
+[Seuthos and IV.30 annual timing grids](../../docs/timing-tests/valens-seuthos-annual-grid-20261219.md) now executable: 318 sampled sign paths, 954 candidate signals plus two root-based lunar phase displacement markers. Separate 3-chart invented ephemeris run: 2,901 ranked cells including 11 controls, all 956 candidates complete; 440 distinct rank vectors. Exact IV.30 ruler-first annual subdivision with six clock/order variants adds 18 further testable curves outside prior roster.
+
+Parent objective OPEN. Next: freeze/run Seuthos and IV.30 empirical comparison, then bind period-layer context for topical outcomes and expand other traditions. Hourly factors, ancient calendar conversion, term count and source ambiguities still open.
+
+Verification: 1,129 repository unit tests passed; audit 0 errors, 4 standing warnings.
