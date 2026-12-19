@@ -81,3 +81,12 @@ fractional exposure. Not yet part of a frozen private rank roster.
 Next: compare separate Seuthos and IV.30 rosters only after freezing;
 recover unresolved phase/temporal-hour/Dog-Star and IV.30 term-count
 conventions; bind actual chart context for the topical clauses.
+
+## Versioned expanded rank runner
+
+The explicit flag `--include-iv30` adds the 18 exact annual curves to
+the 956 Seuthos signals, for 974 declared exploratory candidates and
+11 controls. Invented three-chart smoke: 2,955 matrix cells, all 974 arms
+complete, 456 distinct candidate rank vectors; all 2,901 v1 cells
+reproduced exactly, including reference shift ranks. The equivalence
+count is fixture-specific, not independent method count.

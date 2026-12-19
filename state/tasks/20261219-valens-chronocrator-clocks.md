@@ -75,3 +75,11 @@ Verification: 1,129 repository unit tests passed; audit 0 errors, 4 standing war
 Next: freeze endpoint exposure protocol for local clauses, including independently coded event domains and chronology, and compare separately from generalized timing. Complete Seuthos/IV.30 cross-family empirical runs.
 
 Verification: 1,135 repository unit tests passed; audit 0 errors, 4 standing warnings.
+
+Versioned Seuthos runner v2 `--include-iv30`: 974 candidates plus 11
+controls; invented 2,955-cell rank matrix, 456 distinct candidate rank
+vectors and exact 2,901-cell v1 parity. Next freeze this separate
+retrospective experiment on comparable postbirth grids; no mixing with
+the older frozen protocols. The corrected Valens-only run is completed
+and separately preserved privately; the broader recomputation remains
+a separate running experiment, not a public result.

@@ -7,6 +7,8 @@ import numpy as np
 from .cross_family_shift_rank import rank_curve,compare_ranks
 from .valens_seuthos_grid import sampled_chart_curves,coordinate_roster,SIGNALS,phase_sequence,phase_offset_entries
 from .run_lilly_key_comparison import DECOYS,DECOY_SEED,SHIFT_COUNT,SHIFT_SEED
+from .valens_annual_distribution import distribution_curves,distribution_roster
+from .valens_time_lords import PLANETS
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
@@ -18,6 +20,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
+    parser.add_argument("--include-iv30",action="store_true",help="explicit expanded v2 roster; leave v1 unchanged")
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -59,6 +62,11 @@ def main():
                 "monthly":[k for k in ids if "/monthly/" in k],"daily":[k for k in ids if "/daily/" in k],
                 "phase_offsets":list(PHASE_IDS),"all_seuthos":ids+list(PHASE_IDS),
                 "birth_date_controls":chartctrl,"sky_calendar_controls":sky}
+        allids=ids+list(PHASE_IDS)
+        if args.include_iv30:
+            groups["iv30_annual_distribution"]=distribution_roster()
+            allids=allids+distribution_roster()
+            groups["expanded_seuthos_iv30"]=allids
         rows=[]
         for i,t in enumerate(times):
             c=chart_of(t);bj=c["bj"]
@@ -71,14 +79,16 @@ def main():
                 after=roots[np.searchsorted(roots,bj,side="left")]
                 phase=phase_offset_entries(edges,roots,birth_day=bj,anchor_before=before,anchor_after=after)
                 curves.update({"seuthos/phase/"+k:v for k,v in phase.items()})
-            if set(curves)!=set(ids+list(PHASE_IDS)):raise RuntimeError("roster mismatch")
+            if args.include_iv30:
+                curves.update(distribution_curves({k:c["pts"][k] for k in PLANETS},c["asc"],edges-bj))
+            if set(curves)!=set(allids):raise RuntimeError("roster mismatch")
             curves.update({k:fn(c) for k,fn in controls.items()})
             row={k:rank_curve(v,windows,shifts) for k,v in curves.items()}
             if i:
                 for v in row.values():v.pop("shift_ranks",None)
             rows.append(row)
         summary=compare_ranks(rows,groups)
-        record={"protocol":"seuthos-sampled-shift-rank-v1","fixture":"invented_smoke" if args.smoke else "authorized_external_input",
+        record={"protocol":"seuthos-sampled-shift-rank-v2-iv30" if args.include_iv30 else "seuthos-sampled-shift-rank-v1","fixture":"invented_smoke" if args.smoke else "authorized_external_input",
                 "source_sha256":hashlib.sha256(raw).hexdigest(),"n_decoys":n,"n_events":len(windows),"n_days":ND,
                 "n_shifts":len(shifts),"decoy_seed":DECOY_SEED,"shift_seed":SHIFT_SEED,"shift_indices":shifts.tolist(),
                 "groups":groups,"rows":rows,"summary":summary}
