@@ -201,3 +201,14 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Quiet curve exposure](lilly-curve-quiet-exposure-20261218.md): preserve the 60 geometry/key roster for equal-event activation minus duration-weighted explicitly confirmed quiet activation; additional exposure/quantile burden without unrecorded-day negatives. Invented fixture correctly abstains absent quiet confirmation.
 
 - [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md): generic comparison layer covering both registries, with source completeness, strict empirical rank and shared shifted maxima; partial and domain-specific outcomes remain distinct.
+
+
+### Valens planetary time-lord family (2026-12-19)
+
+[Seven Valens clocks](valens-chronocrator-clocks-20261219.md): distinct 10-year-9-month, rotating/reset and proportional subdivisions, two independent global daily cycles, and literal/normalized quarter-cycle variants. Historical numerical worked examples reproduced; 49 printed cells retained with discrepancies. Unscored source-defined calculation coverage; no outcome adjudication.
+
+[Critodemus and Seuthos/Hermes IV.26–29](valens-critodemus-seuthos-20261219.md): source-ordinal lunar degree ruler, rotating 28-year natal sequence, two date-clock realizations and six new runnable curves; separate conditional annual anchor, directed monthly distance, daily residual and hourly sign coordinates. Expanded 65-candidate comparison plus 11 controls, no source-dependent outcome verdict.
+
+[Valens IV.17–18 ordered luminary outcomes](valens-luminary-transmission-outcomes-20261219.md): 14 ordered pairs, 70 selected nonmedical local clauses (28 conditional), 16 named external predicates preserving ambiguous source binding and opposing directions. No score or complete historical adjudication.
+
+[Valens IV.20–24 ordered planetary outcomes](valens-planetary-transmission-outcomes-20261219.md): adds 35 source-located pairs to cover all 49 ordered classical-planet pairs, 229 selected local clauses total, 84 conditional and 39 external predicates. Ascendant/Lots and chart judgment remain separate gaps.

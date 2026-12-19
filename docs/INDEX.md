@@ -2,6 +2,13 @@
 
 ## Timing-method source research
 
+- [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
+- [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
+
+- [Critodemus and Seuthos/Hermes nested timing](timing-tests/valens-critodemus-seuthos-20261219.md)
+
+- [Valens planetary period clocks](timing-tests/valens-chronocrator-clocks-20261219.md)
+
 - [Printed direction ages: matched support and conservative bounds](timing-tests/lilly-printed-age-support-20261218.md)
 - [Normalized direction curve and confirmed quiet exposure](timing-tests/lilly-curve-quiet-exposure-20261218.md)
 
@@ -13,6 +20,8 @@
 - [Lilly six-key comparison pilot](timing-tests/lilly-key-comparison-20261218.md)
 - [Lilly position-circle geometry](timing-tests/lilly-position-circle-20261218.md)
 - [Quanshu bounded annual financial candidate](timing-tests/ziwei-quanshu-annual-financial-candidate-20261218.md)
+- [Frozen subset cross-person timing transfer](timing-tests/frozen-cross-person-transfer-20261219.md)
+- [Quanshu household and official-conflict endpoint candidates](timing-tests/ziwei-quanshu-annual-household-dispute-20261219.md)
 
 - [Timing-test overview and synthetic controls](timing-tests/README.md)
 - [Source-method coverage matrix](timing-tests/source-method-coverage-20261206.md)

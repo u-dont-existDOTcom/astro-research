@@ -1,0 +1,55 @@
+# Valens chronocrator expansion — 19 December 2026
+
+Parent goal OPEN: expand source-defined timing methods across traditions,
+compare disclosed variants, and test discoveries against independent evidence.
+User asked to keep expanding and save work to GitHub as it develops.
+
+Public research only; active canonical astro-research preflight passed.
+Parallel PR56 base 61312607d8e349a3684fd58fed73f96ae96f59a5; PR54
+integration checkout is concurrently dirty, so this lane does not mutate it.
+Task-specific note and distinct method files are in this isolated lane.
+No private data in this public checkpoint.
+
+Implemented seven exact competing time-lord clocks from Riley IV, VI, and
+the fifth-century addition X.3; direct printed example calculations, 49
+literal numerical cells, three-valued apheta qualification and source
+uncertainty. [Source and implementation](../../docs/timing-tests/valens-chronocrator-clocks-20261219.md).
+Focused tests include reproduction of historical numerical examples (no
+personal chronology or birth record), support checks, and table residuals.
+
+Completed chart-to-date-grid adapter and synthetic shared-shift smoke:
+59 predeclared curves (25 period-entry, 34 receiver-duration diagnostic)
+plus 11 controls. 17 x 70 = 1,190 ranked cells, all complete; 55 distinct
+candidate rank vectors; eight sky/calendar controls invariant. Historical
+source uncertainty retained. No private outcome scoring.
+
+Completed adjacent distinct [Critodemus and Seuthos/Hermes IV.26–29](../../docs/timing-tests/valens-critodemus-seuthos-20261219.md).
+Critodemus 28-year sequence and two clock realizations add six executable
+curves; explicit v2 runner adds these without changing v1. Expanded 17 x 76
+smoke yielded 1,292 cells, all 65 candidate arms complete, six constant
+cells, 59 distinct rank vectors, and exact 1,190-cell v1 parity.
+Seuthos year/month/day/hour coordinates recovered, but no complete
+time-series adapter or historical judgment yet.
+
+Private retrospective comparison of the frozen 65-curve extension with
+existing matrices launched under an external private protocol; public
+candidate code remains frozen at the previous runnable checkpoint.
+
+Source outcome expansion: [IV.17–18 ordered luminary clauses](../../docs/timing-tests/valens-luminary-transmission-outcomes-20261219.md)
+now covers 14 ordered pairs with 70 selected local outcome clauses, 28
+specifically conditional, 16 named predicates. General context unresolved;
+no score or net polarity. This does not change the frozen 65-curve roster.
+
+Completed the [remaining IV.20–24 planetary sections](../../docs/timing-tests/valens-planetary-transmission-outcomes-20261219.md): 49 ordered pairs, 229 selected clauses, 84 conditional, 39 external predicates total. No score or natal judgment.
+
+Private experiment computations and exact shared-control verification have
+completed separately; no personal data or results in this checkpoint.
+
+Next: recover distinct Ascendant/Lot transmissions (IV.19/25), bind explicit
+context and period-layer variants, expand Seuthos phase and calendar
+realization. Define a shared postbirth comparison horizon as a separately
+frozen protocol without modifying or mixing with existing rank matrices.
+Source gaps remain (phase-anchor interpretation, intercalary placement,
+literal table discrepancy, conditional outcome judgment).
+
+Verification: 1,112 repository unit tests passed; repository audit had no errors.
