@@ -11,7 +11,7 @@ Primary text in translation: Vettius Valens, *Anthologies*, Mark T. Riley,
 Read Book IV 1–3 (printed p71 / PDF p71; 158–159K, 150–151P), Book VI
 5K/6P and 6K and following daily calculation (printed pp117–120 /
 PDF pp117–120; 252–257K, 241–246P), and the separately titled fifth-century
-addition, Book X, 10.3 (printed pp165–167 / PDF pp165–167; 367–370K,
+addition, Book X, 10.3 (printed pp168–170 / PDF pp168–170; 367–370K,
 359–363P). Compare the [annotated Riley typesetting](https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=493)
 (Book VI 6.6–6.7 and following; printed pp469–476) and
 [Book X](https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf#page=675).
@@ -80,3 +80,52 @@ classes alone are a diagnostic, not a historical outcome judge.
 Next: attach date-grid and interval-exposure adapters, then add a declared
 candidate roster to the shared-shift/decoy experiment without modifying
 its historical baseline or selecting seeds on observed events.
+
+## Executable comparison adapter
+
+[Date-grid adapter](../../tools/timing_tests/valens_exposure.py) and
+[shared-shift runner](../../tools/timing_tests/run_valens_shift_rank.py).
+The seven clocks now generate **59 declared curves**, comprising 25 period-entry
+candidate curves and 34 natural benefic/malefic receiver-duration exposures.
+This is not 59 independent historical methods.
+
+- The five VI/X clocks are evaluated separately under three explicit
+  unqualified seed assumptions (sect luminary, other luminary, and Ascendant
+  successor), because complete suitability rules are not recovered. No seed
+  is selected using observed events. Shared major/month clocks each appear
+  only once per seed; removing systematic duplicates does not imply that
+  remaining curves are all independent.
+- IV.2–3 uses a named source interpretation: the tropical lunar longitude
+  at the immediately preceding geocentric new/full Moon, then the first
+  natal planet strictly following that longitude. The root is bracketed
+  on actual ephemeris phase and bisected. This is not a claim that the
+  original source uniquely defines a prenatal-phase algorithm. It resolves
+  the computational bridge and leaves the interpretation explicit.
+- Civil days are bins bounded by local midnight and converted to actual
+  elapsed days. Each period boundary is assigned to exactly one half-open
+  bin; receiver duration is divided by actual bin length, including 23/25h
+  days. Excluding birth as a period-change event, period-entry counts and
+  natural receiver classes are analytic diagnostics; they do not implement
+  the original compound outcome judgment.
+- Fixed candidate roster includes both favorable and adverse natural classes
+  without using event polarity. Its two groups report separately from the
+  three existing birth-date and eight sky/calendar controls. Unresolved
+  source or prebirth horizon is unavailable, not zero. Existing 150-column
+  runner is unchanged. Common-window shift ranks and complete-source
+  group maxima reuse the prior diagnostic (not calibrated p-values).
+
+Run an invented smoke fixture (external new output):
+```bash
+python -m tools.timing_tests.run_valens_shift_rank --smoke --output /tmp/new-valens-smoke.json
+```
+Authorized private experiments use an external person file and output;
+never add a personal result to this repository.
+
+Verification: actual Swiss ephemeris run of the existing invented fixture
+and 16 birth alternatives; 5,433 daily bins, 1,024 shifts, 17 × 70 = 1,190
+ranked cells, all 59 candidate curves and all 11 controls complete, no
+unavailable phase. Eight sky/calendar control ranks were invariant across
+the alternative charts. 55 distinct candidate rank vectors among 59
+(the remaining coincident vectors are not treated as independent evidence).
+No empirical person was scored. Synthetic diagnostics establish
+implementation readiness only.

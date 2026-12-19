@@ -17,6 +17,15 @@ uncertainty. [Source and implementation](../../docs/timing-tests/valens-chronocr
 Focused tests include reproduction of historical numerical examples (no
 personal chronology or birth record), support checks, and table residuals.
 
-Next: build chart-to-date-grid exposure adapter and synthetic shared-shift
-decoy smoke for the new candidate family. Source gaps remain (phase anchor,
-intercalary placement, literal table discrepancy, conditional outcome judgment).
+Completed chart-to-date-grid adapter and synthetic shared-shift smoke:
+59 predeclared curves (25 period-entry, 34 receiver-duration diagnostic)
+plus 11 controls. 17 x 70 = 1,190 ranked cells, all complete; 55 distinct
+candidate rank vectors; eight sky/calendar controls invariant. Historical
+source uncertainty retained. No private outcome scoring.
+
+Next: expand adjacent distinct Critodemus 28-year and Seuthos/Hermes
+year/month/day methods; preserve their source-specific anchor and calendar
+ambiguities. Integrate the additional candidates in a versioned broad
+private discovery comparison only after the roster is frozen.
+Source gaps remain (phase-anchor interpretation, intercalary placement,
+literal table discrepancy, conditional outcome judgment).
