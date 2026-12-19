@@ -55,3 +55,5 @@ distinguish new mixed/solely-transit channels and Pulse key from line.
 records or results in this repository. Next compare the fixed roster
 privately and recover full IHDS life-cycle rules without assuming that
 generic dates or conjunctions reproduce the distinct tradition.
+
+Runner receipt correction: the initial private experiment verifier rejected the runner metadata because the decoy-count variable was reused for a chart object. The runner now uses a separate chart variable; invented receipt verifies n_decoys=2, with identical roster and ranking logic. The private experiment is rerun from an amended frozen manifest, not represented as a passed initial run.

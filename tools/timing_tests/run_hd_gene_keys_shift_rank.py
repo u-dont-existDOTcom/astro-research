@@ -67,9 +67,9 @@ def main():
             if t>min(DAYS):
                 curves=dict.fromkeys(allids)
             else:
-                n=natal(t)["hd"]
-                curves=hd_curves(n["gates"],TGATE,channels,centers)
-                curves.update(pulse_curves(n["activations"],g,l))
+                hd=natal(t)["hd"]
+                curves=hd_curves(hd["gates"],TGATE,channels,centers)
+                curves.update(pulse_curves(hd["activations"],g,l))
             if set(curves)!=set(allids):raise RuntimeError("roster mismatch")
             curves.update({k:fn(c) for k,fn in controls.items()})
             rank_cache={}
