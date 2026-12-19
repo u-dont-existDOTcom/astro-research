@@ -31,10 +31,17 @@ cells, 59 distinct rank vectors, and exact 1,190-cell v1 parity.
 Seuthos year/month/day/hour coordinates recovered, but no complete
 time-series adapter or historical judgment yet.
 
-Next: freeze 65 new curves before private retrospective comparison with
-existing 150-column matrices, using unchanged input and controls. Expand
-Seuthos phase and calendar realization, then recover Valens IV.17–25
-transmission-specific outcomes so natural receiver diagnostics are not
-mistaken for a full historical judgment.
+Private retrospective comparison of the frozen 65-curve extension with
+existing matrices launched under an external private protocol; public
+candidate code remains frozen at the previous runnable checkpoint.
+
+Source outcome expansion: [IV.17–18 ordered luminary clauses](../../docs/timing-tests/valens-luminary-transmission-outcomes-20261219.md)
+now covers 14 ordered pairs with 70 selected local outcome clauses, 28
+specifically conditional, 16 named predicates. General context unresolved;
+no score or net polarity. This does not change the frozen 65-curve roster.
+
+Next: finish remaining IV.20–24 planetary pair sections and bind explicit
+context and period-layer variants; expand Seuthos phase and calendar
+realization. Verify private experiment separately without public results.
 Source gaps remain (phase-anchor interpretation, intercalary placement,
 literal table discrepancy, conditional outcome judgment).
