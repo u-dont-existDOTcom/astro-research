@@ -13,6 +13,7 @@
 - [Lilly six-key comparison pilot](timing-tests/lilly-key-comparison-20261218.md)
 - [Lilly position-circle geometry](timing-tests/lilly-position-circle-20261218.md)
 - [Quanshu bounded annual financial candidate](timing-tests/ziwei-quanshu-annual-financial-candidate-20261218.md)
+- [Frozen subset cross-person timing transfer](timing-tests/frozen-cross-person-transfer-20261219.md)
 - [Quanshu household and official-conflict endpoint candidates](timing-tests/ziwei-quanshu-annual-household-dispute-20261219.md)
 
 - [Timing-test overview and synthetic controls](timing-tests/README.md)
