@@ -210,3 +210,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Critodemus and Seuthos/Hermes IV.26–29](valens-critodemus-seuthos-20261219.md): source-ordinal lunar degree ruler, rotating 28-year natal sequence, two date-clock realizations and six new runnable curves; separate conditional annual anchor, directed monthly distance, daily residual and hourly sign coordinates. Expanded 65-candidate comparison plus 11 controls, no source-dependent outcome verdict.
 
 [Valens IV.17–18 ordered luminary outcomes](valens-luminary-transmission-outcomes-20261219.md): 14 ordered pairs, 70 selected nonmedical local clauses (28 conditional), 16 named external predicates preserving ambiguous source binding and opposing directions. No score or complete historical adjudication.
+
+[Valens IV.20–24 ordered planetary outcomes](valens-planetary-transmission-outcomes-20261219.md): adds 35 source-located pairs to cover all 49 ordered classical-planet pairs, 229 selected local clauses total, 84 conditional and 39 external predicates. Ascendant/Lots and chart judgment remain separate gaps.

@@ -167,3 +167,4 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Critodemus and Seuthos/Hermes](valens-critodemus-seuthos-20261219.md): two 28-year clock realizations producing six additional exposure curves and separate, partly bound annual/month/day/hour coordinates.
 
 - [Valens ordered luminary transmissions](valens-luminary-transmission-outcomes-20261219.md): 14 source-located Sun/Moon pair rows, 70 selected conditional or unqualified local clauses, no combined judgment.
+- [Valens ordered planetary transmissions](valens-planetary-transmission-outcomes-20261219.md): all 49 ordered classical-planet pairs, 229 selected local clauses, 84 conditional; no chart context or combined judgment.

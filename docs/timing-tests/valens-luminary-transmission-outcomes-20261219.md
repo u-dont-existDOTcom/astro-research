@@ -6,7 +6,7 @@ Directly inspected Riley's translation of *Anthologies* IV.17 and IV.18,
 astrology interpretation or an independent empirical source. The two
 luminary sections provide all 14 ordered transmitter→receiver pairs for
 Sun and Moon to the seven classical planets. Remaining five transmitter
-sections, Ascendant and Lots are not covered in this increment.
+sections are covered by the [subsequent extension](valens-planetary-transmission-outcomes-20261219.md); Ascendant and Lots remain separate gaps.
 
 [Executable selected-clause registry](../../tools/timing_tests/valens_transmission_outcomes.py)
 maps 70 bounded local clauses (28 specifically conditional) and 16
@@ -47,8 +47,9 @@ life-decision tool. No personal data. These local predicates are source
 admission, not a universal interpretation of all cases or proof of
 real-world efficacy.
 
-Next: recover Saturn/Jupiter/Mars/Venus/Mercury ordered clauses (IV.20–24)
-and bind explicit chart geometry, sect, period-layer transmitter/receiver
-alternatives and historical terms before evaluating topical exposure.
+The [subsequent IV.20–24 extension](valens-planetary-transmission-outcomes-20261219.md)
+completes the ordered planetary pair roster. Next bind explicit chart geometry,
+sect, period-layer transmitter/receiver alternatives and historical terms
+before evaluating topical exposure.
 A local matched clause is never a complete verdict, and an absent pair
 does not count as a negative forecast.

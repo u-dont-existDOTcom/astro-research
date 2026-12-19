@@ -3,6 +3,7 @@
 ## Timing-method source research
 
 - [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
+- [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
 
 - [Critodemus and Seuthos/Hermes nested timing](timing-tests/valens-critodemus-seuthos-20261219.md)
 

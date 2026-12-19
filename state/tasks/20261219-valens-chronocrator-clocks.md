@@ -8,7 +8,7 @@ Public research only; active canonical astro-research preflight passed.
 Parallel PR56 base 61312607d8e349a3684fd58fed73f96ae96f59a5; PR54
 integration checkout is concurrently dirty, so this lane does not mutate it.
 Task-specific note and distinct method files are in this isolated lane.
-Private data were not opened.
+No private data in this public checkpoint.
 
 Implemented seven exact competing time-lord clocks from Riley IV, VI, and
 the fifth-century addition X.3; direct printed example calculations, 49
@@ -40,8 +40,16 @@ now covers 14 ordered pairs with 70 selected local outcome clauses, 28
 specifically conditional, 16 named predicates. General context unresolved;
 no score or net polarity. This does not change the frozen 65-curve roster.
 
-Next: finish remaining IV.20–24 planetary pair sections and bind explicit
-context and period-layer variants; expand Seuthos phase and calendar
-realization. Verify private experiment separately without public results.
+Completed the [remaining IV.20–24 planetary sections](../../docs/timing-tests/valens-planetary-transmission-outcomes-20261219.md): 49 ordered pairs, 229 selected clauses, 84 conditional, 39 external predicates total. No score or natal judgment.
+
+Private experiment computations and exact shared-control verification have
+completed separately; no personal data or results in this checkpoint.
+
+Next: recover distinct Ascendant/Lot transmissions (IV.19/25), bind explicit
+context and period-layer variants, expand Seuthos phase and calendar
+realization. Define a shared postbirth comparison horizon as a separately
+frozen protocol without modifying or mixing with existing rank matrices.
 Source gaps remain (phase-anchor interpretation, intercalary placement,
 literal table discrepancy, conditional outcome judgment).
+
+Verification: 1,112 repository unit tests passed; repository audit had no errors.

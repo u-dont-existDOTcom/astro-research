@@ -2,9 +2,9 @@ import unittest
 from tools.timing_tests.valens_transmission_outcomes import CLAUSES, PAIRS, inspect_transmission
 
 class TransmissionTests(unittest.TestCase):
-    def test_all_ordered_luminary_pairs_covered(self):
+    def test_all_ordered_planetary_pairs_covered(self):
         self.assertEqual(set((c.transmitter,c.receiver) for c in CLAUSES),set(PAIRS))
-        self.assertEqual(len(PAIRS),14)
+        self.assertEqual(len(PAIRS),49)
         self.assertEqual(len({(c.transmitter,c.receiver,c.endpoint,c.polarity,c.conditions) for c in CLAUSES}),len(CLAUSES))
 
     def test_actor_order_and_context(self):
@@ -27,10 +27,13 @@ class TransmissionTests(unittest.TestCase):
         self.assertTrue(any(c.polarity=="favorable" and s=="local_match" for c,s in r["rows"]))
         self.assertTrue(any(c.polarity=="adverse" and s=="local_match" for c,s in r["rows"]))
 
-    def test_missing_is_not_negative(self):
-        r=inspect_transmission("Jupiter","Moon",{})
-        self.assertEqual(r["source_coverage"],"uncovered")
-        self.assertEqual(r["rows"],())
+    def test_other_planetary_conditions(self):
+        r=inspect_transmission("Mars","Mars",{"day_birth":False,"night_birth":True})
+        self.assertTrue(all(s=="not_matched" for c,s in r["rows"] if c.polarity=="adverse"))
+        self.assertTrue(any(s=="local_match" for c,s in r["rows"] if c.polarity=="favorable"))
+        r=inspect_transmission("Jupiter","Mars",{"favorable_configuration":True})
+        self.assertEqual(next(s for c,s in r["rows"] if c.endpoint=="career_advancement"),"unknown")
         with self.assertRaises(ValueError): inspect_transmission("Moon","Sun",{"unknown":True})
+        with self.assertRaises(ValueError): inspect_transmission("ASC","Moon",{})
 
 if __name__=="__main__": unittest.main()
