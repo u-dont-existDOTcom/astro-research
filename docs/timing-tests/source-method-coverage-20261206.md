@@ -212,3 +212,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Valens IV.17–18 ordered luminary outcomes](valens-luminary-transmission-outcomes-20261219.md): 14 ordered pairs, 70 selected nonmedical local clauses (28 conditional), 16 named external predicates preserving ambiguous source binding and opposing directions. No score or complete historical adjudication.
 
 [Valens IV.20–24 ordered planetary outcomes](valens-planetary-transmission-outcomes-20261219.md): adds 35 source-located pairs to cover all 49 ordered classical-planet pairs, 229 selected local clauses total, 84 conditional and 39 external predicates. Ascendant/Lots and chart judgment remain separate gaps.
+
+[Valens IV.19 and IV.25 Ascendant and Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC rows, four role-specific Lot query families, 47 selected clauses and explicit condition logic. No invented ASC/Lot time-lord lengths.

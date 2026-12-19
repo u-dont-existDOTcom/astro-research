@@ -53,3 +53,9 @@ Source gaps remain (phase-anchor interpretation, intercalary placement,
 literal table discrepancy, conditional outcome judgment).
 
 Verification: 1,112 repository unit tests passed; repository audit had no errors.
+
+### Continuation — ASC and Lots
+
+[IV.19/25 source registry](../../docs/timing-tests/valens-ascendant-lot-transmissions-20261219.md) implemented: seven ASC pair readings in both explicit directions; four role-specific Lot clause sets, 47 clauses, 13 context predicates; separate sect-reversed marginal-note arc calculation. Five focused tests. Frozen comparison roster unchanged.
+
+Next: executable Seuthos calendar and phase alternatives, explicit chart context and period-layer binding. Corrected common postbirth comparison frozen and launched under separate private protocol.
