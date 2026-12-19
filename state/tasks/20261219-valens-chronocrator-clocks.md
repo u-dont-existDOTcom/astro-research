@@ -161,3 +161,28 @@ Verification: 1,157 unit tests passed; 0 audit errors, 4 standing warnings.
 Vedic and Zi Wei frozen private comparisons completed with exact common-control verification. [HD/Gene Keys timing diagnostics](../../docs/timing-tests/hd-gene-keys-transit-common-shift-20261219.md): 39 transit geometry and 10 personal-Pulse coincidence arms; 180 invented cells complete. Return-chart doctrine open; no attribution of event prediction to Pulse. Next run private frozen comparison, recover remaining source-defined traditions and independent outcomes. Parent objective OPEN.
 
 Verification: 1,159 unit tests passed; 0 audit errors, 4 standing warnings.
+
+### Verified end-of-turn checkpoint — 19 December 2026
+
+Private Vedic (316), Zi Wei (336), and HD/Gene Keys (49) comparisons
+completed with prior source hashes, fixed alternative birth roster,
+shift indexes and all 11 exact shared controls checked per chart.
+The Al-Biruni hour/return 36-arm comparison also completed. 737 newly
+declared arms across 5 tradition lanes, bringing the staged common
+comparison roster to 1,902 declared arms (not all source-supported for
+every chart, and not all numerically distinct). No private event or
+birth data, private rankings, or person-specific selections here.
+HD runner initial receipt rejected on exact metadata mismatch; corrected
+code and frozen private rerun reproduced every other result field
+exactly and passed shared-control verification.
+
+Parent objective OPEN: expand remaining source-defined astrology
+timing systems (additional Western/Hellenistic/Arabic doctrines,
+Vedic conditional period eligibility and balance, BaZi luck-pillar
+solar-term clocks, further Chinese topical judgments, Human Design
+life-cycle Return/Opposition source and exact pass-selection, and
+distinct Maya/numerology/Gene Keys candidate scope where supported).
+Continue historical time-standard recovery. Verify new outcomes
+independently, with exact-arm selection frozen and source-specific event
+meanings tested separately. No further user input required for source
+research, but independent outcome reporting is needed for confirmation.
