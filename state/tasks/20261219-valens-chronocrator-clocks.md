@@ -112,3 +112,11 @@ The separate Seuthos/IV.30 computations completed and were verified privately ag
 Next: freeze and execute Firdaria comparison privately on the existing common-support grids, verify exact shared controls, then recover further source-defined methods and topical rules. Parent goal OPEN.
 
 Verification: 1,141 repository unit tests passed, including six focused Firdaria tests.
+
+### Continuation — al-Biruni revolution clocks
+
+Separate frozen Firdaria experiments completed and exact common-control verification passed; private evidence remains separate. [Al-Biruni §522 annual and nested sign clocks](../../docs/timing-tests/albiruni-revolution-clocks-20261219.md) adds exact source coordinates and 42 sampled candidate curves; four clock variants including actual solar-return roots, 159 complete invented ranked cells. Babylonian planetary-hour seed is externally supplied and unscored.
+
+Next: freeze and run the al-Biruni 42-arm extension privately on previously aligned postbirth calendars, check exact shared-control cells, and recover temporal-hour and monthly return geometry, additional source-defined timing traditions, and topical event judgment rules. Parent objective OPEN.
+
+Verification: 1,147 repository unit tests passed, including six al-Biruni coordinate/adapter tests; source numeric uncertainty retained.

@@ -5,6 +5,7 @@
 - [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
 - [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
 - [Valens Ascendant and four Lots](timing-tests/valens-ascendant-lot-transmissions-20261219.md)
+- [Al-Biruni annual and nested revolution clocks](timing-tests/albiruni-revolution-clocks-20261219.md)
 - [Persian Firdaria competing clocks](timing-tests/persian-firdaria-20261219.md)
 - [Seuthos and IV.30 annual timing grids](timing-tests/valens-seuthos-annual-grid-20261219.md)
 - [Valens chart context and period layers](timing-tests/valens-chart-context-20261219.md)
