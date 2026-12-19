@@ -2,6 +2,8 @@
 
 ## Timing-method source research
 
+- [Critodemus and Seuthos/Hermes nested timing](timing-tests/valens-critodemus-seuthos-20261219.md)
+
 - [Valens planetary period clocks](timing-tests/valens-chronocrator-clocks-20261219.md)
 
 - [Printed direction ages: matched support and conservative bounds](timing-tests/lilly-printed-age-support-20261218.md)

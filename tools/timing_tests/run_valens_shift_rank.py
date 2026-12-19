@@ -14,7 +14,8 @@ import sys
 import tempfile
 import numpy as np
 from .cross_family_shift_rank import rank_curve, compare_ranks
-from .valens_exposure import chart_curves, roster, groups, previous_syzygy
+from .valens_exposure import (chart_curves, roster, groups, previous_syzygy,
+                               critodemus_curves,critodemus_roster)
 from .valens_time_lords import PLANETS
 from .run_lilly_key_comparison import DECOYS, DECOY_SEED, SHIFT_COUNT, SHIFT_SEED
 
@@ -28,6 +29,8 @@ def main():
     inp.add_argument("--person",type=Path)
     inp.add_argument("--smoke",action="store_true")
     p.add_argument("--output",required=True,type=Path)
+    p.add_argument("--include-critodemus",action="store_true",
+                   help="explicit expanded v2 roster; frozen v1 is unchanged")
     a=p.parse_args()
     source=(HERE/"example_person.json" if a.smoke else a.person).resolve(strict=True)
     output=a.output.resolve()
@@ -66,6 +69,9 @@ def main():
         if (len(chart_ids),len(sky_ids))!=(3,8):
             raise RuntimeError("legacy controls differ from frozen roster")
         allgroups=groups()|{"birth_date_controls":chart_ids,"sky_calendar_controls":sky_ids}
+        if a.include_critodemus:
+            allgroups["critodemus"]=critodemus_roster()
+            allgroups["expanded_valens_and_critodemus"]=roster()+critodemus_roster()
         n=16 if a.smoke else DECOYS
         rng=np.random.default_rng(DECOY_SEED)
         times=[REF]+[REF+timedelta(days=float(rng.uniform(-730.5,730.5)),
@@ -86,13 +92,15 @@ def main():
                                 syzygy_longitude=None if phase is None else phase[2])
             if set(curves)!=set(roster()):
                 raise RuntimeError("Valens roster mismatch")
+            if a.include_critodemus:
+                curves.update(critodemus_curves({p:chart["pts"][p] for p in PLANETS},edges-chart["bj"]))
             curves.update({key:fn(chart) for key,fn in control.items()})
             row={key:rank_curve(v,windows,shifts) for key,v in curves.items()}
             if i:
                 for cell in row.values(): cell.pop("shift_ranks",None)
             rows.append(row)
         result=compare_ranks(rows,allgroups)
-        payload={"protocol":"valens-shift-rank-v1",
+        payload={"protocol":"valens-shift-rank-v2-critodemus" if a.include_critodemus else "valens-shift-rank-v1",
                  "fixture":"invented_smoke" if a.smoke else "authorized_external_input",
                  "source_sha256":hashlib.sha256(raw).hexdigest(),
                  "n_decoys":n,"n_events":len(windows),"n_days":ND,"n_shifts":len(shifts),

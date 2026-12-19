@@ -23,9 +23,18 @@ plus 11 controls. 17 x 70 = 1,190 ranked cells, all complete; 55 distinct
 candidate rank vectors; eight sky/calendar controls invariant. Historical
 source uncertainty retained. No private outcome scoring.
 
-Next: expand adjacent distinct Critodemus 28-year and Seuthos/Hermes
-year/month/day methods; preserve their source-specific anchor and calendar
-ambiguities. Integrate the additional candidates in a versioned broad
-private discovery comparison only after the roster is frozen.
+Completed adjacent distinct [Critodemus and Seuthos/Hermes IV.26–29](../../docs/timing-tests/valens-critodemus-seuthos-20261219.md).
+Critodemus 28-year sequence and two clock realizations add six executable
+curves; explicit v2 runner adds these without changing v1. Expanded 17 x 76
+smoke yielded 1,292 cells, all 65 candidate arms complete, six constant
+cells, 59 distinct rank vectors, and exact 1,190-cell v1 parity.
+Seuthos year/month/day/hour coordinates recovered, but no complete
+time-series adapter or historical judgment yet.
+
+Next: freeze 65 new curves before private retrospective comparison with
+existing 150-column matrices, using unchanged input and controls. Expand
+Seuthos phase and calendar realization, then recover Valens IV.17–25
+transmission-specific outcomes so natural receiver diagnostics are not
+mistaken for a full historical judgment.
 Source gaps remain (phase-anchor interpretation, intercalary placement,
 literal table discrepancy, conditional outcome judgment).

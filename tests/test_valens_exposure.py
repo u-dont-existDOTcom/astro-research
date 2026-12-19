@@ -50,6 +50,16 @@ class ExposureTests(unittest.TestCase):
                        elapsed_edges=[18.75,19.25],syzygy_longitude=12)
         np.testing.assert_allclose(c[prefix+"natural_benefic_receiver_fraction"],[.5])
 
+    def test_critodemus_date_bridge(self):
+        from tools.timing_tests.valens_exposure import critodemus_curves,critodemus_roster
+        c=critodemus_curves(POS|{"Moon":185.5},np.arange(0.,4001.))
+        self.assertEqual(set(c),set(critodemus_roster()))
+        self.assertEqual(len(c),6)
+        self.assertTrue(all(v is not None for v in c.values()))
+        self.assertEqual(c["critodemus/fixed_360/major_entry"][1800],1)
+        self.assertEqual(c["critodemus/julian_36525/major_entry"][1800],0)
+        self.assertTrue(all(v is None for v in critodemus_curves(POS,np.arange(10.)).values()))
+
     def test_missing_data_and_comparison(self):
         c=chart_curves(POS,ascendant=30,day_birth=False,
                elapsed_edges=np.arange(100,600),syzygy_longitude=None)

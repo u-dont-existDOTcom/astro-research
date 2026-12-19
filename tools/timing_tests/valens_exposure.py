@@ -159,3 +159,36 @@ def chart_curves(positions, *, ascendant, day_birth, elapsed_edges, syzygy_longi
             elif method in IV:
                 curves[prefix+"major_entry"]=_entries([s.major.start for s in states],edges)
     return curves
+
+
+def critodemus_roster():
+    from .valens_critodemus_seuthos import YEAR_CLOCKS
+    return [f"critodemus/{clock}/{feature}" for clock in YEAR_CLOCKS
+            for feature in ("major_entry",)+FEATURES[1:]]
+
+
+def critodemus_curves(positions,elapsed_edges):
+    from .valens_time_lords import State
+    from .valens_critodemus_seuthos import YEAR_CLOCKS,lunar_seed,critodemus_periods
+    edges=np.asarray(elapsed_edges,dtype=float)
+    if edges.ndim!=1 or len(edges)<2 or not np.isfinite(edges).all() or np.any(np.diff(edges)<=0):
+        raise ValueError("strictly increasing finite elapsed-day bin edges required")
+    curves=dict.fromkeys(critodemus_roster())
+    if edges[0]<0:
+        return curves
+    try:
+        order=zodiacal_order(positions)
+        seed=lunar_seed(positions["Moon"])
+    except ValueError:
+        return curves
+    if seed is None:
+        return curves
+    start,stop=map(Fraction.from_float,(float(edges[0]),float(edges[-1])))
+    for clock in YEAR_CLOCKS:
+        periods=list(critodemus_periods(order,seed,start,stop,clock=clock))
+        prefix=f"critodemus/{clock}/"
+        curves[prefix+"major_entry"]=_entries([p.start for p in periods],edges)
+        b,m=_class_curves([State(p,None,None,p) for p in periods],edges)
+        curves[prefix+FEATURES[1]]=b
+        curves[prefix+FEATURES[2]]=m
+    return curves
