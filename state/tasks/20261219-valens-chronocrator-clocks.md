@@ -67,3 +67,11 @@ Next: executable Seuthos calendar and phase alternatives, explicit chart context
 Parent objective OPEN. Next: freeze/run Seuthos and IV.30 empirical comparison, then bind period-layer context for topical outcomes and expand other traditions. Hourly factors, ancient calendar conversion, term count and source ambiguities still open.
 
 Verification: 1,129 repository unit tests passed; audit 0 errors, 4 standing warnings.
+
+### Continuation — chart context and transmission layers
+
+[Valens III.2 and IV local context](../../docs/timing-tests/valens-chart-context-20261219.md): two explicit operative degree sector variants reproduce the source angular example; whole-sign aspect/conjunction distinction, selected sect/phase/relationship gates, four contact scopes, and five explicit nested/adjacent period-pair alternatives query source clauses independently. No full judgment or event scoring.
+
+Next: freeze endpoint exposure protocol for local clauses, including independently coded event domains and chronology, and compare separately from generalized timing. Complete Seuthos/IV.30 cross-family empirical runs.
+
+Verification: 1,135 repository unit tests passed; audit 0 errors, 4 standing warnings.

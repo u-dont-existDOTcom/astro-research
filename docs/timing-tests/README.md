@@ -172,3 +172,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Valens Ascendant and four Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC/classical-planet rows and four Lots in either role, 47 selected clauses; separate marginal-note formulae for Love and Necessity.
 
 - [Seuthos and IV.30 annual timing grids](valens-seuthos-annual-grid-20261219.md): 956 sampled/phase candidate signals and 18 separate exact annual exposure curves; synthetic ephemeris smoke, historical calendar and outcome gates unresolved.
+
+- [Valens chart context and period layers](valens-chart-context-20261219.md): III.2 operative degree sectors, named whole-sign contact and actor scope variants, layer-specific candidate pair mapping.

@@ -6,6 +6,7 @@
 - [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
 - [Valens Ascendant and four Lots](timing-tests/valens-ascendant-lot-transmissions-20261219.md)
 - [Seuthos and IV.30 annual timing grids](timing-tests/valens-seuthos-annual-grid-20261219.md)
+- [Valens chart context and period layers](timing-tests/valens-chart-context-20261219.md)
 
 - [Critodemus and Seuthos/Hermes nested timing](timing-tests/valens-critodemus-seuthos-20261219.md)
 
