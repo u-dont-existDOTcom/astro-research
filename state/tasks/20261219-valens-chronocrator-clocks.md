@@ -137,3 +137,9 @@ source-supported topical outcome rules. Preserve the existing frozen
 comparison roster and its postbirth support; do not reopen the completed
 Seuthos/IV.30, Firdaria, or §522 run unless a specific defect is discovered.
 For generalization, use independently documented new event chronologies.
+
+### Continuation — temporal hour and actual monthly returns
+
+[Al-Biruni §§390–391 and §522](../../docs/timing-tests/albiruni-hour-and-return-20261219.md): 36 new diagnostic signals, reproduced printed day/night diagram, actual solar-month root and natal-place return ASC geometry. Invented 141-cell smoke all complete. Next compare privately, then bind source-defined Vedic and Chinese period engines, broaden Human Design/Gene Keys and other tradition coverage. Parent objective OPEN.
+
+Verification: 1,151 unit tests passed.

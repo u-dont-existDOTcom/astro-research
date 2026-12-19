@@ -222,3 +222,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Persian Firdaria competing clocks](persian-firdaria-20261219.md): al-Biruni §§395,438–439 plus authorized handbook; node placement and numerical extraction uncertainty, 84 executable diagnostic curves. Legacy Firdaria untouched; full natal outcome rules and original Bonatti/Schoener text not yet recovered.
 
 [Al-Biruni §522 revolution clocks](albiruni-revolution-clocks-20261219.md): independent sphere-year planet and annual sign, nested thirteen-part cycles, week/day counters, 42 daily sampled signals with exact return roots. Babylonian hour seed remains externally supplied and unscored; compound judgments unresolved.
+
+[Al-Biruni birth-hour and actual solar returns](albiruni-hour-and-return-20261219.md): §§390–391 and 522, unequal day/night hours, explicit horizon choices and distinct whole-day comparator, twelve actual monthly roots, 36 sampled signals.
