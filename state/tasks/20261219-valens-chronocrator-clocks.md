@@ -149,3 +149,9 @@ Verification: 1,151 unit tests passed.
 Private hour/actual-return comparison completed and verified separately. [Vedic 316-arm adapter](../../docs/timing-tests/vedic-period-common-shift-20261219.md) bridges existing Phaladeepika, Kalachakra, Yogini and Ashtottari source engines to the existing comparison; 981 invented ranked cells, 308/316 complete. Next freeze a Vedic comparison on common private supports and expand source-based Chinese cycle diagnostics; HD/Gene Keys and other traditions remain distinct open lanes.
 
 Verification: 1,154 unit tests passed; repository audit reported zero errors and four pre-existing warnings.
+
+### Continuation — Zi Wei cycle geometry
+
+[336-arm Zi Wei cycle comparison](../../docs/timing-tests/ziwei-cycle-common-shift-20261219.md) uses source-defined annual/minor contacts and two major overlap geometries, distinct calendar and clock conventions; 1,041 invented cells, all complete. Private results follow frozen protocol. Parent objective OPEN.
+
+Verification: 1,157 unit tests passed; 0 audit errors, 4 standing warnings.

@@ -135,3 +135,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Quanshu Emperor antecedent context](timing-tests/ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
 - [Xudaozang period actor bindings](timing-tests/ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
 - [Three-Day Palace independent lunar comparators](timing-tests/xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.
+
+- [Zi Wei cycle common-shift diagnostics](timing-tests/ziwei-cycle-common-shift-20261219.md)
