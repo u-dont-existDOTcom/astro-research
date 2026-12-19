@@ -83,3 +83,22 @@ retrospective experiment on comparable postbirth grids; no mixing with
 the older frozen protocols. The corrected Valens-only run is completed
 and separately preserved privately; the broader recomputation remains
 a separate running experiment, not a public result.
+
+### Current continuation checkpoint
+
+The previously frozen corrected common-postbirth comparison completed
+and exact shared-control verification passed. Verified private GitHub
+matrices and summaries remain in the separate authorized repository.
+No private findings are published here.
+
+The new 974-arm Seuthos/IV.30 retrospective protocol was frozen against
+the versioned v2 runner and its separate private runs started, with
+independent output files and a verifier that checks exact old-control
+cells before joining. Completion is pending the actual result/readback;
+do not restart an active run or describe it as completed.
+
+Next action: recover the two private Seuthos/IV.30 runs, verify each
+result and exact control parity, then compare the joint roster on each
+common-support grid. Continue source recovery beyond Valens, preserving
+unfinished temporal-hour, Dog-Star and term-count interpretations and
+the topic-specific event exposure protocol.
