@@ -161,3 +161,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Direction curve quiet exposure](lilly-curve-quiet-exposure-20261218.md) — 60-arm event vs confirmed quiet comparison, fixed quantile diagnostics, uncertainty and unrecorded abstentions; external only.
 
 - [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md) — empirically ranked event-window activation across the legacy 90 columns and 60 direction variants, with common-source max, explicit ties, and separate sky/calendar controls.
+
+- [Valens planetary period clocks](valens-chronocrator-clocks-20261219.md) — seven explicit competing calculations from Books IV, VI and the later addition X.3; source example parity and literal numerical-table residuals.

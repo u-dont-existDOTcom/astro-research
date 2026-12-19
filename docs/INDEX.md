@@ -2,6 +2,8 @@
 
 ## Timing-method source research
 
+- [Valens planetary period clocks](timing-tests/valens-chronocrator-clocks-20261219.md)
+
 - [Printed direction ages: matched support and conservative bounds](timing-tests/lilly-printed-age-support-20261218.md)
 - [Normalized direction curve and confirmed quiet exposure](timing-tests/lilly-curve-quiet-exposure-20261218.md)
 

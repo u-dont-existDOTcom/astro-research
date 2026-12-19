@@ -201,3 +201,8 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Quiet curve exposure](lilly-curve-quiet-exposure-20261218.md): preserve the 60 geometry/key roster for equal-event activation minus duration-weighted explicitly confirmed quiet activation; additional exposure/quantile burden without unrecorded-day negatives. Invented fixture correctly abstains absent quiet confirmation.
 
 - [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md): generic comparison layer covering both registries, with source completeness, strict empirical rank and shared shifted maxima; partial and domain-specific outcomes remain distinct.
+
+
+### Valens planetary time-lord family (2026-12-19)
+
+[Seven Valens clocks](valens-chronocrator-clocks-20261219.md): distinct 10-year-9-month, rotating/reset and proportional subdivisions, two independent global daily cycles, and literal/normalized quarter-cycle variants. Historical numerical worked examples reproduced; 49 printed cells retained with discrepancies. Unscored source-defined calculation coverage; no outcome adjudication.
