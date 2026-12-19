@@ -224,3 +224,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Al-Biruni §522 revolution clocks](albiruni-revolution-clocks-20261219.md): independent sphere-year planet and annual sign, nested thirteen-part cycles, week/day counters, 42 daily sampled signals with exact return roots. Babylonian hour seed remains externally supplied and unscored; compound judgments unresolved.
 
 [Al-Biruni birth-hour and actual solar returns](albiruni-hour-and-return-20261219.md): §§390–391 and 522, unequal day/night hours, explicit horizon choices and distinct whole-day comparator, twelve actual monthly roots, 36 sampled signals.
+
+[Vedic period family comparison](vedic-period-common-shift-20261219.md): 316 existing source-based diagnostic curves bound to daily samples, explicit complete support and context gates. No new source doctrine or empirical public case output.

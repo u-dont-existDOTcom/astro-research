@@ -143,3 +143,9 @@ For generalization, use independently documented new event chronologies.
 [Al-Biruni §§390–391 and §522](../../docs/timing-tests/albiruni-hour-and-return-20261219.md): 36 new diagnostic signals, reproduced printed day/night diagram, actual solar-month root and natal-place return ASC geometry. Invented 141-cell smoke all complete. Next compare privately, then bind source-defined Vedic and Chinese period engines, broaden Human Design/Gene Keys and other tradition coverage. Parent objective OPEN.
 
 Verification: 1,151 unit tests passed.
+
+### Continuation — Vedic comparative binding
+
+Private hour/actual-return comparison completed and verified separately. [Vedic 316-arm adapter](../../docs/timing-tests/vedic-period-common-shift-20261219.md) bridges existing Phaladeepika, Kalachakra, Yogini and Ashtottari source engines to the existing comparison; 981 invented ranked cells, 308/316 complete. Next freeze a Vedic comparison on common private supports and expand source-based Chinese cycle diagnostics; HD/Gene Keys and other traditions remain distinct open lanes.
+
+Verification: 1,154 unit tests passed; repository audit reported zero errors and four pre-existing warnings.

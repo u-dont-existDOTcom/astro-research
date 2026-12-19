@@ -5,6 +5,7 @@
 - [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
 - [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
 - [Valens Ascendant and four Lots](timing-tests/valens-ascendant-lot-transmissions-20261219.md)
+- [Vedic source period family comparison](timing-tests/vedic-period-common-shift-20261219.md)
 - [Al-Biruni birth hour and actual solar return geometry](timing-tests/albiruni-hour-and-return-20261219.md)
 - [Al-Biruni annual and nested revolution clocks](timing-tests/albiruni-revolution-clocks-20261219.md)
 - [Persian Firdaria competing clocks](timing-tests/persian-firdaria-20261219.md)

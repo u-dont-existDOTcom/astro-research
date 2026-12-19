@@ -171,6 +171,7 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 
 - [Valens Ascendant and four Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC/classical-planet rows and four Lots in either role, 47 selected clauses; separate marginal-note formulae for Love and Necessity.
 
+- [Vedic period families](vedic-period-common-shift-20261219.md): 316 diagnostic curves, four shifted seeds and their three layers, five Kalachakra balances, measured/angle Yogini, and separate Ashtottari eligibility.
 - [Al-Biruni hour and actual return geometry](albiruni-hour-and-return-20261219.md): 36 diagnostic signals, separate unequal-hour and sunrise-day seeds, exact solar return longitude roots.
 - [Al-Biruni §522](albiruni-revolution-clocks-20261219.md): annual sphere and sign lords, nested thirteen-part cycles, weekly/daily direction and origin alternatives, 42 sampled signals.
 - [Persian Firdaria](persian-firdaria-20261219.md): two nodal placements, three explicit clock realizations, exact association periods and 84 diagnostic arms in a separate rank runner.
