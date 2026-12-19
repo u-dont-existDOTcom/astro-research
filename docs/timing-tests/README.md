@@ -180,3 +180,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Valens chart context and period layers](valens-chart-context-20261219.md): III.2 operative degree sectors, named whole-sign contact and actor scope variants, layer-specific candidate pair mapping.
 
 - [Zi Wei cycle-contact comparison](ziwei-cycle-common-shift-20261219.md)
+
+- [Human Design and Gene Keys timing diagnostics](hd-gene-keys-transit-common-shift-20261219.md)

@@ -155,3 +155,9 @@ Verification: 1,154 unit tests passed; repository audit reported zero errors and
 [336-arm Zi Wei cycle comparison](../../docs/timing-tests/ziwei-cycle-common-shift-20261219.md) uses source-defined annual/minor contacts and two major overlap geometries, distinct calendar and clock conventions; 1,041 invented cells, all complete. Private results follow frozen protocol. Parent objective OPEN.
 
 Verification: 1,157 unit tests passed; 0 audit errors, 4 standing warnings.
+
+### Continuation — HD and Gene Keys
+
+Vedic and Zi Wei frozen private comparisons completed with exact common-control verification. [HD/Gene Keys timing diagnostics](../../docs/timing-tests/hd-gene-keys-transit-common-shift-20261219.md): 39 transit geometry and 10 personal-Pulse coincidence arms; 180 invented cells complete. Return-chart doctrine open; no attribution of event prediction to Pulse. Next run private frozen comparison, recover remaining source-defined traditions and independent outcomes. Parent objective OPEN.
+
+Verification: 1,159 unit tests passed; 0 audit errors, 4 standing warnings.

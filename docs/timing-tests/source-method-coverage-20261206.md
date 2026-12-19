@@ -228,3 +228,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 [Vedic period family comparison](vedic-period-common-shift-20261219.md): 316 existing source-based diagnostic curves bound to daily samples, explicit complete support and context gates. No new source doctrine or empirical public case output.
 
 - [Zi Wei common-shift binding](ziwei-cycle-common-shift-20261219.md): 336 annual/minor/decade geometry arms; outcome-specific judgments remain separate.
+
+- [HD overlay and Gene Keys Pulse binding](hd-gene-keys-transit-common-shift-20261219.md): 49 exploratory timing arms; exact life-cycle return chart method open.
