@@ -120,3 +120,20 @@ Separate frozen Firdaria experiments completed and exact common-control verifica
 Next: freeze and run the al-Biruni 42-arm extension privately on previously aligned postbirth calendars, check exact shared-control cells, and recover temporal-hour and monthly return geometry, additional source-defined timing traditions, and topical event judgment rules. Parent objective OPEN.
 
 Verification: 1,147 repository unit tests passed, including six al-Biruni coordinate/adapter tests; source numeric uncertainty retained.
+
+### Current continuation checkpoint — evening
+
+The frozen al-Biruni 42-arm private retrospective runs and exact
+shared-control verification completed. Private matrices, input hashes,
+summary and descriptive reciprocal exact-arm transfer diagnostic are
+committed and remote-read verified separately. No personal results here.
+Public separate draft PR56 remains unmerged against draft PR54.
+
+The overall research remains OPEN. Next substantive work: recover and
+implement al-Biruni's Babylonian temporal planetary-hour seed and distinct
+monthly solar-longitude revolution chart geometry, then independently
+recover further Vedic/Chinese/Western timing methods and bind only
+source-supported topical outcome rules. Preserve the existing frozen
+comparison roster and its postbirth support; do not reopen the completed
+Seuthos/IV.30, Firdaria, or §522 run unless a specific defect is discovered.
+For generalization, use independently documented new event chronologies.
