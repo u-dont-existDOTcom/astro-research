@@ -250,3 +250,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
 
 - [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)

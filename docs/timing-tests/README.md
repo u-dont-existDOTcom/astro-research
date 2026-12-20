@@ -202,3 +202,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
 
 - [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)

@@ -159,3 +159,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Travelling Horse, lunar gates and solar sphere exposure](timing-tests/short-transits-20261220.md)
 
 - [Fixed-clock control across all four-sign sets](timing-tests/sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](timing-tests/chronology-controls-20261220.md)
