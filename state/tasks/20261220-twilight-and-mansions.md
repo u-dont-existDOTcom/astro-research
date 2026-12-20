@@ -28,3 +28,5 @@ The horizon comparison completed. [Mansion balances](../../docs/timing-tests/bph
 The mansion comparison completed. [Ptolemy IV.10](../../docs/timing-tests/ptolemy-partial-clocks-20261220.md) adds five starting places, three readings of the shorter intervals and occupancy at three levels. Five focused tests and 1,338 invented cells passed.
 
 The Ptolemy comparison completed. [Short transits](../../docs/timing-tests/short-transits-20261220.md) add 24 branch, 26 lunar and 48 solar diagnostics. Six focused checks and 327 invented cells passed.
+
+The three short-transit groups completed. [Sign specificity](../../docs/timing-tests/sign-specificity-20261220.md) checks all rotations and equal-size substitutions without changing the selected clock or the registered roster. Direct replay of all 495 four-sign sets passed.

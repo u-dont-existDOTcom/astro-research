@@ -1,0 +1,9 @@
+# Does a sign clock distinguish the chosen rulers?
+
+Hold a previously selected daily sign series and event windows fixed. Classical domiciles give four signs for Mars and Saturn together (Aries, Scorpio, Capricorn and Aquarius). Rotate this set by each of the other 11 offsets to preserve its internal spacing. As a second comparison, examine the other 494 ways to flag four out of twelve signs. These two sets of controls overlap.
+
+For every candidate, weight each event window equally, using mean activity within each window. Shift the entire chronology by each circular offset, keeping all lengths and gaps unchanged. Divide the number of strictly lower alignments by the calendar length, including alignment zero in the denominator. Apply the same numerical tolerance as the common runner. Save flagged days, event exposure and tied shifts. The same four-sign set can also be compared across records by its lower rank across them.
+
+The public implementation is [sign_specificity.py](../../tools/timing_tests/sign_specificity.py). The [tests](../../tests/test_sign_specificity.py) include all 495 direct replays against a calendar with unequal windows. An alternative number of active days is possible even when the number of selected signs is fixed. The exhaustive shift rank calibrates each set on its own calendar.
+
+This is a specificity check conditional on an already selected clock. The subsets are highly dependent, cannot supply a probability of the theory being correct and do not correct for choosing the clock. No substitute is promoted or added to the roster. Use new, independently supplied observations for confirmation.

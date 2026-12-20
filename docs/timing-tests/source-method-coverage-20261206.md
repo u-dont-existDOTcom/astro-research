@@ -248,3 +248,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
 
 - [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)

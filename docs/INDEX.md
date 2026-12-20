@@ -157,3 +157,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](timing-tests/ptolemy-partial-clocks-20261220.md)
 
 - [Travelling Horse, lunar gates and solar sphere exposure](timing-tests/short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](timing-tests/sign-specificity-20261220.md)

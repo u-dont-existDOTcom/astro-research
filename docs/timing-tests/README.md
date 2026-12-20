@@ -200,3 +200,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
 
 - [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
