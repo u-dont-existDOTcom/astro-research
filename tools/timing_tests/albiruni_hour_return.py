@@ -32,9 +32,10 @@ def temporal_hour(birth,rise,set_,next_rise,weekday):
 def horizon_bracket(birth_jd,lat,lon,horizon):
     """Use Swiss ephemeris rise/set at sea level, refuse unsupported polar days."""
     import swisseph as swe
-    if horizon not in HORIZONS or not all(isfinite(x) for x in (birth_jd,lat,lon)) or not -90<lat<90 or not -180<=lon<=180:
+    if horizon not in HORIZONS+('apparent_center',) or not all(isfinite(x) for x in (birth_jd,lat,lon)) or not -90<lat<90 or not -180<=lon<=180:
         raise ValueError("invalid horizon input")
-    mask=0 if horizon=="apparent_upper_limb" else swe.BIT_DISC_CENTER|swe.BIT_NO_REFRACTION
+    mask=0 if horizon=="apparent_upper_limb" else swe.BIT_DISC_CENTER
+    if horizon=="geometric_center":mask |= swe.BIT_NO_REFRACTION
     def find(t,kind):
         try:
             status,data=swe.rise_trans(t,swe.SUN,kind|mask,(lon,lat,0),1013.25,15.,swe.FLG_SWIEPH)

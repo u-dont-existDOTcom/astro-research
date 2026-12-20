@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -51,6 +51,7 @@ def main():
             elif family=="controls":chartctrl.append(key);controls[key]=fn
         if (len(chartctrl),len(sky))!=(3,8):raise RuntimeError("control mismatch")
         receipts=None
+        details=None
         if args.family=="bazi":
             from .bazi_fortune_cycles import curves as generate,roster
             from techniques import YSTEM,YBR
@@ -104,6 +105,21 @@ def main():
                 signals,flags=generate(context(sid,bool(c["night"])),sid["Moon"],crossings,JD-bj)
                 eligibility.append(flags)
                 return signals
+        elif args.family=="twilight":
+            from . import twilight
+            from techniques import swe
+            allids=twilight.roster()
+            groups={arm:[k for k in allids if k.split("/")[1]==arm] for arm in twilight.FAMILIES}
+            details=[]
+            def evaluate(c):
+                bj=c["bj"]
+                ayan=swe.get_ayanamsa_ut(bj)
+                sid={k:(c["pts"][k]-ayan)%360 for k in ("Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn")}
+                sid["ASC"]=(c["asc"]-ayan)%360
+                bounds=twilight.brackets(bj,float(p["lat"]),float(p["lon"]))
+                signals,info=twilight.evaluate(bj,JD-bj,sid,bounds)
+                details.append(info)
+                return signals
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):
@@ -136,6 +152,10 @@ def main():
             if len(eligibility)!=len(rows):
                 raise RuntimeError("eligibility receipt mismatch")
             record["eligibility"]=eligibility
+        if details is not None:
+            if len(details)!=len(rows):
+                raise RuntimeError("timing detail mismatch")
+            record["timing_details"]=details
         if receipts is not None:
             if len(receipts)!=len(rows):
                 raise RuntimeError("incomplete return pass receipts")

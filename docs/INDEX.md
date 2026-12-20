@@ -149,3 +149,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Al-Biruni civil-day exposure](timing-tests/albiruni-civil-exposure-20261220.md)
 
 - [Seven conditional dasha sequences](timing-tests/conditional-periods-20261220.md)
+
+- [Kaala and Chakra birth phases from measured solar horizons](timing-tests/bphs-birth-phases-20261220.md)

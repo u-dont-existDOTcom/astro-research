@@ -5,7 +5,9 @@ classified from a location-specific sunrise/sunset calculation. This module
 does not calculate twilight boundaries or convert civil clock time.
 
 The source says:
-- Purna (night) and Mugdha (day): elapsed Ghatikas * 2 / 15;
+- Purna and Mugdha: elapsed Ghatikas * 2 / 15. Sharma labels the
+  day Purna and the night Mugdha, reversed in the parallel English text.
+  The two labels give identical arithmetic.
 - Khanda (sunrise Sandhya) and Sudha (sunset Sandhya): elapsed Ghatikas * 4 / 15;
 - multiply that base by the natural serial number of Sun through Ketu (1..9).
 """
