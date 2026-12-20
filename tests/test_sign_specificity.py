@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 
 from tools.timing_tests.cross_family_shift_rank import rank_curve
-from tools.timing_tests.sign_specificity import CLASSICAL, SETS, ROTATIONS, sign_screen, compare
+from tools.timing_tests.sign_specificity import CLASSICAL, SETS, ROTATIONS, sign_screen, compare, paired_coverage
 
 
 class SignSpecificityTests(unittest.TestCase):
@@ -34,3 +34,17 @@ class SignSpecificityTests(unittest.TestCase):
                 sign_screen(x, [(0, 1)])
         with self.assertRaises(ValueError):
             compare([1, 0])
+
+    def test_joint_coverage_keeps_windows_equally_weighted(self):
+        a = [1, 1, 1, 0, 0, 0]
+        b = [1, 0, 0, 1, 0, 0]
+        r = paired_coverage(a, b, [(0, 1), (1, 4)])
+        self.assertEqual([r[k]["days"] for k in ("neither", "first_only", "second_only", "both")],
+                         [2, 2, 1, 1])
+        self.assertEqual(r["both"]["event_fraction"], .5)
+        self.assertEqual(r["both"]["ratio"], 3)
+        self.assertEqual(r["either"]["event_fraction"], .875)
+        self.assertIsNone(paired_coverage(a, a, [(0, 1)])["second_only"]["ratio"])
+        for other in ([1], [0, 0, 0, 0, 0, 2]):
+            with self.assertRaises(ValueError):
+                paired_coverage(a, other, [(0, 1)])

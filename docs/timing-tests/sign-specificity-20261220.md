@@ -7,3 +7,7 @@ For every candidate, weight each event window equally, using mean activity withi
 The public implementation is [sign_specificity.py](../../tools/timing_tests/sign_specificity.py). The [tests](../../tests/test_sign_specificity.py) include all 495 direct replays against a calendar with unequal windows. An alternative number of active days is possible even when the number of selected signs is fixed. The exhaustive shift rank calibrates each set on its own calendar.
 
 This is a specificity check conditional on an already selected clock. The subsets are highly dependent, cannot supply a probability of the theory being correct and do not correct for choosing the clock. No substitute is promoted or added to the roster. Use new, independently supplied observations for confirmation.
+
+## When two clocks flag the same number of dates
+
+The paired coverage check divides each day into neither, first only, second only or both. It reports the same partition for the event windows. A long window contributes the fraction of its days in each cell and has the same weight as a one-day window. Compare agreement and union with their own calendar fractions. The ratio is undefined for a cell absent throughout the calendar. Assess each summary against whole-calendar shifts and comparison charts with the original two rules fixed. Agreement and union are exploratory summaries of the selected clocks. Treating them as additional candidate methods would require rerunning the full selection comparison.

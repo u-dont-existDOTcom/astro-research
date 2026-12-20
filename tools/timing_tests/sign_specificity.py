@@ -51,3 +51,27 @@ def compare(scores):
                     tied=int(np.sum(other == target)), at_least=int(np.sum(other >= target)))
     return dict(classical_signs=list(CLASSICAL), rank=float(target),
                 rotations=count(ROTATIONS), all_subsets=count(SETS))
+
+
+def paired_coverage(first, second, windows):
+    """Decompose agreement, retaining each original window's equal weight."""
+    from .intervals import event_window_means
+
+    a, b = np.asarray(first), np.asarray(second)
+    if (a.ndim != 1 or b.shape != a.shape or len(a) < 2 or not windows
+            or not np.isin(a, [0, 1]).all() or not np.isin(b, [0, 1]).all()):
+        raise ValueError("two aligned binary daily tables and event windows required")
+    a, b = a.astype(bool), b.astype(bool)
+    cells = {"neither": ~a & ~b, "first_only": a & ~b,
+             "second_only": ~a & b, "both": a & b}
+    if not np.all(sum(cells.values()) == 1):
+        raise ArithmeticError("overlap partition failed")
+    report = {}
+    for label, values in {**cells, "first": a, "second": b, "either": a | b}.items():
+        exposure = event_window_means(values, windows)
+        baseline = float(values.mean())
+        observed = float(exposure.mean())
+        report[label] = dict(days=int(values.sum()), calendar_fraction=baseline,
+                             event_fraction=observed, by_window=exposure.tolist(),
+                             ratio=observed/baseline if baseline else None)
+    return report
