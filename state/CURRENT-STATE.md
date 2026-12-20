@@ -13,6 +13,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [Valens and the limits of a daily prediction](tasks/20261220-valens-operative-day.md) reproduces the V.7 sign count, tests calendar conventions and separates a change of planetary ruler from a change in the measured score.
+
 - [Chronology controls and importance ratings](tasks/20261220-chronology-controls.md) gives separate checks for fixed rules, search selection, grouped dates, calendar strata and missing responses. The roster is unchanged. All 1,223 tests passed at `949071d`. Four warnings persist for the undeclared license and unverified hosted branch rules, secret scanning and push protection.
 
 - [Birth phases, shorter periods and sign controls](tasks/20261220-twilight-and-mansions.md) adds 677 configurations to reach 2,930 declared variants. The timing comparison, sign substitutions and overlap checks are complete on draft PR 56. All 1,214 tests passed at `b570574`. The audit retains four warnings for the missing license and unverified branch rules, secret scanning and push protection. Further validation needs independent observations.
