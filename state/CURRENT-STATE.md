@@ -13,7 +13,7 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
-- [Birth phases and lunar mansions](tasks/20261220-twilight-and-mansions.md) continues the timing comparison on the isolated child draft.
+- [Birth phases, shorter periods and sign controls](tasks/20261220-twilight-and-mansions.md) adds 677 configurations to reach 2,930 declared variants. The timing comparison, sign substitutions and overlap checks are complete on draft PR 56. All 1,214 tests passed at `b570574`. The audit retains four warnings for the missing license and unverified branch rules, secret scanning and push protection. Further validation needs independent observations.
 
 - [20 December comparative cycle research](tasks/20261220-cross-tradition-cycles.md) adds 351 signals for a total of 2,253 declared variants. BaZi, Human Design, Maya calendar, numerology, al-Biruni and conditional Vedic calculations are on draft PR 56. All 1,185 tests passed. Independent evaluation remains open.
 
