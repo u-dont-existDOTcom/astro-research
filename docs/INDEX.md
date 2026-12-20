@@ -2,6 +2,8 @@
 
 ## Timing-method source research
 
+- [Valens and the overlap of two calendars](timing-tests/valens-pair-overlap-20261220.md)
+
 - [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
 - [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
 - [Valens Ascendant and four Lots](timing-tests/valens-ascendant-lot-transmissions-20261219.md)

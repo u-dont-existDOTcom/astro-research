@@ -13,6 +13,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [Comparing two planetary calendars](tasks/20261220-valens-pair-overlap.md) separates joint social indications from possible friction and identifies when a relative place cannot coincide. The 1,239 tests passed. Four existing repository warnings remain.
+
 - [Valens V.7–8 lunar inclinations](tasks/20261220-valens-lunar-inclination.md) checks 132 positions in Riley’s translation. The day’s sign and the lunar tests remain separate. No new event or direction score was added.
 
 - [Valens and the limits of a daily prediction](tasks/20261220-valens-operative-day.md) reproduces the V.7 sign count, tests calendar conventions and separates a change of planetary ruler from a change in the measured score.
