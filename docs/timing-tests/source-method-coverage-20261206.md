@@ -252,3 +252,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
 
 - [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)
+
+- [Valens V.7 daily count and the limits of topic predictions](valens-operative-day-20261220.md)

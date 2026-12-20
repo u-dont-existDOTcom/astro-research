@@ -161,3 +161,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Fixed-clock control across all four-sign sets](timing-tests/sign-specificity-20261220.md)
 
 - [Chance comparisons for short reports and historical event windows](timing-tests/chronology-controls-20261220.md)
+
+- [Valens V.7 daily count and the limits of topic predictions](timing-tests/valens-operative-day-20261220.md)
