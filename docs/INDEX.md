@@ -145,3 +145,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [HD return clocks and life cycles](timing-tests/hd-life-cycles-20261220.md)
 
 - [Maya calendar recurrences and modern numerology](timing-tests/calendar-cycles-20261220.md)
+
+- [Al-Biruni civil-day exposure](timing-tests/albiruni-civil-exposure-20261220.md)

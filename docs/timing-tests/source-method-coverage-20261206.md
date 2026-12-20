@@ -236,3 +236,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.
 
 - [Maya day-sign recurrences and modern numerology](calendar-cycles-20261220.md) covers 20 calendar signals and 51 personal cycle signals.
+
+- [Al-Biruni civil-day exposure](albiruni-civil-exposure-20261220.md) integrates the 42 original noon coordinates over civil days.

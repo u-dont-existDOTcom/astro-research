@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -75,6 +75,19 @@ def main():
                 w=maya(d.year,d.month,d.day)
                 if day_sign(d.date())[:2]!=(w["number"],w["sign_index"]):
                     raise RuntimeError("day-sign anchor mismatch")
+        elif args.family=="biruni_fraction":
+            from .albiruni_civil_exposure import curves as generate,roster
+            from .albiruni_revolutions import solar_return_offsets
+            from techniques import rawlon,swe
+            allids=roster()
+            small=[k for k in allids if "/subperiod_sign_lord/" in k]
+            short=[k for k in allids if "/daily_sign/" in k or "/weekly_sign/" in k]
+            groups={"subperiod_fraction":small,"week_day_fraction":short,
+                    "long_fraction":[k for k in allids if k not in small+short]}
+            def evaluate(c):
+                bj=c["bj"]
+                rr=solar_return_offsets(bj,max(0.,float(edges[-1]-bj)),lambda j:rawlon(j,swe.SUN))
+                return generate(c["asc"],edges-bj,returns=rr)
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):

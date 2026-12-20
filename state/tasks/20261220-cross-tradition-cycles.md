@@ -21,3 +21,8 @@ The Human Design comparison completed. [Maya calendar recurrences and
 modern numerology](../../docs/timing-tests/calendar-cycles-20261220.md)
 adds 71 signals. Five focused checks and 246 invented cells passed.
 Watch for digit relabelling when comparing alternative charts.
+
+The two calendar families completed their private comparison.
+[Al-Biruni civil-day fractions](../../docs/timing-tests/albiruni-civil-exposure-20261220.md)
+add a matched set of 42 timing signals without changing the original
+noon version. Five focused tests and 159 invented cells passed.
