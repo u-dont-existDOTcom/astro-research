@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -64,6 +64,17 @@ def main():
             allids=roster()
             groups={arm:[k for k in allids if k.startswith(arm+"/")] for arm in ("hd_return","hd_cycle")}
             evaluate,receipts=build_engine(times,JD,edges)
+        elif args.family=="calendar":
+            from .calendar_cycles import build_engine,roster
+            from astro_engine import maya
+            from .calendar_cycles import day_sign
+            allids=roster()
+            groups={arm:[k for k in allids if k.startswith(arm+"/")] for arm in ("maya","numerology")}
+            evaluate=build_engine([j.date() for j in DAYS])
+            for d in DAYS:
+                w=maya(d.year,d.month,d.day)
+                if day_sign(d.date())[:2]!=(w["number"],w["sign_index"]):
+                    raise RuntimeError("day-sign anchor mismatch")
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):

@@ -143,3 +143,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [BaZi major, minor and annual cycles](timing-tests/bazi-fortune-cycles-20261220.md)
 
 - [HD return clocks and life cycles](timing-tests/hd-life-cycles-20261220.md)
+
+- [Maya calendar recurrences and modern numerology](timing-tests/calendar-cycles-20261220.md)

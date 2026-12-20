@@ -186,3 +186,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.
 
 - [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.
+
+- [Maya day-sign recurrences and modern numerology](calendar-cycles-20261220.md) covers 20 calendar signals and 51 personal cycle signals.

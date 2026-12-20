@@ -16,3 +16,8 @@ Freeze each tested roster before computing the private comparison.
 [BaZi cycle comparison](../../docs/timing-tests/bazi-fortune-cycles-20261220.md) implements 104 signals. Six focused tests and the 345-cell invented case passed. Next compare on the inherited private supports and recover the Human Design return-chart rules.
 
 The BaZi private comparison completed under the frozen roster. [Human Design life cycles](../../docs/timing-tests/hd-life-cycles-20261220.md) adds 34 candidate signals based on source-recovered return geometry and separately labelled pass dates. Five focused tests and 129 grid comparisons passed.
+
+The Human Design comparison completed. [Maya calendar recurrences and
+modern numerology](../../docs/timing-tests/calendar-cycles-20261220.md)
+adds 71 signals. Five focused checks and 246 invented cells passed.
+Watch for digit relabelling when comparing alternative charts.

@@ -5,7 +5,7 @@
 The [IHDS manual catalogue](https://ihdschool.com/digital-products/8/life-cycles-analysis-student-manual)
 identifies the 2005 training and the [IHDS services page](https://www.ihdschool.com/personal-services/12/cycle-analysis)
 lists the solar, Saturn, Uranus opposition and Kiron cycles. A searchable
-[copy of the course transcript](https://studylib.net/doc/28440120/)
+[copy of the course transcript](https://studylib.net/doc/28440120/human-design---life-cycles-analysis----ra-uru-hu----4f0b1...)
 was consulted for the following distinctions. Its page headers identify
 the course. This copy has OCR defects and has not been collated against
 the original digital edition. The distinctions below are bounded readings
