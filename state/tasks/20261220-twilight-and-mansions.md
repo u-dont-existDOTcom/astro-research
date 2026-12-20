@@ -1,0 +1,22 @@
+# Birth phases, mansion boundaries and competing timing rules
+
+20 December 2026. The [previous comparison](20261220-cross-tradition-cycles.md)
+covers 2,253 computational variants. This continuation remains on the
+isolated child of the active timing draft. Preserve the parent branch.
+
+## Research questions
+
+Can the existing Kaala and Chakra arithmetic be connected to measured
+sunrise and sunset without assuming every day lasts twelve hours?
+Does the Shashtihayani birth balance use an entire ruler period or a
+single share of it? What distinguishes the two meanings of Hora?
+Check the Sanskrit, contemporary English text and worked commentary
+against one another. Retain conflicting readings with separate names.
+
+Use the existing horizon, lunar, period and ranking code where possible.
+Check each implementation against worked arithmetic and invented data.
+Save the public calculation revision and freeze the private manifest
+before each comparison. Reuse the unchanged event windows, alternative
+charts, eleven controls and shift indices. Report missing coverage.
+No new observation is needed for these retrospective comparisons.
+Independent evaluation remains a separate task.
