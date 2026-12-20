@@ -4,7 +4,7 @@ import unittest
 import numpy as np
 
 from tools.timing_tests.chronology_controls import (
-    hit_counts, linked_weights, pattern, removal_bounds, shifted, stratified_tail,
+    hit_counts, importance_contrast, linked_weights, pattern, removal_bounds, shifted, stratified_tail,
 )
 
 
@@ -73,3 +73,20 @@ class Tests(unittest.TestCase):
             shifted([0, 1], [(0, 1)], [0])
         with self.assertRaises(ValueError):
             removal_bounds(5, 3, 5)
+
+    def test_rating_order_unknowns_and_ties(self):
+        r = importance_contrast([1, 1, 0, 0, 0], [3, 0, 2, 1], [False, True, None, True])
+        self.assertEqual((r["high_hits"], r["lower_hits"], r["unknown"]), (2, 0, 1))
+        self.assertEqual(r["difference"], 1)
+        self.assertEqual(r["offsets_at_least"], 1)
+        self.assertAlmostEqual(r["random_label_tail"], 1/3)
+        all_same = importance_contrast([1, 1, 1], [0, 1], [True, False])
+        self.assertEqual(all_same["offsets_at_least"], 3)
+
+    def test_no_rating_inference(self):
+        r = importance_contrast([1, 0, 0], [1, 0], [None, True])
+        self.assertIsNone(r["difference"])
+        self.assertNotIn("random_label_tail", r)
+        for ratings in ([1, 0], [True], [True, "unknown"]):
+            with self.assertRaises(ValueError):
+                importance_contrast([0, 1], [0, 1], ratings)

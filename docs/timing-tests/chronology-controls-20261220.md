@@ -55,3 +55,17 @@ Run `python3 -m unittest discover -s tests -p test_chronology_controls.py -v`.
 The tests enumerate every seven-day subset, check the finite-population counts
 in a stratified example, compare circular replay with direct rolling, and
 verify deletion bounds against exhaustive enumeration.
+
+## Testing whether the rule preferentially marks personally important events
+
+Ask for importance independently of the marks on every date. Keep a separate
+answer about how certain the date is. Apply the rule unchanged and report both
+fractions, marked among the higher-impact dates and marked among the lower-impact
+dates. Form their difference, then recompute it while shifting all dates together.
+As another comparison, keep dates and marks fixed and shuffle importance labels
+only among rated dates, preserving the number of higher-impact labels. The latter
+assumes those labels are exchangeable, which may fail if importance varies by
+age, topic or recall. Neither comparison changes the original chronology.
+Missing responses are counted and omitted from both denominators. A single
+known group gives no contrast. If respondents have seen predictions or the idea
+was suggested by the original results, the comparison remains exploratory.

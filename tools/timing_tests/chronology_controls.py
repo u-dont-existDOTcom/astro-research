@@ -122,3 +122,31 @@ def removal_bounds(events, hits, deleted):
     if h > n or k >= n:
         raise ValueError("must keep at least one date")
     return dict(kept=n-k, minimum_hits=max(0, h-k), maximum_hits=min(h, n-k))
+
+
+def importance_contrast(series, indices, ratings):
+    """Compare higher- and lower-importance exact dates. Keep unrated dates out of both.
+
+    Ratings are True (substantial impact), False (less impact) or None (unknown).
+    Preserve the pairing between ratings and event dates in the supplied order.
+    """
+    x = _binary(series)
+    ids = list(indices)
+    _indices(ids, len(x))
+    if len(ratings) != len(ids) or any(v is not None and type(v) is not bool for v in ratings):
+        raise ValueError("supply a boolean or unknown per original date")
+    groups = [[i for i, v in zip(ids, ratings, strict=True) if v is tag] for tag in (True, False)]
+    totals = [len(g) for g in groups]
+    hits = [int(x[g].sum()) for g in groups]
+    r = dict(high=totals[0], lower=totals[1], unknown=len(ids)-sum(totals),
+             high_hits=hits[0], lower_hits=hits[1], difference=None)
+    if not all(totals):
+        return r
+    # Multiply the rate difference by the two denominators to compare integers.
+    shifts = np.arange(len(x))
+    counts = [sum(x[(shifts+i) % len(x)] for i in g) for g in groups]
+    delta = counts[0]*totals[1]-counts[1]*totals[0]
+    r.update(difference=float(delta[0]/(totals[0]*totals[1])),
+             offsets_at_least=int((delta >= delta[0]).sum()), offsets=len(x),
+             random_label_tail=pattern(sum(totals), sum(hits), totals[0], hits[0])["probability"])
+    return r
