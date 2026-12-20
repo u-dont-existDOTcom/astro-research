@@ -29,8 +29,8 @@ noon version. Five focused tests and 159 invented cells passed.
 
 ## Completed comparison
 
-The cumulative comparison now has **2,153 declared timing signals**.
-The inherited 1,902 were replayed from saved matrices. The four new
+The cumulative comparison now has **2,253 declared timing signals**.
+The inherited 1,902 were replayed from saved matrices. The five new
 blocks below were generated afresh on the existing private supports.
 A declaration counts a computational variant. Multiple choices can
 produce the same curve, a flat score or unavailable coverage. No
@@ -42,6 +42,7 @@ personal results appear here.
 | Human Design | 34 | [0270f7e](https://github.com/u-dont-existDOTcom/astro-research/commit/0270f7ea2544b49220b06000cf7b39499ab0b6b2) | 3 × 45 |
 | Maya and modern numerology | 20 + 51 | [5b323c2](https://github.com/u-dont-existDOTcom/astro-research/commit/5b323c24eb29abaa346de113ef76491cce60b47e) | 3 × 82 |
 | Al-Biruni civil-day exposure | 42 | [fe4b1c5](https://github.com/u-dont-existDOTcom/astro-research/commit/fe4b1c5ba2fd08cb24fdaace917558184724d648) | 3 × 53 |
+| Seven conditional dasha systems | 100 | [fb2a16d](https://github.com/u-dont-existDOTcom/astro-research/commit/fb2a16d475f9b3566b8fb72c87706c5fed7b3c4a) | 3 × 111 |
 
 Each matrix has eleven additional controls. For each new block, save a
 manifest of its revision, expected size, input digests and predecessor
@@ -50,6 +51,13 @@ cells. Keep partial-coverage signals out of the joint maximum and report
 their absence. Use the [shared runner](../../tools/timing_tests/run_cycle_shift_rank.py)
 with a fresh external destination. The individual method notes give the
 fixture commands.
+
+The [conditional dasha comparison](../../docs/timing-tests/conditional-periods-20261220.md)
+binds nine source clauses to seven starting sequences. It follows the
+46.39 reference back to 46.16 for Dwisaptati. The 100 gated signals
+include separate witnesses, clock choices and exploratory balances.
+Compare each eligible chart within its own supported subset, keeping
+those denominators separate from the full comparison.
 
 ## What the checks measure
 
@@ -74,7 +82,7 @@ fixture commands.
 
 ## Verification and continuation
 
-The Python 3.12 suite passed all 1,180 tests. The repository audit
+The Python 3.12 suite passed all 1,185 tests. The repository audit
 reported zero errors. It retained four warnings covering a missing
 license and unverified hosted settings for default-branch rules, push
 protection and secret scanning. Checked the diff, added local links,
@@ -85,7 +93,9 @@ artifact was sent to hosted CI.
 [Draft PR 56](https://github.com/u-dont-existDOTcom/astro-research/pull/56)
 remains a child of [draft PR 54](https://github.com/u-dont-existDOTcom/astro-research/pull/54).
 No integration performed. Use this child for continuity while preserving
-concurrent changes on the integration branch. Next recover the original
-wording and applicability conditions of another conditional dasha before
-adding any ungated sequence. Keep the previously nominated rules fixed
-for evaluation on independently recorded outcomes.
+concurrent changes on the integration branch.
+The next independent test requires dated outcomes that were withheld
+from discovery. Keep the nominated rules and original date conventions
+fixed before examining any new report. Preserve unknowns and contrary
+cases. Continue source work separately on the ambiguous Hora reading in
+46.43 and the competing 27 and 28 mansion mappings in 46.40–41.
