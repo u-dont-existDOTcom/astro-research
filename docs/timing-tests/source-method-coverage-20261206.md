@@ -246,3 +246,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
 
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)

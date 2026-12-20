@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight","mansion","ptolemy"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight","mansion","ptolemy","short"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -155,6 +155,13 @@ def main():
                 bj=c["bj"]
                 rr=solar_return_offsets(bj,max(0.,float(JD[-1]-bj)),lambda j:rawlon(j,swe.SUN))
                 return pt.curves(c,JD-bj,sky_grid,returns=rr)
+        elif args.family=="short":
+            from .short import build_engine
+            from techniques import YBR,MBR,DBR,TGATE,natal,rawlon,swe
+            bodies={"moon":swe.MOON,"sun":swe.SUN}
+            groups,evaluate=build_engine(edges,JD,(YBR,MBR,DBR),TGATE,
+                lambda body,t:rawlon(t,bodies[body]),natal)
+            allids=sum(groups.values(),[])
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):

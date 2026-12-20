@@ -198,3 +198,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
 
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)

@@ -26,3 +26,5 @@ Independent evaluation remains a separate task.
 The horizon comparison completed. [Mansion balances](../../docs/timing-tests/bphs-mansion-balances-20261220.md) add 72 further signals across three period systems. Six focused tests passed and the invented matrix preserved unsupported periods.
 
 The mansion comparison completed. [Ptolemy IV.10](../../docs/timing-tests/ptolemy-partial-clocks-20261220.md) adds five starting places, three readings of the shorter intervals and occupancy at three levels. Five focused tests and 1,338 invented cells passed.
+
+The Ptolemy comparison completed. [Short transits](../../docs/timing-tests/short-transits-20261220.md) add 24 branch, 26 lunar and 48 solar diagnostics. Six focused checks and 327 invented cells passed.

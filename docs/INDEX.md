@@ -155,3 +155,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Lunar mansion shares, time boundaries and Hora](timing-tests/bphs-mansion-balances-20261220.md)
 
 - [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](timing-tests/ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](timing-tests/short-transits-20261220.md)
