@@ -2,6 +2,8 @@
 
 ## Timing-method source research
 
+- [Event windows, sustained states and recurring alerts](timing-tests/episode-comparison-20261220.md)
+
 - [Valens and the overlap of two calendars](timing-tests/valens-pair-overlap-20261220.md)
 
 - [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)

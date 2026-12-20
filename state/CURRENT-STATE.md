@@ -13,6 +13,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [Timing an event and distinguishing a sustained state](tasks/20261220-episode-comparison.md) compares a search across all calendar offsets and checks the recurrence of a nested sign sequence. All 1,246 tests passed. Four inherited warnings remain.
+
 - [Comparing two planetary calendars](tasks/20261220-valens-pair-overlap.md) separates joint social indications from possible friction and identifies when a relative place cannot coincide. The 1,239 tests passed. Four existing repository warnings remain.
 
 - [Valens V.7–8 lunar inclinations](tasks/20261220-valens-lunar-inclination.md) checks 132 positions in Riley’s translation. The day’s sign and the lunar tests remain separate. No new event or direction score was added.
