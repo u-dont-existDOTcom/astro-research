@@ -49,14 +49,14 @@ def roster():
             for clock in CLOCKS for kind in CLASSES]
 
 
-def assign(out, prefix, planets, lengths, ages):
+def assign(out, prefix, planets, lengths, ages, *, clocks=CLOCKS):
     """Sample complete single rotations only, in half-open periods."""
     stop = np.cumsum(np.asarray(lengths, dtype=float))
     if len(stop) != len(planets) or not len(stop) or not np.isfinite(stop).all():
         raise ValueError("one finite duration per actor required")
     if stop[0] <= 0 or np.any(np.diff(stop) <= 0):
         raise ValueError("durations must be positive")
-    for key,days in CLOCKS.items():
+    for key,days in clocks.items():
         index = np.searchsorted(stop*days, ages, side="right")
         if index[-1] >= len(stop):
             continue

@@ -22,3 +22,5 @@ No new observation is needed for these retrospective comparisons.
 Independent evaluation remains a separate task.
 
 [Kaala and Chakra](../../docs/timing-tests/bphs-birth-phases-20261220.md) add 72 signals. Six focused checks and a 249-cell invented comparison passed. The two textual labels for ordinary day and night differ without changing the multiplier.
+
+The horizon comparison completed. [Mansion balances](../../docs/timing-tests/bphs-mansion-balances-20261220.md) add 72 further signals across three period systems. Six focused tests passed and the invented matrix preserved unsupported periods.

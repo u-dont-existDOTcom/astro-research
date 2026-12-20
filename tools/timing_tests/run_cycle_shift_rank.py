@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight","mansion"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -118,6 +118,29 @@ def main():
                 sid["ASC"]=(c["asc"]-ayan)%360
                 bounds=twilight.brackets(bj,float(p["lat"]),float(p["lon"]))
                 signals,info=twilight.evaluate(bj,JD-bj,sid,bounds)
+                details.append(info)
+                return signals
+        elif args.family=="mansion":
+            from . import mansion,twilight
+            from .vedic_period_comparison import ashtottari_gates
+            from .conditional_periods import divisions
+            from techniques import rawlon,swe
+            allids=mansion.roster()
+            groups={arm:[k for k in allids if k.split("/")[1]==arm]
+                    for arm in ("sixty","thirty_six","ashtottari")}
+            details=[]
+            def evaluate(c):
+                bj=c["bj"]
+                ayan=swe.get_ayanamsa_ut(bj)
+                sid={k:(c["pts"][k]-ayan)%360 for k in ("Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn")}
+                sid["ASC"]=(c["asc"]-ayan)%360
+                sid["North Node"]=(rawlon(bj,swe.TRUE_NODE)-ayan)%360
+                bounds=twilight.brackets(bj,float(p["lat"]),float(p["lon"]))
+                ok=ashtottari_gates(sid,bool(c["night"]))
+                half=divisions(sid["ASC"])[1]
+                def moon_at(j):
+                    return (rawlon(j,swe.MOON)-swe.get_ayanamsa_ut(j))%360
+                signals,info=mansion.evaluate(c,JD-bj,sid,moon_at,bounds,ok,half)
                 details.append(info)
                 return signals
         else:

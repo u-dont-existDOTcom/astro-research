@@ -151,3 +151,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Seven conditional dasha sequences](timing-tests/conditional-periods-20261220.md)
 
 - [Kaala and Chakra birth phases from measured solar horizons](timing-tests/bphs-birth-phases-20261220.md)
+
+- [Lunar mansion shares, time boundaries and Hora](timing-tests/bphs-mansion-balances-20261220.md)

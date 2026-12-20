@@ -242,3 +242,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Conditional dasha comparison](conditional-periods-20261220.md) binds seven sequences to nine separate eligibility tests and resolves the Dwisaptati time balance.
 
 - [Kaala and Chakra birth phases from measured solar horizons](bphs-birth-phases-20261220.md)
+
+- [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
