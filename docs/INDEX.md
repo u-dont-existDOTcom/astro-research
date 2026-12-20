@@ -139,3 +139,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Zi Wei cycle common-shift diagnostics](timing-tests/ziwei-cycle-common-shift-20261219.md)
 
 - [Human Design and Gene Keys timing diagnostics](timing-tests/hd-gene-keys-transit-common-shift-20261219.md)
+
+- [BaZi major, minor and annual cycles](timing-tests/bazi-fortune-cycles-20261220.md)

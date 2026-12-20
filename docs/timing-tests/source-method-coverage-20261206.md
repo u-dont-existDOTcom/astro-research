@@ -230,3 +230,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Zi Wei common-shift binding](ziwei-cycle-common-shift-20261219.md): 336 annual/minor/decade geometry arms; outcome-specific judgments remain separate.
 
 - [HD overlay and Gene Keys Pulse binding](hd-gene-keys-transit-common-shift-20261219.md): 49 exploratory timing arms; exact life-cycle return chart method open.
+
+- [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.

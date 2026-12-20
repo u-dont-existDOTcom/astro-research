@@ -1,0 +1,94 @@
+"""Common-controls runner for independently registered timing families."""
+from __future__ import annotations
+import argparse,hashlib,json,os,sys,tempfile
+from datetime import timedelta
+from pathlib import Path
+import numpy as np
+from .cross_family_shift_rank import rank_curve,compare_ranks
+from .run_lilly_key_comparison import DECOYS,DECOY_SEED,SHIFT_COUNT,SHIFT_SEED
+
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[1]
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    inp=parser.add_mutually_exclusive_group(required=True)
+    inp.add_argument("--smoke",action="store_true")
+    inp.add_argument("--person",type=Path)
+    parser.add_argument("--output",required=True,type=Path)
+    parser.add_argument("--family",choices=("bazi",),required=True)
+    args=parser.parse_args()
+    source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
+    out=args.output.resolve()
+    if out.exists() or out.is_relative_to(ROOT) or source==out or (not args.smoke and source.is_relative_to(ROOT)):
+        parser.error("distinct external input/output paths required")
+    raw=source.read_bytes();p=json.loads(raw)
+    os.environ.update(ASTRO_PERSON=str(source),ASTRO_LAT=str(p["lat"]),ASTRO_LON=str(p["lon"]),ASTRO_TZ=p["tz"])
+    sys.path.insert(0,str(HERE))
+    with tempfile.TemporaryDirectory(prefix="cycle-rank-") as cache:
+        os.environ["ASTRO_CACHE"]=cache
+        from base import DAYS,JD,REF,IDX,ND,jd_of
+        from techniques import chart_of
+        from astro_engine import lon,BODIES
+        from range_alerts import all_methods
+        from intervals import normalize_windows
+        windows=normalize_windows(p.get("ranges") or p["events"],IDX,ND)
+        civil=[d.replace(hour=0,minute=0,second=0,microsecond=0) for d in DAYS]
+        civil.append(civil[-1]+timedelta(days=1))
+        edges=np.array([jd_of(d) for d in civil])
+        if ND<3 or not np.isfinite(edges).all() or np.any(np.diff(edges)<=0):
+            raise RuntimeError("invalid civil bins")
+        n=2 if args.smoke else DECOYS
+        rng=np.random.default_rng(DECOY_SEED)
+        times=[REF]+[REF+timedelta(days=float(rng.uniform(-730.5,730.5)),
+                          minutes=float(rng.uniform(0,1440))) for _ in range(n)]
+        shifts=np.sort(np.random.default_rng(SHIFT_SEED).choice(np.arange(1,ND),
+                              size=min(ND-1,SHIFT_COUNT),replace=False))
+        controls={};sky=[];chartctrl=[]
+        for name,family,_,fn in all_methods():
+            key="legacy/"+name
+            if family=="sky only" or name=="Control: weekend":sky.append(key);controls[key]=fn
+            elif family=="controls":chartctrl.append(key);controls[key]=fn
+        if (len(chartctrl),len(sky))!=(3,8):raise RuntimeError("control mismatch")
+        if args.family=="bazi":
+            from .bazi_fortune_cycles import curves as generate,roster
+            from techniques import YSTEM,YBR
+            allids=list(roster())
+            groups={arm:[k for k in allids if k.startswith("bazi/"+arm+"/")]
+                    for arm in ("da","xiao","tai_sui")}
+            def evaluate(c):
+                return generate(c,p.get("sex"),JD,(YSTEM,YBR),lambda j:lon(j,BODIES["Sun"]),jd_of)
+        else:
+            raise AssertionError("unregistered family")
+        if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):
+            raise RuntimeError("roster partition mismatch")
+        groups.update({args.family+"_all":allids,
+                       "birth_date_controls":chartctrl,"sky_calendar_controls":sky})
+        rows=[]
+        for i,t in enumerate(times):
+            c=chart_of(t)
+            curves=evaluate(c)
+            if set(curves)!=set(allids):raise RuntimeError("roster mismatch")
+            curves.update({k:fn(c) for k,fn in controls.items()})
+            rank_cache={}
+            row={}
+            for k,v in curves.items():
+                key=None if v is None else np.asarray(v,dtype=np.float64).tobytes()
+                if key not in rank_cache:rank_cache[key]=rank_curve(v,windows,shifts)
+                row[k]=dict(rank_cache[key])
+            if i:
+                for v in row.values():v.pop("shift_ranks",None)
+            rows.append(row)
+        if len(rows)!=n+1 or any(rows[0][k]["rank"]!=r[k]["rank"] for r in rows for k in sky):
+            raise RuntimeError("chart count or sky invariant mismatch")
+        summary=compare_ranks(rows,groups)
+        record={"protocol":args.family+"-cycles-shift-rank-v1","fixture":"invented_smoke" if args.smoke else "authorized_external_input",
+                "source_sha256":hashlib.sha256(raw).hexdigest(),"n_decoys":n,"n_events":len(windows),"n_days":ND,
+                "n_shifts":len(shifts),"decoy_seed":DECOY_SEED,"shift_seed":SHIFT_SEED,"shift_indices":shifts.tolist(),
+                "groups":groups,"rows":rows,"summary":summary}
+        if type(record["n_decoys"]) is not int or record["n_decoys"]!=len(rows)-1:
+            raise RuntimeError("invalid decoy-count receipt")
+        with out.open("x") as f:json.dump(record,f,indent=2,sort_keys=True,allow_nan=False);f.write("\n")
+        print(json.dumps({"charts":len(rows),"columns":len(rows[0]),"groups":{k:len(v["complete"]) for k,v in summary["groups"].items()}},indent=2))
+
+if __name__=="__main__":main()

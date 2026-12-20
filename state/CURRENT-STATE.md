@@ -13,6 +13,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [20 December comparative cycle research](tasks/20261220-cross-tradition-cycles.md) continues the active timing task in its isolated child branch. Public files contain only method research and invented examples.
+
 - **Latest research increment (18 December, partial printed-age and quiet exposure):** 14 explicit quantized clock alternatives, original strict classical 28-contact denominator and intersection support across rounding rules; direct analytic controls and conservative total-variation bounds for missing printed contacts. Synthetic chart comparison matches prior exact control to numerical precision. Separate 60-arm event vs confirmed quiet contrast with source coverage/uncertain days. 1,074 full unit tests passed. No individual evidence in public Git. See dated checkpoint below.
 
 - **Earlier research increment (18 December, literal direction age realizations):** seven explicit Ptolemy/Naibod time-unit and calendar alternatives; exhaustive 5,369 of 5,460 literal integer-arcminute Naibod combinations, 91 unknown; strict known-row monotonicity, literal fixed-365 residual −27.0253 to +0.01985 days vs constant tropical. 1,061 full tests passed. No real-date historical clock or empirical score inferred. See dated checkpoint below.
