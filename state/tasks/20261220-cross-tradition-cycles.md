@@ -26,3 +26,66 @@ The two calendar families completed their private comparison.
 [Al-Biruni civil-day fractions](../../docs/timing-tests/albiruni-civil-exposure-20261220.md)
 add a matched set of 42 timing signals without changing the original
 noon version. Five focused tests and 159 invented cells passed.
+
+## Completed comparison
+
+The cumulative comparison now has **2,153 declared timing signals**.
+The inherited 1,902 were replayed from saved matrices. The four new
+blocks below were generated afresh on the existing private supports.
+A declaration counts a computational variant. Multiple choices can
+produce the same curve, a flat score or unavailable coverage. No
+personal results appear here.
+
+| New block | Signals | Calculation revision | Invented charts × columns |
+| --- | ---: | --- | ---: |
+| BaZi | 104 | [9828b96](https://github.com/u-dont-existDOTcom/astro-research/commit/9828b96be90384636c4a59c7148bc51ab8cacb01) | 3 × 115 |
+| Human Design | 34 | [0270f7e](https://github.com/u-dont-existDOTcom/astro-research/commit/0270f7ea2544b49220b06000cf7b39499ab0b6b2) | 3 × 45 |
+| Maya and modern numerology | 20 + 51 | [5b323c2](https://github.com/u-dont-existDOTcom/astro-research/commit/5b323c24eb29abaa346de113ef76491cce60b47e) | 3 × 82 |
+| Al-Biruni civil-day exposure | 42 | [fe4b1c5](https://github.com/u-dont-existDOTcom/astro-research/commit/fe4b1c5ba2fd08cb24fdaace917558184724d648) | 3 × 53 |
+
+Each matrix has eleven additional controls. For each new block, save a
+manifest of its revision, expected size, input digests and predecessor
+hashes before scoring. Match the earlier date ranges and all control
+cells. Keep partial-coverage signals out of the joint maximum and report
+their absence. Use the [shared runner](../../tools/timing_tests/run_cycle_shift_rank.py)
+with a fresh external destination. The individual method notes give the
+fixture commands.
+
+## What the checks measure
+
+* Within each chronology, count first places strictly. Then collapse
+  signals whose vectors of chart ranks agree exactly, and give every
+  alternative chart the same chance to accumulate first places. Matching
+  ranks alone do not establish equivalent methods.
+* For a shared rule, maximize the smaller of the two calendar ranks
+  within the intersection of complete candidates. Permit every pair of
+  alternative charts and every paired calendar displacement to choose
+  its best shared rule in exactly the same way. Pairs reuse rows.
+  Treat their counts as descriptive comparisons.
+* Drop one event window at a time with the rule held fixed, preserving
+  the original window widths and calendar horizon. Check every nonzero
+  circular shift as well as the saved sample. This checks influence
+  after the initial selection. Independent prediction remains open.
+* For time sensitivity, fix birth date and location and vary only the
+  minute. Check that the original minute reproduces the stored rank.
+  Count better scores, tied scores and matching daily curves separately.
+  Birth dates with skipped or repeated local minutes need a separate
+  policy. The current private comparison requires ordinary 24-hour days.
+
+## Verification and continuation
+
+The Python 3.12 suite passed all 1,180 tests. The repository audit
+reported zero errors. It retained four warnings covering a missing
+license and unverified hosted settings for default-branch rules, push
+protection and secret scanning. Checked the diff, added local links,
+method and test changes, and public payload for personal material.
+No participant input, outcome, selected personal ranking or private
+artifact was sent to hosted CI.
+
+[Draft PR 56](https://github.com/u-dont-existDOTcom/astro-research/pull/56)
+remains a child of [draft PR 54](https://github.com/u-dont-existDOTcom/astro-research/pull/54).
+No integration performed. Use this child for continuity while preserving
+concurrent changes on the integration branch. Next recover the original
+wording and applicability conditions of another conditional dasha before
+adding any ungated sequence. Keep the previously nominated rules fixed
+for evaluation on independently recorded outcomes.

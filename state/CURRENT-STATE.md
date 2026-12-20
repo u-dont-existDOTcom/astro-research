@@ -13,7 +13,7 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
-- [20 December comparative cycle research](tasks/20261220-cross-tradition-cycles.md) continues the active timing task in its isolated child branch. Public files contain only method research and invented examples.
+- [20 December comparative cycle research](tasks/20261220-cross-tradition-cycles.md) adds 251 signals for a total of 2,153 declared variants. BaZi, Human Design, Maya calendar, numerology and al-Biruni calculations are on draft PR 56. All 1,180 tests passed. Independent evaluation remains open.
 
 - **Latest research increment (18 December, partial printed-age and quiet exposure):** 14 explicit quantized clock alternatives, original strict classical 28-contact denominator and intersection support across rounding rules; direct analytic controls and conservative total-variation bounds for missing printed contacts. Synthetic chart comparison matches prior exact control to numerical precision. Separate 60-arm event vs confirmed quiet contrast with source coverage/uncertain days. 1,074 full unit tests passed. No individual evidence in public Git. See dated checkpoint below.
 
