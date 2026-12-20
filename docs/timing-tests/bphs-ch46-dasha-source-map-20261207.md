@@ -61,3 +61,5 @@ The eligibility registry returns unknown when required chart inputs are missing;
 - VedicPupil, BPHS Chapter 46, verse 29 (Panchottari Sanskrit reading): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-46/verse-29
 - VedicPupil, BPHS Chapter 46, verse 38 (Dwisaptati Sanskrit reading): https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-46/verse-38
 - Parallel English rendering consulted for the v.23, v.29, v.38 and Shasthihayani table variants (Divyachadhava); canonical URL not yet verified for archival citation.
+
+The [conditional comparison](conditional-periods-20261220.md) now binds the time balance of 46.39 through 46.16 and retains the alternate eligibility reading.

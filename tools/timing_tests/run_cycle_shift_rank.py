@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -88,6 +88,22 @@ def main():
                 bj=c["bj"]
                 rr=solar_return_offsets(bj,max(0.,float(edges[-1]-bj)),lambda j:rawlon(j,swe.SUN))
                 return generate(c["asc"],edges-bj,returns=rr)
+        elif args.family=="conditional":
+            from .conditional_periods import SYSTEMS,roster,context,evaluate as generate
+            from .bphs_kalachakra_time_balance import find_moon_crossings
+            from techniques import rawlon,swe
+            allids=roster()
+            groups={arm:[k for k in allids if k.split("/")[1]==arm] for arm in SYSTEMS}
+            eligibility=[]
+            def evaluate(c):
+                bj=c["bj"]
+                ayan=swe.get_ayanamsa_ut(bj)
+                sid={p:(c["pts"][p]-ayan)%360 for p in ("Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn")}
+                sid["ASC"]=(c["asc"]-ayan)%360
+                crossings=find_moon_crossings(lambda j:(rawlon(j,swe.MOON)-swe.get_ayanamsa_ut(j))%360,bj)
+                signals,flags=generate(context(sid,bool(c["night"])),sid["Moon"],crossings,JD-bj)
+                eligibility.append(flags)
+                return signals
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):
@@ -116,6 +132,10 @@ def main():
                 "source_sha256":hashlib.sha256(raw).hexdigest(),"n_decoys":n,"n_events":len(windows),"n_days":ND,
                 "n_shifts":len(shifts),"decoy_seed":DECOY_SEED,"shift_seed":SHIFT_SEED,"shift_indices":shifts.tolist(),
                 "groups":groups,"rows":rows,"summary":summary}
+        if args.family=="conditional":
+            if len(eligibility)!=len(rows):
+                raise RuntimeError("eligibility receipt mismatch")
+            record["eligibility"]=eligibility
         if receipts is not None:
             if len(receipts)!=len(rows):
                 raise RuntimeError("incomplete return pass receipts")
