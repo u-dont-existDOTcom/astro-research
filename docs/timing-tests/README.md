@@ -161,3 +161,50 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Direction curve quiet exposure](lilly-curve-quiet-exposure-20261218.md) — 60-arm event vs confirmed quiet comparison, fixed quantile diagnostics, uncertainty and unrecorded abstentions; external only.
 
 - [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md) — empirically ranked event-window activation across the legacy 90 columns and 60 direction variants, with common-source max, explicit ties, and separate sky/calendar controls.
+
+- [Valens planetary period clocks](valens-chronocrator-clocks-20261219.md) — seven explicit competing calculations from Books IV, VI and the later addition X.3; source example parity and literal numerical-table residuals.
+
+- [Critodemus and Seuthos/Hermes](valens-critodemus-seuthos-20261219.md): two 28-year clock realizations producing six additional exposure curves and separate, partly bound annual/month/day/hour coordinates.
+
+- [Valens ordered luminary transmissions](valens-luminary-transmission-outcomes-20261219.md): 14 source-located Sun/Moon pair rows, 70 selected conditional or unqualified local clauses, no combined judgment.
+- [Valens ordered planetary transmissions](valens-planetary-transmission-outcomes-20261219.md): all 49 ordered classical-planet pairs, 229 selected local clauses, 84 conditional; no chart context or combined judgment.
+
+- [Valens Ascendant and four Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC/classical-planet rows and four Lots in either role, 47 selected clauses; separate marginal-note formulae for Love and Necessity.
+
+- [Vedic period families](vedic-period-common-shift-20261219.md): 316 diagnostic curves, four shifted seeds and their three layers, five Kalachakra balances, measured/angle Yogini, and separate Ashtottari eligibility.
+- [Al-Biruni hour and actual return geometry](albiruni-hour-and-return-20261219.md): 36 diagnostic signals, separate unequal-hour and sunrise-day seeds, exact solar return longitude roots.
+- [Al-Biruni §522](albiruni-revolution-clocks-20261219.md): annual sphere and sign lords, nested thirteen-part cycles, weekly/daily direction and origin alternatives, 42 sampled signals.
+- [Persian Firdaria](persian-firdaria-20261219.md): two nodal placements, three explicit clock realizations, exact association periods and 84 diagnostic arms in a separate rank runner.
+- [Seuthos and IV.30 annual timing grids](valens-seuthos-annual-grid-20261219.md): 956 sampled/phase candidate signals and 18 separate exact annual exposure curves; synthetic ephemeris smoke, historical calendar and outcome gates unresolved.
+
+- [Valens chart context and period layers](valens-chart-context-20261219.md): III.2 operative degree sectors, named whole-sign contact and actor scope variants, layer-specific candidate pair mapping.
+
+- [Zi Wei cycle-contact comparison](ziwei-cycle-common-shift-20261219.md)
+
+- [Human Design and Gene Keys timing diagnostics](hd-gene-keys-transit-common-shift-20261219.md)
+
+- [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.
+
+- [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.
+
+- [Maya day-sign recurrences and modern numerology](calendar-cycles-20261220.md) covers 20 calendar signals and 51 personal cycle signals.
+
+- [Al-Biruni civil-day exposure](albiruni-civil-exposure-20261220.md) integrates the 42 original noon coordinates over civil days.
+
+- [Conditional dasha comparison](conditional-periods-20261220.md) binds seven sequences to nine separate eligibility tests and resolves the Dwisaptati time balance.
+
+- [Kaala and Chakra birth phases from measured solar horizons](bphs-birth-phases-20261220.md)
+
+- [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
+
+- [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)
+
+- [Valens V.7 daily count and the limits of topic predictions](valens-operative-day-20261220.md)
+
+- [Valens V.7–8 lunar inclinations and daily sign comparisons](valens-lunar-inclination-20261220.md)

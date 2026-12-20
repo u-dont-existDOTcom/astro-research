@@ -2,6 +2,24 @@
 
 ## Timing-method source research
 
+- [Event windows, sustained states and recurring alerts](timing-tests/episode-comparison-20261220.md)
+
+- [Valens and the overlap of two calendars](timing-tests/valens-pair-overlap-20261220.md)
+
+- [Valens ordered luminary transmissions](timing-tests/valens-luminary-transmission-outcomes-20261219.md)
+- [Valens ordered planetary transmissions](timing-tests/valens-planetary-transmission-outcomes-20261219.md)
+- [Valens Ascendant and four Lots](timing-tests/valens-ascendant-lot-transmissions-20261219.md)
+- [Vedic source period family comparison](timing-tests/vedic-period-common-shift-20261219.md)
+- [Al-Biruni birth hour and actual solar return geometry](timing-tests/albiruni-hour-and-return-20261219.md)
+- [Al-Biruni annual and nested revolution clocks](timing-tests/albiruni-revolution-clocks-20261219.md)
+- [Persian Firdaria competing clocks](timing-tests/persian-firdaria-20261219.md)
+- [Seuthos and IV.30 annual timing grids](timing-tests/valens-seuthos-annual-grid-20261219.md)
+- [Valens chart context and period layers](timing-tests/valens-chart-context-20261219.md)
+
+- [Critodemus and Seuthos/Hermes nested timing](timing-tests/valens-critodemus-seuthos-20261219.md)
+
+- [Valens planetary period clocks](timing-tests/valens-chronocrator-clocks-20261219.md)
+
 - [Printed direction ages: matched support and conservative bounds](timing-tests/lilly-printed-age-support-20261218.md)
 - [Normalized direction curve and confirmed quiet exposure](timing-tests/lilly-curve-quiet-exposure-20261218.md)
 
@@ -13,6 +31,8 @@
 - [Lilly six-key comparison pilot](timing-tests/lilly-key-comparison-20261218.md)
 - [Lilly position-circle geometry](timing-tests/lilly-position-circle-20261218.md)
 - [Quanshu bounded annual financial candidate](timing-tests/ziwei-quanshu-annual-financial-candidate-20261218.md)
+- [Frozen subset cross-person timing transfer](timing-tests/frozen-cross-person-transfer-20261219.md)
+- [Quanshu household and official-conflict endpoint candidates](timing-tests/ziwei-quanshu-annual-household-dispute-20261219.md)
 
 - [Timing-test overview and synthetic controls](timing-tests/README.md)
 - [Source-method coverage matrix](timing-tests/source-method-coverage-20261206.md)
@@ -119,3 +139,33 @@ This repository publishes public-source research, generic methods, reusable code
 - [Quanshu Emperor antecedent context](timing-tests/ziwei-quanshu-emperor-context-20261218.md) — Distinct named ruler actors, functional strengths and four-stage Gold Lock coordinate; Emperor reverse numbers still unresolved.
 - [Xudaozang period actor bindings](timing-tests/ziwei-xudaozang-period-actor-bindings-20261218.md) — Opposed conditional actors incompatible with natal quartet rotations; reverse anchors, small cry and three-day locus remain distinct unselected readings.
 - [Three-Day Palace independent lunar comparators](timing-tests/xingxue-three-day-lunar-comparators-20261218.md) — 45 source-degree Moon region, three-day Moon verse and worked lunar lodge comparator; no automatic Xudaozang equivalence.
+
+- [Zi Wei cycle common-shift diagnostics](timing-tests/ziwei-cycle-common-shift-20261219.md)
+
+- [Human Design and Gene Keys timing diagnostics](timing-tests/hd-gene-keys-transit-common-shift-20261219.md)
+
+- [BaZi major, minor and annual cycles](timing-tests/bazi-fortune-cycles-20261220.md)
+
+- [HD return clocks and life cycles](timing-tests/hd-life-cycles-20261220.md)
+
+- [Maya calendar recurrences and modern numerology](timing-tests/calendar-cycles-20261220.md)
+
+- [Al-Biruni civil-day exposure](timing-tests/albiruni-civil-exposure-20261220.md)
+
+- [Seven conditional dasha sequences](timing-tests/conditional-periods-20261220.md)
+
+- [Kaala and Chakra birth phases from measured solar horizons](timing-tests/bphs-birth-phases-20261220.md)
+
+- [Lunar mansion shares, time boundaries and Hora](timing-tests/bphs-mansion-balances-20261220.md)
+
+- [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](timing-tests/ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](timing-tests/short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](timing-tests/sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](timing-tests/chronology-controls-20261220.md)
+
+- [Valens V.7 daily count and the limits of topic predictions](timing-tests/valens-operative-day-20261220.md)
+
+- [Valens V.7–8 lunar inclinations and daily sign comparisons](timing-tests/valens-lunar-inclination-20261220.md)

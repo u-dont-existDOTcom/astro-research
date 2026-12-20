@@ -13,6 +13,20 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [Timing an event and distinguishing a sustained state](tasks/20261220-episode-comparison.md) compares a search across all calendar offsets and checks the recurrence of a nested sign sequence. All 1,246 tests passed. Four inherited warnings remain.
+
+- [Comparing two planetary calendars](tasks/20261220-valens-pair-overlap.md) separates joint social indications from possible friction and identifies when a relative place cannot coincide. The 1,239 tests passed. Four existing repository warnings remain.
+
+- [Valens V.7–8 lunar inclinations](tasks/20261220-valens-lunar-inclination.md) checks 132 positions in Riley’s translation. The day’s sign and the lunar tests remain separate. No new event or direction score was added.
+
+- [Valens and the limits of a daily prediction](tasks/20261220-valens-operative-day.md) reproduces the V.7 sign count, tests calendar conventions and separates a change of planetary ruler from a change in the measured score.
+
+- [Chronology controls and importance ratings](tasks/20261220-chronology-controls.md) gives separate checks for fixed rules, search selection, grouped dates, calendar strata and missing responses. The roster is unchanged. All 1,223 tests passed at `949071d`. Four warnings persist for the undeclared license and unverified hosted branch rules, secret scanning and push protection.
+
+- [Birth phases, shorter periods and sign controls](tasks/20261220-twilight-and-mansions.md) adds 677 configurations to reach 2,930 declared variants. The timing comparison, sign substitutions and overlap checks are complete on draft PR 56. All 1,214 tests passed at `b570574`. The audit retains four warnings for the missing license and unverified branch rules, secret scanning and push protection. Further validation needs independent observations.
+
+- [20 December comparative cycle research](tasks/20261220-cross-tradition-cycles.md) adds 351 signals for a total of 2,253 declared variants. BaZi, Human Design, Maya calendar, numerology, al-Biruni and conditional Vedic calculations are on draft PR 56. All 1,185 tests passed. Independent evaluation remains open.
+
 - **Latest research increment (18 December, partial printed-age and quiet exposure):** 14 explicit quantized clock alternatives, original strict classical 28-contact denominator and intersection support across rounding rules; direct analytic controls and conservative total-variation bounds for missing printed contacts. Synthetic chart comparison matches prior exact control to numerical precision. Separate 60-arm event vs confirmed quiet contrast with source coverage/uncertain days. 1,074 full unit tests passed. No individual evidence in public Git. See dated checkpoint below.
 
 - **Earlier research increment (18 December, literal direction age realizations):** seven explicit Ptolemy/Naibod time-unit and calendar alternatives; exhaustive 5,369 of 5,460 literal integer-arcminute Naibod combinations, 91 unknown; strict known-row monotonicity, literal fixed-365 residual −27.0253 to +0.01985 days vs constant tropical. 1,061 full tests passed. No real-date historical clock or empirical score inferred. See dated checkpoint below.

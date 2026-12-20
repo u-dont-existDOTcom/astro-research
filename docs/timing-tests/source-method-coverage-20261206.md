@@ -201,3 +201,58 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Quiet curve exposure](lilly-curve-quiet-exposure-20261218.md): preserve the 60 geometry/key roster for equal-event activation minus duration-weighted explicitly confirmed quiet activation; additional exposure/quantile burden without unrecorded-day negatives. Invented fixture correctly abstains absent quiet confirmation.
 
 - [Common-shift cross-family ranks](cross-family-shift-rank-20261218.md): generic comparison layer covering both registries, with source completeness, strict empirical rank and shared shifted maxima; partial and domain-specific outcomes remain distinct.
+
+
+### Valens planetary time-lord family (2026-12-19)
+
+[Seven Valens clocks](valens-chronocrator-clocks-20261219.md): distinct 10-year-9-month, rotating/reset and proportional subdivisions, two independent global daily cycles, and literal/normalized quarter-cycle variants. Historical numerical worked examples reproduced; 49 printed cells retained with discrepancies. Unscored source-defined calculation coverage; no outcome adjudication.
+
+[Critodemus and Seuthos/Hermes IV.26–29](valens-critodemus-seuthos-20261219.md): source-ordinal lunar degree ruler, rotating 28-year natal sequence, two date-clock realizations and six new runnable curves; separate conditional annual anchor, directed monthly distance, daily residual and hourly sign coordinates. Expanded 65-candidate comparison plus 11 controls, no source-dependent outcome verdict.
+
+[Valens IV.17–18 ordered luminary outcomes](valens-luminary-transmission-outcomes-20261219.md): 14 ordered pairs, 70 selected nonmedical local clauses (28 conditional), 16 named external predicates preserving ambiguous source binding and opposing directions. No score or complete historical adjudication.
+
+[Valens IV.20–24 ordered planetary outcomes](valens-planetary-transmission-outcomes-20261219.md): adds 35 source-located pairs to cover all 49 ordered classical-planet pairs, 229 selected local clauses total, 84 conditional and 39 external predicates. Ascendant/Lots and chart judgment remain separate gaps.
+
+[Valens IV.19 and IV.25 Ascendant and Lots](valens-ascendant-lot-transmissions-20261219.md): 14 directed ASC rows, four role-specific Lot query families, 47 selected clauses and explicit condition logic. No invented ASC/Lot time-lord lengths.
+
+[Seuthos IV.27–29 and IV.30 annual distribution](valens-seuthos-annual-grid-20261219.md): explicit chart geometry sensitivity, 318 sampled sign paths plus two lunar phase markers, 956 signals in separate executable rank runner; distinct IV.30 exact annual schedule, 18 curves tested. Unknown calendar/phase/hour/term conventions remain visible.
+
+[Valens III.2 operative degree geometry and IV transmission context](valens-chart-context-20261219.md): two source sector readings, whole-sign testimony sensitivity, named pair/layer scopes; partial local context only.
+
+[Persian Firdaria competing clocks](persian-firdaria-20261219.md): al-Biruni §§395,438–439 plus authorized handbook; node placement and numerical extraction uncertainty, 84 executable diagnostic curves. Legacy Firdaria untouched; full natal outcome rules and original Bonatti/Schoener text not yet recovered.
+
+[Al-Biruni §522 revolution clocks](albiruni-revolution-clocks-20261219.md): independent sphere-year planet and annual sign, nested thirteen-part cycles, week/day counters, 42 daily sampled signals with exact return roots. Babylonian hour seed remains externally supplied and unscored; compound judgments unresolved.
+
+[Al-Biruni birth-hour and actual solar returns](albiruni-hour-and-return-20261219.md): §§390–391 and 522, unequal day/night hours, explicit horizon choices and distinct whole-day comparator, twelve actual monthly roots, 36 sampled signals.
+
+[Vedic period family comparison](vedic-period-common-shift-20261219.md): 316 existing source-based diagnostic curves bound to daily samples, explicit complete support and context gates. No new source doctrine or empirical public case output.
+
+- [Zi Wei common-shift binding](ziwei-cycle-common-shift-20261219.md): 336 annual/minor/decade geometry arms; outcome-specific judgments remain separate.
+
+- [HD overlay and Gene Keys Pulse binding](hd-gene-keys-transit-common-shift-20261219.md): 49 exploratory timing arms; exact life-cycle return chart method open.
+
+- [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.
+
+- [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.
+
+- [Maya day-sign recurrences and modern numerology](calendar-cycles-20261220.md) covers 20 calendar signals and 51 personal cycle signals.
+
+- [Al-Biruni civil-day exposure](albiruni-civil-exposure-20261220.md) integrates the 42 original noon coordinates over civil days.
+
+- [Conditional dasha comparison](conditional-periods-20261220.md) binds seven sequences to nine separate eligibility tests and resolves the Dwisaptati time balance.
+
+- [Kaala and Chakra birth phases from measured solar horizons](bphs-birth-phases-20261220.md)
+
+- [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
+
+- [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
+
+- [Travelling Horse, lunar gates and solar sphere exposure](short-transits-20261220.md)
+
+- [Fixed-clock control across all four-sign sets](sign-specificity-20261220.md)
+
+- [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)
+
+- [Valens V.7 daily count and the limits of topic predictions](valens-operative-day-20261220.md)
+
+- [Valens V.7–8 lunar inclinations and daily sign comparisons](valens-lunar-inclination-20261220.md)
