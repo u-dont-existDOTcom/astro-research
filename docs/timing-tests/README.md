@@ -206,3 +206,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Chance comparisons for short reports and historical event windows](chronology-controls-20261220.md)
 
 - [Valens V.7 daily count and the limits of topic predictions](valens-operative-day-20261220.md)
+
+- [Valens V.7–8 lunar inclinations and daily sign comparisons](valens-lunar-inclination-20261220.md)

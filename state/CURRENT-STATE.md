@@ -13,6 +13,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Current checkpoint
 
+- [Valens V.7–8 lunar inclinations](tasks/20261220-valens-lunar-inclination.md) checks 132 positions in Riley’s translation. The day’s sign and the lunar tests remain separate. No new event or direction score was added.
+
 - [Valens and the limits of a daily prediction](tasks/20261220-valens-operative-day.md) reproduces the V.7 sign count, tests calendar conventions and separates a change of planetary ruler from a change in the measured score.
 
 - [Chronology controls and importance ratings](tasks/20261220-chronology-controls.md) gives separate checks for fixed rules, search selection, grouped dates, calendar strata and missing responses. The roster is unchanged. All 1,223 tests passed at `949071d`. Four warnings persist for the undeclared license and unverified hosted branch rules, secret scanning and push protection.
