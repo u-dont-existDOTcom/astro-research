@@ -11,3 +11,9 @@ This is a specificity check conditional on an already selected clock. The subset
 ## When two clocks flag the same number of dates
 
 The paired coverage check divides each day into neither, first only, second only or both. It reports the same partition for the event windows. A long window contributes the fraction of its days in each cell and has the same weight as a one-day window. Compare agreement and union with their own calendar fractions. The ratio is undefined for a cell absent throughout the calendar. Assess each summary against whole-calendar shifts and comparison charts with the original two rules fixed. Agreement and union are exploratory summaries of the selected clocks. Treating them as additional candidate methods would require rerunning the full selection comparison.
+
+## Separating agreement from the two individual hit rates
+
+If each clock already flags three quarters of the event dates, even independent flags would agree on nine sixteenths. To test for additional overlap, measure the fraction flagged by both minus the product of the individual fractions. Subtract the same difference on the complete calendar to account for association already present between the clocks. This descriptive difference of covariances depends on the marginal rates. It does not estimate independent predictive value.
+
+Use identical circular offsets for both clocks and recompute the two individual rates and overlap at every offset. Repeat for each of 495 common four-sign sets. Report the fixed-set ranks and how often the best intersection after a fresh choice of signs on a shifted calendar meets the original threshold. This last check covers only the sign search with the two clocks held fixed. Earlier choices of clocks and observables remain exploratory.
