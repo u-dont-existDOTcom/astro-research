@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight","mansion"),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife","calendar","biruni_fraction","conditional","twilight","mansion","ptolemy"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -143,6 +143,18 @@ def main():
                 signals,info=mansion.evaluate(c,JD-bj,sid,moon_at,bounds,ok,half)
                 details.append(info)
                 return signals
+        elif args.family=="ptolemy":
+            from . import ptolemy_clocks as pt
+            from .albiruni_revolutions import solar_return_offsets
+            from base import BODY,POS
+            from techniques import rawlon,swe
+            allids=pt.roster()
+            groups={arm:[k for k in allids if k.split("/")[1]==arm] for arm in pt.PLACES}
+            sky_grid=pt.sky_signs({planet:POS[:,i] for i,planet in enumerate(BODY)})
+            def evaluate(c):
+                bj=c["bj"]
+                rr=solar_return_offsets(bj,max(0.,float(JD[-1]-bj)),lambda j:rawlon(j,swe.SUN))
+                return pt.curves(c,JD-bj,sky_grid,returns=rr)
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):

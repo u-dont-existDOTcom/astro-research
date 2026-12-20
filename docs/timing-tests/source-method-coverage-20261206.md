@@ -244,3 +244,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [Kaala and Chakra birth phases from measured solar horizons](bphs-birth-phases-20261220.md)
 
 - [Lunar mansion shares, time boundaries and Hora](bphs-mansion-balances-20261220.md)
+
+- [Ptolemy IV.10 annual, monthly and daily rulers and ingresses](ptolemy-partial-clocks-20261220.md)
