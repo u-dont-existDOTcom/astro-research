@@ -14,3 +14,5 @@ methods only with explicit provenance. Keep all outcome data private.
 Freeze each tested roster before computing the private comparison.
 
 [BaZi cycle comparison](../../docs/timing-tests/bazi-fortune-cycles-20261220.md) implements 104 signals. Six focused tests and the 345-cell invented case passed. Next compare on the inherited private supports and recover the Human Design return-chart rules.
+
+The BaZi private comparison completed under the frozen roster. [Human Design life cycles](../../docs/timing-tests/hd-life-cycles-20261220.md) adds 34 candidate signals based on source-recovered return geometry and separately labelled pass dates. Five focused tests and 129 grid comparisons passed.

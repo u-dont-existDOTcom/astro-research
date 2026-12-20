@@ -184,3 +184,5 @@ Write a function that takes a chart (the dictionary built by `chart_of` in `tech
 - [Human Design and Gene Keys timing diagnostics](hd-gene-keys-transit-common-shift-20261219.md)
 
 - [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.
+
+- [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.

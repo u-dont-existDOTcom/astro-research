@@ -141,3 +141,5 @@ This repository publishes public-source research, generic methods, reusable code
 - [Human Design and Gene Keys timing diagnostics](timing-tests/hd-gene-keys-transit-common-shift-20261219.md)
 
 - [BaZi major, minor and annual cycles](timing-tests/bazi-fortune-cycles-20261220.md)
+
+- [HD return clocks and life cycles](timing-tests/hd-life-cycles-20261220.md)

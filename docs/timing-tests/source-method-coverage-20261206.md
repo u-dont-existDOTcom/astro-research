@@ -232,3 +232,5 @@ Recovered a source-separated Harbin/CER chronology. JACAR B12081037400 and B1208
 - [HD overlay and Gene Keys Pulse binding](hd-gene-keys-transit-common-shift-20261219.md): 49 exploratory timing arms; exact life-cycle return chart method open.
 
 - [BaZi Da Yun, Xiao Yun and Tai Sui](bazi-fortune-cycles-20261220.md) covers four opening clocks and two annual sequences.
+
+- [Human Design life cycles](hd-life-cycles-20261220.md) covers two annual onsets, return overlays and exact Saturn, Uranus and Chiron passages.

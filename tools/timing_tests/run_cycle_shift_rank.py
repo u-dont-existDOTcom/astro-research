@@ -16,7 +16,7 @@ def main():
     inp.add_argument("--smoke",action="store_true")
     inp.add_argument("--person",type=Path)
     parser.add_argument("--output",required=True,type=Path)
-    parser.add_argument("--family",choices=("bazi",),required=True)
+    parser.add_argument("--family",choices=("bazi","hdlife"),required=True)
     args=parser.parse_args()
     source=(HERE/"example_person.json" if args.smoke else args.person).resolve(strict=True)
     out=args.output.resolve()
@@ -50,6 +50,7 @@ def main():
             if family=="sky only" or name=="Control: weekend":sky.append(key);controls[key]=fn
             elif family=="controls":chartctrl.append(key);controls[key]=fn
         if (len(chartctrl),len(sky))!=(3,8):raise RuntimeError("control mismatch")
+        receipts=None
         if args.family=="bazi":
             from .bazi_fortune_cycles import curves as generate,roster
             from techniques import YSTEM,YBR
@@ -58,6 +59,11 @@ def main():
                     for arm in ("da","xiao","tai_sui")}
             def evaluate(c):
                 return generate(c,p.get("sex"),JD,(YSTEM,YBR),lambda j:lon(j,BODIES["Sun"]),jd_of)
+        elif args.family=="hdlife":
+            from .hd_life_cycles import build_engine,roster
+            allids=roster()
+            groups={arm:[k for k in allids if k.startswith(arm+"/")] for arm in ("hd_return","hd_cycle")}
+            evaluate,receipts=build_engine(times,JD,edges)
         else:
             raise AssertionError("unregistered family")
         if len(allids)!=len(set(allids)) or sorted(sum(groups.values(),[]))!=sorted(allids):
@@ -86,6 +92,10 @@ def main():
                 "source_sha256":hashlib.sha256(raw).hexdigest(),"n_decoys":n,"n_events":len(windows),"n_days":ND,
                 "n_shifts":len(shifts),"decoy_seed":DECOY_SEED,"shift_seed":SHIFT_SEED,"shift_indices":shifts.tolist(),
                 "groups":groups,"rows":rows,"summary":summary}
+        if receipts is not None:
+            if len(receipts)!=len(rows):
+                raise RuntimeError("incomplete return pass receipts")
+            record["cycle_pass_days_since_birth"]=receipts
         if type(record["n_decoys"]) is not int or record["n_decoys"]!=len(rows)-1:
             raise RuntimeError("invalid decoy-count receipt")
         with out.open("x") as f:json.dump(record,f,indent=2,sort_keys=True,allow_nan=False);f.write("\n")
