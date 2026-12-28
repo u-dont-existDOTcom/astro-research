@@ -27,6 +27,7 @@
 - [Jung marriage-aspect replication: results, 50-aspect scan and historical direction correction](jung-marriage-replication-results.md)
 - [Jung follow-up: source-block diagnosis and previous replication evidence](jung-marriage-source-diagnostics.md)
 - [Researcher expectancy, physical randomness and remote viewing: evidence and protocol](researcher-expectancy-randomness-and-remote-viewing.md)
+- [Psi individual differences, mental state and timing: evidence and proposed extension](psi-individual-differences-and-state.md)
 
 ## Public/private boundary
 
