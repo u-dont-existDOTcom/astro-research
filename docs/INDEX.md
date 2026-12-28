@@ -21,6 +21,10 @@
 - [Forecast-curve source review](mastro/forecast-curves.md)
 - [Inversion-testing methodology](mastro/inversion-testing-methodology.md)
 
+## Research methodology
+
+- [Jung marriage-aspect replication: frozen protocol](jung-marriage-replication-protocol-v1.md)
+
 ## Public/private boundary
 
 This repository publishes public-source research, generic methods, reusable code and synthetic tests. Personal birth records, private interviews, event histories, response codings, individual rankings, private cohort results and private forecast outputs are excluded.
