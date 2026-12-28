@@ -1,0 +1,635 @@
+{
+  "status": "exploratory post-outcome internal source-block diagnostic, not independent validation",
+  "permutations": 9999,
+  "seed": 2026122901,
+  "n": 10128,
+  "frozen_counts_reproduced": true,
+  "overall": {
+    "female_Moon_conj_male_Ascendant": {
+      "observed_count": 486,
+      "null_expected_count": 438.65278341799234,
+      "observed_rate": 0.04798578199052133,
+      "expected_rate": 0.04331089883668961,
+      "excess_percentage_points": 0.467488315383172,
+      "observed_expected_ratio": 1.1079378004012128,
+      "null_count_95pct": [
+        404.0,
+        475.0
+      ],
+      "p": 0.0055,
+      "holm_p": 0.011
+    },
+    "female_Ascendant_conj_male_Moon": {
+      "observed_count": 451,
+      "null_expected_count": 437.68916952500547,
+      "observed_rate": 0.04453001579778831,
+      "expected_rate": 0.04321575528485441,
+      "excess_percentage_points": 0.13142605129338994,
+      "observed_expected_ratio": 1.0304116057736588,
+      "null_count_95pct": [
+        403.0,
+        472.0
+      ],
+      "p": 0.2374,
+      "holm_p": 0.2374
+    }
+  },
+  "source_groups": {
+    "A": {
+      "n": 116,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 6,
+          "null_expected_count": 4.464285714285714,
+          "observed_rate": 0.05172413793103448,
+          "expected_rate": 0.03848522167487685,
+          "excess_percentage_points": 1.3238916256157633,
+          "observed_expected_ratio": 1.3439999999999999,
+          "null_count_95pct": [
+            1.0,
+            8.0
+          ],
+          "p": 0.2626,
+          "holm_p": 0.5252
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 6,
+          "null_expected_count": 5.369047619047619,
+          "observed_rate": 0.05172413793103448,
+          "expected_rate": 0.04628489326765189,
+          "excess_percentage_points": 0.5439244663382599,
+          "observed_expected_ratio": 1.1175166297117518,
+          "null_count_95pct": [
+            2.0,
+            9.0
+          ],
+          "p": 0.4503,
+          "holm_p": 0.5252
+        }
+      }
+    },
+    "G": {
+      "n": 1243,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 75,
+          "null_expected_count": 58.71529720279721,
+          "observed_rate": 0.06033789219629927,
+          "expected_rate": 0.047236763638614,
+          "excess_percentage_points": 1.3101128557685269,
+          "observed_expected_ratio": 1.277350257479868,
+          "null_count_95pct": [
+            46.0,
+            72.0
+          ],
+          "p": 0.0107,
+          "holm_p": 0.0214
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 56,
+          "null_expected_count": 50.857799600640156,
+          "observed_rate": 0.04505229283990346,
+          "expected_rate": 0.040915365728592244,
+          "excess_percentage_points": 0.41369271113112177,
+          "observed_expected_ratio": 1.1011093763343847,
+          "null_count_95pct": [
+            39.0,
+            64.0
+          ],
+          "p": 0.2306,
+          "holm_p": 0.2306
+        }
+      }
+    },
+    "H": {
+      "n": 1055,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 44,
+          "null_expected_count": 45.35313436563437,
+          "observed_rate": 0.04170616113744076,
+          "expected_rate": 0.042988752953207934,
+          "excess_percentage_points": -0.12825918157671734,
+          "observed_expected_ratio": 0.9701644795985769,
+          "null_count_95pct": [
+            34.0,
+            57.0
+          ],
+          "p": 0.6085,
+          "holm_p": 0.6764
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 50,
+          "null_expected_count": 47.116899766899756,
+          "observed_rate": 0.04739336492890995,
+          "expected_rate": 0.04466056849943105,
+          "excess_percentage_points": 0.27327964294789037,
+          "observed_expected_ratio": 1.0611903636988795,
+          "null_count_95pct": [
+            36.0,
+            59.0
+          ],
+          "p": 0.3382,
+          "holm_p": 0.6764
+        }
+      }
+    },
+    "I": {
+      "n": 763,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 37,
+          "null_expected_count": 32.97121212121212,
+          "observed_rate": 0.04849279161205767,
+          "expected_rate": 0.04321259779975376,
+          "excess_percentage_points": 0.5280193812303907,
+          "observed_expected_ratio": 1.1221910757777676,
+          "null_count_95pct": [
+            24.0,
+            42.0
+          ],
+          "p": 0.217,
+          "holm_p": 0.434
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 26,
+          "null_expected_count": 30.70725108225108,
+          "observed_rate": 0.03407601572739188,
+          "expected_rate": 0.04024541426245227,
+          "excess_percentage_points": -0.6169398535060393,
+          "observed_expected_ratio": 0.8467055527164432,
+          "null_count_95pct": [
+            22.0,
+            40.0
+          ],
+          "p": 0.8776,
+          "holm_p": 0.8776
+        }
+      }
+    },
+    "J": {
+      "n": 1455,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 66,
+          "null_expected_count": 65.50074508824508,
+          "observed_rate": 0.04536082474226804,
+          "expected_rate": 0.045017694218725146,
+          "excess_percentage_points": 0.03431305235428986,
+          "observed_expected_ratio": 1.0076221256885292,
+          "null_count_95pct": [
+            52.0,
+            79.0
+          ],
+          "p": 0.4994,
+          "holm_p": 0.9988
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 68,
+          "null_expected_count": 68.0886211011211,
+          "observed_rate": 0.04673539518900344,
+          "expected_rate": 0.046796303162282546,
+          "excess_percentage_points": -0.006090797327911065,
+          "observed_expected_ratio": 0.9986984447667182,
+          "null_count_95pct": [
+            55.0,
+            81.0
+          ],
+          "p": 0.5269,
+          "holm_p": 0.9988
+        }
+      }
+    },
+    "K": {
+      "n": 1669,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 75,
+          "null_expected_count": 68.16301313066019,
+          "observed_rate": 0.04493708807669263,
+          "expected_rate": 0.04084063099500311,
+          "excess_percentage_points": 0.40964570816895207,
+          "observed_expected_ratio": 1.1003034718584717,
+          "null_count_95pct": [
+            54.0,
+            83.0
+          ],
+          "p": 0.1972,
+          "holm_p": 0.3944
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 70,
+          "null_expected_count": 73.04691370720784,
+          "observed_rate": 0.041941282204913125,
+          "expected_rate": 0.04376687459988486,
+          "excess_percentage_points": -0.1825592394971741,
+          "observed_expected_ratio": 0.958288262260871,
+          "null_count_95pct": [
+            59.0,
+            88.0
+          ],
+          "p": 0.679,
+          "holm_p": 0.679
+        }
+      }
+    },
+    "L": {
+      "n": 1647,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 79,
+          "null_expected_count": 69.88404935278,
+          "observed_rate": 0.04796599878567092,
+          "expected_rate": 0.04243111678978749,
+          "excess_percentage_points": 0.5534881995883427,
+          "observed_expected_ratio": 1.1304439386619112,
+          "null_count_95pct": [
+            56.0,
+            85.0
+          ],
+          "p": 0.1329,
+          "holm_p": 0.2658
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 75,
+          "null_expected_count": 70.58263677327146,
+          "observed_rate": 0.04553734061930783,
+          "expected_rate": 0.04285527430071127,
+          "excess_percentage_points": 0.2682066318596563,
+          "observed_expected_ratio": 1.062584276086457,
+          "null_count_95pct": [
+            56.0,
+            85.0
+          ],
+          "p": 0.288,
+          "holm_p": 0.288
+        }
+      }
+    },
+    "M": {
+      "n": 1871,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 91,
+          "null_expected_count": 81.51771310904437,
+          "observed_rate": 0.04863709246392304,
+          "expected_rate": 0.043569060988265296,
+          "excess_percentage_points": 0.5068031475657742,
+          "observed_expected_ratio": 1.1163217971813242,
+          "null_count_95pct": [
+            67.0,
+            97.0
+          ],
+          "p": 0.1222,
+          "holm_p": 0.2444
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 84,
+          "null_expected_count": 81.8366665412331,
+          "observed_rate": 0.04489577765900588,
+          "expected_rate": 0.0437395331593977,
+          "excess_percentage_points": 0.11562444996081774,
+          "observed_expected_ratio": 1.026434770014452,
+          "null_count_95pct": [
+            67.0,
+            97.0
+          ],
+          "p": 0.4111,
+          "holm_p": 0.4111
+        }
+      }
+    },
+    "pooled_small": {
+      "n": 309,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 13,
+          "null_expected_count": 12.083333333333332,
+          "observed_rate": 0.042071197411003236,
+          "expected_rate": 0.03910463861920172,
+          "excess_percentage_points": 0.2966558791801514,
+          "observed_expected_ratio": 1.0758620689655174,
+          "null_count_95pct": [
+            7.0,
+            17.0
+          ],
+          "p": 0.4297,
+          "holm_p": 0.4297
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 16,
+          "null_expected_count": 10.083333333333332,
+          "observed_rate": 0.05177993527508091,
+          "expected_rate": 0.03263214670981661,
+          "excess_percentage_points": 1.9147788565264297,
+          "observed_expected_ratio": 1.5867768595041325,
+          "null_count_95pct": [
+            6.0,
+            15.0
+          ],
+          "p": 0.0128,
+          "holm_p": 0.0256
+        }
+      }
+    }
+  },
+  "leave_one_group_out": {
+    "A": {
+      "n": 10012,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 480,
+          "null_expected_count": 434.1884977037066,
+          "observed_rate": 0.04794246903715541,
+          "expected_rate": 0.04336680959885204,
+          "excess_percentage_points": 0.45756594383033744,
+          "observed_expected_ratio": 1.1055106308402383,
+          "null_count_95pct": [
+            400.0,
+            470.0
+          ],
+          "p": 0.0076,
+          "holm_p": 0.0152
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 445,
+          "null_expected_count": 432.3201219059579,
+          "observed_rate": 0.04444666400319616,
+          "expected_rate": 0.043180195955449245,
+          "excess_percentage_points": 0.12664680477469162,
+          "observed_expected_ratio": 1.0293298355814222,
+          "null_count_95pct": [
+            398.0,
+            467.0
+          ],
+          "p": 0.2462,
+          "holm_p": 0.2462
+        }
+      }
+    },
+    "G": {
+      "n": 8885,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 411,
+          "null_expected_count": 379.9374862151951,
+          "observed_rate": 0.04625773776027012,
+          "expected_rate": 0.042761675432211044,
+          "excess_percentage_points": 0.34960623280590747,
+          "observed_expected_ratio": 1.0817569071539606,
+          "null_count_95pct": [
+            348.0,
+            414.0
+          ],
+          "p": 0.0378,
+          "holm_p": 0.0756
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 395,
+          "null_expected_count": 386.83136992436533,
+          "observed_rate": 0.04445694991558807,
+          "expected_rate": 0.043537576806343875,
+          "excess_percentage_points": 0.09193731092441944,
+          "observed_expected_ratio": 1.0211167726061923,
+          "null_count_95pct": [
+            354.0,
+            419.0
+          ],
+          "p": 0.3176,
+          "holm_p": 0.3176
+        }
+      }
+    },
+    "H": {
+      "n": 9073,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 442,
+          "null_expected_count": 393.29964905235795,
+          "observed_rate": 0.04871597046180977,
+          "expected_rate": 0.043348357660350265,
+          "excess_percentage_points": 0.5367612801459501,
+          "observed_expected_ratio": 1.1238250556922282,
+          "null_count_95pct": [
+            361.0,
+            427.0
+          ],
+          "p": 0.0028,
+          "holm_p": 0.0056
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 401,
+          "null_expected_count": 390.57226975810573,
+          "observed_rate": 0.04419706822440207,
+          "expected_rate": 0.043047753748275734,
+          "excess_percentage_points": 0.11493144761263382,
+          "observed_expected_ratio": 1.0266985934468735,
+          "null_count_95pct": [
+            358.0,
+            424.0
+          ],
+          "p": 0.2719,
+          "holm_p": 0.2719
+        }
+      }
+    },
+    "I": {
+      "n": 9365,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 449,
+          "null_expected_count": 405.68157129678025,
+          "observed_rate": 0.04794447410571276,
+          "expected_rate": 0.043318907773281394,
+          "excess_percentage_points": 0.4625566332431367,
+          "observed_expected_ratio": 1.1067793850352885,
+          "null_count_95pct": [
+            372.0,
+            441.0
+          ],
+          "p": 0.0078,
+          "holm_p": 0.0156
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 425,
+          "null_expected_count": 406.98191844275436,
+          "observed_rate": 0.04538174052322477,
+          "expected_rate": 0.04345775957744307,
+          "excess_percentage_points": 0.19239809457817017,
+          "observed_expected_ratio": 1.0442724375229953,
+          "null_count_95pct": [
+            374.0,
+            441.0
+          ],
+          "p": 0.1551,
+          "holm_p": 0.1551
+        }
+      }
+    },
+    "J": {
+      "n": 8673,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 420,
+          "null_expected_count": 373.15203832974726,
+          "observed_rate": 0.048426150121065374,
+          "expected_rate": 0.04302456339556639,
+          "excess_percentage_points": 0.540158672549899,
+          "observed_expected_ratio": 1.125546578493708,
+          "null_count_95pct": [
+            341.0,
+            406.0
+          ],
+          "p": 0.0032,
+          "holm_p": 0.0064
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 383,
+          "null_expected_count": 369.60054842388433,
+          "observed_rate": 0.04416003689611438,
+          "expected_rate": 0.04261507534000742,
+          "excess_percentage_points": 0.15449615561069602,
+          "observed_expected_ratio": 1.036253873629939,
+          "null_count_95pct": [
+            337.0,
+            402.0
+          ],
+          "p": 0.2128,
+          "holm_p": 0.2128
+        }
+      }
+    },
+    "K": {
+      "n": 8459,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 411,
+          "null_expected_count": 370.48977028733214,
+          "observed_rate": 0.048587303463766406,
+          "expected_rate": 0.04379829415856864,
+          "excess_percentage_points": 0.47890093051977617,
+          "observed_expected_ratio": 1.1093423704553307,
+          "null_count_95pct": [
+            339.0,
+            404.0
+          ],
+          "p": 0.0087,
+          "holm_p": 0.0174
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 381,
+          "null_expected_count": 364.6422558177976,
+          "observed_rate": 0.04504078496276156,
+          "expected_rate": 0.04310701688353205,
+          "excess_percentage_points": 0.19337680792295064,
+          "observed_expected_ratio": 1.044859705426943,
+          "null_count_95pct": [
+            334.0,
+            397.0
+          ],
+          "p": 0.1665,
+          "holm_p": 0.1665
+        }
+      }
+    },
+    "L": {
+      "n": 8481,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 407,
+          "null_expected_count": 368.76873406521236,
+          "observed_rate": 0.04798962386511025,
+          "expected_rate": 0.04348175145209437,
+          "excess_percentage_points": 0.4507872413015876,
+          "observed_expected_ratio": 1.1036727422993158,
+          "null_count_95pct": [
+            337.0,
+            402.0
+          ],
+          "p": 0.011,
+          "holm_p": 0.022
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 376,
+          "null_expected_count": 367.106532751734,
+          "observed_rate": 0.04433439452894706,
+          "expected_rate": 0.04328576025842872,
+          "excess_percentage_points": 0.10486342705183359,
+          "observed_expected_ratio": 1.024225848506707,
+          "null_count_95pct": [
+            336.0,
+            399.0
+          ],
+          "p": 0.304,
+          "holm_p": 0.304
+        }
+      }
+    },
+    "M": {
+      "n": 8257,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 395,
+          "null_expected_count": 357.135070308948,
+          "observed_rate": 0.0478381978926971,
+          "expected_rate": 0.043252400424966454,
+          "excess_percentage_points": 0.45857974677306523,
+          "observed_expected_ratio": 1.1060241147930279,
+          "null_count_95pct": [
+            326.0,
+            390.0
+          ],
+          "p": 0.0131,
+          "holm_p": 0.0262
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 367,
+          "null_expected_count": 355.85250298377235,
+          "observed_rate": 0.04444713576359453,
+          "expected_rate": 0.04309706951480833,
+          "excess_percentage_points": 0.13500662487861992,
+          "observed_expected_ratio": 1.0313261728462144,
+          "null_count_95pct": [
+            325.0,
+            387.0
+          ],
+          "p": 0.2516,
+          "holm_p": 0.2516
+        }
+      }
+    },
+    "pooled_small": {
+      "n": 9819,
+      "directions": {
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 473,
+          "null_expected_count": 426.569450084659,
+          "observed_rate": 0.04817191159995926,
+          "expected_rate": 0.04344326816220175,
+          "excess_percentage_points": 0.4728643437757509,
+          "observed_expected_ratio": 1.108846402165289,
+          "null_count_95pct": [
+            392.0,
+            463.0
+          ],
+          "p": 0.0055,
+          "holm_p": 0.011
+        },
+        "female_Ascendant_conj_male_Moon": {
+          "observed_count": 435,
+          "null_expected_count": 427.60583619167215,
+          "observed_rate": 0.04430186373357776,
+          "expected_rate": 0.04354881721068053,
+          "excess_percentage_points": 0.07530465228972244,
+          "observed_expected_ratio": 1.0172920086268735,
+          "null_count_95pct": [
+            393.95000000000005,
+            462.0
+          ],
+          "p": 0.3473,
+          "holm_p": 0.3473
+        }
+      }
+    }
+  }
+}

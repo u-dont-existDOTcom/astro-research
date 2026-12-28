@@ -1,0 +1,64 @@
+{
+  "status": "post-freeze historical-direction clarification, exploratory",
+  "n": 10128,
+  "permutations": 9999,
+  "frozen_primary_exactly_reproduced": true,
+  "historical_direction": {
+    "female_Moon_conj_male_Sun": {
+      "observed_count": 439,
+      "null_expected_count": 446.9308191292711,
+      "observed_rate": 0.04334518167456556,
+      "expected_rate": 0.04412824043535457,
+      "excess_percentage_points": -0.07830587607890079,
+      "observed_expected_ratio": 0.9822549289737453,
+      "null_count_95pct": [
+        411.0,
+        482.0
+      ],
+      "p": 0.6773,
+      "holm_p": 0.986
+    },
+    "female_Moon_conj_male_Moon": {
+      "observed_count": 455,
+      "null_expected_count": 446.1781692593612,
+      "observed_rate": 0.04492496050552922,
+      "expected_rate": 0.04405392666462887,
+      "excess_percentage_points": 0.08710338409003557,
+      "observed_expected_ratio": 1.0197719909857597,
+      "null_count_95pct": [
+        412.0,
+        482.0
+      ],
+      "p": 0.3231,
+      "holm_p": 0.986
+    },
+    "female_Ascendant_conj_male_Moon": {
+      "observed_count": 451,
+      "null_expected_count": 437.6891695250054,
+      "observed_rate": 0.04453001579778831,
+      "expected_rate": 0.043215755284854405,
+      "excess_percentage_points": 0.1314260512933905,
+      "observed_expected_ratio": 1.0304116057736588,
+      "null_count_95pct": [
+        404.0,
+        473.0
+      ],
+      "p": 0.2465,
+      "holm_p": 0.986
+    },
+    "combined_three": {
+      "observed_count": 1345,
+      "null_expected_count": 1330.7981579136376,
+      "observed_rate": 0.1328001579778831,
+      "expected_rate": 0.13139792238483783,
+      "excess_percentage_points": 0.14022355930452582,
+      "observed_expected_ratio": 1.0106716724861022,
+      "null_count_95pct": [
+        1270.0,
+        1393.0
+      ],
+      "p": 0.3363,
+      "holm_p": 0.986
+    }
+  }
+}

@@ -20,6 +20,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Completed
 
+- Draft PR #58 freezes and evaluates Jung's three lunar conjunctions on matched Gauquelin co-parent records; one directional Moon–Ascendant endpoint passes the four-endpoint correction, but the combined result, exact historical-direction composite and all 50 exploratory aspects after correction do not. [Results and limitations](../docs/jung-marriage-replication-results.md). No individual birth data is committed.
+
 - Interval-aware timing controls, common circular-shift nulls, chart-decoy aggregation and alert-episode definitions were merged in PR #53.
 - Public AstroHD source and method documentation is separated from participant-derived behavioral results.
 - Mastro public-source method notes distinguish published descriptions from private software demonstrations and person-specific results.
@@ -32,6 +34,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - No independent blinded human predictive validation is certified by this public repository checkpoint.
 
 ## Remaining
+
+- PR #58 follow-up: [diagnose Moon–Ascendant by source group and audit earlier replications](../docs/jung-marriage-source-diagnostics.md); eight of nine groups positive and leave-one-group-out estimates positive. Independent replication remains open. [Researcher expectancy evidence map and proposed discriminating study](../docs/researcher-expectancy-randomness-and-remote-viewing.md) records intention, guessing, and investigator effects separately; no new human tests executed. Recover Müller's original paper and a genuinely separate timed-birth comparison cohort. [Individual differences and mental-state moderators](../docs/psi-individual-differences-and-state.md) adds a targeted source map and candidate repeated-session, state, feedback and timing controls; no new participants or private evidence.
 
 - Review and merge the expanded timing-method source work only after the rewritten PR #54 head passes hosted checks.
 - Continue the separate PR #52 interview-instrument review; do not use the draft instrument for confirmatory recruitment before independent review and cognitive pretesting.
