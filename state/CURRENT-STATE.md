@@ -35,6 +35,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Remaining
 
+- PR #58 follow-up: [diagnose Moon–Ascendant by source group and audit earlier replications](../docs/jung-marriage-source-diagnostics.md); eight of nine groups positive and leave-one-group-out estimates positive. Independent replication remains open. [Researcher expectancy evidence map and proposed discriminating study](../docs/researcher-expectancy-randomness-and-remote-viewing.md) records intention, guessing, and investigator effects separately; no new human tests executed. Recover Müller's original paper and a genuinely separate timed-birth comparison cohort.
+
 - Review and merge the expanded timing-method source work only after the rewritten PR #54 head passes hosted checks.
 - Continue the separate PR #52 interview-instrument review; do not use the draft instrument for confirmatory recruitment before independent review and cognitive pretesting.
 
