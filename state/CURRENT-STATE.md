@@ -44,6 +44,10 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 - [Mastro public-source methods](../docs/mastro/README.md)
 - [Completion-claim audit](COMPLETION-CLAIM-AUDIT-20261122.md)
 
+## Parallel methodological investigation (draft)
+
+- [Researcher expectancy and blinded outcomes](../docs/researcher-expectancy-and-blinded-outcomes-20261228.md): bounded source scan and proposed separately controlled experiment; public data sources identified; raw data reanalysis and new experiments not completed. This does not alter the existing astrology validation criteria.
+
 ## Next safe action
 
 Continue public source collation and synthetic implementation tests on the active task branch. Keep private person-level evidence outside this repository and do not score private event histories during source review.
