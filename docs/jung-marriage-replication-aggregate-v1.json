@@ -1,0 +1,1248 @@
+{
+  "schema": 1,
+  "archive_sha256": "ef07ec5dd095f1b125a10a227f7e4dfd5f6c94182f7fb2c354d3f542dc303904",
+  "numpy": "2.3.5",
+  "swisseph": "2.10.03",
+  "audit": {
+    "source_rows": 20916,
+    "exact_duplicate_couple_profiles": 341,
+    "deduplicated_pairs": 20575,
+    "zero_zone_pairs": 20306,
+    "nonzero_zone_pairs": 269
+  },
+  "orb_degrees": 8.0,
+  "protocol": "jung-marriage-replication-protocol-v1",
+  "seed": 20261228,
+  "primary": {
+    "n": 10128,
+    "n_input": 20306,
+    "singleton_pairs": 10178,
+    "strata": 12537,
+    "informative_strata": 2359,
+    "permutations": 9999,
+    "primary": {
+      "female_Moon_conj_male_Sun": {
+        "observed_count": 439,
+        "null_expected_count": 446.9308191292711,
+        "observed_rate": 0.04334518167456556,
+        "expected_rate": 0.04412824043535457,
+        "excess_percentage_points": -0.07830587607890079,
+        "observed_expected_ratio": 0.9822549289737453,
+        "null_count_95pct": [
+          411.0,
+          482.0
+        ],
+        "p": 0.6773,
+        "holm_p": 0.6773
+      },
+      "female_Moon_conj_male_Moon": {
+        "observed_count": 455,
+        "null_expected_count": 446.1781692593612,
+        "observed_rate": 0.04492496050552922,
+        "expected_rate": 0.04405392666462887,
+        "excess_percentage_points": 0.08710338409003557,
+        "observed_expected_ratio": 1.0197719909857597,
+        "null_count_95pct": [
+          412.0,
+          482.0
+        ],
+        "p": 0.3231,
+        "holm_p": 0.6462
+      },
+      "female_Moon_conj_male_Ascendant": {
+        "observed_count": 486,
+        "null_expected_count": 438.65278341799234,
+        "observed_rate": 0.04798578199052133,
+        "expected_rate": 0.04331089883668961,
+        "excess_percentage_points": 0.467488315383172,
+        "observed_expected_ratio": 1.1079378004012128,
+        "null_count_95pct": [
+          404.0,
+          475.0
+        ],
+        "p": 0.0042,
+        "holm_p": 0.0168
+      },
+      "combined_three": {
+        "observed_count": 1380,
+        "null_expected_count": 1331.7617718066247,
+        "observed_rate": 0.1362559241706161,
+        "expected_rate": 0.13149306593667306,
+        "excess_percentage_points": 0.47628582339430625,
+        "observed_expected_ratio": 1.0362213642218736,
+        "null_count_95pct": [
+          1270.0,
+          1394.0
+        ],
+        "p": 0.0648,
+        "holm_p": 0.1944
+      }
+    },
+    "secondary_50": {
+      "female_Sun_conj_male_Sun": {
+        "observed_count": 445,
+        "null_expected_count": 449.82564025671616,
+        "observed_rate": 0.04393759873617693,
+        "expected_rate": 0.04441406400638983,
+        "excess_percentage_points": -0.047646527021289055,
+        "observed_expected_ratio": 0.9892721983256397,
+        "null_count_95pct": [
+          415.0,
+          486.0
+        ],
+        "p": 0.8043,
+        "holm_p": 1.0
+      },
+      "female_Sun_opp_male_Sun": {
+        "observed_count": 493,
+        "null_expected_count": 458.73359079431066,
+        "observed_rate": 0.04867693522906793,
+        "expected_rate": 0.04529360098680003,
+        "excess_percentage_points": 0.3383334242267905,
+        "observed_expected_ratio": 1.0746978418265731,
+        "null_count_95pct": [
+          423.0,
+          495.0
+        ],
+        "p": 0.0654,
+        "holm_p": 1.0
+      },
+      "female_Sun_conj_male_Moon": {
+        "observed_count": 465,
+        "null_expected_count": 460.63053642693734,
+        "observed_rate": 0.04591232227488152,
+        "expected_rate": 0.04548089814641956,
+        "excess_percentage_points": 0.0431424128461953,
+        "observed_expected_ratio": 1.0094858313279795,
+        "null_count_95pct": [
+          425.0,
+          497.0
+        ],
+        "p": 0.8249,
+        "holm_p": 1.0
+      },
+      "female_Sun_opp_male_Moon": {
+        "observed_count": 454,
+        "null_expected_count": 450.994847923834,
+        "observed_rate": 0.044826224328594,
+        "expected_rate": 0.0445295071014844,
+        "excess_percentage_points": 0.029671722710959563,
+        "observed_expected_ratio": 1.0066633844931938,
+        "null_count_95pct": [
+          415.0,
+          487.0
+        ],
+        "p": 0.8651,
+        "holm_p": 1.0
+      },
+      "female_Sun_conj_male_Mars": {
+        "observed_count": 460,
+        "null_expected_count": 458.58628518454367,
+        "observed_rate": 0.04541864139020537,
+        "expected_rate": 0.04527905659405052,
+        "excess_percentage_points": 0.013958479615485096,
+        "observed_expected_ratio": 1.0030827673245557,
+        "null_count_95pct": [
+          424.0,
+          494.0
+        ],
+        "p": 0.9564,
+        "holm_p": 1.0
+      },
+      "female_Sun_opp_male_Mars": {
+        "observed_count": 432,
+        "null_expected_count": 440.1116245682421,
+        "observed_rate": 0.04265402843601896,
+        "expected_rate": 0.043454939234621064,
+        "excess_percentage_points": -0.08009107986021051,
+        "observed_expected_ratio": 0.9815691653766251,
+        "null_count_95pct": [
+          407.0,
+          474.0
+        ],
+        "p": 0.6464,
+        "holm_p": 1.0
+      },
+      "female_Sun_conj_male_Venus": {
+        "observed_count": 464,
+        "null_expected_count": 432.2290484713086,
+        "observed_rate": 0.045813586097946286,
+        "expected_rate": 0.04267664380640883,
+        "excess_percentage_points": 0.313694229153746,
+        "observed_expected_ratio": 1.073504896630751,
+        "null_count_95pct": [
+          398.0,
+          467.0
+        ],
+        "p": 0.078,
+        "holm_p": 1.0
+      },
+      "female_Sun_opp_male_Venus": {
+        "observed_count": 510,
+        "null_expected_count": 460.1115933945656,
+        "observed_rate": 0.050355450236966824,
+        "expected_rate": 0.045429659695356006,
+        "excess_percentage_points": 0.49257905416108205,
+        "observed_expected_ratio": 1.1084267541214787,
+        "null_count_95pct": [
+          425.0,
+          496.0
+        ],
+        "p": 0.0052,
+        "holm_p": 0.26
+      },
+      "female_Moon_conj_male_Sun": {
+        "observed_count": 439,
+        "null_expected_count": 446.9308191292711,
+        "observed_rate": 0.04334518167456556,
+        "expected_rate": 0.04412824043535457,
+        "excess_percentage_points": -0.07830587607890079,
+        "observed_expected_ratio": 0.9822549289737453,
+        "null_count_95pct": [
+          411.0,
+          482.0
+        ],
+        "p": 0.6801,
+        "holm_p": 1.0
+      },
+      "female_Moon_opp_male_Sun": {
+        "observed_count": 456,
+        "null_expected_count": 456.72570082136644,
+        "observed_rate": 0.045023696682464455,
+        "expected_rate": 0.045095349607164936,
+        "excess_percentage_points": -0.007165292470047837,
+        "observed_expected_ratio": 0.9984110795165209,
+        "null_count_95pct": [
+          420.0,
+          493.0
+        ],
+        "p": 0.9776,
+        "holm_p": 1.0
+      },
+      "female_Moon_conj_male_Moon": {
+        "observed_count": 455,
+        "null_expected_count": 446.1781692593612,
+        "observed_rate": 0.04492496050552922,
+        "expected_rate": 0.04405392666462887,
+        "excess_percentage_points": 0.08710338409003557,
+        "observed_expected_ratio": 1.0197719909857597,
+        "null_count_95pct": [
+          412.0,
+          482.0
+        ],
+        "p": 0.6421,
+        "holm_p": 1.0
+      },
+      "female_Moon_opp_male_Moon": {
+        "observed_count": 413,
+        "null_expected_count": 440.1238850245041,
+        "observed_rate": 0.04077804107424961,
+        "expected_rate": 0.04345614978519985,
+        "excess_percentage_points": -0.26781087109502455,
+        "observed_expected_ratio": 0.9383721585048856,
+        "null_count_95pct": [
+          406.0,
+          475.0
+        ],
+        "p": 0.1317,
+        "holm_p": 1.0
+      },
+      "female_Moon_conj_male_Mars": {
+        "observed_count": 460,
+        "null_expected_count": 448.89776764343327,
+        "observed_rate": 0.04541864139020537,
+        "expected_rate": 0.04432244941187137,
+        "excess_percentage_points": 0.1096191978333998,
+        "observed_expected_ratio": 1.0247322066555373,
+        "null_count_95pct": [
+          415.0,
+          484.0
+        ],
+        "p": 0.5369,
+        "holm_p": 1.0
+      },
+      "female_Moon_opp_male_Mars": {
+        "observed_count": 471,
+        "null_expected_count": 470.2329934685198,
+        "observed_rate": 0.04650473933649289,
+        "expected_rate": 0.046429008043890184,
+        "excess_percentage_points": 0.0075731292602705955,
+        "observed_expected_ratio": 1.0016311201938908,
+        "null_count_95pct": [
+          435.0,
+          505.0
+        ],
+        "p": 0.9778,
+        "holm_p": 1.0
+      },
+      "female_Moon_conj_male_Venus": {
+        "observed_count": 456,
+        "null_expected_count": 453.6558490958646,
+        "observed_rate": 0.045023696682464455,
+        "expected_rate": 0.04479224418403086,
+        "excess_percentage_points": 0.023145249843359042,
+        "observed_expected_ratio": 1.0051672449695233,
+        "null_count_95pct": [
+          419.0,
+          488.0499999999993
+        ],
+        "p": 0.9113,
+        "holm_p": 1.0
+      },
+      "female_Moon_opp_male_Venus": {
+        "observed_count": 483,
+        "null_expected_count": 471.26055444383616,
+        "observed_rate": 0.04768957345971564,
+        "expected_rate": 0.04653046548616076,
+        "excess_percentage_points": 0.11591079735548819,
+        "observed_expected_ratio": 1.024910732386712,
+        "null_count_95pct": [
+          436.0,
+          506.0
+        ],
+        "p": 0.5236,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Sun": {
+        "observed_count": 445,
+        "null_expected_count": 430.75047800926285,
+        "observed_rate": 0.04393759873617693,
+        "expected_rate": 0.04253065541165708,
+        "excess_percentage_points": 0.1406943324519861,
+        "observed_expected_ratio": 1.033080687586447,
+        "null_count_95pct": [
+          398.0,
+          465.0
+        ],
+        "p": 0.4158,
+        "holm_p": 1.0
+      },
+      "female_Mars_opp_male_Sun": {
+        "observed_count": 462,
+        "null_expected_count": 472.2300520643788,
+        "observed_rate": 0.04561611374407583,
+        "expected_rate": 0.046626189974760944,
+        "excess_percentage_points": -0.10100762306851116,
+        "observed_expected_ratio": 0.9783367195296919,
+        "null_count_95pct": [
+          438.0,
+          508.0
+        ],
+        "p": 0.5786,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Moon": {
+        "observed_count": 427,
+        "null_expected_count": 438.4704950922831,
+        "observed_rate": 0.04216034755134281,
+        "expected_rate": 0.043292900384309156,
+        "excess_percentage_points": -0.1132552832966341,
+        "observed_expected_ratio": 0.9738397561052108,
+        "null_count_95pct": [
+          406.0,
+          473.0
+        ],
+        "p": 0.5221,
+        "holm_p": 1.0
+      },
+      "female_Mars_opp_male_Moon": {
+        "observed_count": 438,
+        "null_expected_count": 448.08338301705174,
+        "observed_rate": 0.043246445497630334,
+        "expected_rate": 0.04424204018730764,
+        "excess_percentage_points": -0.09955946896773049,
+        "observed_expected_ratio": 0.9774966370117143,
+        "null_count_95pct": [
+          414.0,
+          482.0
+        ],
+        "p": 0.5587,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Mars": {
+        "observed_count": 532,
+        "null_expected_count": 511.46811080216645,
+        "observed_rate": 0.05252764612954187,
+        "expected_rate": 0.050500405884890055,
+        "excess_percentage_points": 0.2027240244651812,
+        "observed_expected_ratio": 1.0401430485385141,
+        "null_count_95pct": [
+          477.0,
+          546.0
+        ],
+        "p": 0.2484,
+        "holm_p": 1.0
+      },
+      "female_Mars_opp_male_Mars": {
+        "observed_count": 436,
+        "null_expected_count": 425.7351834869636,
+        "observed_rate": 0.043048973143759876,
+        "expected_rate": 0.04203546440432105,
+        "excess_percentage_points": 0.10135087394388238,
+        "observed_expected_ratio": 1.024110801529164,
+        "null_count_95pct": [
+          394.0,
+          458.0
+        ],
+        "p": 0.5395,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Venus": {
+        "observed_count": 453,
+        "null_expected_count": 440.20362048941763,
+        "observed_rate": 0.044727488151658765,
+        "expected_rate": 0.04346402256017157,
+        "excess_percentage_points": 0.1263465591487201,
+        "observed_expected_ratio": 1.0290692282275085,
+        "null_count_95pct": [
+          407.0,
+          473.0
+        ],
+        "p": 0.4642,
+        "holm_p": 1.0
+      },
+      "female_Mars_opp_male_Venus": {
+        "observed_count": 458,
+        "null_expected_count": 457.31912705887163,
+        "observed_rate": 0.04522116903633491,
+        "expected_rate": 0.04515394224514925,
+        "excess_percentage_points": 0.006722679118566061,
+        "observed_expected_ratio": 1.0014888354779894,
+        "null_count_95pct": [
+          423.0,
+          491.0
+        ],
+        "p": 0.9754,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Sun": {
+        "observed_count": 429,
+        "null_expected_count": 446.75122691206286,
+        "observed_rate": 0.04235781990521327,
+        "expected_rate": 0.04411050818642011,
+        "excess_percentage_points": -0.17526882812068387,
+        "observed_expected_ratio": 0.9602659694193588,
+        "null_count_95pct": [
+          413.0,
+          483.0
+        ],
+        "p": 0.3243,
+        "holm_p": 1.0
+      },
+      "female_Venus_opp_male_Sun": {
+        "observed_count": 454,
+        "null_expected_count": 459.6402242880958,
+        "observed_rate": 0.044826224328594,
+        "expected_rate": 0.0453831185118578,
+        "excess_percentage_points": -0.055689418326380274,
+        "observed_expected_ratio": 0.9877290454793605,
+        "null_count_95pct": [
+          425.0,
+          495.0
+        ],
+        "p": 0.7578,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Moon": {
+        "observed_count": 459,
+        "null_expected_count": 455.96499673357255,
+        "observed_rate": 0.045319905213270145,
+        "expected_rate": 0.045020240593757165,
+        "excess_percentage_points": 0.02996646195129791,
+        "observed_expected_ratio": 1.0066562198593523,
+        "null_count_95pct": [
+          421.0,
+          491.0
+        ],
+        "p": 0.872,
+        "holm_p": 1.0
+      },
+      "female_Venus_opp_male_Moon": {
+        "observed_count": 487,
+        "null_expected_count": 457.02941105592026,
+        "observed_rate": 0.048084518167456555,
+        "expected_rate": 0.04512533679462088,
+        "excess_percentage_points": 0.2959181372835677,
+        "observed_expected_ratio": 1.0655769371052854,
+        "null_count_95pct": [
+          422.0,
+          492.0
+        ],
+        "p": 0.0997,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Mars": {
+        "observed_count": 467,
+        "null_expected_count": 455.3902511918765,
+        "observed_rate": 0.04610979462875198,
+        "expected_rate": 0.04496349241625953,
+        "excess_percentage_points": 0.11463022124924493,
+        "observed_expected_ratio": 1.0254940653159301,
+        "null_count_95pct": [
+          421.0,
+          490.0
+        ],
+        "p": 0.5205,
+        "holm_p": 1.0
+      },
+      "female_Venus_opp_male_Mars": {
+        "observed_count": 446,
+        "null_expected_count": 449.1012652981692,
+        "observed_rate": 0.044036334913112166,
+        "expected_rate": 0.044342541992315285,
+        "excess_percentage_points": -0.030620707920312105,
+        "observed_expected_ratio": 0.9930945077696225,
+        "null_count_95pct": [
+          416.0,
+          483.0
+        ],
+        "p": 0.8637,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Venus": {
+        "observed_count": 471,
+        "null_expected_count": 467.91663382626996,
+        "observed_rate": 0.04650473933649289,
+        "expected_rate": 0.04620029954840738,
+        "excess_percentage_points": 0.030443978808550966,
+        "observed_expected_ratio": 1.0065895630777573,
+        "null_count_95pct": [
+          433.0,
+          504.0
+        ],
+        "p": 0.8638,
+        "holm_p": 1.0
+      },
+      "female_Venus_opp_male_Venus": {
+        "observed_count": 452,
+        "null_expected_count": 427.8267304934487,
+        "observed_rate": 0.04462875197472354,
+        "expected_rate": 0.04224197575962171,
+        "excess_percentage_points": 0.2386776215101829,
+        "observed_expected_ratio": 1.0565024758473371,
+        "null_count_95pct": [
+          394.0,
+          462.0
+        ],
+        "p": 0.1698,
+        "holm_p": 1.0
+      },
+      "female_Sun_conj_male_Ascendant": {
+        "observed_count": 433,
+        "null_expected_count": 439.84465210572023,
+        "observed_rate": 0.042752764612954186,
+        "expected_rate": 0.043428579394324665,
+        "excess_percentage_points": -0.06758147813704807,
+        "observed_expected_ratio": 0.9844384782832939,
+        "null_count_95pct": [
+          404.0,
+          476.0
+        ],
+        "p": 0.7183,
+        "holm_p": 1.0
+      },
+      "female_Sun_conj_male_Descendant": {
+        "observed_count": 441,
+        "null_expected_count": 451.4976053229536,
+        "observed_rate": 0.04354265402843602,
+        "expected_rate": 0.04457914744499936,
+        "excess_percentage_points": -0.10364934165633467,
+        "observed_expected_ratio": 0.9767493665543482,
+        "null_count_95pct": [
+          417.0,
+          487.0499999999993
+        ],
+        "p": 0.5861,
+        "holm_p": 1.0
+      },
+      "female_Moon_conj_male_Ascendant": {
+        "observed_count": 486,
+        "null_expected_count": 438.65278341799234,
+        "observed_rate": 0.04798578199052133,
+        "expected_rate": 0.04331089883668961,
+        "excess_percentage_points": 0.467488315383172,
+        "observed_expected_ratio": 1.1079378004012128,
+        "null_count_95pct": [
+          404.0,
+          475.0
+        ],
+        "p": 0.0078,
+        "holm_p": 0.3822
+      },
+      "female_Moon_conj_male_Descendant": {
+        "observed_count": 470,
+        "null_expected_count": 457.7067872701774,
+        "observed_rate": 0.04640600315955766,
+        "expected_rate": 0.04519221833236349,
+        "excess_percentage_points": 0.12137848271941731,
+        "observed_expected_ratio": 1.0268582705603753,
+        "null_count_95pct": [
+          422.0,
+          494.0
+        ],
+        "p": 0.5156,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Ascendant": {
+        "observed_count": 506,
+        "null_expected_count": 465.6587215287292,
+        "observed_rate": 0.04996050552922591,
+        "expected_rate": 0.04597736192029317,
+        "excess_percentage_points": 0.3983143608932742,
+        "observed_expected_ratio": 1.0866327131999867,
+        "null_count_95pct": [
+          431.0,
+          501.0
+        ],
+        "p": 0.0254,
+        "holm_p": 1.0
+      },
+      "female_Mars_conj_male_Descendant": {
+        "observed_count": 410,
+        "null_expected_count": 412.1986661901909,
+        "observed_rate": 0.04048183254344392,
+        "expected_rate": 0.040698920437420114,
+        "excess_percentage_points": -0.02170878939761967,
+        "observed_expected_ratio": 0.994666003627541,
+        "null_count_95pct": [
+          379.0,
+          446.0
+        ],
+        "p": 0.9077,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Ascendant": {
+        "observed_count": 469,
+        "null_expected_count": 466.52983300239504,
+        "observed_rate": 0.046307266982622435,
+        "expected_rate": 0.04606337213688735,
+        "excess_percentage_points": 0.02438948457350872,
+        "observed_expected_ratio": 1.0052947675000932,
+        "null_count_95pct": [
+          431.0,
+          503.0
+        ],
+        "p": 0.9125,
+        "holm_p": 1.0
+      },
+      "female_Venus_conj_male_Descendant": {
+        "observed_count": 410,
+        "null_expected_count": 434.3688990575987,
+        "observed_rate": 0.04048183254344392,
+        "expected_rate": 0.04288792447251172,
+        "excess_percentage_points": -0.24060919290678018,
+        "observed_expected_ratio": 0.9438981494520691,
+        "null_count_95pct": [
+          400.0,
+          469.0
+        ],
+        "p": 0.1722,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Sun": {
+        "observed_count": 426,
+        "null_expected_count": 443.703699443831,
+        "observed_rate": 0.04206161137440758,
+        "expected_rate": 0.0438096069751018,
+        "excess_percentage_points": -0.1747995600694214,
+        "observed_expected_ratio": 0.9601001761625562,
+        "null_count_95pct": [
+          409.0,
+          478.0
+        ],
+        "p": 0.3345,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Moon": {
+        "observed_count": 451,
+        "null_expected_count": 437.6891695250054,
+        "observed_rate": 0.04453001579778831,
+        "expected_rate": 0.043215755284854405,
+        "excess_percentage_points": 0.1314260512933905,
+        "observed_expected_ratio": 1.0304116057736588,
+        "null_count_95pct": [
+          404.0,
+          473.0
+        ],
+        "p": 0.4711,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Mars": {
+        "observed_count": 486,
+        "null_expected_count": 469.5445378580827,
+        "observed_rate": 0.04798578199052133,
+        "expected_rate": 0.04636103256892602,
+        "excess_percentage_points": 0.16247494215953082,
+        "observed_expected_ratio": 1.0350455831452796,
+        "null_count_95pct": [
+          436.0,
+          504.0
+        ],
+        "p": 0.3727,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Venus": {
+        "observed_count": 480,
+        "null_expected_count": 466.17961896634495,
+        "observed_rate": 0.04739336492890995,
+        "expected_rate": 0.046028793341858706,
+        "excess_percentage_points": 0.13645715870512493,
+        "observed_expected_ratio": 1.0296460430086987,
+        "null_count_95pct": [
+          431.0,
+          502.0
+        ],
+        "p": 0.4522,
+        "holm_p": 1.0
+      },
+      "female_Descendant_conj_male_Sun": {
+        "observed_count": 472,
+        "null_expected_count": 449.5474849926475,
+        "observed_rate": 0.04660347551342812,
+        "expected_rate": 0.04438660001902128,
+        "excess_percentage_points": 0.221687549440684,
+        "observed_expected_ratio": 1.0499447016319525,
+        "null_count_95pct": [
+          414.0,
+          486.0
+        ],
+        "p": 0.2272,
+        "holm_p": 1.0
+      },
+      "female_Descendant_conj_male_Moon": {
+        "observed_count": 420,
+        "null_expected_count": 447.42289848524376,
+        "observed_rate": 0.041469194312796206,
+        "expected_rate": 0.04417682646971206,
+        "excess_percentage_points": -0.27076321569158535,
+        "observed_expected_ratio": 0.938709219894457,
+        "null_count_95pct": [
+          412.0,
+          483.0
+        ],
+        "p": 0.1409,
+        "holm_p": 1.0
+      },
+      "female_Descendant_conj_male_Mars": {
+        "observed_count": 444,
+        "null_expected_count": 436.5811076049852,
+        "observed_rate": 0.04383886255924171,
+        "expected_rate": 0.0431063494870641,
+        "excess_percentage_points": 0.07325130721776046,
+        "observed_expected_ratio": 1.0169931594972437,
+        "null_count_95pct": [
+          403.0,
+          470.0
+        ],
+        "p": 0.6814,
+        "holm_p": 1.0
+      },
+      "female_Descendant_conj_male_Venus": {
+        "observed_count": 470,
+        "null_expected_count": 448.86945725842793,
+        "observed_rate": 0.04640600315955766,
+        "expected_rate": 0.04431965415268838,
+        "excess_percentage_points": 0.20863490068692803,
+        "observed_expected_ratio": 1.0470750290532835,
+        "null_count_95pct": [
+          414.0,
+          484.0
+        ],
+        "p": 0.2425,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Ascendant": {
+        "observed_count": 510,
+        "null_expected_count": 513.8527511961722,
+        "observed_rate": 0.050355450236966824,
+        "expected_rate": 0.0507358561607595,
+        "excess_percentage_points": -0.03804059237926759,
+        "observed_expected_ratio": 0.9925022271707146,
+        "null_count_95pct": [
+          476.0,
+          553.0
+        ],
+        "p": 0.8583,
+        "holm_p": 1.0
+      },
+      "female_Ascendant_conj_male_Descendant": {
+        "observed_count": 385,
+        "null_expected_count": 387.57994249902146,
+        "observed_rate": 0.03801342812006319,
+        "expected_rate": 0.03826816177912929,
+        "excess_percentage_points": -0.025473365906609955,
+        "observed_expected_ratio": 0.993343457139741,
+        "null_count_95pct": [
+          355.0,
+          420.0
+        ],
+        "p": 0.8811,
+        "holm_p": 1.0
+      }
+    }
+  },
+  "sensitivity": {
+    "geo1_exact_year": {
+      "n": 9135,
+      "n_input": 20306,
+      "singleton_pairs": 11171,
+      "strata": 13222,
+      "informative_strata": 2051,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 396,
+          "null_expected_count": 403.1952409905195,
+          "observed_rate": 0.04334975369458128,
+          "expected_rate": 0.044137410070117074,
+          "excess_percentage_points": -0.07876563755357957,
+          "observed_expected_ratio": 0.9821544496089708,
+          "null_count_95pct": [
+            369.0,
+            436.0
+          ],
+          "p": 0.6725,
+          "holm_p": 0.6725
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 417,
+          "null_expected_count": 402.1364778625227,
+          "observed_rate": 0.04564860426929392,
+          "expected_rate": 0.04402150824986565,
+          "excess_percentage_points": 0.16270960194282733,
+          "observed_expected_ratio": 1.0369613873789352,
+          "null_count_95pct": [
+            368.0,
+            438.0
+          ],
+          "p": 0.206,
+          "holm_p": 0.412
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 445,
+          "null_expected_count": 401.4168035395977,
+          "observed_rate": 0.04871373836891078,
+          "expected_rate": 0.043942726167443644,
+          "excess_percentage_points": 0.4771012201467136,
+          "observed_expected_ratio": 1.1085734231255295,
+          "null_count_95pct": [
+            367.0,
+            437.04999999999995
+          ],
+          "p": 0.0085,
+          "holm_p": 0.034
+        },
+        "combined_three": {
+          "observed_count": 1258,
+          "null_expected_count": 1206.74852239264,
+          "observed_rate": 0.137712096332786,
+          "expected_rate": 0.1321016444874264,
+          "excess_percentage_points": 0.5610451845359595,
+          "observed_expected_ratio": 1.0424707191733227,
+          "null_count_95pct": [
+            1148.0,
+            1267.0
+          ],
+          "p": 0.0495,
+          "holm_p": 0.14850000000000002
+        }
+      }
+    },
+    "geo5_exact_year": {
+      "n": 14221,
+      "n_input": 20306,
+      "singleton_pairs": 6085,
+      "strata": 9170,
+      "informative_strata": 3085,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 627,
+          "null_expected_count": 640.3556069375204,
+          "observed_rate": 0.04408972646086773,
+          "expected_rate": 0.04502887328159204,
+          "excess_percentage_points": -0.09391468207243095,
+          "observed_expected_ratio": 0.9791434528052418,
+          "null_count_95pct": [
+            597.0,
+            685.0
+          ],
+          "p": 0.7435,
+          "holm_p": 0.7435
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 639,
+          "null_expected_count": 616.7846664518383,
+          "observed_rate": 0.0449335489768652,
+          "expected_rate": 0.04337139908950414,
+          "excess_percentage_points": 0.15621498873610612,
+          "observed_expected_ratio": 1.0360179731379497,
+          "null_count_95pct": [
+            574.0,
+            659.05
+          ],
+          "p": 0.1575,
+          "holm_p": 0.315
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 655,
+          "null_expected_count": 610.3019404679242,
+          "observed_rate": 0.04605864566486182,
+          "expected_rate": 0.04291554324364842,
+          "excess_percentage_points": 0.3143102421213405,
+          "observed_expected_ratio": 1.0732392551427994,
+          "null_count_95pct": [
+            566.95,
+            654.0
+          ],
+          "p": 0.025,
+          "holm_p": 0.1
+        },
+        "combined_three": {
+          "observed_count": 1921,
+          "null_expected_count": 1867.442213857283,
+          "observed_rate": 0.13508192110259476,
+          "expected_rate": 0.1313158156147446,
+          "excess_percentage_points": 0.37661054878501565,
+          "observed_expected_ratio": 1.0286797555208367,
+          "null_count_95pct": [
+            1791.95,
+            1942.0
+          ],
+          "p": 0.0865,
+          "holm_p": 0.25949999999999995
+        }
+      }
+    },
+    "geo2_five_year": {
+      "n": 16067,
+      "n_input": 20306,
+      "singleton_pairs": 4239,
+      "strata": 6177,
+      "informative_strata": 1938,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 733,
+          "null_expected_count": 727.5753151057012,
+          "observed_rate": 0.04562146013568183,
+          "expected_rate": 0.04528383115116084,
+          "excess_percentage_points": 0.03376289845209946,
+          "observed_expected_ratio": 1.0074558396659055,
+          "null_count_95pct": [
+            677.0,
+            775.0
+          ],
+          "p": 0.4235,
+          "holm_p": 0.847
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 716,
+          "null_expected_count": 721.2925012015842,
+          "observed_rate": 0.04456339080102072,
+          "expected_rate": 0.044892792755435625,
+          "excess_percentage_points": -0.03294019544148984,
+          "observed_expected_ratio": 0.9926624757740202,
+          "null_count_95pct": [
+            672.0,
+            772.0
+          ],
+          "p": 0.6015,
+          "holm_p": 0.847
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 748,
+          "null_expected_count": 720.7985659669085,
+          "observed_rate": 0.04655505072508869,
+          "expected_rate": 0.04486205053631098,
+          "excess_percentage_points": 0.16930001887777096,
+          "observed_expected_ratio": 1.0377379136383302,
+          "null_count_95pct": [
+            673.0,
+            767.0
+          ],
+          "p": 0.1355,
+          "holm_p": 0.542
+        },
+        "combined_three": {
+          "observed_count": 2197,
+          "null_expected_count": 2169.666382274194,
+          "observed_rate": 0.13673990166179126,
+          "expected_rate": 0.13503867444290743,
+          "excess_percentage_points": 0.17012272188838057,
+          "observed_expected_ratio": 1.0125980740399156,
+          "null_count_95pct": [
+            2084.0,
+            2252.1
+          ],
+          "p": 0.265,
+          "holm_p": 0.795
+        }
+      }
+    },
+    "unrestricted_zero_zone": {
+      "n": 20306,
+      "n_input": 20306,
+      "singleton_pairs": 0,
+      "strata": 1,
+      "informative_strata": 1,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 917,
+          "null_expected_count": 902.6605929281984,
+          "observed_rate": 0.045159066285826846,
+          "expected_rate": 0.04445290027224458,
+          "excess_percentage_points": 0.07061660135822706,
+          "observed_expected_ratio": 1.015885712951404,
+          "null_count_95pct": [
+            842.0,
+            957.0
+          ],
+          "p": 0.3035,
+          "holm_p": 1.0
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 886,
+          "null_expected_count": 902.5725401359202,
+          "observed_rate": 0.04363242391411405,
+          "expected_rate": 0.044448563977933626,
+          "excess_percentage_points": -0.08161400638195723,
+          "observed_expected_ratio": 0.9816385504776995,
+          "null_count_95pct": [
+            846.95,
+            960.0
+          ],
+          "p": 0.7305,
+          "holm_p": 1.0
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 912,
+          "null_expected_count": 904.5656456219833,
+          "observed_rate": 0.04491283364522801,
+          "expected_rate": 0.044546717503298694,
+          "excess_percentage_points": 0.03661161419293154,
+          "observed_expected_ratio": 1.0082187007808645,
+          "null_count_95pct": [
+            846.95,
+            961.0
+          ],
+          "p": 0.431,
+          "holm_p": 1.0
+        },
+        "combined_three": {
+          "observed_count": 2715,
+          "null_expected_count": 2709.798778686102,
+          "observed_rate": 0.13370432384516892,
+          "expected_rate": 0.13344818175347692,
+          "excess_percentage_points": 0.025614209169200257,
+          "observed_expected_ratio": 1.001919412376597,
+          "null_count_95pct": [
+            2608.0,
+            2806.0
+          ],
+          "p": 0.4615,
+          "holm_p": 1.0
+        }
+      }
+    },
+    "all_zones_clock_plus_zone": {
+      "n": 10142,
+      "n_input": 20575,
+      "singleton_pairs": 10433,
+      "strata": 12799,
+      "informative_strata": 2366,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 441,
+          "null_expected_count": 447.9308191292711,
+          "observed_rate": 0.043482547820942616,
+          "expected_rate": 0.04416592576703521,
+          "excess_percentage_points": -0.06833779460925923,
+          "observed_expected_ratio": 0.9845270322262178,
+          "null_count_95pct": [
+            412.0,
+            483.0
+          ],
+          "p": 0.667,
+          "holm_p": 0.667
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 455,
+          "null_expected_count": 446.1781692593612,
+          "observed_rate": 0.0448629461644646,
+          "expected_rate": 0.04399311469723538,
+          "excess_percentage_points": 0.08698314672292252,
+          "observed_expected_ratio": 1.0197719909857597,
+          "null_count_95pct": [
+            413.0,
+            481.04999999999995
+          ],
+          "p": 0.3145,
+          "holm_p": 0.629
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 486,
+          "null_expected_count": 438.65278341799234,
+          "observed_rate": 0.047919542496549006,
+          "expected_rate": 0.04325111254367899,
+          "excess_percentage_points": 0.4668429952870012,
+          "observed_expected_ratio": 1.1079378004012128,
+          "null_count_95pct": [
+            403.0,
+            475.0
+          ],
+          "p": 0.0065,
+          "holm_p": 0.026
+        },
+        "combined_three": {
+          "observed_count": 1382,
+          "null_expected_count": 1332.7617718066247,
+          "observed_rate": 0.13626503648195623,
+          "expected_rate": 0.1314101530079496,
+          "excess_percentage_points": 0.48548834740066393,
+          "observed_expected_ratio": 1.0369445081896598,
+          "null_count_95pct": [
+            1272.0,
+            1395.0
+          ],
+          "p": 0.0625,
+          "holm_p": 0.1875
+        }
+      }
+    },
+    "all_zones_clock_minus_zone": {
+      "n": 10142,
+      "n_input": 20575,
+      "singleton_pairs": 10433,
+      "strata": 12799,
+      "informative_strata": 2366,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 441,
+          "null_expected_count": 447.9308191292711,
+          "observed_rate": 0.043482547820942616,
+          "expected_rate": 0.04416592576703521,
+          "excess_percentage_points": -0.06833779460925923,
+          "observed_expected_ratio": 0.9845270322262178,
+          "null_count_95pct": [
+            411.0,
+            483.0
+          ],
+          "p": 0.6515,
+          "holm_p": 0.669
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 455,
+          "null_expected_count": 446.1781692593612,
+          "observed_rate": 0.0448629461644646,
+          "expected_rate": 0.04399311469723538,
+          "excess_percentage_points": 0.08698314672292252,
+          "observed_expected_ratio": 1.0197719909857597,
+          "null_count_95pct": [
+            410.0,
+            482.0
+          ],
+          "p": 0.3345,
+          "holm_p": 0.669
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 486,
+          "null_expected_count": 439.15278341799234,
+          "observed_rate": 0.047919542496549006,
+          "expected_rate": 0.04330041248451906,
+          "excess_percentage_points": 0.46191300120299406,
+          "observed_expected_ratio": 1.1066763512629676,
+          "null_count_95pct": [
+            404.95,
+            476.0
+          ],
+          "p": 0.006,
+          "holm_p": 0.024
+        },
+        "combined_three": {
+          "observed_count": 1382,
+          "null_expected_count": 1333.2617718066247,
+          "observed_rate": 0.13626503648195623,
+          "expected_rate": 0.13145945294878966,
+          "excess_percentage_points": 0.4805583533166568,
+          "observed_expected_ratio": 1.0365556331277188,
+          "null_count_95pct": [
+            1271.95,
+            1397.0
+          ],
+          "p": 0.067,
+          "holm_p": 0.201
+        }
+      }
+    },
+    "exclude_round_hour": {
+      "n": 8651,
+      "n_input": 17728,
+      "singleton_pairs": 9077,
+      "strata": 11104,
+      "informative_strata": 2027,
+      "permutations": 1999,
+      "primary": {
+        "female_Moon_conj_male_Sun": {
+          "observed_count": 375,
+          "null_expected_count": 379.9604306726984,
+          "observed_rate": 0.04334758987400301,
+          "expected_rate": 0.04392098377906582,
+          "excess_percentage_points": -0.057339390506281444,
+          "observed_expected_ratio": 0.9869448756442447,
+          "null_count_95pct": [
+            347.0,
+            412.0
+          ],
+          "p": 0.627,
+          "holm_p": 0.627
+        },
+        "female_Moon_conj_male_Moon": {
+          "observed_count": 398,
+          "null_expected_count": 387.92385133356504,
+          "observed_rate": 0.046006242052941855,
+          "expected_rate": 0.04484150402653624,
+          "excess_percentage_points": 0.11647380264056133,
+          "observed_expected_ratio": 1.0259745530773532,
+          "null_count_95pct": [
+            354.0,
+            422.0
+          ],
+          "p": 0.2745,
+          "holm_p": 0.549
+        },
+        "female_Moon_conj_male_Ascendant": {
+          "observed_count": 421,
+          "null_expected_count": 377.0041075324744,
+          "observed_rate": 0.04866489423188071,
+          "expected_rate": 0.043579251824352606,
+          "excess_percentage_points": 0.5085642407528101,
+          "observed_expected_ratio": 1.1166987085511684,
+          "null_count_95pct": [
+            345.0,
+            409.0
+          ],
+          "p": 0.0045,
+          "holm_p": 0.018
+        },
+        "combined_three": {
+          "observed_count": 1194,
+          "null_expected_count": 1144.8883895387378,
+          "observed_rate": 0.13801872615882557,
+          "expected_rate": 0.13234173962995466,
+          "excess_percentage_points": 0.5676986528870906,
+          "observed_expected_ratio": 1.0428964175984428,
+          "null_count_95pct": [
+            1089.95,
+            1200.0
+          ],
+          "p": 0.041,
+          "holm_p": 0.123
+        }
+      }
+    }
+  }
+}

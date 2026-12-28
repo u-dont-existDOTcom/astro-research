@@ -20,6 +20,8 @@ Maintain a broad, source-qualified, reproducible library of astrology and Human 
 
 ## Completed
 
+- Draft PR #58 freezes and evaluates Jung's three lunar conjunctions on matched Gauquelin co-parent records; one directional Moon–Ascendant endpoint passes the four-endpoint correction, but the combined result, exact historical-direction composite and all 50 exploratory aspects after correction do not. [Results and limitations](../docs/jung-marriage-replication-results.md). No individual birth data is committed.
+
 - Interval-aware timing controls, common circular-shift nulls, chart-decoy aggregation and alert-episode definitions were merged in PR #53.
 - Public AstroHD source and method documentation is separated from participant-derived behavioral results.
 - Mastro public-source method notes distinguish published descriptions from private software demonstrations and person-specific results.

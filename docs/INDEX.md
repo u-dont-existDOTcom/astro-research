@@ -24,6 +24,7 @@
 ## Research methodology
 
 - [Jung marriage-aspect replication: frozen protocol](jung-marriage-replication-protocol-v1.md)
+- [Jung marriage-aspect replication: results, 50-aspect scan and historical direction correction](jung-marriage-replication-results.md)
 
 ## Public/private boundary
 
